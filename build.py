@@ -234,8 +234,10 @@ def main():
             items.append((f[:-3] + ".html", first_heading(os.path.join(ROOT, "checklists", f))))
         elif f.endswith(".csv"):
             items.append((f, f.replace("-", " ").replace(".csv", "").capitalize() + " (spreadsheet, .csv)"))
+        elif f.endswith(".xlsx"):
+            items.insert(0, (f, f.replace("-", " ").replace(".xlsx", "").capitalize() + " workbook (Excel / Google Sheets, with cover page, depreciation and photos)"))
     index_page("checklists", "Checklists and trackers",
-               "Shot lists and document lists, plus spreadsheet templates. The .csv files download and open in Google Sheets, Excel or Numbers.", items)
+               "Shot lists and document lists, plus spreadsheet templates. They download and open in Google Sheets, Excel or Numbers.", items)
     # homepage
     home = open(os.path.join(ROOT, "site/home.html"), encoding="utf-8").read()
     half = (len(GUIDES) + 1) // 2
