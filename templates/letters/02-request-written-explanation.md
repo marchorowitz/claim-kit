@@ -1,0 +1,25 @@
+# Ask for a written explanation of a denial or partial payment
+
+**Subject:** Claim [CLAIM NUMBER]: request for written explanation of [denied / reduced] items
+
+Dear [ADJUSTER NAME],
+
+Thank you for your [letter / email / payment] dated [DATE].
+
+I understand that the following items were [denied / reduced / left out of the scope]:
+
+1. [ITEM], [amount requested vs amount paid]
+2. [ITEM]
+3. [ITEM]
+
+For each item, please tell me in writing:
+
+- the specific policy provision (section and page) you are relying on, and
+- the facts or documents behind the decision.
+
+If you need more information or documents from me to reconsider any of these items, please list them and I will send them.
+
+I'd appreciate your written response by [DATE].
+
+Thank you,
+[YOUR NAME]
