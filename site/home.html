@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim Kit</title>
+<meta name="description" content="Free, open-source AI claims advocate for disaster survivors. Works with any AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one centered 1180px column; dark band for "how it works"; claim-file card as the hero exhibit */
+:root{
+  --bg:#F2F4F3; --surface:#FFFFFF; --ink:#17211D; --muted:#4A5852; --line:#D5DCD8;
+  --accent:#0F6B5C; --accent-soft:#E3F1ED; --warn:#D9971E; --warn-soft:#FBEFD5; --warn-ink:#7A4E05;
+  --band:#17211D; --band-ink:#E9EEEB; --band-muted:#B9C6C0; --band-accent:#7FC8B8;
+  --display:'Archivo',system-ui,sans-serif; --body:'IBM Plex Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#111816; --surface:#18221F; --ink:#E6ECE9; --muted:#A3B1AB; --line:#2C3A35;
+  --accent:#5FBFA9; --accent-soft:#1D3530; --warn:#E2A83A; --warn-soft:#3A2E14; --warn-ink:#F2CF85;
+  --band:#0B1110; --band-ink:#E6ECE9; --band-muted:#A3B1AB; --band-accent:#7FC8B8; color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6vw,60px);line-height:1.02;font-weight:800}
+h2{font-size:clamp(30px,4vw,42px);line-height:1.08;font-weight:800}
+h3{font-size:22px;font-weight:700}
+p{margin:0}
+.lead{font-size:20px;color:var(--muted);max-width:34em}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:6px;font-weight:600;text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}
+@media (prefers-color-scheme: dark){.btn-primary{color:#0B1110}}
+.btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+header{border-bottom:1px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-block:18px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:22px;color:var(--ink);text-decoration:none}
+.nav nav{display:flex;flex-wrap:wrap;gap:22px;font-size:15px}
+.nav nav a{color:var(--ink);text-decoration:none}
+.hero{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-block:72px 64px}
+.hero>div{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:14px;color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}
+.card-head{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+.pill{font-size:13px;font-weight:600;background:var(--warn-soft);color:var(--warn-ink);padding:4px 10px;border-radius:99px}
+.row{display:flex;gap:14px;padding:12px 20px;border-bottom:1px solid var(--line)}
+.dot{flex:0 0 auto;margin-top:7px;width:10px;height:10px;border-radius:99px}
+.row strong{font-size:15px}
+.row .when{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.row .t{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.row p{font-size:14px;color:var(--muted)}
+.next{padding:16px 20px;font-size:14px;background:var(--accent-soft)}
+.band{background:var(--band);color:var(--band-ink)}
+.band .eyebrow{color:var(--band-accent)}
+.band p{color:var(--band-muted)}
+section{padding-block:80px}
+.stack{display:flex;flex-direction:column;gap:14px;max-width:44em}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:40px}
+.step{border-top:2px solid var(--band-accent);padding-top:20px;display:flex;flex-direction:column;gap:10px}
+.step .n{font-family:var(--mono);font-size:14px;color:var(--band-accent)}
+.split{display:flex;flex-wrap:wrap;gap:48px}
+.split>*{flex:1 1 340px;min-width:0}
+.ai-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.ai-list span{border:1.5px solid var(--line);border-radius:99px;padding:6px 14px;font-size:15px;background:var(--surface)}
+.ai-list span.rec{border-color:var(--accent);color:var(--accent);font-weight:600}
+.alert{background:var(--warn-soft);border-radius:10px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.alert h2{font-size:clamp(26px,3.4vw,34px)}
+.alert p{color:var(--ink)}
+.list{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.list a{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;padding:14px 20px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.list a:last-child{border-bottom:0}
+.list a:hover{background:var(--accent-soft)}
+.tag{font-family:var(--mono);font-size:12px;background:var(--accent-soft);color:var(--accent);padding:3px 8px;border-radius:4px}
+.list .d{font-size:14px;color:var(--muted);flex-basis:100%}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:28px;font-size:14px;color:var(--muted)}
+@media (prefers-reduced-motion: reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="22" rx="2"/><path d="M9 10h10M9 15h10M9 20h6"/></svg>Claim Kit</a>
+  {{NAV}}
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <span class="eyebrow">Free · open source · for disaster survivors</span>
+    <h1>Your insurer has a claims team. Now you do too.</h1>
+    <p class="lead">Claim Kit turns the AI you already use into a patient, organized claims helper. It sorts your photos and receipts, explains your policy in plain English, tracks every deadline and dollar, and drafts the letters that get adjusters to move.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="start.html">Start in 5 minutes</a>
+      <a class="btn btn-ghost" href="#guides">Browse the guides</a>
+    </div>
+    <p class="small">Built by an Eaton Fire survivor, still in his own claim.</p>
+  </div>
+  <div aria-label="Example of a claim file" class="card" style="flex:1 1 420px;min-width:0">
+    <div class="card-head">
+      <div><div class="eyebrow" style="color:var(--muted)">Example claim file</div><strong>Smoke damage · dwelling + contents</strong></div>
+      <span class="pill">2 deadlines this month</span>
+    </div>
+    <div class="row"><span class="dot" style="background:var(--accent)"></span><div style="flex:1;min-width:0"><div class="t"><strong>Photos sorted by room</strong><span class="when">Done</span></div><p>Tagged to each room and matched to the inventory.</p></div></div>
+    <div class="row"><span class="dot" style="background:var(--accent)"></span><div style="flex:1;min-width:0"><div class="t"><strong>Policy decoded</strong><span class="when">Done</span></div><p>Coverage A, B, C, D and code-upgrade limits explained.</p></div></div>
+    <div class="row"><span class="dot" style="background:var(--warn)"></span><div style="flex:1;min-width:0"><div class="t"><strong>Contents inventory</strong><span class="when">Due in 12 days</span></div><p>Kitchen and garage still open.</p></div></div>
+    <div class="row"><span class="dot" style="background:var(--warn)"></span><div style="flex:1;min-width:0"><div class="t"><strong>Reply to scope of loss</strong><span class="when">Due in 19 days</span></div><p>Draft letter ready for your review.</p></div></div>
+    <div class="next"><strong>Suggested next step:</strong> The scope leaves out HVAC duct cleaning. Draft a request citing your lab results and the policy language?</div>
+  </div>
+</div>
+
+<div class="band" id="how"><section class="wrap">
+  <div class="stack">
+    <span class="eyebrow">How it works</span>
+    <h2>Every claim is different. The bones are the same.</h2>
+    <p>Policy, inventory, proof of loss, deadlines and a back-and-forth with an adjuster. Claim Kit runs the same playbook every time and fits it to your house, your policy and your story.</p>
+  </div>
+  <div class="grid3">
+    <div class="step"><span class="n">Step 1</span><h3>Gather</h3><p>Upload photos, receipts, emails and your policy. Claim Kit sorts them by room, by date and by what the insurer will ask for.</p></div>
+    <div class="step"><span class="n">Step 2</span><h3>Decode</h3><p>It explains your policy and your adjuster's letters in plain English and flags anything missing or underpaid.</p></div>
+    <div class="step"><span class="n">Step 3</span><h3>Push back</h3><p>It drafts clear, polite, documented letters, keeps every deadline on a timeline, and tells you when to call a professional.</p></div>
+  </div>
+</section></div>
+
+<section class="wrap split">
+  <div class="stack">
+    <span class="eyebrow">Bring your own AI</span>
+    <h2>Works with the AI you already use.</h2>
+    <p>Claim Kit isn't an app and doesn't lock you into any company. It's a set of open instructions, guides and templates you paste into your assistant. If you want your documents to stay on your own machine, run an open model locally.</p>
+    <div class="ai-list"><span class="rec">Claude (recommended)</span><span>ChatGPT</span><span>Gemini</span><span>Open models on your computer</span></div>
+  </div>
+  <div class="alert" id="standing">
+    <span class="eyebrow" style="color:var(--warn-ink)">If your house is still standing</span>
+    <h2>Looks fine isn't the same as safe.</h2>
+    <p>Homes that survive a disaster with smoke, water, mold or toxic contamination are often the hardest claims. If a wildfire burned near you, especially downwind, get your home tested by an independent professional. After the 2025 Eaton Fire, lead turned up in homes miles away, even after professional cleaning.</p>
+    <a href="guides/10-smoke-water-and-mold.html">Read the standing-home guide</a>
+  </div>
+</section>
+
+<section class="wrap" id="guides" style="padding-top:0">
+  <div class="stack" style="margin-bottom:28px">
+    <span class="eyebrow">Guides</span>
+    <h2>Plain English, in the order you'll need it.</h2>
+  </div>
+  {{GUIDE_LISTS}}
+</section>
+
+<section class="wrap" style="padding-top:0">
+  <div class="stack">
+    <span class="eyebrow">The open playbook</span>
+    <h2>What worked for one family is free for the next.</h2>
+    <p style="color:var(--muted)">Survivors, public adjusters and legal aid groups add the letters, tactics and checklists that actually moved claims, with personal details removed. <a href="CONTRIBUTING.html">Add yours</a>.</p>
+    <p class="small">Claim Kit is a free self-help tool, not legal advice. It doesn't replace a lawyer, a licensed public adjuster or an industrial hygienist. <a href="DISCLAIMER.html">Disclaimer</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>Claim Kit · open source (CC BY-SA 4.0), community maintained</span>
+  <span>A project by Marc Horowitz · Los Angeles</span>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompts · Claim Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="../index.html"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="22" rx="2"/><path d="M9 10h10M9 15h10M9 20h6"/></svg>Claim Kit</a>
+  <nav aria-label="Main"><a href="../index.html">Home</a><a href="../start.html">Get started</a><a href="../guides/index.html">Guides</a><a href="../templates/letters/index.html">Letters</a><a href="../checklists/index.html">Checklists</a><a href="../prompts/index.html" aria-current="page">Prompts</a><a href="../playbook/index.html">Playbook</a><a href="https://github.com/marchorowitz/claim-kit">GitHub</a></nav>
+</div></header>
+<main class="wrap layout">
+
+<article>
+
+<h1>Prompts</h1>
+<p>Copy and paste these into your AI after loading <a href="../SYSTEM_PROMPT.html"><code>SYSTEM_PROMPT.md</code></a>. Replace anything in [brackets].</p>
+<h2>Getting started</h2>
+<blockquote>
+<p>Here's what happened: [ ]. Here's my policy. Give me a numbered plan for the next two weeks and start my deadline list.</p>
+</blockquote>
+<h2>Decode my policy</h2>
+<blockquote>
+<p>Make a one-page summary of this policy: each coverage (A, B, C, D, ordinance or law, debris removal, extended replacement cost, and anything else), its limit, replacement cost or ACV, sublimits, deductibles, and every deadline, with page references.</p>
+<p>Which coverages might I have a claim under that I haven't mentioned? Quote the policy language.</p>
+</blockquote>
+<h2>Organize</h2>
+<blockquote>
+<p>Sort these photos into my claim folders, rename them date-room-description, and list anything you can't place.</p>
+<p>Add these receipts to my money tracker with coverage and stage. Flag anything unclear.</p>
+</blockquote>
+<h2>Read a letter from the insurer</h2>
+<blockquote>
+<p>Explain this letter in plain English: what they agreed to, what they denied, and whether each denial cites policy language. Then draft a calm reply.</p>
+</blockquote>
+<h2>Draft a letter</h2>
+<blockquote>
+<p>Using Claim Kit's [template name], draft a letter to my adjuster about [ ]. Use my policy language and attach-list from my claim file. Keep it polite, factual and specific.</p>
+</blockquote>
+<h2>Weekly check-in</h2>
+<blockquote>
+<p>It's my weekly check-in. Tell me: deadlines in the next 30 days, money submitted but not yet paid, letters waiting for a reply for more than 15 days, and the one thing I should do this week.</p>
+</blockquote>
+<h2>Standing home, smoke or toxins</h2>
+<blockquote>
+<p>My house survived the [ ] fire about [distance] away. It looks OK. Using Claim Kit's smoke guide, explain whether I should get testing, what to test for, how to ask my insurer to cover it, and draft that letter.</p>
+</blockquote>
+<h2>Before a disaster</h2>
+<blockquote>
+<p>Do a Claim Kit insurance checkup on this policy for my house: [size, year built, features, city/state].</p>
+<p>Compare these insurance quotes using Claim Kit's comparison list.</p>
+</blockquote>
+
+<p class="meta">Something wrong or out of date? <a href="https://github.com/marchorowitz/claim-kit/blob/main/prompts/README.md">Suggest a fix on GitHub</a>. Claim Kit is a free self-help tool, not legal advice. <a href="../DISCLAIMER.html">Disclaimer</a>.</p>
+</article>
+</main>
+<footer><div class="wrap">
+  <span>Claim Kit · open source (<a href="../LICENSE.html">CC BY-SA 4.0</a>), community maintained</span>
+  <span>A project by Marc Horowitz · Los Angeles</span>
+</div></footer>
+<script>
+document.querySelectorAll('article blockquote').forEach(function(q){
+  q.classList.add('prompt');
+  var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
+  var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';
+  b.addEventListener('click',function(){
+    var t=Array.from(q.querySelectorAll('p')).map(function(p){return p.innerText}).join('\n\n');
+    navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},function(){b.textContent='Select and copy'});
+  });
+  q.append(b);
+});
+var all=document.getElementById('copy-all');
+if(all){all.addEventListener('click',function(){
+  var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;
+  while(n && !n.classList.contains('pager') && !n.classList.contains('meta')){t.push(n.innerText); n=n.nextElementSibling;}
+  navigator.clipboard.writeText(t.join('\n\n')).then(function(){all.textContent='Copied'},function(){all.textContent='Select the text below and copy it'});
+});}
+</script>
+</body>
+</html>

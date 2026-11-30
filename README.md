@@ -14,7 +14,7 @@ It also helps you **before** a disaster: check whether your current insurance ac
 
 ### If your house is still standing, this kit is for you too
 
-Disaster help tends to focus on homes that burned down or flooded out. **Homes that survive with smoke, ash or toxic contamination are often harder claims.** The damage is invisible, insurers argue about how much is damaged, and families move back into homes that aren't safe. Claim Kit gives these homes their own guide: [Smoke, ash and toxins in a standing home](guides/07-smoke-damage.md).
+Disaster help tends to focus on homes that burned down or flooded out. **Homes that survive with smoke, ash, water, mold or toxic contamination are often harder claims.** The damage is invisible, insurers argue about how much is damaged, and families move back into homes that aren't safe. Claim Kit gives these homes their own guide: [Smoke, water, mold and toxins in a standing home](guides/10-smoke-water-and-mold.md).
 
 **If you live in the wildland-urban interface (WUI) and a fire burned nearby, test your home, even if it looks fine.** After the 2025 Eaton Fire, researchers and residents found lead and other toxic metals in homes miles downwind, including homes that had already been professionally cleaned. See [the research](research/).
 
@@ -35,11 +35,12 @@ If any AI company disappears tomorrow, the kit still works.
 
 ## Start in 5 minutes
 
-1. **Open your AI assistant.** If it supports projects or custom instructions (Claude Projects, ChatGPT custom GPTs or Projects, Gemini Gems), create one called "My claim."
-2. **Paste in [`SYSTEM_PROMPT.md`](SYSTEM_PROMPT.md)** as the project's instructions. If your assistant has no instructions box, paste it as your first message.
-3. **Upload your policy.** Ask your insurer for a **certified copy of your full policy**, including the declarations page and every endorsement ([letter template](templates/letters/01-request-certified-policy.md)).
-4. **Say what happened.** "Our house was damaged by smoke in the X fire on [date]. Here's my policy. Where do I start?"
-5. **Follow the guides** below. Each one ends with prompts you can copy and paste.
+1. **Pick one home for your claim file,** a cloud folder your AI can read. **Google Drive is our pick:** Claude, ChatGPT and Gemini can all connect to it. Dropbox works well too. Everything goes there, and only there. See [Set up your claim file](guides/05-organize-your-claim-file.md).
+2. **Open your AI assistant.** If it supports projects or custom instructions (Claude Projects, ChatGPT custom GPTs or Projects, Gemini Gems), create one called "My claim."
+3. **Paste in [`SYSTEM_PROMPT.md`](SYSTEM_PROMPT.md)** as the project's instructions. If your assistant has no instructions box, paste it as your first message.
+4. **Upload your policy.** Ask your insurer for a **certified copy of your full policy**, including the declarations page and every endorsement ([letter template](templates/letters/01-request-certified-policy.md)).
+5. **Say what happened.** "Our house was damaged by smoke in the X fire on [date]. Here's my policy. Where do I start?"
+6. **Follow the guides** below. Each one ends with prompts you can copy and paste.
 
 ## What's inside
 
@@ -54,21 +55,22 @@ If any AI company disappears tomorrow, the kit still works.
 
 ### Guides
 
+**Before a disaster** (do these now, while nothing is wrong)
+
+1. [Shopping for home insurance](guides/01-shopping-for-insurance.md)
+2. [Insurance checkup: is your coverage good enough?](guides/02-insurance-checkup.md)
+
 **After a disaster**
 
-1. [The first 72 hours](guides/01-first-72-hours.md)
-2. [Understand your policy: Coverage A, B, C, D, ALE and code upgrades](guides/02-understand-your-policy.md)
-3. [Set up your claim file](guides/03-organize-your-claim-file.md)
-4. [The contents inventory](guides/04-contents-inventory.md)
-5. [ALE: getting your living costs paid](guides/05-ale.md)
-6. [Working with your adjuster](guides/06-working-with-your-adjuster.md)
-7. [Smoke, ash and toxins in a standing home](guides/07-smoke-damage.md)
-8. [When to get help, and from whom](guides/08-when-to-get-help.md)
-
-**Before a disaster**
-
-9. [Insurance checkup: is your coverage good enough?](guides/09-insurance-checkup.md)
-10. [Shopping for home insurance](guides/10-shopping-for-insurance.md)
+3. [The first 72 hours](guides/03-first-72-hours.md)
+4. [Understand your policy: Coverage A, B, C, D, ALE and code upgrades](guides/04-understand-your-policy.md)
+5. [Set up your claim file](guides/05-organize-your-claim-file.md)
+6. [ALE: getting your living costs paid](guides/06-ale.md)
+7. [Money: budgeting through a claim](guides/07-money-and-budget.md)
+8. [The contents inventory](guides/08-contents-inventory.md)
+9. [Working with your adjuster](guides/09-working-with-your-adjuster.md)
+10. [Smoke, water, mold and toxins in a standing home](guides/10-smoke-water-and-mold.md)
+11. [When to get help, and from whom](guides/11-when-to-get-help.md)
 
 **State notes**
 

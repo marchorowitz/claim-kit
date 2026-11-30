@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask for a written explanation of a denial or partial payment · Claim Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="../../index.html"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="22" rx="2"/><path d="M9 10h10M9 15h10M9 20h6"/></svg>Claim Kit</a>
+  <nav aria-label="Main"><a href="../../index.html">Home</a><a href="../../start.html">Get started</a><a href="../../guides/index.html">Guides</a><a href="../../templates/letters/index.html" aria-current="page">Letters</a><a href="../../checklists/index.html">Checklists</a><a href="../../prompts/index.html">Prompts</a><a href="../../playbook/index.html">Playbook</a><a href="https://github.com/marchorowitz/claim-kit">GitHub</a></nav>
+</div></header>
+<main class="wrap layout">
+
+<article>
+
+<h1>Ask for a written explanation of a denial or partial payment</h1>
+<p><strong>Subject:</strong> Claim [CLAIM NUMBER]: request for written explanation of [denied / reduced] items</p>
+<p>Dear [ADJUSTER NAME],</p>
+<p>Thank you for your [letter / email / payment] dated [DATE].</p>
+<p>I understand that the following items were [denied / reduced / left out of the scope]:</p>
+<ol>
+<li>[ITEM], [amount requested vs amount paid]</li>
+<li>[ITEM]</li>
+<li>[ITEM]</li>
+</ol>
+<p>For each item, please tell me in writing:</p>
+<ul>
+<li>the specific policy provision (section and page) you are relying on, and</li>
+<li>the facts or documents behind the decision.</li>
+</ul>
+<p>If you need more information or documents from me to reconsider any of these items, please list them and I will send them.</p>
+<p>I'd appreciate your written response by [DATE].</p>
+<p>Thank you,
+[YOUR NAME]</p>
+
+<p class="meta">Something wrong or out of date? <a href="https://github.com/marchorowitz/claim-kit/blob/main/templates/letters/02-request-written-explanation.md">Suggest a fix on GitHub</a>. Claim Kit is a free self-help tool, not legal advice. <a href="../../DISCLAIMER.html">Disclaimer</a>.</p>
+</article>
+</main>
+<footer><div class="wrap">
+  <span>Claim Kit · open source (<a href="../../LICENSE.html">CC BY-SA 4.0</a>), community maintained</span>
+  <span>A project by Marc Horowitz · Los Angeles</span>
+</div></footer>
+<script>
+document.querySelectorAll('article blockquote').forEach(function(q){
+  q.classList.add('prompt');
+  var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
+  var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';
+  b.addEventListener('click',function(){
+    var t=Array.from(q.querySelectorAll('p')).map(function(p){return p.innerText}).join('\n\n');
+    navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},function(){b.textContent='Select and copy'});
+  });
+  q.append(b);
+});
+var all=document.getElementById('copy-all');
+if(all){all.addEventListener('click',function(){
+  var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;
+  while(n && !n.classList.contains('pager') && !n.classList.contains('meta')){t.push(n.innerText); n=n.nextElementSibling;}
+  navigator.clipboard.writeText(t.join('\n\n')).then(function(){all.textContent='Copied'},function(){all.textContent='Select the text below and copy it'});
+});}
+</script>
+</body>
+</html>

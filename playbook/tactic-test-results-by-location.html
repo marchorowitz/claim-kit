@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track test results by location, not by report · Claim Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="../index.html"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="22" rx="2"/><path d="M9 10h10M9 15h10M9 20h6"/></svg>Claim Kit</a>
+  <nav aria-label="Main"><a href="../index.html">Home</a><a href="../start.html">Get started</a><a href="../guides/index.html">Guides</a><a href="../templates/letters/index.html">Letters</a><a href="../checklists/index.html">Checklists</a><a href="../prompts/index.html">Prompts</a><a href="../playbook/index.html" aria-current="page">Playbook</a><a href="https://github.com/marchorowitz/claim-kit">GitHub</a></nav>
+</div></header>
+<main class="wrap layout">
+
+<article>
+
+<h1>Track test results by location, not by report</h1>
+<ul>
+<li><strong>Type:</strong> Tactic</li>
+<li><strong>Disaster:</strong> Wildfire smoke</li>
+<li><strong>Contributed:</strong> November 2026</li>
+</ul>
+<h2>The situation</h2>
+<p>Several rounds of environmental testing from different firms produced a stack of long PDFs. Each used different sample IDs and methods, and nobody, including the experts, could easily see which parts of the house kept failing.</p>
+<h2>What we did</h2>
+<p>One spreadsheet, one row per sample: room, exact spot, what was tested, method, date, who tested, result, the threshold used, and pass or fail (<a href="../checklists/test-results-by-location.csv">template</a>). The AI extracted the rows from each new report. Every new round of testing was added as rows, never as a new sheet. We used our own shorthand for spots ("plenum" for one ceiling) consistently.</p>
+<h2>What happened</h2>
+<p>It became the one page experts and attorneys asked for. Areas that failed repeatedly were obvious at a glance, which is the evidence that a "clean it" scope isn't working.</p>
+
+<p class="meta">Something wrong or out of date? <a href="https://github.com/marchorowitz/claim-kit/blob/main/playbook/tactic-test-results-by-location.md">Suggest a fix on GitHub</a>. Claim Kit is a free self-help tool, not legal advice. <a href="../DISCLAIMER.html">Disclaimer</a>.</p>
+</article>
+</main>
+<footer><div class="wrap">
+  <span>Claim Kit · open source (<a href="../LICENSE.html">CC BY-SA 4.0</a>), community maintained</span>
+  <span>A project by Marc Horowitz · Los Angeles</span>
+</div></footer>
+<script>
+document.querySelectorAll('article blockquote').forEach(function(q){
+  q.classList.add('prompt');
+  var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
+  var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';
+  b.addEventListener('click',function(){
+    var t=Array.from(q.querySelectorAll('p')).map(function(p){return p.innerText}).join('\n\n');
+    navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},function(){b.textContent='Select and copy'});
+  });
+  q.append(b);
+});
+var all=document.getElementById('copy-all');
+if(all){all.addEventListener('click',function(){
+  var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;
+  while(n && !n.classList.contains('pager') && !n.classList.contains('meta')){t.push(n.innerText); n=n.nextElementSibling;}
+  navigator.clipboard.writeText(t.join('\n\n')).then(function(){all.textContent='Copied'},function(){all.textContent='Select the text below and copy it'});
+});}
+</script>
+</body>
+</html>
