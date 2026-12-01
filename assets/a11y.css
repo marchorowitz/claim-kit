@@ -1,0 +1,18 @@
+/* Claim Kit — accessibility bar: skip link, text size, high contrast, listen, language help */
+.skip{position:absolute;left:max(16px,env(safe-area-inset-left,0px));top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:6px;font-weight:600;text-decoration:none}
+.skip:focus{top:8px}
+.a11y{background:var(--surface,#fff);border-bottom:1px solid var(--line);font-family:var(--body);font-size:14px}
+.a11y .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px 16px;padding-block:6px;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+.a11y .grp{display:flex;align-items:center;gap:4px}
+.a11y .lbl{color:var(--muted);margin-right:4px}
+.a11y button,.a11y a.btn{font:inherit;font-size:14px;line-height:1;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:6px;min-height:36px;min-width:36px;padding:6px 10px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.a11y button:hover,.a11y a.btn:hover{border-color:var(--accent);color:var(--accent)}
+.a11y button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.a11y button:focus-visible,.a11y a.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.a11y svg{width:16px;height:16px;flex:0 0 auto}
+/* High contrast: strongest ink on plain ground, underlined links, visible borders */
+:root[data-contrast="high"]{--bg:#FFFFFF;--surface:#FFFFFF;--ink:#000000;--muted:#000000;--line:#000000;--accent:#004D40;--accent-soft:#FFFFFF;--band:#000000;--band-ink:#FFFFFF;--band-muted:#FFFFFF;--band-accent:#FFFFFF;--warn-soft:#FFFFFF;--warn-ink:#000000;color-scheme:light}
+:root[data-contrast="high"] a{text-decoration:underline!important;text-underline-offset:3px}
+:root[data-contrast="high"] .card,:root[data-contrast="high"] .list,:root[data-contrast="high"] .alert,:root[data-contrast="high"] article blockquote,:root[data-contrast="high"] article table{border:2px solid #000!important;box-shadow:none!important}
+:root[data-contrast="high"] .btn-primary,:root[data-contrast="high"] .copy-all{background:#000!important;color:#fff!important}
+.speaking{outline:3px solid var(--accent);outline-offset:4px;border-radius:4px}

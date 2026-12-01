@@ -7,13 +7,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/a11y.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="a11y" role="region" aria-label="Reading options"><div class="wrap">
+  <div class="grp" role="group" aria-label="Text size"><span class="lbl">Text size</span><button type="button" data-size="1" aria-label="Normal text">A</button><button type="button" data-size="2" aria-label="Larger text" style="font-size:16px">A</button><button type="button" data-size="3" aria-label="Largest text" style="font-size:19px">A</button></div>
+  <button type="button" id="ck-contrast" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>High contrast</button>
+  <button type="button" id="ck-listen" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.5 3.5a6 6 0 0 1 0 9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Listen</span></button>
+  <a class="btn" href="read-in-your-language.html" lang="es"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span lang="en">Language</span> · Idioma · 语言</a>
+</div></div>
 <header><div class="wrap nav">
   <a class="brand" href="index.html"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="22" rx="2"/><path d="M9 10h10M9 15h10M9 20h6"/></svg>Claim Kit</a>
   <nav aria-label="Main"><a href="index.html">Home</a><a href="start.html" aria-current="page">Get started</a><a href="guides/index.html">Guides</a><a href="templates/letters/index.html">Letters</a><a href="checklists/index.html">Checklists</a><a href="prompts/index.html">Prompts</a><a href="playbook/index.html">Playbook</a><a href="https://github.com/marchorowitz/claim-kit">GitHub</a></nav>
 </div></header>
-<main class="wrap layout">
+<main class="wrap layout" id="main">
 <aside class="side" aria-label="Guides"><h2>Before a disaster</h2><ol><li><a href="guides/01-shopping-for-insurance.html"><span class="n">01</span>Shopping for home insurance</a></li><li><a href="guides/02-insurance-checkup.html"><span class="n">02</span>Insurance checkup</a></li></ol><h2>After a disaster</h2><ol><li><a href="guides/03-first-72-hours.html"><span class="n">03</span>The first 72 hours</a></li><li><a href="guides/04-understand-your-policy.html"><span class="n">04</span>Understand your policy</a></li><li><a href="guides/05-organize-your-claim-file.html"><span class="n">05</span>Set up your claim file</a></li><li><a href="guides/06-ale.html"><span class="n">06</span>ALE: your living costs</a></li><li><a href="guides/07-money-and-budget.html"><span class="n">07</span>Money and budgeting</a></li><li><a href="guides/08-contents-inventory.html"><span class="n">08</span>The contents inventory</a></li><li><a href="guides/09-working-with-your-adjuster.html"><span class="n">09</span>Working with your adjuster</a></li><li><a href="guides/10-smoke-water-and-mold.html"><span class="n">10</span>Smoke, water, mold and toxins</a></li><li><a href="guides/11-when-to-get-help.html"><span class="n">11</span>When to get help</a></li></ol><h2>State notes</h2><ol><li><a href="guides/state-notes/california.html"><span class="n">CA</span>California</a></li></ol></aside>
 <article>
 
@@ -110,6 +118,8 @@
 </ul>
 <h2>What Claim Kit is not</h2>
 <p>Claim Kit is a self-help and education tool. It is <strong>not</strong> a lawyer, a licensed public adjuster, a contractor or an industrial hygienist, and neither is your AI. It helps you get organized, understand what you're reading, and know when to call a professional. Laws and policies vary by state and by policy. Always check against your own policy and get professional advice on legal decisions. See <a href="DISCLAIMER.html">DISCLAIMER.md</a>.</p>
+<h2>Your language, and easy to read</h2>
+<p>Your AI can work with you in Spanish, Chinese, Korean, Armenian, Tagalog, Vietnamese and many other languages, and the site can be translated in your browser: see <a href="read-in-your-language.html">Read Claim Kit in your language</a>. Every page on the site has larger text, a high-contrast mode and a Listen button that reads the page aloud.</p>
 <h2>Privacy</h2>
 <p>Your claim file is full of private information. Before uploading documents to any AI service, check its privacy settings and whether it uses your data for training. If that matters to you, use an AI that runs on your own computer. <strong>Never</strong> put your own policy numbers, addresses or account details into the shared playbook.</p>
 <h2>Contribute</h2>
@@ -142,5 +152,6 @@ if(all){all.addEventListener('click',function(){
   navigator.clipboard.writeText(t.join('\n\n')).then(function(){all.textContent='Copied'},function(){all.textContent='Select the text below and copy it'});
 });}
 </script>
+<script src="assets/a11y.js"></script>
 </body>
 </html>

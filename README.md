@@ -80,6 +80,10 @@ If any AI company disappears tomorrow, the kit still works.
 
 Claim Kit is a self-help and education tool. It is **not** a lawyer, a licensed public adjuster, a contractor or an industrial hygienist, and neither is your AI. It helps you get organized, understand what you're reading, and know when to call a professional. Laws and policies vary by state and by policy. Always check against your own policy and get professional advice on legal decisions. See [DISCLAIMER.md](DISCLAIMER.md).
 
+## Your language, and easy to read
+
+Your AI can work with you in Spanish, Chinese, Korean, Armenian, Tagalog, Vietnamese and many other languages, and the site can be translated in your browser: see [Read Claim Kit in your language](read-in-your-language.md). Every page on the site has larger text, a high-contrast mode and a Listen button that reads the page aloud.
+
 ## Privacy
 
 Your claim file is full of private information. Before uploading documents to any AI service, check its privacy settings and whether it uses your data for training. If that matters to you, use an AI that runs on your own computer. **Never** put your own policy numbers, addresses or account details into the shared playbook.

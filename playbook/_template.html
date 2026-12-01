@@ -7,13 +7,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/a11y.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="a11y" role="region" aria-label="Reading options"><div class="wrap">
+  <div class="grp" role="group" aria-label="Text size"><span class="lbl">Text size</span><button type="button" data-size="1" aria-label="Normal text">A</button><button type="button" data-size="2" aria-label="Larger text" style="font-size:16px">A</button><button type="button" data-size="3" aria-label="Largest text" style="font-size:19px">A</button></div>
+  <button type="button" id="ck-contrast" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>High contrast</button>
+  <button type="button" id="ck-listen" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.5 3.5a6 6 0 0 1 0 9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Listen</span></button>
+  <a class="btn" href="../read-in-your-language.html" lang="es"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span lang="en">Language</span> · Idioma · 语言</a>
+</div></div>
 <header><div class="wrap nav">
   <a class="brand" href="../index.html"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="22" rx="2"/><path d="M9 10h10M9 15h10M9 20h6"/></svg>Claim Kit</a>
   <nav aria-label="Main"><a href="../index.html">Home</a><a href="../start.html">Get started</a><a href="../guides/index.html">Guides</a><a href="../templates/letters/index.html">Letters</a><a href="../checklists/index.html">Checklists</a><a href="../prompts/index.html">Prompts</a><a href="../playbook/index.html" aria-current="page">Playbook</a><a href="https://github.com/marchorowitz/claim-kit">GitHub</a></nav>
 </div></header>
-<main class="wrap layout">
+<main class="wrap layout" id="main">
 
 <article>
 
@@ -58,5 +66,6 @@ if(all){all.addEventListener('click',function(){
   navigator.clipboard.writeText(t.join('\n\n')).then(function(){all.textContent='Copied'},function(){all.textContent='Select the text below and copy it'});
 });}
 </script>
+<script src="../assets/a11y.js"></script>
 </body>
 </html>

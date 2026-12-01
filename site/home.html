@@ -86,14 +86,22 @@ footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:28px;font-size:14px;color:var(--muted)}
 @media (prefers-reduced-motion: reduce){*{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="assets/a11y.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="a11y" role="region" aria-label="Reading options"><div class="wrap">
+  <div class="grp" role="group" aria-label="Text size"><span class="lbl">Text size</span><button type="button" data-size="1" aria-label="Normal text">A</button><button type="button" data-size="2" aria-label="Larger text" style="font-size:16px">A</button><button type="button" data-size="3" aria-label="Largest text" style="font-size:19px">A</button></div>
+  <button type="button" id="ck-contrast" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>High contrast</button>
+  <button type="button" id="ck-listen" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.5 3.5a6 6 0 0 1 0 9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Listen</span></button>
+  <a class="btn" href="read-in-your-language.html" lang="es"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span lang="en">Language</span> · Idioma · 语言</a>
+</div></div>
 <header><div class="wrap nav">
   <a class="brand" href="#"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="22" rx="2"/><path d="M9 10h10M9 15h10M9 20h6"/></svg>Claim Kit</a>
   {{NAV}}
 </div></header>
 
-<main>
+<main id="main">
 <div class="wrap hero">
   <div>
     <span class="eyebrow">Free · open source · for disaster survivors</span>
@@ -104,6 +112,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
       <a class="btn btn-ghost" href="#guides">Browse the guides</a>
     </div>
     <p class="small">Built by an Eaton Fire survivor, still in his own claim.</p>
+    <p class="small"><a href="read-in-your-language.html">Works in your language</a> · <span lang="es">Funciona en español</span> · <span lang="zh">中文</span> · <span lang="ko">한국어</span> · <span lang="hy">Հայերեն</span> · <span lang="tl">Tagalog</span> · <span lang="vi">Tiếng Việt</span></p>
   </div>
   <div aria-label="Example of a claim file" class="card" style="flex:1 1 420px;min-width:0">
     <div class="card-head">
@@ -181,5 +190,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
   <span>Claim Kit · open source (CC BY-SA 4.0), community maintained</span>
   <span>A project by Marc Horowitz · Los Angeles</span>
 </div></footer>
+<script src="assets/a11y.js"></script>
 </body>
 </html>
