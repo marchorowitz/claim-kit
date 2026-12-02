@@ -48,6 +48,26 @@
   if (!listen) return;
   if (!synth) { listen.hidden = true; return; }
   var queue = [], current = null, playing = false;
+  // Pick the most natural voice this device offers, instead of the robotic default.
+  var voice = null;
+  function pickVoice() {
+    var lang = (document.documentElement.lang || 'en').slice(0, 2);
+    var vs = (synth.getVoices() || []).filter(function (v) { return v.lang && v.lang.slice(0, 2) === lang; });
+    function score(v) {
+      var n = v.name, s = 0;
+      if (/natural|neural|premium|enhanced|siri/i.test(n)) s += 50;
+      if (/online/i.test(n)) s += 20;
+      if (/^Google/i.test(n)) s += 30;
+      if (/Ava|Samantha|Allison|Zoe|Evan|Nathan|Aria|Jenny|Guy|Libby|Sonia/i.test(n)) s += 25;
+      if (/en-US/i.test(v.lang)) s += 5;
+      if (/Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Ralph|Kathy|eSpeak/i.test(n)) s -= 200;
+      return s;
+    }
+    vs.sort(function (a, b) { return score(b) - score(a); });
+    voice = vs[0] || null;
+  }
+  pickVoice();
+  if (synth.addEventListener) synth.addEventListener('voiceschanged', pickVoice);
   function label(t) { listen.querySelector('span').textContent = t; listen.setAttribute('aria-pressed', String(playing)); }
   function stop() {
     playing = false; queue = []; synth.cancel();
@@ -63,6 +83,7 @@
     current = el; el.classList.add('speaking');
     var u = new SpeechSynthesisUtterance(text);
     u.lang = document.documentElement.lang || 'en';
+    if (voice) u.voice = voice;
     u.rate = 0.95;
     u.onend = next; u.onerror = next;
     synth.speak(u);
