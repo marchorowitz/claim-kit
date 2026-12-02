@@ -9,7 +9,7 @@ Rules change by disaster and by state. Use the official sites below, and ask you
 | What | Time | Why bother |
 | --- | --- | --- |
 | Register with FEMA | 1 hr | Opens the door to grants and other programs, even if you're insured |
-| Call your mortgage company | 1 hr, then follow-ups | Pause or reduce payments without late fees |
+| Call your mortgage company | 1 hr, then many follow-ups | Pause payments safely, and learn how they'll release your insurance money |
 | Ask about property tax relief | 1 hr, plus a form | Lower taxes on a damaged home, sometimes a refund |
 | Talk to a tax professional | 1–2 hours | Disaster losses can cut your tax bill, and deadlines get extended |
 | Apply for grants | An hour or two each | Money you don't pay back |
@@ -27,11 +27,53 @@ If the president declares a major disaster for your area, register at [disastera
 
 ## Your mortgage
 
-Call your mortgage company and say you were affected by the disaster.
+Your mortgage company touches your recovery in two ways: your monthly payment, and your insurance money.
 
-- Ask for **disaster forbearance:** a pause or reduction in payments, with no late fees and no negative credit reporting.
-- Ask **how the paused payments get repaid.** You want them added to the end of the loan or spread out, not due in one lump sum. Get it in writing.
-- Ask for the **loss draft** (insurance claims) department. Insurance checks for the house are usually made out to you and the mortgage company. They hold the money and release it in stages. Ask for their steps, forms and timeline in writing.
+### Pausing or lowering payments
+
+Call and say you were affected by the disaster. Ask for **disaster forbearance:** a pause or reduction in payments.
+
+Before you agree to anything, get these answers **in writing**:
+
+- **Will it be reported to the credit bureaus?** You want it reported as current, not late or delinquent.
+- **Are late fees waived,** and does the pause count as a default or a missed payment in any way?
+- **How do the paused payments get repaid?** You want them added to the end of the loan or spread out. Some plans ask for everything in one lump sum when the pause ends, and that's a path to default.
+- **Does interest keep adding up** during the pause?
+- **When does it end, and what do I have to do to extend it?**
+
+If you can keep paying without hardship, it's the simplest way to protect your credit. Forbearance is a tool for when you can't.
+
+### When the bank holds your insurance money
+
+This catches almost everyone off guard. If you have a mortgage, insurance checks for the house are usually made out to **you and your mortgage company together.** You can't just deposit them.
+
+**How it usually works**
+
+1. You endorse the check and send it to the mortgage company's insurance claims department. Many use an outside company to run this.
+2. They put the money in a holding account and release it **in stages.** Each stage is tied to paperwork: the insurer's estimate, a contractor's contract and license, invoices, and often an inspection of the work.
+3. Until each release, the money for your repairs is sitting in their account.
+
+**What makes it hard**
+
+- **You may have to pay first.** Design, testing, engineering, permits and contractor deposits all come before visible construction, and the default rules often release very little until work is underway.
+- **The rules shift depending on who answers the phone.** Ask for them in writing.
+- **Each release can take weeks,** and a missing form restarts the clock.
+- **Other names on the check slow it further:** an attorney, a second lender, the SBA.
+
+**What works**
+
+- **Start before the first check arrives.** Ask for the full process, every form and the release schedule in writing.
+- **Ask for one named person** who owns your file.
+- **Ask for a release plan, not just the next payment:** an initial advance for documented upcoming costs, later releases tied to milestones, and deposits allowed before work begins.
+- **Ask how each release amount was calculated,** and for one checklist showing what they have and what's missing.
+- **Ask what happens to the interest** the money earns while they hold it. Some states require it to be paid to you.
+- **Give a date.** "Please reply within 10 business days" is reasonable.
+- **Escalate early, and politely.** If the claims line can't give you a plan, write to the bank's executive or corporate customer office. A calm letter with your loan number, the amounts held, your costs and a specific ask gets a different level of attention. In one real claim, a release quoted at a small fraction of the next phase's costs became a release several times larger within two weeks of a letter like that.
+- **Keep being heard.** Follow up on the date you named. This is one of the places where the squeaky wheel gets paid.
+- **Say what you're not asking for.** If you intend to repair, say so, and say you aren't asking them to apply the money to your loan balance.
+- **If it still stalls,** your state's banking regulator and the Consumer Financial Protection Bureau ([consumerfinance.gov/complaint](https://www.consumerfinance.gov/complaint/)) take complaints about mortgage companies. Talk to your attorney first if you have one.
+
+There's a letter for this: [Request a release plan from your mortgage company](../templates/letters/09-mortgage-release-plan.md).
 
 ## Property taxes
 
@@ -41,7 +83,7 @@ Many counties will lower your property taxes while your home is damaged, and som
 
 - Losses from a federally declared disaster may be deductible, and you can sometimes claim them on the prior year's return to get money back sooner.
 - The IRS usually extends filing and payment deadlines for disaster areas. See [irs.gov](https://www.irs.gov) and search for your disaster.
-- Some insurance and relief payments can be taxable in some situations. Ask a tax professional before you file, and keep records of every payment and what it was for.
+- **Insurance money that replaces what you lost is usually not taxable.** That includes payments for your belongings and your house, and living-cost payments that cover your extra costs. There are exceptions, for example if you're paid more than the property's tax basis and don't use it to replace or rebuild within the time allowed. Ask a tax professional before you file, and keep records of every payment and what it was for.
 
 ## Grants first: money you don't pay back
 

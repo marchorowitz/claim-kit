@@ -36,8 +36,9 @@ available on its own at the address beside it.
 24. Same-day recap after a phone call  https://marchorowitz.github.io/claim-kit/templates/letters/06-call-recap.md
 25. Ask for code upgrade (ordinance or law) coverage  https://marchorowitz.github.io/claim-kit/templates/letters/07-code-upgrade-request.md
 26. Ask for independent testing and clearance testing (standing homes)  https://marchorowitz.github.io/claim-kit/templates/letters/08-testing-and-clearance-request.md
-27. Documents to collect  https://marchorowitz.github.io/claim-kit/checklists/documents-to-collect.md
-28. Photo and video shot list  https://marchorowitz.github.io/claim-kit/checklists/photo-shot-list.md
+27. Request a release plan from your mortgage company  https://marchorowitz.github.io/claim-kit/templates/letters/09-mortgage-release-plan.md
+28. Documents to collect  https://marchorowitz.github.io/claim-kit/checklists/documents-to-collect.md
+29. Photo and video shot list  https://marchorowitz.github.io/claim-kit/checklists/photo-shot-list.md
 ======================================================================
 
 ======================================================================
@@ -119,6 +120,9 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - Signs I may need a public adjuster, an attorney or an appraisal: big gaps between estimates, repeated delays, refusals to explain, or pressure to settle quickly
 
 ## Loans and relief
+
+- If I have a mortgage, warn me early that insurance checks for the house will name my mortgage company, which will hold the money and release it in stages. Help me ask for the process, a named contact and a staged release plan in writing, and help me escalate to the bank's executive office if I don't get one.
+- If I ask about pausing mortgage payments, help me get in writing how it's reported to credit bureaus, whether it counts as a default, and how the paused payments are repaid.
 
 - Point me to grants before loans, and help me find relief funds for my disaster, my state and my line of work.
 - If I'm considering an SBA disaster loan, tell me plainly that a loan secured by my home adds the SBA as a payee on my insurance checks, which can delay every payment, and that the lien and payee status have to be formally released after payoff. Help me ask the SBA how checks will be handled before I sign.
@@ -206,6 +210,7 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | They want to "just clean it," or nobody independent has tested | [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md) | 30 min |
 | Rebuilding will cost more than my coverage | [Your real limit, and what to do about a gap](guides/04-understand-your-policy.md#your-real-limit-may-be-bigger-than-the-number-on-page-one) | 20 min |
 | I'm thinking about a disaster loan | [SBA loans: read this before you sign](guides/money-help-and-relief.md#sba-disaster-loans) | 10 min |
+| My mortgage company is holding my insurance money | [When the bank holds your insurance money](guides/money-help-and-relief.md#when-the-bank-holds-your-insurance-money) | 10 min |
 | Their estimate looks low | [Working with your adjuster](guides/09-working-with-your-adjuster.md) | 20 min |
 | I don't know who to hire, or who to trust | [Who do I need right now?](who-do-i-need.md) | 2 min |
 | The inventory is crushing me | [The contents inventory](guides/08-contents-inventory.md) | 15 min |
@@ -633,7 +638,7 @@ Rules change by disaster and by state. Use the official sites below, and ask you
 | What | Time | Why bother |
 | --- | --- | --- |
 | Register with FEMA | 1 hr | Opens the door to grants and other programs, even if you're insured |
-| Call your mortgage company | 1 hr, then follow-ups | Pause or reduce payments without late fees |
+| Call your mortgage company | 1 hr, then many follow-ups | Pause payments safely, and learn how they'll release your insurance money |
 | Ask about property tax relief | 1 hr, plus a form | Lower taxes on a damaged home, sometimes a refund |
 | Talk to a tax professional | 1–2 hours | Disaster losses can cut your tax bill, and deadlines get extended |
 | Apply for grants | An hour or two each | Money you don't pay back |
@@ -651,11 +656,53 @@ If the president declares a major disaster for your area, register at [disastera
 
 ## Your mortgage
 
-Call your mortgage company and say you were affected by the disaster.
+Your mortgage company touches your recovery in two ways: your monthly payment, and your insurance money.
 
-- Ask for **disaster forbearance:** a pause or reduction in payments, with no late fees and no negative credit reporting.
-- Ask **how the paused payments get repaid.** You want them added to the end of the loan or spread out, not due in one lump sum. Get it in writing.
-- Ask for the **loss draft** (insurance claims) department. Insurance checks for the house are usually made out to you and the mortgage company. They hold the money and release it in stages. Ask for their steps, forms and timeline in writing.
+### Pausing or lowering payments
+
+Call and say you were affected by the disaster. Ask for **disaster forbearance:** a pause or reduction in payments.
+
+Before you agree to anything, get these answers **in writing**:
+
+- **Will it be reported to the credit bureaus?** You want it reported as current, not late or delinquent.
+- **Are late fees waived,** and does the pause count as a default or a missed payment in any way?
+- **How do the paused payments get repaid?** You want them added to the end of the loan or spread out. Some plans ask for everything in one lump sum when the pause ends, and that's a path to default.
+- **Does interest keep adding up** during the pause?
+- **When does it end, and what do I have to do to extend it?**
+
+If you can keep paying without hardship, it's the simplest way to protect your credit. Forbearance is a tool for when you can't.
+
+### When the bank holds your insurance money
+
+This catches almost everyone off guard. If you have a mortgage, insurance checks for the house are usually made out to **you and your mortgage company together.** You can't just deposit them.
+
+**How it usually works**
+
+1. You endorse the check and send it to the mortgage company's insurance claims department. Many use an outside company to run this.
+2. They put the money in a holding account and release it **in stages.** Each stage is tied to paperwork: the insurer's estimate, a contractor's contract and license, invoices, and often an inspection of the work.
+3. Until each release, the money for your repairs is sitting in their account.
+
+**What makes it hard**
+
+- **You may have to pay first.** Design, testing, engineering, permits and contractor deposits all come before visible construction, and the default rules often release very little until work is underway.
+- **The rules shift depending on who answers the phone.** Ask for them in writing.
+- **Each release can take weeks,** and a missing form restarts the clock.
+- **Other names on the check slow it further:** an attorney, a second lender, the SBA.
+
+**What works**
+
+- **Start before the first check arrives.** Ask for the full process, every form and the release schedule in writing.
+- **Ask for one named person** who owns your file.
+- **Ask for a release plan, not just the next payment:** an initial advance for documented upcoming costs, later releases tied to milestones, and deposits allowed before work begins.
+- **Ask how each release amount was calculated,** and for one checklist showing what they have and what's missing.
+- **Ask what happens to the interest** the money earns while they hold it. Some states require it to be paid to you.
+- **Give a date.** "Please reply within 10 business days" is reasonable.
+- **Escalate early, and politely.** If the claims line can't give you a plan, write to the bank's executive or corporate customer office. A calm letter with your loan number, the amounts held, your costs and a specific ask gets a different level of attention. In one real claim, a release quoted at a small fraction of the next phase's costs became a release several times larger within two weeks of a letter like that.
+- **Keep being heard.** Follow up on the date you named. This is one of the places where the squeaky wheel gets paid.
+- **Say what you're not asking for.** If you intend to repair, say so, and say you aren't asking them to apply the money to your loan balance.
+- **If it still stalls,** your state's banking regulator and the Consumer Financial Protection Bureau ([consumerfinance.gov/complaint](https://www.consumerfinance.gov/complaint/)) take complaints about mortgage companies. Talk to your attorney first if you have one.
+
+There's a letter for this: [Request a release plan from your mortgage company](../templates/letters/09-mortgage-release-plan.md).
 
 ## Property taxes
 
@@ -665,7 +712,7 @@ Many counties will lower your property taxes while your home is damaged, and som
 
 - Losses from a federally declared disaster may be deductible, and you can sometimes claim them on the prior year's return to get money back sooner.
 - The IRS usually extends filing and payment deadlines for disaster areas. See [irs.gov](https://www.irs.gov) and search for your disaster.
-- Some insurance and relief payments can be taxable in some situations. Ask a tax professional before you file, and keep records of every payment and what it was for.
+- **Insurance money that replaces what you lost is usually not taxable.** That includes payments for your belongings and your house, and living-cost payments that cover your extra costs. There are exceptions, for example if you're paid more than the property's tax basis and don't use it to replace or rebuild within the time allowed. Ask a tax professional before you file, and keep records of every payment and what it was for.
 
 ## Grants first: money you don't pay back
 
@@ -1577,7 +1624,72 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 27  FILE: checklists/documents-to-collect.md
+SECTION 27  FILE: templates/letters/09-mortgage-release-plan.md
+WEB: https://marchorowitz.github.io/claim-kit/templates/letters/09-mortgage-release-plan.html
+======================================================================
+
+# Request a release plan from your mortgage company
+
+Use this when your mortgage company is holding insurance money for repairs and you need a clear, staged plan for releasing it. Send it to the insurance claims department first. If you don't get a plan, send it to the bank's executive or corporate customer office.
+
+---
+
+**To:** [Mortgage company], [Insurance claims department / Executive office]
+**Re:** Request for a named contact and a staged release plan
+**Property:** [address]
+**Loan number:** [number]
+**Insurance claim tracking number with you:** [number, if any]
+**Date:** [date]
+
+Hello,
+
+Our home at [address] was damaged in [the disaster] on [date]. Our mortgage is current, and we are continuing to pay the mortgage, property taxes and insurance. [The home is not livable. / We are living in the home during repairs.]
+
+You are holding insurance proceeds for the repair of our home. So far:
+
+- $[amount] was released to us on [date].
+- $[amount] is being held by you, from check[s] dated [date(s)].
+
+We have had [repeated calls / several requests for documents] without a clear schedule for releasing these funds. We would like your help with three things.
+
+**1. A named contact.** Please assign one representative who can coordinate our file and confirm next steps in writing.
+
+**2. A staged release plan.** The next phase of work requires [design / testing / engineering / permits / contractor deposits] before visible construction begins. We ask for:
+
+- an initial release of $[amount] for the documented upcoming costs listed in the attached pages;
+- later releases tied to agreed milestones and payment due dates, including deposits required before work starts;
+- one checklist for the next release showing what you already have, what you still need, and your processing and inspection times.
+
+**3. Answers to these questions.**
+
+- How was the most recent release amount calculated?
+- Is interest earned on the funds you are holding, and how and when is it paid to us?
+
+Please keep processing any funds that are available now while we set up this plan.
+
+We intend to repair the home. We are not asking you to apply these funds to our loan balance. Our insurance claim is still open, and the amounts paid so far do not establish the final cost of repairs.
+
+Please reply within 10 business days with the representative's contact details and the next steps. If anything is missing from our file, tell me and I will send it right away.
+
+Thank you,
+
+[Name]
+[Phone]
+[Email]
+
+**Attached:** [insurer's estimate; contractor's contract and license; invoices and quotes for upcoming costs; proof of payments already made]
+
+---
+
+## Tips
+
+- Keep it calm and specific. The person reading it didn't cause the delay and can fix it.
+- Attach proof of every cost you list.
+- Send it in a way you can track, and put the reply date in your deadline tracker.
+- If the reply date passes, follow up the next day and copy the executive office.
+
+======================================================================
+SECTION 28  FILE: checklists/documents-to-collect.md
 WEB: https://marchorowitz.github.io/claim-kit/checklists/documents-to-collect.html
 ======================================================================
 
@@ -1598,7 +1710,7 @@ WEB: https://marchorowitz.github.io/claim-kit/checklists/documents-to-collect.ht
 - [ ] Disaster declarations (state and federal) for your area and dates
 
 ======================================================================
-SECTION 28  FILE: checklists/photo-shot-list.md
+SECTION 29  FILE: checklists/photo-shot-list.md
 WEB: https://marchorowitz.github.io/claim-kit/checklists/photo-shot-list.html
 ======================================================================
 

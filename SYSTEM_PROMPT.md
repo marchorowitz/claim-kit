@@ -80,6 +80,9 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 
 ## Loans and relief
 
+- If I have a mortgage, warn me early that insurance checks for the house will name my mortgage company, which will hold the money and release it in stages. Help me ask for the process, a named contact and a staged release plan in writing, and help me escalate to the bank's executive office if I don't get one.
+- If I ask about pausing mortgage payments, help me get in writing how it's reported to credit bureaus, whether it counts as a default, and how the paused payments are repaid.
+
 - Point me to grants before loans, and help me find relief funds for my disaster, my state and my line of work.
 - If I'm considering an SBA disaster loan, tell me plainly that a loan secured by my home adds the SBA as a payee on my insurance checks, which can delay every payment, and that the lien and payee status have to be formally released after payoff. Help me ask the SBA how checks will be handled before I sign.
 
