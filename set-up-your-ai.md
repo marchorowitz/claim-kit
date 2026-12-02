@@ -31,6 +31,7 @@ Most assistants let you choose between a faster model and a more capable one. It
 - **Free plans work, with limits.** They may cap how much you can upload or how long a conversation can run. Work on one guide and one job at a time.
 - **A small model on your own computer** can't hold the whole kit at once. Give it the instructions and one guide at a time. Every page on this site is available as its own short file.
 - **Whatever you use, it can be wrong.** Ask it to quote the page and line it's relying on, and check anything that involves a deadline or a dollar amount.
+- **Ask how sure it is.** "How confident are you in that, as a percentage, and what would change your answer?" The number isn't a measurement, and an AI can sound sure and still be wrong. But a low number, or a long list of what it's unsure about, tells you where to check first.
 
 ## The four steps
 
