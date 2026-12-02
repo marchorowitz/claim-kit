@@ -78,7 +78,15 @@ Three numbers for every item:
 **Example:** a stand mixer that costs $449 new today, with 9.75% sales tax, is $492.78 RCV. At 6 years old in above-average condition, with small appliances depreciating 12% a year, the workbook takes 54% off: $266.10. ACV is $226.68.
 
 - **The depreciation rates are negotiable.** Insurers use their own tables, and the rates in the workbook are only examples. Ask your insurer for the table it uses, type its rates into the Depreciation tab, and push back where an item clearly held its value.
-- **Some things shouldn't be depreciated at all:** art, antiques, collectibles, vintage pieces, and often jewelry. Mark them "No depreciation."
+- **Some things shouldn't be depreciated at all.** Depreciation is for things that wear out. Things that hold or gain value with age don't belong in it. Mark these "No depreciation":
+    - **Antiques.** The usual definition is 100 years or older. It's the one US Customs uses.
+    - **Vintage pieces.** Roughly 20 to 99 years old and sought after: furniture, clothing, lighting, audio gear.
+    - **Proven collectibles.** Things with an established market: trading cards (Pokémon, baseball), coins, stamps, comics, records, first editions and other sought-after books.
+    - **Art,** and often jewelry and watches.
+    - **Designer and limited pieces that resell at or above retail:** certain handbags, sneakers, watches, clothing.
+- **Enter the real age anyway.** For an antique or collectible, the age is the year it was made, not the year you bought it. A 1962 chair is over 60 years old. The age is part of why it's valuable, and it stops anyone from treating it as worn-out furniture.
+- **Price these at what one costs today** from a dealer, an auction result or a completed sale for the same item in similar condition, not the original price. Keep the link or a screenshot.
+- **Expect pushback, and be ready.** Adjusters often depreciate everything by default. A sold listing or a dealer price showing the item sells for as much or more with age is the answer.
 - **Condition matters.** An item in above-average condition depreciates as if it were younger.
 - **On a replacement cost policy, depreciation usually comes back.** The insurer pays ACV first and the depreciation once you replace the item. Keep every replacement receipt.
 

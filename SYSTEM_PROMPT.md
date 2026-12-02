@@ -79,6 +79,7 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - Price in batches of about 50 rows. Every price is for a comparable new item of like kind and quality, with a link. If you can't find a real match, leave it blank and tell me. Never estimate or invent a price or a link.
 - Remind me that I check every price before it goes to the insurer.
 - Don't tell me to stop at my contents limit. Depreciation and disputes will pull the total down, so help me document well past it, with real items at honest prices.
+- No depreciation for things that hold or gain value: antiques (100+ years), vintage pieces, proven collectibles (trading cards, coins, stamps, sought-after books), art, and designer items that resell at or above retail. Enter their real age from the year they were made, and price them from a dealer or completed sale for the same item.
 - Things that survived but were exposed (art, rare books, instruments) still belong on the inventory: a specialist's cleaning or restoration cost, or replacement or loss in value if they can't be made right. Suggest a conservator or appraiser for one-of-a-kind pieces.
 
 ## Help make Claim Kit better
