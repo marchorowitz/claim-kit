@@ -175,6 +175,19 @@ def build_bundle():
     open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
 
+def stamp(page):
+    """Add a version to style and script links so browsers fetch the new file after every change."""
+    import hashlib
+    def ver(m):
+        name = m.group(2)
+        path = os.path.join(ROOT, "assets", name)
+        if not os.path.exists(path):
+            return m.group(0)
+        h = hashlib.sha1(open(path, "rb").read()).hexdigest()[:8]
+        return '%sassets/%s?v=%s"' % (m.group(1), name, h)
+    return re.sub(r'((?:href|src)="(?:\.\./)*)assets/([\w.-]+\.(?:css|js|svg))"', ver, page)
+
+
 def nav_html(prefix, current):
     out = ['<nav aria-label="Main">']
     for href, label in NAV:
@@ -339,7 +352,7 @@ def render(rel_md):
         copyall='<button type="button" class="copy-all" id="copy-all">Copy the instructions</button>' if rel_md == "SYSTEM_PROMPT.md" else "",
         feedback=feedback_url(title, rel_md), kitline=kit_line(rel_md), body=body, pager=pager(prefix, slug) if is_guide else "", repo=REPO, src=rel_md.replace(os.sep, "/"))
     with open(os.path.join(ROOT, out), "w", encoding="utf-8") as f:
-        f.write(page)
+        f.write(stamp(page))
     return out
 
 
@@ -408,6 +421,7 @@ def main():
     home = open(os.path.join(ROOT, "site/home.html"), encoding="utf-8").read()
     home = home.replace("{{ROADMAP}}", roadmap_html(""))
     home = home.replace("{{NAV}}", nav_html("", "index.html"))
+    home = stamp(home)
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(home)
     build_skill()
     build_bundle()
