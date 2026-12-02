@@ -4,6 +4,18 @@ Nobody tells you this part: after a disaster you become a project manager, hirin
 
 Not sure who you need? Take the [2-minute questionnaire](../who-do-i-need.md). It gives you your list, in order.
 
+## Start with your neighbors
+
+The most useful people in your claim are often the ones going through the same thing. Find them early.
+
+- **Start a group text or chat in the first weeks** with neighbors and anyone you meet in the same situation. Small is fine. Five households comparing notes beats any website.
+- **Look for the groups that already exist.** Search Facebook, WhatsApp, Nextdoor and local recovery organizations for your disaster's name. There's almost always a survivors' group, and often one for your exact problem, such as standing homes with smoke damage.
+- **Find people with your insurance company.** Same insurer means the same forms, the same vendors and often the same arguments. Same adjuster is even better: you'll learn quickly what's normal for them and what isn't.
+- **Trade specifics.** Who tested your house, what did they find, what did the insurer say, which letter worked. This is where the best leads for experts and contractors come from.
+- **Stay in touch after the early rush.** Claims run for years, and the group is where you'll hear about a new law, a deadline or a tactic before it reaches the news.
+
+Treat a group chat as semi-public. Don't post anything you wouldn't want your insurer to read, and keep what your attorney tells you out of it.
+
 ## Four rules before you hire anyone
 
 1. **Know who each person works for.** The insurer's adjuster, the insurer's hygienist and the insurer's preferred cleaning company all work for the insurer. Be polite, cooperate, and get copies of everything they produce. For anything that matters, **get your own independent expert too.**

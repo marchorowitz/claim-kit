@@ -26,6 +26,19 @@ Your adjuster may be overworked, may be handling hundreds of claims, and may cha
 
 If you have a mortgage, dwelling checks are usually payable to you **and** the lender. The lender holds the money and releases it in stages as work gets done. That's a release of **your** insurance money, not new money. Ask the lender for its written process, its inspection schedule, and an accounting of what it's holding.
 
+## Expect your adjuster to change
+
+It's frustrating, and it's common. After a big disaster, insurers bring in temporary adjusters, rotate them, and reassign files. Many people go through three or four.
+
+- **Assume it will happen** and keep your file ready for a stranger to read.
+- **Keep a one-page claim summary** up to date: what happened, what's been paid, what's open, what you're waiting on and since when. Your AI can refresh it in a minute.
+- **When a new adjuster appears, send that page the same day,** with the open items listed and a date you'd like an answer by. Don't wait to be asked.
+- **Get agreements in writing before a handoff if you can.** What the last adjuster said on the phone leaves with them.
+- **Ask who the supervisor is.** That's the one name that tends to stay the same.
+- **If each new adjuster restarts the claim,** log it. It's one of the [warning signs](warning-signs.md).
+
+> My adjuster just changed. Using my claim file, write a one-page summary for the new adjuster: what happened, every payment so far, every open request with the date I first made it, and what I need answered first. Polite and factual.
+
 ## Prompt to paste
 
 > Here's my adjuster's latest letter and my policy. Explain in plain English what they're saying, what they agreed to, what they denied, and whether they quoted policy language for each denial. Then draft a calm reply asking for anything that's missing.

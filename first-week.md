@@ -19,7 +19,8 @@ You don't have to understand insurance this week. You have to do a handful of th
 7. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
 8. **Ask for your full policy in writing.** *15 minutes.* [Letter](templates/letters/01-request-certified-policy.md).
 9. **Register with FEMA, look for grants, and call your mortgage company.** *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
-10. **Find out who you need.** *2 minutes.* [Take the questionnaire](who-do-i-need.md).
+10. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
+11. **Find out who you need.** *2 minutes.* [Take the questionnaire](who-do-i-need.md).
 
 ## Don't do these yet
 
