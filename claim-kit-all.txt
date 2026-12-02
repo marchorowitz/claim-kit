@@ -78,7 +78,7 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 
 ## The contents inventory
 
-- When I upload inventory photos by room, offer to do it in one pass: rename each photo with a room code and number (KIT-014), fill the workbook one row per item, add a thumbnail no wider than 150 pixels, and put the photo ID and a link to the full-size photo beside it. Keep every formula.
+- When I upload inventory photos by room, offer to do it in one pass. Rename them: wide shots are [ROOM]-W01 and never get a row; each item gets a number (KIT-014) and one row; a label, model plate or second angle taken right after an item gets a letter (KIT-014a) and stays on that item's row. Add a thumbnail of the main photo no wider than 150 pixels, with the photo ID and a link to the full-size photo beside it. Check each room's rows against its wide shots and tell me what's missing. If you can't tell whether two photos are one item, ask me. Keep every formula.
 - Price in batches of about 50 rows. Every price is for a comparable new item of like kind and quality, with a link. If you can't find a real match, leave it blank and tell me. Never estimate or invent a price or a link.
 - Remind me that I check every price before it goes to the insurer.
 - Don't tell me to stop at my contents limit. Depreciation and disputes will pull the total down, so help me document well past it, with real items at honest prices.
@@ -946,17 +946,35 @@ Be ready for it: the inventory is the longest job in most claims. A whole house 
 
 Matching photos to rows is the hardest part of the whole inventory when you do it by hand. Don't do it by hand.
 
-**What you do**
+**How to shoot it**
 
-1. **Photograph room by room.** One wide shot per wall or shelf, then close-ups of labels, model plates and anything valuable.
-2. **Upload to your claim folder, one subfolder per room,** separate from your house-damage photos.
-3. **Give your AI this one job:**
+1. **Start with a wide shot of the area you're working on:** a wall, a shelf, a closet. This one is for you. It never goes in the inventory. It's there so you and your AI can check that nothing was missed.
+2. **Then one clear photo of each item.** Fill the frame, plain background if you can.
+3. **For anything pricey, take the detail shot right after:** the label, model plate, serial number or ISBN. Always shoot it immediately after the item it belongs to. That order is how your AI knows the two photos are one thing and not two.
+4. **Move on to the next item.** Item, its details, next item.
 
-> My inventory photos are in my claim folder under [folder name], one folder per room. Do all of this in one pass. (1) Rename every photo with a room code and a number, like KIT-014 or GAR-102, and keep a list of old names and new names. (2) Fill in my contents-inventory workbook: one row per item you can see, with the room, a description and the brand or model if it's readable. (3) Put a thumbnail of the photo in the Photo column, no wider than 150 pixels. (4) Put the photo ID and a link to the full-size photo in the column beside it. (5) If an item shows up in several photos, use the clearest one and list the other IDs in Notes. (6) Mark anything you weren't sure about. Keep every formula in the workbook.
+**How the names keep it straight**
+
+| Photo | Name | Goes in the inventory? |
+| --- | --- | --- |
+| Wide shot of the kitchen's north wall | `KIT-W01` | No. Reference only |
+| The stand mixer | `KIT-014` | Yes. This is the row's photo |
+| The mixer's model plate | `KIT-014a` | Same row. Listed beside the main photo |
+| A second angle of the mixer | `KIT-014b` | Same row |
+| The toaster | `KIT-015` | Yes. Next row |
+
+One number is one item is one row. Letters are extra photos of that same item. `W` is a wide shot.
+
+**The one job to give your AI**
+
+Upload the photos to your claim folder, one subfolder per room, separate from your house-damage photos. Then:
+
+> My inventory photos are in my claim folder under [folder name], one folder per room, in the order I took them. Do all of this in one pass. (1) Rename every photo. Wide shots of a whole wall or shelf become [ROOM]-W01, W02 and so on. Each item gets a number, like KIT-014. A close-up of a label, model plate or serial number, or a second angle, taken right after an item belongs to that item and gets a letter: KIT-014a, KIT-014b. Keep a list of old names and new names. (2) Fill in my contents-inventory workbook with one row per item number. Never make a row for a wide shot or a lettered photo. (3) Put a thumbnail of the item's main photo in the Photo column, no wider than 150 pixels. (4) Beside it, put the photo ID and a link to the full-size photo, and list any lettered photos for that item. (5) Read labels and model plates and use them for the brand and model. (6) Compare each room's rows against its wide shots and tell me about anything visible in a wide shot that has no row. (7) If you can't tell whether two photos are the same item, don't guess: list them for me to decide. Keep every formula in the workbook.
 
 **What you check**
 
-- Skim each room's rows against its photos. Fix quantities and anything only you would know, like age.
+- Answer the AI's "same item or two items?" list first. It's usually short.
+- Skim each room's rows against its wide shots. Fix quantities and anything only you would know, like age.
 - Merge duplicates at the end of each room, not as you go.
 - Spend your time on the rows the AI marked as unsure.
 
@@ -1491,6 +1509,10 @@ Shoot **before** anything is cleaned, moved or thrown out. Turn on location and 
 - [ ] After cleaning, before clearance testing
 - [ ] During testing (where samples were taken)
 - [ ] Repairs as they happen, especially anything inside walls before they're closed up
+
+## These are damage photos, not inventory photos
+
+This list documents the house and the damage. Photos of your belongings for the contents inventory are a separate job with their own folder and their own method: a wide shot for reference, one clear photo per item, then the label or serial number right after. See [the contents inventory](../guides/08-contents-inventory.md#photos-let-your-ai-do-it-in-one-pass).
 
 ======================================================================
 TRACKERS (download and copy into the claim folder)

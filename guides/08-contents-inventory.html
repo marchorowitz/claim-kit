@@ -50,16 +50,68 @@
 </ul>
 <h2 id="photos-let-your-ai-do-it-in-one-pass">Photos: let your AI do it in one pass</h2>
 <p>Matching photos to rows is the hardest part of the whole inventory when you do it by hand. Don't do it by hand.</p>
-<p><strong>What you do</strong></p>
+<p><strong>How to shoot it</strong></p>
 <ol>
-<li><strong>Photograph room by room.</strong> One wide shot per wall or shelf, then close-ups of labels, model plates and anything valuable.</li>
-<li><strong>Upload to your claim folder, one subfolder per room,</strong> separate from your house-damage photos.</li>
-<li><strong>Give your AI this one job:</strong></li>
+<li><strong>Start with a wide shot of the area you're working on:</strong> a wall, a shelf, a closet. This one is for you. It never goes in the inventory. It's there so you and your AI can check that nothing was missed.</li>
+<li><strong>Then one clear photo of each item.</strong> Fill the frame, plain background if you can.</li>
+<li><strong>For anything pricey, take the detail shot right after:</strong> the label, model plate, serial number or ISBN. Always shoot it immediately after the item it belongs to. That order is how your AI knows the two photos are one thing and not two.</li>
+<li><strong>Move on to the next item.</strong> Item, its details, next item.</li>
 </ol>
-<blockquote><p>My inventory photos are in my claim folder under [folder name], one folder per room. Do all of this in one pass. (1) Rename every photo with a room code and a number, like KIT-014 or GAR-102, and keep a list of old names and new names. (2) Fill in my contents-inventory workbook: one row per item you can see, with the room, a description and the brand or model if it's readable. (3) Put a thumbnail of the photo in the Photo column, no wider than 150 pixels. (4) Put the photo ID and a link to the full-size photo in the column beside it. (5) If an item shows up in several photos, use the clearest one and list the other IDs in Notes. (6) Mark anything you weren't sure about. Keep every formula in the workbook.</p></blockquote>
+<p><strong>How the names keep it straight</strong></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Photo</th>
+<th>Name</th>
+<th>Goes in the inventory?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="
+
+Photo">Wide shot of the kitchen's north wall</td>
+<td data-label="Name"><code>KIT-W01</code></td>
+<td data-label="Goes in the inventory?">No. Reference only</td>
+</tr>
+<tr>
+<td data-label="
+
+Photo">The stand mixer</td>
+<td data-label="Name"><code>KIT-014</code></td>
+<td data-label="Goes in the inventory?">Yes. This is the row's photo</td>
+</tr>
+<tr>
+<td data-label="
+
+Photo">The mixer's model plate</td>
+<td data-label="Name"><code>KIT-014a</code></td>
+<td data-label="Goes in the inventory?">Same row. Listed beside the main photo</td>
+</tr>
+<tr>
+<td data-label="
+
+Photo">A second angle of the mixer</td>
+<td data-label="Name"><code>KIT-014b</code></td>
+<td data-label="Goes in the inventory?">Same row</td>
+</tr>
+<tr>
+<td data-label="
+
+Photo">The toaster</td>
+<td data-label="Name"><code>KIT-015</code></td>
+<td data-label="Goes in the inventory?">Yes. Next row</td>
+</tr>
+</tbody>
+</table></div>
+<p>One number is one item is one row. Letters are extra photos of that same item. <code>W</code> is a wide shot.</p>
+<p><strong>The one job to give your AI</strong></p>
+<p>Upload the photos to your claim folder, one subfolder per room, separate from your house-damage photos. Then:</p>
+<blockquote><p>My inventory photos are in my claim folder under [folder name], one folder per room, in the order I took them. Do all of this in one pass. (1) Rename every photo. Wide shots of a whole wall or shelf become [ROOM]-W01, W02 and so on. Each item gets a number, like KIT-014. A close-up of a label, model plate or serial number, or a second angle, taken right after an item belongs to that item and gets a letter: KIT-014a, KIT-014b. Keep a list of old names and new names. (2) Fill in my contents-inventory workbook with one row per item number. Never make a row for a wide shot or a lettered photo. (3) Put a thumbnail of the item's main photo in the Photo column, no wider than 150 pixels. (4) Beside it, put the photo ID and a link to the full-size photo, and list any lettered photos for that item. (5) Read labels and model plates and use them for the brand and model. (6) Compare each room's rows against its wide shots and tell me about anything visible in a wide shot that has no row. (7) If you can't tell whether two photos are the same item, don't guess: list them for me to decide. Keep every formula in the workbook.</p></blockquote>
 <p><strong>What you check</strong></p>
 <ul>
-<li>Skim each room's rows against its photos. Fix quantities and anything only you would know, like age.</li>
+<li>Answer the AI's "same item or two items?" list first. It's usually short.</li>
+<li>Skim each room's rows against its wide shots. Fix quantities and anything only you would know, like age.</li>
 <li>Merge duplicates at the end of each room, not as you go.</li>
 <li>Spend your time on the rows the AI marked as unsure.</li>
 </ul>

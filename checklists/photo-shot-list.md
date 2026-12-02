@@ -30,3 +30,7 @@ Shoot **before** anything is cleaned, moved or thrown out. Turn on location and 
 - [ ] After cleaning, before clearance testing
 - [ ] During testing (where samples were taken)
 - [ ] Repairs as they happen, especially anything inside walls before they're closed up
+
+## These are damage photos, not inventory photos
+
+This list documents the house and the damage. Photos of your belongings for the contents inventory are a separate job with their own folder and their own method: a wide shot for reference, one clear photo per item, then the label or serial number right after. See [the contents inventory](../guides/08-contents-inventory.md#photos-let-your-ai-do-it-in-one-pass).
