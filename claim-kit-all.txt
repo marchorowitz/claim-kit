@@ -175,7 +175,7 @@ You don't have to understand insurance this week. You have to do a handful of th
 
 7. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
 8. **Ask for your full policy in writing.** *15 minutes.* [Letter](templates/letters/01-request-certified-policy.md).
-9. **Register with FEMA and call your mortgage company.** *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
+9. **Register with FEMA, look for grants, and call your mortgage company.** *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
 10. **Find out who you need.** *2 minutes.* [Take the questionnaire](who-do-i-need.md).
 
 ## Don't do these yet
@@ -205,6 +205,7 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | The insurer has gone quiet, or keeps saying no without reasons | [Warning signs](guides/warning-signs.md) | 15 min |
 | They want to "just clean it," or nobody independent has tested | [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md) | 30 min |
 | Rebuilding will cost more than my coverage | [Your real limit, and what to do about a gap](guides/04-understand-your-policy.md#your-real-limit-may-be-bigger-than-the-number-on-page-one) | 20 min |
+| I'm thinking about a disaster loan | [SBA loans: read this before you sign](guides/money-help-and-relief.md#sba-disaster-loans) | 10 min |
 | Their estimate looks low | [Working with your adjuster](guides/09-working-with-your-adjuster.md) | 20 min |
 | I don't know who to hire, or who to trust | [Who do I need right now?](who-do-i-need.md) | 2 min |
 | The inventory is crushing me | [The contents inventory](guides/08-contents-inventory.md) | 15 min |
@@ -779,13 +780,21 @@ Once a month, ask your AI:
 
 ## Watch out for
 
-- **Spending rebuild money on living costs.** It's easy to do when cash is tight, and painful later.
-- **Counting money twice.** A check from your mortgage lender is usually a release of insurance money already paid, not new money.
-- **Taxes.** Some disaster payments, casualty losses and relief programs have tax effects. Talk to a tax professional, and keep the paperwork.
-- **Debt creep.** Check whether a disaster loan or a payment deferral has strings attached before you take it.
+- **Spending rebuild money on living costs.** It's easy to do when cash is tight, and painful later. See [Keep separate buckets](#keep-separate-buckets).
+- **Counting money twice.** A check from your mortgage lender is usually a release of insurance money already paid, not new money. See [Your mortgage](money-help-and-relief.md#your-mortgage) and [Keep money stages separate](../playbook/tactic-money-stages.md).
+- **Taxes.** Some disaster payments, casualty losses and relief programs have tax effects. Talk to a tax professional, and keep the paperwork. See [Income taxes](money-help-and-relief.md#income-taxes).
+- **Debt creep.** Check whether a disaster loan or a payment deferral has strings attached before you take it. Read [SBA disaster loans](money-help-and-relief.md#sba-disaster-loans) before you sign one.
 - **Email access is a lot of access.** If you connect your AI to your email, it can see more than receipts. Some people set up a separate address just for the claim and have receipts and insurer emails go there.
 - **Bank feeds are private data.** A bank-feed service sees your transactions. Read its privacy terms, and share the sheet only with people who need it.
-- **Burnout.** Pick one day a week for claim and money work, and protect the rest of the week.
+
+## Pace yourself
+
+A claim is closer to a job than a chore. Expect it to take real hours every week, often spread across several days, for a long time. Mine has run close to 40 hours a week. The point of this kit is to make that number smaller for you.
+
+- **Set claim hours and keep to them.** Decide which days or which hours, and stop when they're over. The claim will take every hour you offer it.
+- **Take days off from it completely.** Time with your family, a meal, a walk, something that has nothing to do with the house.
+- **Worn-out people settle for less.** The process is long enough that many people give up before it's finished. Rest isn't a break from the fight. It's how you last long enough to finish it.
+- **Hand off what you can.** Your AI, a bookkeeper, a friend who's good with paperwork. See [When to get help](11-when-to-get-help.md).
 
 ======================================================================
 SECTION 12  FILE: guides/build-your-team.md

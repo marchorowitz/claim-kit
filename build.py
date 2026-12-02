@@ -57,7 +57,7 @@ PHASES = [
     ("First month", "Get money flowing and find out what you're dealing with.", [
         ("Learn what your policy pays for", "2–3 hrs", "guides/04-understand-your-policy.html"),
         ("Get your living costs paid", "2 hrs, then monthly", "guides/06-ale.html"),
-        ("Sign up for other help: FEMA, mortgage, taxes", "A full day, in pieces", "guides/money-help-and-relief.html"),
+        ("Grants, FEMA, loans, mortgage and tax relief", "A full day, in pieces", "guides/money-help-and-relief.html"),
         ("Find out who you need on your team", "2 min, then weeks of calls", "who-do-i-need.html"),
         ("Test before anyone cleans", "30 min read", "guides/10-smoke-water-and-mold.html"),
     ]),

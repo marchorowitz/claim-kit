@@ -52,10 +52,18 @@ Once a month, ask your AI:
 
 ## Watch out for
 
-- **Spending rebuild money on living costs.** It's easy to do when cash is tight, and painful later.
-- **Counting money twice.** A check from your mortgage lender is usually a release of insurance money already paid, not new money.
-- **Taxes.** Some disaster payments, casualty losses and relief programs have tax effects. Talk to a tax professional, and keep the paperwork.
-- **Debt creep.** Check whether a disaster loan or a payment deferral has strings attached before you take it.
+- **Spending rebuild money on living costs.** It's easy to do when cash is tight, and painful later. See [Keep separate buckets](#keep-separate-buckets).
+- **Counting money twice.** A check from your mortgage lender is usually a release of insurance money already paid, not new money. See [Your mortgage](money-help-and-relief.md#your-mortgage) and [Keep money stages separate](../playbook/tactic-money-stages.md).
+- **Taxes.** Some disaster payments, casualty losses and relief programs have tax effects. Talk to a tax professional, and keep the paperwork. See [Income taxes](money-help-and-relief.md#income-taxes).
+- **Debt creep.** Check whether a disaster loan or a payment deferral has strings attached before you take it. Read [SBA disaster loans](money-help-and-relief.md#sba-disaster-loans) before you sign one.
 - **Email access is a lot of access.** If you connect your AI to your email, it can see more than receipts. Some people set up a separate address just for the claim and have receipts and insurer emails go there.
 - **Bank feeds are private data.** A bank-feed service sees your transactions. Read its privacy terms, and share the sheet only with people who need it.
-- **Burnout.** Pick one day a week for claim and money work, and protect the rest of the week.
+
+## Pace yourself
+
+A claim is closer to a job than a chore. Expect it to take real hours every week, often spread across several days, for a long time. Mine has run close to 40 hours a week. The point of this kit is to make that number smaller for you.
+
+- **Set claim hours and keep to them.** Decide which days or which hours, and stop when they're over. The claim will take every hour you offer it.
+- **Take days off from it completely.** Time with your family, a meal, a walk, something that has nothing to do with the house.
+- **Worn-out people settle for less.** The process is long enough that many people give up before it's finished. Rest isn't a break from the fight. It's how you last long enough to finish it.
+- **Hand off what you can.** Your AI, a bookkeeper, a friend who's good with paperwork. See [When to get help](11-when-to-get-help.md).
