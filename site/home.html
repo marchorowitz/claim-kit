@@ -6,22 +6,22 @@
 <title>Claim Kit</title>
 <meta name="description" content="Free, open-source AI claims advocate for disaster survivors. Works with any AI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
 <style>
 /* Layout: one centered 1180px column; dark band for "how it works"; claim-file card as the hero exhibit */
 :root{
-  --bg:#F2F4F3; --surface:#FFFFFF; --ink:#17211D; --muted:#4A5852; --line:#D5DCD8;
-  --accent:#0F6B5C; --accent-soft:#E3F1ED; --warn:#D9971E; --warn-soft:#FBEFD5; --warn-ink:#7A4E05;
-  --band:#17211D; --band-ink:#E9EEEB; --band-muted:#B9C6C0; --band-accent:#7FC8B8;
-  --display:'Archivo',system-ui,sans-serif; --body:'IBM Plex Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --bg:#F4F1EA; --surface:#FBFAF6; --ink:#26303A; --muted:#5A6672; --line:#E2DCCF;
+  --accent:#2E5E8C; --accent-soft:#DDE7F0; --warn:#C99A2E; --warn-soft:#F6EAD0; --warn-ink:#6B4A0B;
+  --band:#26303A; --band-ink:#F4F1EA; --band-muted:#C3CAD1; --band-accent:#A9C6E2;
+  --display:'Manrope',system-ui,sans-serif; --body:'Source Sans 3',system-ui,sans-serif; --mono:'Source Sans 3',system-ui,sans-serif;
 }
 @media (prefers-color-scheme: dark){:root{
-  --bg:#111816; --surface:#18221F; --ink:#E6ECE9; --muted:#A3B1AB; --line:#2C3A35;
-  --accent:#5FBFA9; --accent-soft:#1D3530; --warn:#E2A83A; --warn-soft:#3A2E14; --warn-ink:#F2CF85;
-  --band:#0B1110; --band-ink:#E6ECE9; --band-muted:#A3B1AB; --band-accent:#7FC8B8; color-scheme:dark}}
+  --bg:#161B21; --surface:#1E252C; --ink:#E8E6E0; --muted:#A7B0BA; --line:#323B45;
+  --accent:#9CC0E3; --accent-soft:#24384C; --warn:#E2A83A; --warn-soft:#3A2E14; --warn-ink:#F2CF85;
+  --band:#10151A; --band-ink:#E8E6E0; --band-muted:#A7B0BA; --band-accent:#9CC0E3; color-scheme:dark}}
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.55}
 a{color:var(--accent)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .wrap{max-width:1180px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
@@ -119,7 +119,14 @@ section{padding-block:56px}
 .resume button{font:inherit;font-size:14px;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;margin-left:auto;min-height:44px}
 .saved-note{font-size:14px;color:var(--muted)}
 .resume[hidden]{display:none}
+.brand{font-weight:800;letter-spacing:-.035em;font-size:24px}
+.eyebrow,.door .k,.phase-head .n,.step .n,.time{letter-spacing:.03em;font-weight:600}
+.eyebrow{font-size:14px}
+h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
+.phase,.door{border-radius:16px}.btn{border-radius:12px}.alert{border-radius:16px}
+@media (prefers-color-scheme: dark){.btn-primary{color:#10161C}}
 </style>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/a11y.css">
 </head>
 <body>
@@ -131,7 +138,7 @@ section{padding-block:56px}
   <a class="btn" href="read-in-your-language.html" lang="es"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span lang="en">Language</span> · Idioma · 语言</a>
 </div></div>
 <header><div class="wrap nav">
-  <a class="brand" href="#"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="22" rx="2"/><path d="M9 10h10M9 15h10M9 20h6"/></svg>Claim Kit</a>
+  <a class="brand" href="#"><svg width="30" height="30" viewBox="0 0 76 76" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 32L38 10l27 22" stroke="currentColor" stroke-width="8"/><path d="M21 47h34" stroke="currentColor" stroke-width="8"/><path d="M21 63h34" stroke="var(--accent)" stroke-width="8"/></svg>claim kit</a>
   {{NAV}}
 </div></header>
 

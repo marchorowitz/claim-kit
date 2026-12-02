@@ -1,15 +1,15 @@
 /* Claim Kit — shared styles for guide, letter and checklist pages */
 :root{
-  --bg:#F2F4F3; --surface:#FFFFFF; --ink:#17211D; --muted:#4A5852; --line:#D5DCD8;
-  --accent:#0F6B5C; --accent-soft:#E3F1ED; --warn-soft:#FBEFD5; --warn-ink:#7A4E05;
-  --display:'Archivo',system-ui,sans-serif; --body:'IBM Plex Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --bg:#F4F1EA; --surface:#FBFAF6; --ink:#26303A; --muted:#5A6672; --line:#E2DCCF;
+  --accent:#2E5E8C; --accent-soft:#DDE7F0; --warn-soft:#F6EAD0; --warn-ink:#6B4A0B;
+  --display:'Manrope',system-ui,sans-serif; --body:'Source Sans 3',system-ui,sans-serif; --mono:'Source Sans 3',system-ui,sans-serif;
 }
 @media (prefers-color-scheme: dark){:root{
-  --bg:#111816; --surface:#18221F; --ink:#E6ECE9; --muted:#A3B1AB; --line:#2C3A35;
-  --accent:#5FBFA9; --accent-soft:#1D3530; --warn-soft:#3A2E14; --warn-ink:#F2CF85; color-scheme:dark}}
+  --bg:#161B21; --surface:#1E252C; --ink:#E8E6E0; --muted:#A7B0BA; --line:#323B45;
+  --accent:#9CC0E3; --accent-soft:#24384C; --warn-soft:#3A2E14; --warn-ink:#F2CF85; color-scheme:dark}}
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6}
 a{color:var(--accent)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .wrap{max-width:1180px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
@@ -157,3 +157,13 @@ article>p:first-of-type{font-size:19px}
 .resume button{font:inherit;font-size:14px;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;margin-left:auto;min-height:44px}
 .saved-note{font-size:14px;color:var(--muted)}
 .resume[hidden]{display:none}
+
+/* brand: soft, rounded, one blue */
+.brand{font-weight:800;letter-spacing:-.035em;font-size:24px}
+.time-badge,.time,.phase-head .n,.side h2,.prompt-label,.result .when,.pager a span,.time-badge span{letter-spacing:.02em}
+.time-badge,.time{font-weight:600}
+.side h2,.phase-head .n,.prompt-label,.time-badge span,.pager a span{font-weight:600;font-size:13px}
+.phase,.door,.feedback,.jump{border-radius:16px}
+article table,.cards a,.quiz fieldset,article blockquote,.result li{border-radius:12px}
+a.do-next,.pager .next,.quiz button,.copy-all{border-radius:12px}
+.result li.now{border-left-color:var(--ink)}
