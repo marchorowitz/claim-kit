@@ -95,7 +95,15 @@ Your AI does">Drafts letters for you to review</td>
 <h2 id="pick-your-assistant">Pick your assistant</h2>
 <h3 id="claude">Claude</h3>
 <p>Claim Kit was built and tested on Claude, so this path has had the most use.</p>
-<p><strong>As a skill:</strong> download <a href="skill/claim-kit.zip">claim-kit.zip</a> and add it to Claude as a skill. It carries the instructions, every guide, the letters and the trackers, and Claude pulls up the right one when you need it.</p>
+<p><strong>As a skill.</strong> A skill is a bundle Claude keeps on hand and uses when the conversation calls for it. This one carries the instructions, every guide, the letters and the trackers.</p>
+<ol>
+<li>Download <a href="skill/claim-kit.zip">claim-kit.zip</a>. Don't unzip it.</li>
+<li>In Claude, open <strong>Settings › Capabilities</strong> and make sure creating and editing files (code execution) is turned on. Skills need it.</li>
+<li>Go to <strong>Customize › Skills</strong>, press <strong>+</strong>, choose <strong>Create skill</strong>, then <strong>Upload a skill</strong>, and pick the zip file.</li>
+<li>Find "claim-kit" in your skills list and switch it on.</li>
+<li>Start a new chat and say: "Use the claim-kit skill. Here's what happened: …"</li>
+</ol>
+<p>Menus move around. If yours look different, Anthropic's own steps are in <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Use skills in Claude</a>.</p>
 <p><strong>Or as a project:</strong> create a project called "My claim," paste <a href="SYSTEM_PROMPT.html">the instructions</a> into the project instructions, and connect your claim folder.</p>
 <h3 id="chatgpt">ChatGPT</h3>
 <p>Create a project (or a custom GPT) called "My claim." Paste <a href="SYSTEM_PROMPT.html">the instructions</a> into its instructions box. Upload the guides you need from the <a href="skill/claim-kit.zip">zip</a> as project files, and connect your cloud folder if your plan allows it.</p>

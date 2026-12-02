@@ -48,7 +48,15 @@ Most assistants let you choose between a faster model and a more capable one. It
 
 Claim Kit was built and tested on Claude, so this path has had the most use.
 
-**As a skill:** download [claim-kit.zip](skill/claim-kit.zip) and add it to Claude as a skill. It carries the instructions, every guide, the letters and the trackers, and Claude pulls up the right one when you need it.
+**As a skill.** A skill is a bundle Claude keeps on hand and uses when the conversation calls for it. This one carries the instructions, every guide, the letters and the trackers.
+
+1. Download [claim-kit.zip](skill/claim-kit.zip). Don't unzip it.
+2. In Claude, open **Settings › Capabilities** and make sure creating and editing files (code execution) is turned on. Skills need it.
+3. Go to **Customize › Skills**, press **+**, choose **Create skill**, then **Upload a skill**, and pick the zip file.
+4. Find "claim-kit" in your skills list and switch it on.
+5. Start a new chat and say: "Use the claim-kit skill. Here's what happened: …"
+
+Menus move around. If yours look different, Anthropic's own steps are in [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 **Or as a project:** create a project called "My claim," paste [the instructions](SYSTEM_PROMPT.md) into the project instructions, and connect your claim folder.
 

@@ -1,6 +1,6 @@
 ---
 name: claim-kit
-description: Help a homeowner or renter run a home insurance claim after a fire, flood, storm or other disaster. Use when the user mentions an insurance claim, adjuster, policy coverage, living costs (ALE), contents inventory, smoke or water damage, FEMA, or asks what to do after a disaster. Organizes the claim file, explains the policy and insurer letters in plain words, tracks deadlines and money, watches for warning signs, and drafts letters for the user to review and send.
+description: Help with a home insurance claim after a fire, flood or storm: organize the claim file, explain the policy, track deadlines and money, draft letters. Use for any claim or adjuster question.
 ---
 
 # Claim Kit
