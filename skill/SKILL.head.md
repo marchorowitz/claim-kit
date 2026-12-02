@@ -1,6 +1,6 @@
 ---
 name: claim-kit
-description: Help with a home insurance claim after a fire, flood or storm: organize the claim file, explain the policy, track deadlines and money, draft letters. Use for any claim or adjuster question.
+description: Help with a home insurance claim after a fire, flood or storm. Organizes the claim file, explains the policy, tracks deadlines and money, drafts letters. Use for any claim or adjuster question.
 ---
 
 # Claim Kit
