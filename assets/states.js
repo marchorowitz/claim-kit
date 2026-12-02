@@ -14,7 +14,7 @@
     }
     out.appendChild(el('p',s+" isn't written yet."+(NEXT.indexOf(s)>-1?" It's on the list for the next round.":"")+" Until it is, here's how to get the same answers.",'note'));
     var p1=el('p'); p1.appendChild(document.createTextNode('1. Find the '+s+' insurance department: '));
-    var a1=el('a','state insurance department directory (NAIC)'); a1.href='https://content.naic.org/state-insurance-departments'; p1.appendChild(a1); out.appendChild(p1);
+    var a1=el('a','state insurance department directory (NAIC)'); a1.href='https://content.naic.org/state-insurance-departments'; a1.target='_blank'; a1.rel='noopener'; p1.appendChild(a1); out.appendChild(p1);
     out.appendChild(el('p','2. Paste this into your AI:'));
     var q=el('blockquote',null,'prompt');
     var text='I live in '+s+' and have a home insurance claim after a disaster. Using official sources only (state statutes, regulations and the '+s+' insurance department), find the current rules on: (1) how fast an insurer must acknowledge, respond to and decide a claim; (2) how long living costs (ALE) last after a declared disaster; (3) how long I have to collect full replacement cost; (4) my deadline to sue; (5) public adjuster fee caps; (6) matching undamaged materials; (7) how to file a complaint. Give the citation and a link for each, tell me anything you could not confirm, and add the deadlines to my deadline tracker.';

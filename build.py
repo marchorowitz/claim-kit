@@ -182,9 +182,20 @@ def build_bundle():
     open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
 
+def new_tabs(page):
+    """Open links to other sites in a new tab, so nobody loses their place in the kit."""
+    def ext(m):
+        tag = m.group(0)
+        if SITE in tag or "target=" in tag:
+            return tag
+        return tag[:-1] + ' target="_blank" rel="noopener">'
+    return re.sub(r'<a\b[^>]*\bhref="https?://[^"]*"[^>]*>', ext, page)
+
+
 def stamp(page):
     """Add a version to style and script links so browsers fetch the new file after every change."""
     import hashlib
+    page = new_tabs(page)
     def ver(m):
         name = m.group(2)
         path = os.path.join(ROOT, "assets", name)
