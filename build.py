@@ -24,7 +24,7 @@ GUIDES = [  # (file, short title, phase, how long it takes)
     ("07-money-and-budget", "Money and budgeting", "First month", "2–3 hours to set up, then about an hour a week"),
     ("build-your-team", "Build your team", "First month", "Several weeks of calls and interviews"),
     ("10-smoke-water-and-mold", "Smoke, water, mold and toxins", "First month", "30 minutes to read. Testing and cleanup take months"),
-    ("08-contents-inventory", "The contents inventory", "Months 2–6", "Months, in 60–90 minute sessions"),
+    ("08-contents-inventory", "The contents inventory", "Months 2–6", "Months. Half a day to a day per room to photograph, and the same again to list"),
     ("09-working-with-your-adjuster", "Working with your adjuster", "Months 2–6", "30 minutes to read. The back-and-forth runs for months"),
     ("warning-signs", "Warning signs", "Months 2–6", "20 minutes to read, then 15 minutes a week"),
     ("11-when-to-get-help", "When to get help", "Months 2–6", "30 minutes to read"),
@@ -49,7 +49,7 @@ GUIDE_BLURBS = {
 PHASES = [
     ("First 72 hours", "Get safe, get a claim number, and capture proof before anything moves.", [
         ("Get safe and report the claim", "1 hr", "guides/03-first-72-hours.html"),
-        ("Photograph everything before it's cleaned or moved", "Half a day", "checklists/photo-shot-list.html"),
+        ("Photograph the damage before anything is cleaned or moved", "Half a day", "checklists/photo-shot-list.html"),
         ("Make your spending record itself: cards, emailed receipts", "2–3 hrs, once", "guides/07-money-and-budget.html#go-digital-in-the-first-week"),
         ("Make one claim folder and set up your AI", "2–3 hrs", "set-up-your-ai.html"),
         ("Ask for your full policy in writing", "15 min", "templates/letters/01-request-certified-policy.html"),
@@ -62,7 +62,7 @@ PHASES = [
         ("Test before anyone cleans", "30 min read", "guides/10-smoke-water-and-mold.html"),
     ]),
     ("Months 2–6", "The long middle: the inventory, the estimate, and keeping things in writing.", [
-        ("Build your contents inventory, one room at a time", "60–90 min sessions", "guides/08-contents-inventory.html"),
+        ("Build your contents inventory, one room at a time", "Months. A day or two per room", "guides/08-contents-inventory.html"),
         ("Answer the insurer's estimate in writing", "Half a day or more", "guides/09-working-with-your-adjuster.html"),
         ("Weekly check-in: deadlines, money, warning signs", "1 hr a week", "guides/warning-signs.html"),
         ("Weekly receipts, monthly money check", "1–2 hrs a week", "guides/07-money-and-budget.html"),

@@ -10,7 +10,7 @@ You don't have to understand insurance this week. You have to do a handful of th
 
 ## Days 2 and 3
 
-4. **Photograph and video everything before it's cleaned, moved or thrown out.** *Half a day.* Use the [photo shot list](checklists/photo-shot-list.md).
+4. **Photograph and video the damage before anything is cleaned, moved or thrown out.** *Half a day.* Use the [photo shot list](checklists/photo-shot-list.md). This is the house and the damage. Photographing every belonging for the inventory is a separate, much longer job that comes later.
 5. **Make your spending record itself.** *2–3 hours, once.* Put everything on one or two cards, ask for emailed receipts, and photograph the cash ones. [How to set it up](guides/07-money-and-budget.md#go-digital-in-the-first-week).
 6. **Don't let anyone clean yet if there was smoke or ash.** Test first. See [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md).
 

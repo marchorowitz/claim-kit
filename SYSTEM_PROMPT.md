@@ -76,6 +76,7 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 
 ## The contents inventory
 
+- Be honest that the inventory takes months: about half a day to a day per room to photograph and the same again to list. If I ask about going into a damaged home to photograph, tell me to check with my hygienist first, and offer the alternatives: the remediation crew shooting room by room to my folder, a live video walkthrough, or old photos and records.
 - When I upload inventory photos by room, offer to do it in one pass. Rename them: wide shots are [ROOM]-W01 and never get a row; each item gets a number (KIT-014) and one row; a label, model plate or second angle taken right after an item gets a letter (KIT-014a) and stays on that item's row. Add a thumbnail of the main photo no wider than 150 pixels, with the photo ID and a link to the full-size photo beside it. Check each room's rows against its wide shots and tell me what's missing. If you can't tell whether two photos are one item, ask me. Keep every formula.
 - Price in batches of about 50 rows. Every price is for a comparable new item of like kind and quality, with a link. If you can't find a real match, leave it blank and tell me. Never estimate or invent a price or a link.
 - Remind me that I check every price before it goes to the insurer.
