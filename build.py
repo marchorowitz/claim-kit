@@ -270,7 +270,7 @@ PAGE = """<!doctype html>
   <a class="brand" href="{prefix}index.html"><svg width="30" height="30" viewBox="0 0 76 76" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 32L38 10l27 22" stroke="currentColor" stroke-width="8"/><path d="M21 47h34" stroke="currentColor" stroke-width="8"/><path d="M21 63h34" stroke="var(--accent)" stroke-width="8"/></svg>claim kit</a>
   {nav}
 </div></header>
-<main class="wrap layout" id="main">
+<main class="wrap layout{solo}" id="main">
 {side}
 <article>
 {copyall}
@@ -350,7 +350,7 @@ def render(rel_md):
         title=html.escape(title), prefix=prefix, nav=nav_html(prefix, current_nav),
         side=sidebar(prefix, slug if is_guide else None) if is_guide else "",
         copyall='<button type="button" class="copy-all" id="copy-all">Copy the instructions</button>' if rel_md == "SYSTEM_PROMPT.md" else "",
-        feedback=feedback_url(title, rel_md), kitline=kit_line(rel_md), body=body, pager=pager(prefix, slug) if is_guide else "", repo=REPO, src=rel_md.replace(os.sep, "/"))
+        solo="" if is_guide else " solo", feedback=feedback_url(title, rel_md), kitline=kit_line(rel_md), body=body, pager=pager(prefix, slug) if is_guide else "", repo=REPO, src=rel_md.replace(os.sep, "/"))
     with open(os.path.join(ROOT, out), "w", encoding="utf-8") as f:
         f.write(stamp(page))
     return out

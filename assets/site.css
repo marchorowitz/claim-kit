@@ -167,3 +167,7 @@ article>p:first-of-type{font-size:19px}
 article table,.cards a,.quiz fieldset,article blockquote,.result li{border-radius:12px}
 a.do-next,.pager .next,.quiz button,.copy-all{border-radius:12px}
 .result li.now{border-left-color:var(--ink)}
+
+/* pages without the guide list: center the reading column */
+.solo{justify-content:center}
+.solo article{flex:0 1 820px;max-width:820px;margin-inline:auto}
