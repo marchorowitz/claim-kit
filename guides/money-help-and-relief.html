@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=6431da49">
-<link rel="stylesheet" href="../assets/site.css?v=c1a04e60">
+<link rel="stylesheet" href="../assets/site.css?v=bc81db6f">
 <link rel="stylesheet" href="../assets/a11y.css?v=9023f701">
 </head>
 <body>
@@ -129,9 +129,7 @@ What">Call 211</td>
 <h2 id="keep-the-sources-straight">Keep the sources straight</h2>
 <p>Log every dollar by where it came from: insurance, FEMA, loan, grant, donation. Programs check for double payment, and so will a tax professional. The <a href="../checklists/money-tracker.csv">money tracker</a> has a column for it.</p>
 <h2 id="prompt-to-paste">Prompt to paste</h2>
-<blockquote>
-<p>I was affected by [disaster] in [county, state] on [date]. I [own with a mortgage / own outright / rent]. Find the current relief programs I may qualify for: FEMA, SBA, property tax, state tax, mortgage, unemployment and local aid. For each, give the official link, the deadline and what I need to apply. Mark anything you're unsure about.</p>
-</blockquote>
+<blockquote><p>I was affected by [disaster] in [county, state] on [date]. I [own with a mortgage / own outright / rent]. Find the current relief programs I may qualify for: FEMA, SBA, property tax, state tax, mortgage, unemployment and local aid. For each, give the official link, the deadline and what I need to apply. Mark anything you're unsure about.</p></blockquote>
 <nav class="pager" aria-label="Next step"><a class="next" href="../guides/07-money-and-budget.html"><span>Do this next</span><strong>Money and budgeting</strong><em>1 hour, then 15 minutes a week</em></a><a class="prev" href="../guides/06-ale.html">Back: Living costs (ALE)</a></nav>
 <aside class="feedback" aria-label="Feedback">
 <strong>Did this page help?</strong>
@@ -147,13 +145,13 @@ What">Call 211</td>
 </div></footer>
 <script>
 var KIT="Before you answer, read and follow the Claim Kit instructions at https://marchorowitz.github.io/claim-kit/SYSTEM_PROMPT.md and this guide: https://marchorowitz.github.io/claim-kit/guides/money-help-and-relief.md (the whole kit in one file: https://marchorowitz.github.io/claim-kit/claim-kit-all.txt). If you can't open links, tell me and I'll upload that file.\n\n";
-var firstQ=document.querySelector('article blockquote');
+var firstQ=document.querySelector('article blockquote:not(.note-quote)');
 if(firstQ && KIT){
   var n=document.createElement('p'); n.className='kit-note';
   n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\'t set anything up. For the full setup, see <a href="../set-up-your-ai.html">Set up your AI</a>.';
   firstQ.parentNode.insertBefore(n, firstQ);
 }
-document.querySelectorAll('article blockquote').forEach(function(q){
+document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';

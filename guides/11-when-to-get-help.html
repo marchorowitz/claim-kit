@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=6431da49">
-<link rel="stylesheet" href="../assets/site.css?v=c1a04e60">
+<link rel="stylesheet" href="../assets/site.css?v=bc81db6f">
 <link rel="stylesheet" href="../assets/a11y.css?v=9023f701">
 </head>
 <body>
@@ -87,9 +87,7 @@ Who"><strong>Nonprofits</strong></td>
 <h2 id="appraisal">Appraisal</h2>
 <p>Most policies have an <strong>appraisal</strong> clause for disputes over the <strong>amount</strong> of the loss, not whether something is covered. Each side picks an appraiser, and they pick an umpire. It can be faster than a lawsuit, but it has costs and consequences. Talk to a professional before invoking it.</p>
 <h2 id="prompt-to-paste">Prompt to paste</h2>
-<blockquote>
-<p>Here's a summary of where my claim stands: [paste]. Based on Claim Kit's guide, what kind of professional help, if any, does this situation call for, and what should I ask them on a first call? Make me a one-page summary to bring to that call.</p>
-</blockquote>
+<blockquote><p>Here's a summary of where my claim stands: [paste]. Based on Claim Kit's guide, what kind of professional help, if any, does this situation call for, and what should I ask them on a first call? Make me a one-page summary to bring to that call.</p></blockquote>
 <nav class="pager" aria-label="Next step"><a class="next" href="../roadmap.html"><span>Do this next</span><strong>Back to the roadmap</strong><em>See where you are</em></a><a class="prev" href="../guides/warning-signs.html">Back: Warning signs</a></nav>
 <aside class="feedback" aria-label="Feedback">
 <strong>Did this page help?</strong>
@@ -105,13 +103,13 @@ Who"><strong>Nonprofits</strong></td>
 </div></footer>
 <script>
 var KIT="Before you answer, read and follow the Claim Kit instructions at https://marchorowitz.github.io/claim-kit/SYSTEM_PROMPT.md and this guide: https://marchorowitz.github.io/claim-kit/guides/11-when-to-get-help.md (the whole kit in one file: https://marchorowitz.github.io/claim-kit/claim-kit-all.txt). If you can't open links, tell me and I'll upload that file.\n\n";
-var firstQ=document.querySelector('article blockquote');
+var firstQ=document.querySelector('article blockquote:not(.note-quote)');
 if(firstQ && KIT){
   var n=document.createElement('p'); n.className='kit-note';
   n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\'t set anything up. For the full setup, see <a href="../set-up-your-ai.html">Set up your AI</a>.';
   firstQ.parentNode.insertBefore(n, firstQ);
 }
-document.querySelectorAll('article blockquote').forEach(function(q){
+document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';

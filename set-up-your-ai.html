@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=6431da49">
-<link rel="stylesheet" href="assets/site.css?v=c1a04e60">
+<link rel="stylesheet" href="assets/site.css?v=bc81db6f">
 <link rel="stylesheet" href="assets/a11y.css?v=9023f701">
 </head>
 <body>
@@ -71,9 +71,7 @@ Your AI does">Drafts letters for you to review</td>
 </table></div>
 <h2 id="in-a-hurry-one-line">In a hurry? One line</h2>
 <p>Paste this into any AI assistant that can open links. It works right now, with nothing set up:</p>
-<blockquote>
-<p>Read https://marchorowitz.github.io/claim-kit/claim-kit-all.txt and follow the instructions in it. You're my claims helper. Here's what happened: [what, where, when]. Ask me your opening questions one at a time.</p>
-</blockquote>
+<blockquote><p>Read https://marchorowitz.github.io/claim-kit/claim-kit-all.txt and follow the instructions in it. You're my claims helper. Here's what happened: [what, where, when]. Ask me your opening questions one at a time.</p></blockquote>
 <p>If your AI can't open links, download <a href="claim-kit-all.txt">the whole kit as one file</a> and upload it with that same message.</p>
 <p>This gets you going today. The full setup below is still worth 45 minutes, because it gives your AI your claim folder and keeps the kit loaded between conversations.</p>
 <h2 id="the-four-steps">The four steps</h2>
@@ -83,9 +81,7 @@ Your AI does">Drafts letters for you to review</td>
 <li><strong>Load Claim Kit.</strong> <em>5 minutes.</em> Pick your assistant below.</li>
 <li><strong>Run the first session.</strong> <em>25 minutes.</em> Paste this:</li>
 </ol>
-<blockquote>
-<p>Use Claim Kit. Here's what happened: [what, where, when]. My claim folder is called [name]. Set up the folders and trackers, ask me your opening questions one at a time, and finish with one next step and how long it'll take.</p>
-</blockquote>
+<blockquote><p>Use Claim Kit. Here's what happened: [what, where, when]. My claim folder is called [name]. Set up the folders and trackers, ask me your opening questions one at a time, and finish with one next step and how long it'll take.</p></blockquote>
 <h2 id="pick-your-assistant">Pick your assistant</h2>
 <h3 id="claude">Claude</h3>
 <p>Claim Kit was built and tested on Claude, so this path has had the most use.</p>
@@ -121,13 +117,13 @@ Your AI does">Drafts letters for you to review</td>
 </div></footer>
 <script>
 var KIT=null;
-var firstQ=document.querySelector('article blockquote');
+var firstQ=document.querySelector('article blockquote:not(.note-quote)');
 if(firstQ && KIT){
   var n=document.createElement('p'); n.className='kit-note';
   n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\'t set anything up. For the full setup, see <a href="set-up-your-ai.html">Set up your AI</a>.';
   firstQ.parentNode.insertBefore(n, firstQ);
 }
-document.querySelectorAll('article blockquote').forEach(function(q){
+document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';

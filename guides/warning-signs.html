@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=6431da49">
-<link rel="stylesheet" href="../assets/site.css?v=c1a04e60">
+<link rel="stylesheet" href="../assets/site.css?v=bc81db6f">
 <link rel="stylesheet" href="../assets/a11y.css?v=9023f701">
 </head>
 <body>
@@ -158,10 +158,8 @@ Sign"><strong>Accusations</strong>*</td>
 <p>Bring your claim file, your communications log and your warning-signs log. A good policyholder attorney can usually tell in one conversation whether you have a problem worth their time. See <a href="build-your-team.html#attorney">Build your team</a> for what to ask, and <a href="11-when-to-get-help.html">When to get help</a>.</p>
 <p>You can also file a free complaint with your state's department of insurance. It creates a record and sometimes gets a stalled claim moving.</p>
 <h2 id="prompts-to-paste">Prompts to paste</h2>
-<blockquote>
-<p>Here's my communications log and the insurer's last three letters. Using Claim Kit's warning signs, tell me which ones apply, with the date and document for each. Add them to my warning-signs log. Don't tell me whether it's bad faith. Tell me what to ask for in writing next.</p>
-<p>Do my weekly check-in, and include any new warning signs since last week.</p>
-</blockquote>
+<blockquote><p>Here's my communications log and the insurer's last three letters. Using Claim Kit's warning signs, tell me which ones apply, with the date and document for each. Add them to my warning-signs log. Don't tell me whether it's bad faith. Tell me what to ask for in writing next.</p></blockquote>
+<blockquote><p>Do my weekly check-in, and include any new warning signs since last week.</p></blockquote>
 <nav class="pager" aria-label="Next step"><a class="next" href="../guides/11-when-to-get-help.html"><span>Do this next</span><strong>When to get help</strong><em>20 minutes</em></a><a class="prev" href="../guides/09-working-with-your-adjuster.html">Back: Working with your adjuster</a></nav>
 <aside class="feedback" aria-label="Feedback">
 <strong>Did this page help?</strong>
@@ -177,13 +175,13 @@ Sign"><strong>Accusations</strong>*</td>
 </div></footer>
 <script>
 var KIT="Before you answer, read and follow the Claim Kit instructions at https://marchorowitz.github.io/claim-kit/SYSTEM_PROMPT.md and this guide: https://marchorowitz.github.io/claim-kit/guides/warning-signs.md (the whole kit in one file: https://marchorowitz.github.io/claim-kit/claim-kit-all.txt). If you can't open links, tell me and I'll upload that file.\n\n";
-var firstQ=document.querySelector('article blockquote');
+var firstQ=document.querySelector('article blockquote:not(.note-quote)');
 if(firstQ && KIT){
   var n=document.createElement('p'); n.className='kit-note';
   n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\'t set anything up. For the full setup, see <a href="../set-up-your-ai.html">Set up your AI</a>.';
   firstQ.parentNode.insertBefore(n, firstQ);
 }
-document.querySelectorAll('article blockquote').forEach(function(q){
+document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';

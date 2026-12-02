@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=6431da49">
-<link rel="stylesheet" href="../assets/site.css?v=c1a04e60">
+<link rel="stylesheet" href="../assets/site.css?v=bc81db6f">
 <link rel="stylesheet" href="../assets/a11y.css?v=9023f701">
 </head>
 <body>
@@ -29,7 +29,7 @@
 <h1 id="the-contents-inventory">The contents inventory</h1><p class="time-badge"><span>Time</span> Weeks to months, in 60–90 minute sessions</p>
 <p>For a total or near-total loss, insurers usually want a list of everything you owned: what it was, how old, what condition it was in, and what it costs to replace. For a whole house, that can be thousands of lines. It's the part that breaks people. AI makes it far less painful.</p>
 <p><strong>Start from the workbook: <a href="../checklists/contents-inventory.xlsx">contents-inventory.xlsx</a>.</strong> It works in Google Sheets (upload it to Google Drive and open it), Excel and Numbers. It has a cover page, an inventory with a photo beside every item, totals by room, and the depreciation math built in. It's laid out the way professional adjusters' reports are, so it reads as serious from page one.</p>
-<details class="jump"><summary>On this page</summary><ul><li><a href="#how-to-build-it">How to build it</a></li><li><a href="#how-long-this-really-takes">How long this really takes</a></li><li><a href="#photos-let-your-ai-do-it-in-one-pass">Photos: let your AI do it in one pass</a></li><li><a href="#pricing-with-your-ai">Pricing with your AI</a></li><li><a href="#rcv-depreciation-and-acv">RCV, depreciation and ACV</a></li><li><a href="#things-that-survived-art-rare-books-instruments-heirlooms">Things that survived: art, rare books, instruments, heirlooms</a></li><li><a href="#the-workbooks-math-and-how-not-to-break-it">The workbook's math, and how not to break it</a></li><li><a href="#sending-it">Sending it</a></li><li><a href="#prompts-to-paste">Prompts to paste</a></li><li><a href="#watch-out-for">Watch out for</a></li></ul></details><h2 id="how-to-build-it">How to build it</h2>
+<details class="jump"><summary>On this page</summary><ul><li><a href="#how-to-build-it">How to build it</a></li><li><a href="#how-long-this-really-takes">How long this really takes</a></li><li><a href="#photos-let-your-ai-do-it-in-one-pass">Photos: let your AI do it in one pass</a></li><li><a href="#pricing-with-your-ai">Pricing with your AI</a></li><li><a href="#rcv-depreciation-and-acv">RCV, depreciation and ACV</a></li><li><a href="#things-that-survived-art-rare-books-instruments-heirlooms">Things that survived: art, rare books, instruments, heirlooms</a></li><li><a href="#the-workbooks-math-and-how-not-to-break-it">The workbook's math, and how not to break it</a></li><li><a href="#sending-it">Sending it</a></li><li><a href="#which-prompts-to-use">Which prompts to use</a></li><li><a href="#watch-out-for">Watch out for</a></li></ul></details><h2 id="how-to-build-it">How to build it</h2>
 <ol>
 <li><strong>Fill in the cover page:</strong> claim details, your local sales tax rate, and your Coverage C (contents) limit.</li>
 <li><strong>Go room by room.</strong> List the rooms first, then fill each one.</li>
@@ -56,9 +56,7 @@
 <li><strong>Upload to your claim folder, one subfolder per room,</strong> separate from your house-damage photos.</li>
 <li><strong>Give your AI this one job:</strong></li>
 </ol>
-<blockquote>
-<p>My inventory photos are in my claim folder under [folder name], one folder per room. Do all of this in one pass. (1) Rename every photo with a room code and a number, like KIT-014 or GAR-102, and keep a list of old names and new names. (2) Fill in my contents-inventory workbook: one row per item you can see, with the room, a description and the brand or model if it's readable. (3) Put a thumbnail of the photo in the Photo column, no wider than 150 pixels. (4) Put the photo ID and a link to the full-size photo in the column beside it. (5) If an item shows up in several photos, use the clearest one and list the other IDs in Notes. (6) Mark anything you weren't sure about. Keep every formula in the workbook.</p>
-</blockquote>
+<blockquote><p>My inventory photos are in my claim folder under [folder name], one folder per room. Do all of this in one pass. (1) Rename every photo with a room code and a number, like KIT-014 or GAR-102, and keep a list of old names and new names. (2) Fill in my contents-inventory workbook: one row per item you can see, with the room, a description and the brand or model if it's readable. (3) Put a thumbnail of the photo in the Photo column, no wider than 150 pixels. (4) Put the photo ID and a link to the full-size photo in the column beside it. (5) If an item shows up in several photos, use the clearest one and list the other IDs in Notes. (6) Mark anything you weren't sure about. Keep every formula in the workbook.</p></blockquote>
 <p><strong>What you check</strong></p>
 <ul>
 <li>Skim each room's rows against its photos. Fix quantities and anything only you would know, like age.</li>
@@ -79,10 +77,8 @@
 <li><strong>Use it for the mystery items.</strong> Send a photo and ask what it is: "What is this, who makes it, and what's a comparable new one?" It's good at tools, kitchen gadgets, toys and fixtures you can't name.</li>
 <li><strong>Don't guess high.</strong> An inflated inventory can sink a claim. An honest one with a link on every row is hard to argue with.</li>
 </ul>
-<blockquote>
-<p>Here are rows [1–50] of my inventory. For each one, find a comparable new item of like kind and quality that's for sale today. Give me the price before tax and a link, and put the link in the price column. If you can't find a close match, say so and leave the price blank. Don't estimate.</p>
-<p>Here's a photo of something from my [room] that I can't identify. What is it, who makes it, and what would a comparable new one cost today? Give me a link.</p>
-</blockquote>
+<blockquote><p>Here are rows [1–50] of my inventory. For each one, find a comparable new item of like kind and quality that's for sale today. Give me the price before tax and a link, and put the link in the price column. If you can't find a close match, say so and leave the price blank. Don't estimate.</p></blockquote>
+<blockquote><p>Here's a photo of something from my [room] that I can't identify. What is it, who makes it, and what would a comparable new one cost today? Give me a link.</p></blockquote>
 <h2 id="rcv-depreciation-and-acv">RCV, depreciation and ACV</h2>
 <p>Three numbers for every item:</p>
 <div class="table"><table>
@@ -149,12 +145,21 @@ Term"><strong>ACV</strong> (actual cash value)</td>
 <li>If it's too big, export one room at a time, or send a link to the file in your claim folder and say so in the email.</li>
 <li>Keep the spreadsheet. The version you sent is frozen: save a copy named with the date and don't edit it again.</li>
 </ol>
-<h2 id="prompts-to-paste">Prompts to paste</h2>
-<blockquote>
-<p>Here's a photo of my kitchen from before the fire. List every item you can see that should go on my contents inventory: a comparable new item with price and link, a likely age, condition, and a category from my workbook's Depreciation tab. Mark anything you're guessing at.</p>
-<p>Here's my Amazon order history export. Pull out everything that was in the house at the time of the loss and add it to my inventory, with the room it was most likely in.</p>
-<p>Here's a typical list of what's in a [kitchen / garage / child's bedroom]. Ask me yes/no questions room by room so I don't forget things.</p>
-</blockquote>
+<h2 id="which-prompts-to-use">Which prompts to use</h2>
+<p>It depends on what you still have. Each box below is one separate request. Use the ones that fit.</p>
+<h3 id="if-your-things-are-still-there-to-photograph">If your things are still there to photograph</h3>
+<p>Use the one-pass photo prompt in <a href="#photos-let-your-ai-do-it-in-one-pass">Photos: let your AI do it in one pass</a>, then the batch pricing prompt in <a href="#pricing-with-your-ai">Pricing with your AI</a>. Those two do most of the work.</p>
+<h3 id="if-the-house-is-gone">If the house is gone</h3>
+<p>You're rebuilding the list from memory and records. Work through these in order, one room at a time.</p>
+<p><strong>1. Old photos and videos.</strong> Phone camera roll, social media, real estate listings, holiday videos.</p>
+<blockquote><p>Here are photos and screenshots of my [room] from before the loss. List every item you can see that belongs on my contents inventory, one row per item, with the room and a description. Note which photo each item appears in. Mark anything you're guessing at.</p></blockquote>
+<p><strong>2. Order history and statements.</strong> Amazon, Target, Home Depot, Costco, credit card statements.</p>
+<blockquote><p>Here's my order history from [store]. Pull out everything that was in the house at the time of the loss and add it to my inventory, with the room it was most likely in and the date I bought it. Skip gifts I sent to other people and anything consumed long ago, and list what you skipped.</p></blockquote>
+<p><strong>3. Memory joggers.</strong> For everything no photo or receipt shows.</p>
+<blockquote><p>I'm rebuilding my contents inventory from memory. Go room by room, starting with the [kitchen]. Ask me yes-or-no questions about what a typical [kitchen] has, a few at a time, including drawers, cabinets and closets. Add what I say yes to, and ask how many.</p></blockquote>
+<p><strong>4. Price it.</strong> Same batch pricing prompt as above, 50 rows at a time.</p>
+<h3 id="either-way">Either way</h3>
+<blockquote><p>Go through my inventory and list the rows that are missing an age, a condition, a category or a price, grouped by room, so I can fill the gaps in one sitting.</p></blockquote>
 <h2 id="watch-out-for">Watch out for</h2>
 <ul>
 <li><strong>Sublimits</strong> on jewelry, watches, art, collectibles, firearms, cash and business property</li>
@@ -176,13 +181,13 @@ Term"><strong>ACV</strong> (actual cash value)</td>
 </div></footer>
 <script>
 var KIT="Before you answer, read and follow the Claim Kit instructions at https://marchorowitz.github.io/claim-kit/SYSTEM_PROMPT.md and this guide: https://marchorowitz.github.io/claim-kit/guides/08-contents-inventory.md (the whole kit in one file: https://marchorowitz.github.io/claim-kit/claim-kit-all.txt). If you can't open links, tell me and I'll upload that file.\n\n";
-var firstQ=document.querySelector('article blockquote');
+var firstQ=document.querySelector('article blockquote:not(.note-quote)');
 if(firstQ && KIT){
   var n=document.createElement('p'); n.className='kit-note';
   n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\'t set anything up. For the full setup, see <a href="../set-up-your-ai.html">Set up your AI</a>.';
   firstQ.parentNode.insertBefore(n, firstQ);
 }
-document.querySelectorAll('article blockquote').forEach(function(q){
+document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';

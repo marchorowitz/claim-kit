@@ -1026,13 +1026,35 @@ Insurers generally expect a PDF.
 3. If it's too big, export one room at a time, or send a link to the file in your claim folder and say so in the email.
 4. Keep the spreadsheet. The version you sent is frozen: save a copy named with the date and don't edit it again.
 
-## Prompts to paste
+## Which prompts to use
 
-> Here's a photo of my kitchen from before the fire. List every item you can see that should go on my contents inventory: a comparable new item with price and link, a likely age, condition, and a category from my workbook's Depreciation tab. Mark anything you're guessing at.
+It depends on what you still have. Each box below is one separate request. Use the ones that fit.
 
-> Here's my Amazon order history export. Pull out everything that was in the house at the time of the loss and add it to my inventory, with the room it was most likely in.
+### If your things are still there to photograph
 
-> Here's a typical list of what's in a [kitchen / garage / child's bedroom]. Ask me yes/no questions room by room so I don't forget things.
+Use the one-pass photo prompt in [Photos: let your AI do it in one pass](#photos-let-your-ai-do-it-in-one-pass), then the batch pricing prompt in [Pricing with your AI](#pricing-with-your-ai). Those two do most of the work.
+
+### If the house is gone
+
+You're rebuilding the list from memory and records. Work through these in order, one room at a time.
+
+**1. Old photos and videos.** Phone camera roll, social media, real estate listings, holiday videos.
+
+> Here are photos and screenshots of my [room] from before the loss. List every item you can see that belongs on my contents inventory, one row per item, with the room and a description. Note which photo each item appears in. Mark anything you're guessing at.
+
+**2. Order history and statements.** Amazon, Target, Home Depot, Costco, credit card statements.
+
+> Here's my order history from [store]. Pull out everything that was in the house at the time of the loss and add it to my inventory, with the room it was most likely in and the date I bought it. Skip gifts I sent to other people and anything consumed long ago, and list what you skipped.
+
+**3. Memory joggers.** For everything no photo or receipt shows.
+
+> I'm rebuilding my contents inventory from memory. Go room by room, starting with the [kitchen]. Ask me yes-or-no questions about what a typical [kitchen] has, a few at a time, including drawers, cabinets and closets. Add what I say yes to, and ask how many.
+
+**4. Price it.** Same batch pricing prompt as above, 50 rows at a time.
+
+### Either way
+
+> Go through my inventory and list the rows that are missing an age, a condition, a category or a price, grouped by room, so I can fill the gaps in one sitting.
 
 ## Watch out for
 

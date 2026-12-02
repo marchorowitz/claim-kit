@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=6431da49">
-<link rel="stylesheet" href="../assets/site.css?v=c1a04e60">
+<link rel="stylesheet" href="../assets/site.css?v=bc81db6f">
 <link rel="stylesheet" href="../assets/a11y.css?v=9023f701">
 </head>
 <body>
@@ -108,9 +108,7 @@ Ask every quote">Exclusions</td>
 <h2 id="if-you-cant-find-coverage">If you can't find coverage</h2>
 <p>In high-risk areas, private insurers may decline or not renew you. Most states have a last-resort <strong>FAIR Plan</strong>. It often covers less (in California, mainly fire), so people pair it with a "difference in conditions" (DIC) policy for the rest. Work with an independent broker who knows your area.</p>
 <h2 id="prompt-to-paste">Prompt to paste</h2>
-<blockquote>
-<p>I'm shopping for home insurance for a house in [city, state], built in [year], about [size] square feet, [construction type], [roof type and age]. Look up the hazards I should worry about there and tell me which public maps to check. Then here are [2–3] quotes: put them in a side-by-side table using Claim Kit's comparison list and tell me what each one is missing.</p>
-</blockquote>
+<blockquote><p>I'm shopping for home insurance for a house in [city, state], built in [year], about [size] square feet, [construction type], [roof type and age]. Look up the hazards I should worry about there and tell me which public maps to check. Then here are [2–3] quotes: put them in a side-by-side table using Claim Kit's comparison list and tell me what each one is missing.</p></blockquote>
 <nav class="pager" aria-label="Next step"><a class="next" href="../guides/03-first-72-hours.html"><span>Do this next</span><strong>The first 72 hours</strong><em>A few hours, spread over 3 days</em></a><a class="prev" href="../guides/02-insurance-checkup.html">Back: Insurance checkup</a></nav>
 <aside class="feedback" aria-label="Feedback">
 <strong>Did this page help?</strong>
@@ -126,13 +124,13 @@ Ask every quote">Exclusions</td>
 </div></footer>
 <script>
 var KIT="Before you answer, read and follow the Claim Kit instructions at https://marchorowitz.github.io/claim-kit/SYSTEM_PROMPT.md and this guide: https://marchorowitz.github.io/claim-kit/guides/01-shopping-for-insurance.md (the whole kit in one file: https://marchorowitz.github.io/claim-kit/claim-kit-all.txt). If you can't open links, tell me and I'll upload that file.\n\n";
-var firstQ=document.querySelector('article blockquote');
+var firstQ=document.querySelector('article blockquote:not(.note-quote)');
 if(firstQ && KIT){
   var n=document.createElement('p'); n.className='kit-note';
   n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\'t set anything up. For the full setup, see <a href="../set-up-your-ai.html">Set up your AI</a>.';
   firstQ.parentNode.insertBefore(n, firstQ);
 }
-document.querySelectorAll('article blockquote').forEach(function(q){
+document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';

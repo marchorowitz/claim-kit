@@ -188,6 +188,16 @@ def stamp(page):
     return re.sub(r'((?:href|src)="(?:\.\./)*)assets/([\w.-]+\.(?:css|js|svg))"', ver, page)
 
 
+def split_quotes(m):
+    """Each paragraph of a quote is its own prompt, with its own Copy button. A quote that opens in bold is a note."""
+    paras = re.findall(r"<p>.*?</p>", m.group(1), flags=re.S)
+    if not paras:
+        return m.group(0)
+    if paras[0].startswith("<p><strong>"):
+        return '<blockquote class="note-quote">%s</blockquote>' % "".join(paras)
+    return "\n".join("<blockquote>%s</blockquote>" % p for p in paras)
+
+
 def nav_html(prefix, current):
     out = ['<nav aria-label="Main">']
     for href, label in NAV:
@@ -290,13 +300,13 @@ PAGE = """<!doctype html>
 </div></footer>
 <script>
 var KIT={kitline};
-var firstQ=document.querySelector('article blockquote');
+var firstQ=document.querySelector('article blockquote:not(.note-quote)');
 if(firstQ && KIT){{
   var n=document.createElement('p'); n.className='kit-note';
   n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\\'t set anything up. For the full setup, see <a href="{prefix}set-up-your-ai.html">Set up your AI</a>.';
   firstQ.parentNode.insertBefore(n, firstQ);
 }}
-document.querySelectorAll('article blockquote').forEach(function(q){{
+document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){{
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';
@@ -326,6 +336,7 @@ def render(rel_md):
     text = open(os.path.join(ROOT, rel_md), encoding="utf-8").read()
     body = markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists", "attr_list", "toc"])
     body = re.sub(r"<table>", '<div class="table"><table>', body).replace("</table>", "</table></div>")
+    body = re.sub(r"<blockquote>\s*(.*?)\s*</blockquote>", split_quotes, body, flags=re.S)
     body = rewrite_links(body, src_dir)
     body = re.sub(r"<table>.*?</table>", label_cells, body, flags=re.S)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body)

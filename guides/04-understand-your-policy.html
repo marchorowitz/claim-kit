@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=6431da49">
-<link rel="stylesheet" href="../assets/site.css?v=c1a04e60">
+<link rel="stylesheet" href="../assets/site.css?v=bc81db6f">
 <link rel="stylesheet" href="../assets/a11y.css?v=9023f701">
 </head>
 <body>
@@ -107,9 +107,7 @@ Coverage"><strong>F — Medical payments to others</strong></td>
 <li><strong>State law.</strong> Some states add rights after a declared disaster, such as more time for living costs or for collecting replacement cost. See <a href="state-notes/index.html">your state's rules</a>.</li>
 </ul>
 <p>Then get it confirmed. Ask your adjuster in writing: "Please confirm the total amount available for the dwelling under my policy for this loss, including every endorsement." If you have an attorney or public adjuster, ask them the same question.</p>
-<blockquote>
-<p>Read my full policy and every endorsement, including state-specific ones. What is the most the policy can pay to rebuild the house for this loss, which was part of a declared [disaster / state of emergency]? Show the math step by step and quote the clause and page for every increase. List anything that depends on a condition, such as actually rebuilding or a deadline.</p>
-</blockquote>
+<blockquote><p>Read my full policy and every endorsement, including state-specific ones. What is the most the policy can pay to rebuild the house for this loss, which was part of a declared [disaster / state of emergency]? Show the math step by step and quote the clause and page for every increase. List anything that depends on a condition, such as actually rebuilding or a deadline.</p></blockquote>
 <h2 id="if-rebuilding-will-cost-more-than-your-coverage">If rebuilding will cost more than your coverage</h2>
 <p>This is common after a big disaster, and it has more exits than it first appears.</p>
 <ol>
@@ -146,11 +144,9 @@ Coverage"><strong>F — Medical payments to others</strong></td>
 <li><strong>Deductible:</strong> one per occurrence, or a special percentage deductible for wildfire, wind or hurricane</li>
 </ul>
 <h2 id="prompts-to-paste">Prompts to paste</h2>
-<blockquote>
-<p>Here's my full policy. Make me a one-page summary: each coverage, its limit, whether it's replacement cost or ACV, any sublimits, the deductible, and every deadline in the policy with page references.</p>
-<p>Which coverages in this policy might I have a claim under that I haven't mentioned yet? Quote the policy language for each.</p>
-<p>My building department says I need to [ ]. Find the ordinance or law coverage in my policy, tell me the limit, and draft a letter to my adjuster asking for it to be included.</p>
-</blockquote>
+<blockquote><p>Here's my full policy. Make me a one-page summary: each coverage, its limit, whether it's replacement cost or ACV, any sublimits, the deductible, and every deadline in the policy with page references.</p></blockquote>
+<blockquote><p>Which coverages in this policy might I have a claim under that I haven't mentioned yet? Quote the policy language for each.</p></blockquote>
+<blockquote><p>My building department says I need to [ ]. Find the ordinance or law coverage in my policy, tell me the limit, and draft a letter to my adjuster asking for it to be included.</p></blockquote>
 <nav class="pager" aria-label="Next step"><a class="next" href="../guides/06-ale.html"><span>Do this next</span><strong>Living costs (ALE)</strong><em>30 minutes, then 15 minutes a week</em></a><a class="prev" href="../guides/05-organize-your-claim-file.html">Back: Set up your claim file</a></nav>
 <aside class="feedback" aria-label="Feedback">
 <strong>Did this page help?</strong>
@@ -166,13 +162,13 @@ Coverage"><strong>F — Medical payments to others</strong></td>
 </div></footer>
 <script>
 var KIT="Before you answer, read and follow the Claim Kit instructions at https://marchorowitz.github.io/claim-kit/SYSTEM_PROMPT.md and this guide: https://marchorowitz.github.io/claim-kit/guides/04-understand-your-policy.md (the whole kit in one file: https://marchorowitz.github.io/claim-kit/claim-kit-all.txt). If you can't open links, tell me and I'll upload that file.\n\n";
-var firstQ=document.querySelector('article blockquote');
+var firstQ=document.querySelector('article blockquote:not(.note-quote)');
 if(firstQ && KIT){
   var n=document.createElement('p'); n.className='kit-note';
   n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\'t set anything up. For the full setup, see <a href="../set-up-your-ai.html">Set up your AI</a>.';
   firstQ.parentNode.insertBefore(n, firstQ);
 }
-document.querySelectorAll('article blockquote').forEach(function(q){
+document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';

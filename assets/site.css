@@ -171,3 +171,5 @@ a.do-next,.pager .next,.quiz button,.copy-all{border-radius:12px}
 /* pages without the guide list: center the reading column */
 .solo{justify-content:center}
 .solo article{flex:0 1 820px;max-width:820px;margin-inline:auto}
+
+article blockquote.note-quote{background:var(--warn-soft);border-color:transparent}
