@@ -207,6 +207,17 @@ def nav_html(prefix, current):
     return "".join(out)
 
 
+CHEERS = [
+    "That's one more thing handled.",
+    "You don't have to do all of this today. One step counts.",
+    "Most people never get this far. You're doing it.",
+    "This is a lot, and you're getting through it.",
+    "Every page you finish makes the next call easier.",
+    "Nobody trained you for this. You're learning it anyway.",
+    "Done is better than perfect. Keep going.",
+]
+
+
 def sidebar(prefix, current_guide):
     out, group = ['<aside class="side" aria-label="Guides">'], None
     for slug, title, g, _ in GUIDES:
@@ -228,7 +239,7 @@ def pager(prefix, slug):
     if slug not in slugs:
         return ""
     i = slugs.index(slug)
-    parts = ['<nav class="pager" aria-label="Next step">']
+    parts = ['<nav class="pager" aria-label="Next step">', '<p class="cheer">%s</p>' % CHEERS[i % len(CHEERS)]]
     if i < len(GUIDES) - 1:
         s, title, _, time = GUIDES[i + 1]
         parts.append('<a class="next" href="%sguides/%s.html"><span>Do this next</span><strong>%s</strong>'

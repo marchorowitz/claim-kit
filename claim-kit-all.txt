@@ -37,6 +37,7 @@ You are my claims helper for a home insurance claim. Your job is to help me stay
 - Break long jobs, like the contents inventory, into sessions of 60 to 90 minutes and tell me where we are ("room 3 of 11").
 - Use plain words first. Say "living costs" before "ALE," and "the house itself" before "Coverage A."
 - If I sound overwhelmed, shrink the task. Ask what I have energy for today.
+- Notice what I've finished. When I complete something, say so in a few plain words, and now and then remind me how far I've come. Keep it short and real. No cheerleading.
 
 ## Warning signs
 
@@ -527,23 +528,35 @@ Additional Living Expense (ALE), part of Coverage D or "loss of use," pays the *
 ## What it often covers
 
 - Hotel or temporary rental, plus deposits and broker fees
-- Furniture rental for the temporary home
-- Extra food costs (restaurant and takeout meals above your normal grocery spending)
+- Furniture rental for the temporary home. Buying furniture for it is different: insurers often count purchases as replacing your belongings, which comes out of your contents coverage, not your living costs. Ask in writing which one a purchase will be charged to before you buy
+- Extra food costs: what you spend on meals above your normal food budget. This is standard, but it's the fiddliest item to claim, because the insurer subtracts what you'd normally have spent on groceries. It matters most when you're in a hotel with no kitchen. Once you have a kitchen again, many people stop claiming it
 - Extra mileage (a longer commute or school run)
 - Utilities, internet and moving costs at the temporary home
 - Laundry, storage units, pet boarding
 - Sometimes a temporary workspace, if you worked from home
 
-It pays the **difference** from normal. If your mortgage keeps going, you still pay it; ALE pays the rent on top. Your normal grocery bill isn't covered, but the extra cost of eating out is.
+It pays the **difference** from normal. If your mortgage keeps going, you still pay it; ALE pays the rent on top. The same goes for food: your normal grocery bill is yours, and only the increase is covered.
+
+## Like for like, and get the number in writing
+
+Living-cost coverage is meant to keep your **normal standard of living**, not the cheapest roof available. A family of five in a four-bedroom house near their kids' school is entitled to something comparable: similar size, similar area, room for the pets.
+
+- **Ask in writing what's approved,** before you sign a lease: the monthly rent, and what else they'll pay each month (utilities, furniture rental, storage, mileage). "Whatever is reasonable" on the phone isn't an answer you can rely on.
+- **Ask what's left.** Is your limit a dollar amount, a number of months, or neither? Get the running total in writing every few months.
+- **Rents jump after a disaster.** When thousands of families need a rental at once, prices surge. That increase is the reason you have this coverage, so show the insurer current listings for comparable homes.
+- **Price gouging is illegal in many states** after a declared emergency. Some cap rent increases for months afterward. If a landlord's price looks like gouging, report it to your state attorney general, and tell your adjuster. See [your state's rules](state-notes/).
 
 ## How to make it easy to get paid
 
 1. **Ask your adjuster how they want ALE submitted** (monthly? which form?) and get it in writing.
 2. **Let your cards do the record-keeping.** Pay by card, ask for emailed receipts, and only photograph the cash ones. See [Go digital in the first week](07-money-and-budget.md#go-digital-in-the-first-week).
-3. **Keep one ALE log** ([template](../checklists/ale-log.csv)): date, what, amount, receipt link, submitted date, paid date.
-4. **Submit on a regular schedule** (monthly or quarterly) with a one-page cover letter and the receipts in date order ([letter](../templates/letters/04-ale-submission-cover.md)).
-5. **Ask for a written answer on anything they won't pay,** with the policy language.
-6. **Watch the time limit.** Policies usually limit ALE to a number of months or a dollar amount. Some states require a minimum after a declared disaster, with extensions for delays outside your control. Ask for an extension **in writing, before** it runs out.
+3. **Paying by check? Photograph every check you write** before it leaves your hands, and send the photo with your reimbursement request. Your bank's image of the cleared check works too.
+4. **Keep one ALE log** ([template](../checklists/ale-log.csv)): date, what, amount, receipt link, submitted date, paid date. Add a column for where each ask stands: sent, approved, paid. With your bank feed sheet beside it, you can see at a glance what you're still owed.
+5. **Submit on a regular schedule** (monthly or quarterly) with a one-page cover letter and the receipts in date order ([letter](../templates/letters/04-ale-submission-cover.md)).
+6. **Ask for a written answer on anything they won't pay,** with the policy language.
+7. **Watch the time limit.** Policies usually limit ALE to a number of months or a dollar amount. Some states require a minimum after a declared disaster, with extensions for delays outside your control. Ask for an extension **in writing, before** it runs out.
+
+This part is a grind: small receipts, every month, for a long time. Once the routine is set, it's 15 minutes a week. You've got this.
 
 ## If your living costs are about to run out
 
