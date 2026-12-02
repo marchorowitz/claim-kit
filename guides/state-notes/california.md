@@ -17,5 +17,6 @@
 ## Local help
 
 - [Eaton Fire Residents United](https://www.efru.la): resident-run testing data, maps and a guide to testing a standing home after the Eaton Fire
+- [Every Fire Survivor's Network](https://www.efsurvivors.net): survivor-run advocacy, a weekly newsletter and free webinars on insurance rights and deadlines
 
 - [United Policyholders](https://uphelp.org), a San Francisco-based nonprofit, runs free Roadmap to Recovery workshops after disasters
