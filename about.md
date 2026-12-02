@@ -4,7 +4,7 @@
 
 I'm Marc Horowitz, an artist in Los Angeles. On January 7, 2025, the Eaton Fire came through Altadena. Our house is still standing. We haven't lived in it since.
 
-There are five of us. We've moved twice. We're looking at three more years, at least, before we can go home.
+There are five of us. We've moved four times: a friend's place for a few days, another friend's for three weeks, then two rentals. We're looking at three more years, at least, before we can go home.
 
 ## What nobody tells you
 
