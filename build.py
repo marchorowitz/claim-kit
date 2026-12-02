@@ -286,12 +286,14 @@ PAGE = """<!doctype html>
 {copyall}
 {body}
 {pager}
+<footer class="page-end">
 <aside class="feedback" aria-label="Feedback">
 <strong>Did this page help?</strong>
-<p>Claim Kit gets better every time someone says what was missing, wrong or confusing. One line is plenty. Leave out names, addresses and policy numbers.</p>
-<p><a class="fb" href="{feedback}">Tell us what was missing</a> <a href="{repo}/blob/main/{src}">or suggest an edit to this page</a></p>
+<p>One line is plenty. Leave out names, addresses and policy numbers.</p>
+<p><a class="fb" href="{feedback}">Tell us what was missing</a> <a href="{repo}/blob/main/{src}">or suggest an edit</a></p>
 </aside>
-<p class="meta">Early version, built from one family's claim and not yet reviewed by licensed experts. Check everything against your own policy. Claim Kit is a free self-help tool, not legal advice. <a href="{prefix}DISCLAIMER.html">Disclaimer</a>.</p>
+<p class="meta"><strong>Disclaimer.</strong> Claim Kit is a free self-help tool, not legal advice. This is an early version, built from one family's claim and not yet reviewed by licensed experts. Check everything against your own policy. <a href="{prefix}DISCLAIMER.html">Full disclaimer</a>.</p>
+</footer>
 </article>
 </main>
 <footer><div class="wrap">

@@ -121,7 +121,7 @@ a.do-next{display:inline-flex;align-items:center;min-height:48px;padding:12px 22
 .jump ul{list-style:none;margin:0;padding:0 16px 12px;display:flex;flex-direction:column;gap:2px}
 .jump li{margin:0}
 .jump a{display:block;padding:6px 0;text-decoration:none}
-article>p:first-of-type{font-size:19px}
+article>h1+p,article>.time-badge+p{font-size:19px}
 /* Phones: looser rhythm, and tables turn into stacked cards so nothing scrolls sideways */
 @media (max-width:640px){
   .layout{padding-block:28px 56px;gap:32px}
@@ -173,3 +173,12 @@ a.do-next,.pager .next,.quiz button,.copy-all{border-radius:12px}
 .solo article{flex:0 1 820px;max-width:820px;margin-inline:auto}
 
 article blockquote.note-quote{background:var(--warn-soft);border-color:transparent}
+
+/* end of page: feedback and disclaimer, set apart from the content */
+.page-end{margin-top:88px;padding-top:28px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:18px}
+.page-end .feedback{margin-top:0;background:none;border:0;padding:0;border-radius:0}
+.page-end .feedback strong{font-size:17px}
+.page-end .feedback p{font-size:15px;color:var(--muted)}
+.page-end .meta{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
+.page-end .meta strong{color:var(--ink)}
+footer.page-end{border-bottom:0}
