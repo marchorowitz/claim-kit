@@ -137,3 +137,8 @@ article>p:first-of-type{font-size:19px}
   article td:first-child{font-weight:600;font-size:17px;padding-bottom:6px}
   article td+td[data-label]::before{content:attr(data-label);display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
 }
+
+.feedback{margin-top:40px;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.feedback strong{font-family:var(--display);font-size:20px}
+.feedback p{margin:6px 0 0;font-size:15px}
+.feedback .fb{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;margin:6px 12px 0 0;border:1.5px solid var(--ink);border-radius:6px;color:var(--ink);font-weight:600;text-decoration:none}

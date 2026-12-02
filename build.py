@@ -124,6 +124,21 @@ def label_cells(m):
     return re.sub(r"<tr>.*?</tr>", row, tbl, flags=re.S)
 
 
+# Where page feedback goes. Swap FEEDBACK_FORM for a form link (it gets ?page=<title> added) to take
+# feedback from people without a GitHub account.
+FEEDBACK_FORM = ""
+
+
+def feedback_url(title, rel_md):
+    from urllib.parse import quote
+    if FEEDBACK_FORM:
+        return "%s%spage=%s" % (FEEDBACK_FORM, "&" if "?" in FEEDBACK_FORM else "?", quote(title))
+    body = ("Page: %s\n\nWhat was missing, wrong or confusing?\n\n\n"
+            "What kind of loss is this about? (fire, smoke, flood, wind, other)\n\n\n"
+            "State:\n\n\nPlease leave out names, addresses and policy numbers." % rel_md.replace(os.sep, "/"))
+    return "%s/issues/new?title=%s&body=%s&labels=feedback" % (REPO, quote("Feedback: " + title), quote(body))
+
+
 def nav_html(prefix, current):
     out = ['<nav aria-label="Main">']
     for href, label in NAV:
@@ -210,7 +225,12 @@ PAGE = """<!doctype html>
 {copyall}
 {body}
 {pager}
-<p class="meta">Something wrong or out of date? <a href="{repo}/blob/main/{src}">Suggest a fix on GitHub</a>. Claim Kit is a free self-help tool, not legal advice. <a href="{prefix}DISCLAIMER.html">Disclaimer</a>.</p>
+<aside class="feedback" aria-label="Feedback">
+<strong>Did this page help?</strong>
+<p>Claim Kit gets better every time someone says what was missing, wrong or confusing. One line is plenty. Leave out names, addresses and policy numbers.</p>
+<p><a class="fb" href="{feedback}">Tell us what was missing</a> <a href="{repo}/blob/main/{src}">or suggest an edit to this page</a></p>
+</aside>
+<p class="meta">Early version, built from one family's claim and not yet reviewed by licensed experts. Check everything against your own policy. Claim Kit is a free self-help tool, not legal advice. <a href="{prefix}DISCLAIMER.html">Disclaimer</a>.</p>
 </article>
 </main>
 <footer><div class="wrap">
@@ -270,7 +290,7 @@ def render(rel_md):
         title=html.escape(title), prefix=prefix, nav=nav_html(prefix, current_nav),
         side=sidebar(prefix, slug if is_guide else None) if is_guide else "",
         copyall='<button type="button" class="copy-all" id="copy-all">Copy the instructions</button>' if rel_md == "SYSTEM_PROMPT.md" else "",
-        body=body, pager=pager(prefix, slug) if is_guide else "", repo=REPO, src=rel_md.replace(os.sep, "/"))
+        feedback=feedback_url(title, rel_md), body=body, pager=pager(prefix, slug) if is_guide else "", repo=REPO, src=rel_md.replace(os.sep, "/"))
     with open(os.path.join(ROOT, out), "w", encoding="utf-8") as f:
         f.write(page)
     return out
