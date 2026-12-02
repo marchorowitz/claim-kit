@@ -8,13 +8,12 @@ Times are honest guesses for a first pass. Big losses take longer.
 
 ## Before anything happens
 
-Twenty minutes now saves months later.
-
-- [Insurance checkup](guides/02-insurance-checkup.md): is your coverage enough? *20 minutes*
-- [Shopping for home insurance](guides/01-shopping-for-insurance.md): *1–2 hours*
+- [Insurance checkup](guides/02-insurance-checkup.md): would your policy rebuild your home? *1 hour, then 20 minutes a year*
+- [Choosing a carrier](guides/01-shopping-for-insurance.md): *1–2 hours*
 
 ## Not sure where you are?
 
+- [Nothing's happened yet](before.md)
 - [It just happened](first-week.md)
 - [I'm in the middle of a claim](mid-claim.md)
 

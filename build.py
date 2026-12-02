@@ -13,8 +13,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 REPO = "https://github.com/marchorowitz/claim-kit"
 
 GUIDES = [  # (file, short title, phase, how long it takes)
-    ("01-shopping-for-insurance", "Shopping for home insurance", "Before anything happens", "1–2 hours"),
-    ("02-insurance-checkup", "Insurance checkup", "Before anything happens", "20 minutes"),
+    ("02-insurance-checkup", "Insurance checkup", "Before anything happens", "1 hour, then 20 minutes a year"),
+    ("01-shopping-for-insurance", "Choosing a carrier", "Before anything happens", "1–2 hours"),
     ("03-first-72-hours", "The first 72 hours", "First 72 hours", "A few hours, spread over 3 days"),
     ("05-organize-your-claim-file", "Set up your claim file", "First 72 hours", "45 minutes"),
     ("04-understand-your-policy", "Understand your policy", "First month", "1 hour with your AI"),
@@ -79,7 +79,7 @@ NAV = [("index.html", "Home"), ("roadmap.html", "Roadmap"), ("guides/index.html"
        ("tools.html", "Tools"), ("set-up-your-ai.html", "Set up your AI"), ("about.html", "About")]
 SECTION_FOR = {"guides": "guides/index.html", "templates": "tools.html",
                "checklists": "tools.html", "prompts": "tools.html", "playbook": "tools.html"}
-ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "mid-claim.md": "roadmap.html",
+ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "before.md": "roadmap.html", "mid-claim.md": "roadmap.html",
             "tools.md": "tools.html", "who-do-i-need.md": "tools.html",
             "set-up-your-ai.md": "set-up-your-ai.html", "SYSTEM_PROMPT.md": "set-up-your-ai.html",
             "README.md": "set-up-your-ai.html", "about.md": "about.html"}
