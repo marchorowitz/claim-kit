@@ -59,12 +59,20 @@
   <span><a href="about.html">A project by Marc Horowitz</a> · Los Angeles</span>
 </div></footer>
 <script>
+var KIT="Before you answer, read and follow the Claim Kit instructions at https://marchorowitz.github.io/claim-kit/SYSTEM_PROMPT.md and this guide: https://marchorowitz.github.io/claim-kit/CONTRIBUTING.md (the whole kit in one file: https://marchorowitz.github.io/claim-kit/claim-kit-all.txt). If you can't open links, tell me and I'll upload that file.\n\n";
+var firstQ=document.querySelector('article blockquote');
+if(firstQ && KIT){
+  var n=document.createElement('p'); n.className='kit-note';
+  n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\'t set anything up. For the full setup, see <a href="set-up-your-ai.html">Set up your AI</a>.';
+  firstQ.parentNode.insertBefore(n, firstQ);
+}
 document.querySelectorAll('article blockquote').forEach(function(q){
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';
   b.addEventListener('click',function(){
     var t=Array.from(q.querySelectorAll('p')).map(function(p){return p.innerText}).join('\n\n');
+    if(KIT) t=KIT+t;
     navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},function(){b.textContent='Select and copy'});
   });
   q.append(b);

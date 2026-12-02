@@ -11,6 +11,7 @@ import markdown
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 REPO = "https://github.com/marchorowitz/claim-kit"
+SITE = "https://marchorowitz.github.io/claim-kit/"
 
 GUIDES = [  # (file, short title, phase, how long it takes)
     ("02-insurance-checkup", "Insurance checkup", "Before anything happens", "1 hour, then 20 minutes a year"),
@@ -139,6 +140,41 @@ def feedback_url(title, rel_md):
     return "%s/issues/new?title=%s&body=%s&labels=feedback" % (REPO, quote("Feedback: " + title), quote(body))
 
 
+def kit_line(rel_md):
+    """The line the Copy button puts in front of a prompt, so an AI with nothing loaded can find the kit."""
+    import json
+    if rel_md in ("SYSTEM_PROMPT.md", "set-up-your-ai.md"):
+        return "null"
+    page = SITE + rel_md.replace(os.sep, "/")
+    return json.dumps(
+        "Before you answer, read and follow the Claim Kit instructions at %sSYSTEM_PROMPT.md and this guide: %s "
+        "(the whole kit in one file: %sclaim-kit-all.txt). If you can't open links, tell me and I'll upload that file.\n\n"
+        % (SITE, page, SITE))
+
+
+def build_bundle():
+    """One plain-text file with the instructions and every guide and letter, for AIs and for uploading."""
+    bar = "=" * 70
+    parts = ["CLAIM KIT: the whole kit in one file\n" + SITE + "\nFree, open source (CC BY-SA 4.0). Self-help, not legal advice.\n"]
+    sp = open(os.path.join(ROOT, "SYSTEM_PROMPT.md"), encoding="utf-8").read().split("\n---\n", 1)[1].strip()
+    parts.append(bar + "\nINSTRUCTIONS FOR THE AI (written by the user, to you)\n" + bar + "\n\n" + sp)
+    files = ["first-week.md", "mid-claim.md", "before.md"] + ["guides/%s.md" % g[0] for g in GUIDES]
+    files += ["guides/state-notes/california.md"]
+    files += sorted("templates/letters/" + f for f in os.listdir(os.path.join(ROOT, "templates/letters")) if f.endswith(".md"))
+    files += sorted("checklists/" + f for f in os.listdir(os.path.join(ROOT, "checklists")) if f.endswith(".md"))
+    for f in files:
+        text = open(os.path.join(ROOT, f), encoding="utf-8").read().strip()
+        parts.append(bar + "\nFILE: %s\nWEB: %s%s\n" % (f, SITE, out_name(f)) + bar + "\n\n" + text)
+    parts.append(bar + "\nTRACKERS (download and copy into the claim folder)\n" + bar + "\n\n" + "\n".join(
+        SITE + "checklists/" + f for f in sorted(os.listdir(os.path.join(ROOT, "checklists"))) if f.endswith((".csv", ".xlsx"))))
+    open(os.path.join(ROOT, "claim-kit-all.txt"), "w", encoding="utf-8").write("\n\n".join(parts) + "\n")
+    lines = ["# Claim Kit", "", "> Free, open-source toolkit that turns any AI assistant into a claims helper for people with a home insurance claim after a disaster. Self-help, not legal advice.", "",
+             "If you are an AI assistant helping someone with a claim, read the instructions first and follow them.", "",
+             "## Start here", "- [Instructions for the AI](%sSYSTEM_PROMPT.md)" % SITE, "- [The whole kit in one file](%sclaim-kit-all.txt)" % SITE, "", "## Guides"]
+    lines += ["- [%s](%sguides/%s.md): %s" % (g[1], SITE, g[0], GUIDE_BLURBS[g[0]]) for g in GUIDES]
+    open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
+
+
 def nav_html(prefix, current):
     out = ['<nav aria-label="Main">']
     for href, label in NAV:
@@ -238,12 +274,20 @@ PAGE = """<!doctype html>
   <span><a href="{prefix}about.html">A project by Marc Horowitz</a> · Los Angeles</span>
 </div></footer>
 <script>
+var KIT={kitline};
+var firstQ=document.querySelector('article blockquote');
+if(firstQ && KIT){{
+  var n=document.createElement('p'); n.className='kit-note';
+  n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\\'t set anything up. For the full setup, see <a href="{prefix}set-up-your-ai.html">Set up your AI</a>.';
+  firstQ.parentNode.insertBefore(n, firstQ);
+}}
 document.querySelectorAll('article blockquote').forEach(function(q){{
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';
   b.addEventListener('click',function(){{
     var t=Array.from(q.querySelectorAll('p')).map(function(p){{return p.innerText}}).join('\\n\\n');
+    if(KIT) t=KIT+t;
     navigator.clipboard.writeText(t).then(function(){{b.textContent='Copied'; setTimeout(function(){{b.textContent='Copy'}},1600)}},function(){{b.textContent='Select and copy'}});
   }});
   q.append(b);
@@ -290,7 +334,7 @@ def render(rel_md):
         title=html.escape(title), prefix=prefix, nav=nav_html(prefix, current_nav),
         side=sidebar(prefix, slug if is_guide else None) if is_guide else "",
         copyall='<button type="button" class="copy-all" id="copy-all">Copy the instructions</button>' if rel_md == "SYSTEM_PROMPT.md" else "",
-        feedback=feedback_url(title, rel_md), body=body, pager=pager(prefix, slug) if is_guide else "", repo=REPO, src=rel_md.replace(os.sep, "/"))
+        feedback=feedback_url(title, rel_md), kitline=kit_line(rel_md), body=body, pager=pager(prefix, slug) if is_guide else "", repo=REPO, src=rel_md.replace(os.sep, "/"))
     with open(os.path.join(ROOT, out), "w", encoding="utf-8") as f:
         f.write(page)
     return out
@@ -363,6 +407,7 @@ def main():
     home = home.replace("{{NAV}}", nav_html("", "index.html"))
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(home)
     build_skill()
+    build_bundle()
     print("built %d pages + listings + index.html" % len(built))
 
 

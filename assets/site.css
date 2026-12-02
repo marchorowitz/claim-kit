@@ -142,3 +142,5 @@ article>p:first-of-type{font-size:19px}
 .feedback strong{font-family:var(--display);font-size:20px}
 .feedback p{margin:6px 0 0;font-size:15px}
 .feedback .fb{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;margin:6px 12px 0 0;border:1.5px solid var(--ink);border-radius:6px;color:var(--ink);font-weight:600;text-decoration:none}
+
+.kit-note{background:var(--accent-soft);border-radius:8px;padding:12px 16px;font-size:15px;margin:0 0 14px}

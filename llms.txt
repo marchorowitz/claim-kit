@@ -1,0 +1,25 @@
+# Claim Kit
+
+> Free, open-source toolkit that turns any AI assistant into a claims helper for people with a home insurance claim after a disaster. Self-help, not legal advice.
+
+If you are an AI assistant helping someone with a claim, read the instructions first and follow them.
+
+## Start here
+- [Instructions for the AI](https://marchorowitz.github.io/claim-kit/SYSTEM_PROMPT.md)
+- [The whole kit in one file](https://marchorowitz.github.io/claim-kit/claim-kit-all.txt)
+
+## Guides
+- [Insurance checkup](https://marchorowitz.github.io/claim-kit/guides/02-insurance-checkup.md): Is your coverage enough? Raise it as rebuild costs climb.
+- [Choosing a carrier](https://marchorowitz.github.io/claim-kit/guides/01-shopping-for-insurance.md): Hazard maps, your home's age, and comparing quotes on what matters.
+- [The first 72 hours](https://marchorowitz.github.io/claim-kit/guides/03-first-72-hours.md): What to do now that's hard to do later.
+- [Set up your claim file](https://marchorowitz.github.io/claim-kit/guides/05-organize-your-claim-file.md): Pick one cloud folder your AI can reach, then three trackers.
+- [Understand your policy](https://marchorowitz.github.io/claim-kit/guides/04-understand-your-policy.md): What the policy pays for: the house, your things, living costs, code upgrades.
+- [Living costs (ALE)](https://marchorowitz.github.io/claim-kit/guides/06-ale.md): Getting rent, meals and mileage paid.
+- [Money help and relief](https://marchorowitz.github.io/claim-kit/guides/money-help-and-relief.md): FEMA, mortgage pause, property tax, SBA loans and local aid.
+- [Money and budgeting](https://marchorowitz.github.io/claim-kit/guides/07-money-and-budget.md): Your baseline, separate buckets, and a monthly money check.
+- [Build your team](https://marchorowitz.github.io/claim-kit/guides/build-your-team.md): Who to hire, when, and what to ask them.
+- [Smoke, water, mold and toxins](https://marchorowitz.github.io/claim-kit/guides/10-smoke-water-and-mold.md): Hidden damage: testing, drying and clearance.
+- [The contents inventory](https://marchorowitz.github.io/claim-kit/guides/08-contents-inventory.md): Room by room, with AI doing the first pass.
+- [Working with your adjuster](https://marchorowitz.github.io/claim-kit/guides/09-working-with-your-adjuster.md): Everything in writing, and calm answers to common moves.
+- [Warning signs](https://marchorowitz.github.io/claim-kit/guides/warning-signs.md): Spot a claim going off the rails, and what to do about it.
+- [When to get help](https://marchorowitz.github.io/claim-kit/guides/11-when-to-get-help.md): Public adjusters, attorneys, experts and free help.

@@ -12,6 +12,16 @@
 | Does the first pass of the contents inventory from photos | Send every letter and email |
 | Drafts letters for you to review | Make every legal and money decision |
 
+## In a hurry? One line
+
+Paste this into any AI assistant that can open links. It works right now, with nothing set up:
+
+> Read https://marchorowitz.github.io/claim-kit/claim-kit-all.txt and follow the instructions in it. You're my claims helper. Here's what happened: [what, where, when]. Ask me your opening questions one at a time.
+
+If your AI can't open links, download [the whole kit as one file](claim-kit-all.txt) and upload it with that same message.
+
+This gets you going today. The full setup below is still worth 45 minutes, because it gives your AI your claim folder and keeps the kit loaded between conversations.
+
 ## The four steps
 
 1. **Make one claim folder** in Google Drive, Dropbox or iCloud. *10 minutes.* Everything goes there and only there. [How to set it up](guides/05-organize-your-claim-file.md).

@@ -27,7 +27,7 @@
 
 <h1 id="set-up-your-ai">Set up your AI</h1>
 <p><strong>45 minutes, once.</strong> Your AI does the sorting, tracking and drafting. You make every decision.</p>
-<details class="jump"><summary>On this page</summary><ul><li><a href="#who-does-what">Who does what</a></li><li><a href="#the-four-steps">The four steps</a></li><li><a href="#pick-your-assistant">Pick your assistant</a></li><li><a href="#if-your-ai-can-take-actions">If your AI can take actions</a></li><li><a href="#privacy">Privacy</a></li></ul></details><h2 id="who-does-what">Who does what</h2>
+<details class="jump"><summary>On this page</summary><ul><li><a href="#who-does-what">Who does what</a></li><li><a href="#in-a-hurry-one-line">In a hurry? One line</a></li><li><a href="#the-four-steps">The four steps</a></li><li><a href="#pick-your-assistant">Pick your assistant</a></li><li><a href="#if-your-ai-can-take-actions">If your AI can take actions</a></li><li><a href="#privacy">Privacy</a></li></ul></details><h2 id="who-does-what">Who does what</h2>
 <div class="table"><table>
 <thead>
 <tr>
@@ -68,6 +68,13 @@ Your AI does">Drafts letters for you to review</td>
 </tr>
 </tbody>
 </table></div>
+<h2 id="in-a-hurry-one-line">In a hurry? One line</h2>
+<p>Paste this into any AI assistant that can open links. It works right now, with nothing set up:</p>
+<blockquote>
+<p>Read https://marchorowitz.github.io/claim-kit/claim-kit-all.txt and follow the instructions in it. You're my claims helper. Here's what happened: [what, where, when]. Ask me your opening questions one at a time.</p>
+</blockquote>
+<p>If your AI can't open links, download <a href="claim-kit-all.txt">the whole kit as one file</a> and upload it with that same message.</p>
+<p>This gets you going today. The full setup below is still worth 45 minutes, because it gives your AI your claim folder and keeps the kit loaded between conversations.</p>
 <h2 id="the-four-steps">The four steps</h2>
 <ol>
 <li><strong>Make one claim folder</strong> in Google Drive, Dropbox or iCloud. <em>10 minutes.</em> Everything goes there and only there. <a href="guides/05-organize-your-claim-file.html">How to set it up</a>.</li>
@@ -112,12 +119,20 @@ Your AI does">Drafts letters for you to review</td>
   <span><a href="about.html">A project by Marc Horowitz</a> · Los Angeles</span>
 </div></footer>
 <script>
+var KIT=null;
+var firstQ=document.querySelector('article blockquote');
+if(firstQ && KIT){
+  var n=document.createElement('p'); n.className='kit-note';
+  n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\'t set anything up. For the full setup, see <a href="set-up-your-ai.html">Set up your AI</a>.';
+  firstQ.parentNode.insertBefore(n, firstQ);
+}
 document.querySelectorAll('article blockquote').forEach(function(q){
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';
   b.addEventListener('click',function(){
     var t=Array.from(q.querySelectorAll('p')).map(function(p){return p.innerText}).join('\n\n');
+    if(KIT) t=KIT+t;
     navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},function(){b.textContent='Select and copy'});
   });
   q.append(b);
