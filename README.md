@@ -53,28 +53,14 @@ If any AI company disappears tomorrow, the kit still works.
 | [`prompts/`](prompts/) | Ready-to-paste prompts for specific jobs |
 | [`playbook/`](playbook/) | What actually worked, contributed by survivors and advocates |
 
-### Guides
+### Where to start
 
-**Before a disaster** (do these now, while nothing is wrong)
-
-1. [Shopping for home insurance](guides/01-shopping-for-insurance.md)
-2. [Insurance checkup: is your coverage good enough?](guides/02-insurance-checkup.md)
-
-**After a disaster**
-
-3. [The first 72 hours](guides/03-first-72-hours.md)
-4. [Understand your policy: Coverage A, B, C, D, ALE and code upgrades](guides/04-understand-your-policy.md)
-5. [Set up your claim file](guides/05-organize-your-claim-file.md)
-6. [ALE: getting your living costs paid](guides/06-ale.md)
-7. [Money: budgeting through a claim](guides/07-money-and-budget.md)
-8. [The contents inventory](guides/08-contents-inventory.md)
-9. [Working with your adjuster](guides/09-working-with-your-adjuster.md)
-10. [Smoke, water, mold and toxins in a standing home](guides/10-smoke-water-and-mold.md)
-11. [When to get help, and from whom](guides/11-when-to-get-help.md)
-
-**State notes**
-
-- [California](guides/state-notes/california.md)
+- [It just happened](first-week.md): ten things for the first week
+- [I'm in the middle of a claim](mid-claim.md): find your next step
+- [The roadmap](roadmap.md): four phases, each step with a time estimate
+- [Set up your AI](set-up-your-ai.md): Claude skill, ChatGPT, Gemini or a local model
+- [Who do I need right now?](who-do-i-need.md): a two-minute questionnaire
+- [All guides](guides/), including [Build your team](guides/build-your-team.md), [Money help and relief](guides/money-help-and-relief.md), [Warning signs](guides/warning-signs.md) and [your state's rules](guides/state-notes/)
 
 ## What Claim Kit is not
 

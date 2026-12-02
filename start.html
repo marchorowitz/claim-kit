@@ -19,13 +19,13 @@
 </div></div>
 <header><div class="wrap nav">
   <a class="brand" href="index.html"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="22" rx="2"/><path d="M9 10h10M9 15h10M9 20h6"/></svg>Claim Kit</a>
-  <nav aria-label="Main"><a href="index.html">Home</a><a href="start.html" aria-current="page">Get started</a><a href="guides/index.html">Guides</a><a href="templates/letters/index.html">Letters</a><a href="checklists/index.html">Checklists</a><a href="prompts/index.html">Prompts</a><a href="playbook/index.html">Playbook</a><a href="https://github.com/marchorowitz/claim-kit">GitHub</a></nav>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="roadmap.html">Roadmap</a><a href="guides/index.html">Guides</a><a href="tools.html">Tools</a><a href="set-up-your-ai.html" aria-current="page">Set up your AI</a><a href="https://github.com/marchorowitz/claim-kit">GitHub</a></nav>
 </div></header>
 <main class="wrap layout" id="main">
-<aside class="side" aria-label="Guides"><h2>Before a disaster</h2><ol><li><a href="guides/01-shopping-for-insurance.html"><span class="n">01</span>Shopping for home insurance</a></li><li><a href="guides/02-insurance-checkup.html"><span class="n">02</span>Insurance checkup</a></li></ol><h2>After a disaster</h2><ol><li><a href="guides/03-first-72-hours.html"><span class="n">03</span>The first 72 hours</a></li><li><a href="guides/04-understand-your-policy.html"><span class="n">04</span>Understand your policy</a></li><li><a href="guides/05-organize-your-claim-file.html"><span class="n">05</span>Set up your claim file</a></li><li><a href="guides/06-ale.html"><span class="n">06</span>ALE: your living costs</a></li><li><a href="guides/07-money-and-budget.html"><span class="n">07</span>Money and budgeting</a></li><li><a href="guides/08-contents-inventory.html"><span class="n">08</span>The contents inventory</a></li><li><a href="guides/09-working-with-your-adjuster.html"><span class="n">09</span>Working with your adjuster</a></li><li><a href="guides/10-smoke-water-and-mold.html"><span class="n">10</span>Smoke, water, mold and toxins</a></li><li><a href="guides/11-when-to-get-help.html"><span class="n">11</span>When to get help</a></li></ol><h2>State notes</h2><ol><li><a href="guides/state-notes/california.html"><span class="n">CA</span>California</a></li></ol></aside>
+
 <article>
 
-<h1>Claim Kit</h1>
+<h1 id="claim-kit">Claim Kit</h1>
 <p><strong>Your insurer has a claims team. Now you do too.</strong></p>
 <p>Claim Kit is a free, open-source toolkit for people dealing with a home insurance claim after a fire, flood, storm or other disaster. It turns any AI assistant into a patient, organized claims helper. That helper can:</p>
 <ul>
@@ -36,12 +36,12 @@
 <li>tell you when it's time to bring in a public adjuster or an attorney</li>
 </ul>
 <p>It also helps you <strong>before</strong> a disaster: check whether your current insurance actually fits your house, and shop for better coverage.</p>
-<h3>If your house is still standing, this kit is for you too</h3>
+<h3 id="if-your-house-is-still-standing-this-kit-is-for-you-too">If your house is still standing, this kit is for you too</h3>
 <p>Disaster help tends to focus on homes that burned down or flooded out. <strong>Homes that survive with smoke, ash, water, mold or toxic contamination are often harder claims.</strong> The damage is invisible, insurers argue about how much is damaged, and families move back into homes that aren't safe. Claim Kit gives these homes their own guide: <a href="guides/10-smoke-water-and-mold.html">Smoke, water, mold and toxins in a standing home</a>.</p>
 <p><strong>If you live in the wildland-urban interface (WUI) and a fire burned nearby, test your home, even if it looks fine.</strong> After the 2025 Eaton Fire, researchers and residents found lead and other toxic metals in homes miles downwind, including homes that had already been professionally cleaned. See <a href="research/index.html">the research</a>.</p>
 <p>Claim Kit was built from inside a real claim. Its author has spent nearly two years on a smoke-damage claim after the January 2025 Eaton Fire in Altadena, California, and used AI to keep it organized. This kit is that workflow with the personal details taken out.</p>
 <hr />
-<h2>Bring your own AI</h2>
+<h2 id="bring-your-own-ai">Bring your own AI</h2>
 <p>Claim Kit isn't an app and doesn't lock you into one company. It's a set of plain-text instructions, guides, letter templates and checklists that work with whatever AI assistant you already use:</p>
 <ul>
 <li><strong>Claude</strong> (recommended; this kit is built and tested on it)</li>
@@ -50,7 +50,7 @@
 <li>an open model running on your own computer (for example through Ollama or LM Studio), if you want your documents to stay on your machine</li>
 </ul>
 <p>If any AI company disappears tomorrow, the kit still works.</p>
-<h2>Start in 5 minutes</h2>
+<h2 id="start-in-5-minutes">Start in 5 minutes</h2>
 <ol>
 <li><strong>Pick one home for your claim file,</strong> a cloud folder your AI can read. <strong>Google Drive is our pick:</strong> Claude, ChatGPT and Gemini can all connect to it. Dropbox works well too. Everything goes there, and only there. See <a href="guides/05-organize-your-claim-file.html">Set up your claim file</a>.</li>
 <li><strong>Open your AI assistant.</strong> If it supports projects or custom instructions (Claude Projects, ChatGPT custom GPTs or Projects, Gemini Gems), create one called "My claim."</li>
@@ -59,7 +59,7 @@
 <li><strong>Say what happened.</strong> "Our house was damaged by smoke in the X fire on [date]. Here's my policy. Where do I start?"</li>
 <li><strong>Follow the guides</strong> below. Each one ends with prompts you can copy and paste.</li>
 </ol>
-<h2>What's inside</h2>
+<h2 id="whats-inside">What's inside</h2>
 <div class="table"><table>
 <thead>
 <tr>
@@ -94,37 +94,24 @@
 </tr>
 </tbody>
 </table></div>
-<h3>Guides</h3>
-<p><strong>Before a disaster</strong> (do these now, while nothing is wrong)</p>
-<ol>
-<li><a href="guides/01-shopping-for-insurance.html">Shopping for home insurance</a></li>
-<li><a href="guides/02-insurance-checkup.html">Insurance checkup: is your coverage good enough?</a></li>
-</ol>
-<p><strong>After a disaster</strong></p>
-<ol start="3">
-<li><a href="guides/03-first-72-hours.html">The first 72 hours</a></li>
-<li><a href="guides/04-understand-your-policy.html">Understand your policy: Coverage A, B, C, D, ALE and code upgrades</a></li>
-<li><a href="guides/05-organize-your-claim-file.html">Set up your claim file</a></li>
-<li><a href="guides/06-ale.html">ALE: getting your living costs paid</a></li>
-<li><a href="guides/07-money-and-budget.html">Money: budgeting through a claim</a></li>
-<li><a href="guides/08-contents-inventory.html">The contents inventory</a></li>
-<li><a href="guides/09-working-with-your-adjuster.html">Working with your adjuster</a></li>
-<li><a href="guides/10-smoke-water-and-mold.html">Smoke, water, mold and toxins in a standing home</a></li>
-<li><a href="guides/11-when-to-get-help.html">When to get help, and from whom</a></li>
-</ol>
-<p><strong>State notes</strong></p>
+<h3 id="where-to-start">Where to start</h3>
 <ul>
-<li><a href="guides/state-notes/california.html">California</a></li>
+<li><a href="first-week.html">It just happened</a>: ten things for the first week</li>
+<li><a href="mid-claim.html">I'm in the middle of a claim</a>: find your next step</li>
+<li><a href="roadmap.html">The roadmap</a>: four phases, each step with a time estimate</li>
+<li><a href="set-up-your-ai.html">Set up your AI</a>: Claude skill, ChatGPT, Gemini or a local model</li>
+<li><a href="who-do-i-need.html">Who do I need right now?</a>: a two-minute questionnaire</li>
+<li><a href="guides/index.html">All guides</a>, including <a href="guides/build-your-team.html">Build your team</a>, <a href="guides/money-help-and-relief.html">Money help and relief</a>, <a href="guides/warning-signs.html">Warning signs</a> and <a href="guides/state-notes/index.html">your state's rules</a></li>
 </ul>
-<h2>What Claim Kit is not</h2>
+<h2 id="what-claim-kit-is-not">What Claim Kit is not</h2>
 <p>Claim Kit is a self-help and education tool. It is <strong>not</strong> a lawyer, a licensed public adjuster, a contractor or an industrial hygienist, and neither is your AI. It helps you get organized, understand what you're reading, and know when to call a professional. Laws and policies vary by state and by policy. Always check against your own policy and get professional advice on legal decisions. See <a href="DISCLAIMER.html">DISCLAIMER.md</a>.</p>
-<h2>Your language, and easy to read</h2>
+<h2 id="your-language-and-easy-to-read">Your language, and easy to read</h2>
 <p>Your AI can work with you in Spanish, Chinese, Korean, Armenian, Tagalog, Vietnamese and many other languages, and the site can be translated in your browser: see <a href="read-in-your-language.html">Read Claim Kit in your language</a>. Every page on the site has larger text, a high-contrast mode and a Listen button that reads the page aloud.</p>
-<h2>Privacy</h2>
+<h2 id="privacy">Privacy</h2>
 <p>Your claim file is full of private information. Before uploading documents to any AI service, check its privacy settings and whether it uses your data for training. If that matters to you, use an AI that runs on your own computer. <strong>Never</strong> put your own policy numbers, addresses or account details into the shared playbook.</p>
-<h2>Contribute</h2>
+<h2 id="contribute">Contribute</h2>
 <p>Got a letter that moved your adjuster? A checklist that saved you a week? Add it to the playbook so the next family has it. See <a href="CONTRIBUTING.html">CONTRIBUTING.md</a>.</p>
-<h2>License</h2>
+<h2 id="license">License</h2>
 <p>Text and templates: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Use them, change them and share them, just keep them open.</p>
 
 <p class="meta">Something wrong or out of date? <a href="https://github.com/marchorowitz/claim-kit/blob/main/README.md">Suggest a fix on GitHub</a>. Claim Kit is a free self-help tool, not legal advice. <a href="DISCLAIMER.html">Disclaimer</a>.</p>

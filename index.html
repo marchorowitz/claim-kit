@@ -41,8 +41,6 @@ header{border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:22px;color:var(--ink);text-decoration:none}
 .nav nav{display:flex;flex-wrap:wrap;gap:22px;font-size:15px}
 .nav nav a{color:var(--ink);text-decoration:none}
-.hero{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-block:72px 64px}
-.hero>div{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:22px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .small{font-size:14px;color:var(--muted)}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}
@@ -63,7 +61,6 @@ header{border-bottom:1px solid var(--line)}
 .band{background:var(--band);color:var(--band-ink)}
 .band .eyebrow{color:var(--band-accent)}
 .band p{color:var(--band-muted)}
-section{padding-block:80px}
 .stack{display:flex;flex-direction:column;gap:14px;max-width:44em}
 .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:40px}
 .step{border-top:2px solid var(--band-accent);padding-top:20px;display:flex;flex-direction:column;gap:10px}
@@ -85,6 +82,29 @@ section{padding-block:80px}
 footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:28px;font-size:14px;color:var(--muted)}
 @media (prefers-reduced-motion: reduce){*{scroll-behavior:auto}}
+
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.door{display:flex;flex-direction:column;gap:8px;padding:24px;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);min-width:0}
+.door:hover{border-color:var(--accent)}
+.door .k{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.door strong{font-family:var(--display);font-size:26px;line-height:1.1;letter-spacing:-.01em}
+.door span{font-size:15px;color:var(--muted)}
+.door .go{margin-top:auto;padding-top:10px;color:var(--accent);font-weight:600}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.phase{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0;padding:0}
+.phase-head{padding:18px 18px 14px;border-bottom:1px solid var(--line)}
+.phase-head .n{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.phase-head h3{margin:4px 0 6px}
+.phase-head p{font-size:14px;color:var(--muted)}
+.phase ol{list-style:none;margin:0;padding:0}
+.phase li{border-bottom:1px solid var(--line)}
+.phase li:last-child{border-bottom:0}
+.phase li a{display:flex;flex-direction:column;gap:2px;padding:12px 18px;text-decoration:none;color:var(--ink);font-size:15px;line-height:1.35}
+.phase li a:hover{background:var(--accent-soft)}
+.time{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.hero{display:flex;flex-direction:column;gap:28px;padding-block:64px 56px}
+.hero .top{display:flex;flex-direction:column;gap:18px;max-width:46em}
+section{padding-block:56px}
 </style>
 <link rel="stylesheet" href="assets/a11y.css">
 </head>
@@ -98,38 +118,67 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 </div></div>
 <header><div class="wrap nav">
   <a class="brand" href="#"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="22" rx="2"/><path d="M9 10h10M9 15h10M9 20h6"/></svg>Claim Kit</a>
-  <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="start.html">Get started</a><a href="guides/index.html">Guides</a><a href="templates/letters/index.html">Letters</a><a href="checklists/index.html">Checklists</a><a href="prompts/index.html">Prompts</a><a href="playbook/index.html">Playbook</a><a href="https://github.com/marchorowitz/claim-kit">GitHub</a></nav>
+  <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="roadmap.html">Roadmap</a><a href="guides/index.html">Guides</a><a href="tools.html">Tools</a><a href="set-up-your-ai.html">Set up your AI</a><a href="https://github.com/marchorowitz/claim-kit">GitHub</a></nav>
 </div></header>
 
 <main id="main">
 <div class="wrap hero">
-  <div>
+  <div class="top">
     <span class="eyebrow">Free · open source · for disaster survivors</span>
     <h1>Your insurer has a claims team. Now you do too.</h1>
-    <p class="lead">Claim Kit turns the AI you already use into a patient, organized claims helper. It sorts your photos and receipts, explains your policy in plain English, tracks every deadline and dollar, and drafts the letters that get adjusters to move.</p>
-    <div class="ctas">
-      <a class="btn btn-primary" href="start.html">Start in 5 minutes</a>
-      <a class="btn btn-ghost" href="#guides">Browse the guides</a>
-    </div>
-    <p class="small">Built by an Eaton Fire survivor, still in his own claim.</p>
-    <p class="small"><a href="read-in-your-language.html">Works in your language</a> · <span lang="es">Funciona en español</span> · <span lang="zh">中文</span> · <span lang="ko">한국어</span> · <span lang="hy">Հայերեն</span> · <span lang="tl">Tagalog</span> · <span lang="vi">Tiếng Việt</span></p>
+    <p class="lead">Claim Kit turns the AI you already use into a patient claims helper. It tells you the next thing to do, how long it'll take, and does the paperwork with you.</p>
+    <p class="small" style="font-size:16px;color:var(--ink);font-weight:600">Where are you right now?</p>
   </div>
-  <div aria-label="Example of a claim file" class="card" style="flex:1 1 420px;min-width:0">
-    <div class="card-head">
-      <div><div class="eyebrow" style="color:var(--muted)">Example claim file</div><strong>Smoke damage · dwelling + contents</strong></div>
-      <span class="pill">2 deadlines this month</span>
-    </div>
-    <div class="row"><span class="dot" style="background:var(--accent)"></span><div style="flex:1;min-width:0"><div class="t"><strong>Photos sorted by room</strong><span class="when">Done</span></div><p>Tagged to each room and matched to the inventory.</p></div></div>
-    <div class="row"><span class="dot" style="background:var(--accent)"></span><div style="flex:1;min-width:0"><div class="t"><strong>Policy decoded</strong><span class="when">Done</span></div><p>Coverage A, B, C, D and code-upgrade limits explained.</p></div></div>
-    <div class="row"><span class="dot" style="background:var(--warn)"></span><div style="flex:1;min-width:0"><div class="t"><strong>Contents inventory</strong><span class="when">Due in 12 days</span></div><p>Kitchen and garage still open.</p></div></div>
-    <div class="row"><span class="dot" style="background:var(--warn)"></span><div style="flex:1;min-width:0"><div class="t"><strong>Reply to scope of loss</strong><span class="when">Due in 19 days</span></div><p>Draft letter ready for your review.</p></div></div>
-    <div class="next"><strong>Suggested next step:</strong> The scope leaves out HVAC duct cleaning. Draft a request citing your lab results and the policy language?</div>
+  <div class="doors">
+    <a class="door" href="first-week.html"><span class="k">Start here</span><strong>It just happened</strong><span>Ten things for the first week, in order. Nothing else.</span><span class="go">Your first week →</span></a>
+    <a class="door" href="mid-claim.html"><span class="k">Jump in</span><strong>I'm in the middle of a claim</strong><span>Find the line that sounds like you and go straight there.</span><span class="go">What to do next →</span></a>
+    <a class="door" href="guides/02-insurance-checkup.html"><span class="k">20 minutes</span><strong>Nothing's happened yet</strong><span>Check whether your insurance would actually cover your home.</span><span class="go">Insurance checkup →</span></a>
   </div>
+  <p class="small">Built by an Eaton Fire survivor, still in his own claim. <a href="read-in-your-language.html">Works in your language</a> · <span lang="es">Español</span> · <span lang="zh">中文</span> · <span lang="ko">한국어</span> · <span lang="hy">Հայերեն</span> · <span lang="tl">Tagalog</span> · <span lang="vi">Tiếng Việt</span></p>
 </div>
+
+<section class="wrap" id="roadmap" style="padding-top:0">
+  <div class="stack" style="margin-bottom:28px">
+    <span class="eyebrow">The roadmap</span>
+    <h2>Four phases. One step at a time.</h2>
+    <p style="color:var(--muted)">Every claim is different, but the bones are the same. Each step says how long it takes.</p>
+  </div>
+  <div class="phases"><section class="phase"><div class="phase-head"><span class="n">Phase 1</span><h3>First 72 hours</h3><p>Get safe, get a claim number, and capture proof before anything moves.</p></div><ol><li><a href="guides/03-first-72-hours.html"><span>Get safe and report the claim</span><span class="time">30 min</span></a></li><li><a href="checklists/photo-shot-list.html"><span>Photograph everything before it&#x27;s cleaned or moved</span><span class="time">1–2 hrs</span></a></li><li><a href="guides/06-ale.html"><span>Start saving every receipt</span><span class="time">5 min a day</span></a></li><li><a href="set-up-your-ai.html"><span>Make one claim folder and set up your AI</span><span class="time">45 min</span></a></li><li><a href="templates/letters/01-request-certified-policy.html"><span>Ask for your full policy in writing</span><span class="time">10 min</span></a></li></ol></section><section class="phase"><div class="phase-head"><span class="n">Phase 2</span><h3>First month</h3><p>Get money flowing and find out what you're dealing with.</p></div><ol><li><a href="guides/04-understand-your-policy.html"><span>Learn what your policy pays for</span><span class="time">1 hr</span></a></li><li><a href="guides/06-ale.html"><span>Get your living costs paid</span><span class="time">30 min</span></a></li><li><a href="guides/money-help-and-relief.html"><span>Sign up for other help: FEMA, mortgage, taxes</span><span class="time">2–3 hrs</span></a></li><li><a href="who-do-i-need.html"><span>Find out who you need on your team</span><span class="time">2 min</span></a></li><li><a href="guides/10-smoke-water-and-mold.html"><span>Test before anyone cleans</span><span class="time">30 min read</span></a></li></ol></section><section class="phase"><div class="phase-head"><span class="n">Phase 3</span><h3>Months 2–6</h3><p>The long middle: the inventory, the estimate, and keeping things in writing.</p></div><ol><li><a href="guides/08-contents-inventory.html"><span>Build your contents inventory, one room at a time</span><span class="time">60–90 min sessions</span></a></li><li><a href="guides/09-working-with-your-adjuster.html"><span>Answer the insurer&#x27;s estimate in writing</span><span class="time">1–2 hrs</span></a></li><li><a href="guides/warning-signs.html"><span>Weekly check-in: deadlines, money, warning signs</span><span class="time">15 min a week</span></a></li><li><a href="guides/07-money-and-budget.html"><span>Monthly money check</span><span class="time">30 min a month</span></a></li><li><a href="guides/11-when-to-get-help.html"><span>Know when to bring in a pro</span><span class="time">20 min</span></a></li></ol></section><section class="phase"><div class="phase-head"><span class="n">Phase 4</span><h3>Rebuild or return</h3><p>Getting the work done right, and getting paid in full for it.</p></div><ol><li><a href="guides/build-your-team.html#contractor"><span>Get your own repair estimate</span><span class="time">2–3 weeks</span></a></li><li><a href="templates/letters/07-code-upgrade-request.html"><span>Ask for code upgrades</span><span class="time">30 min</span></a></li><li><a href="guides/04-understand-your-policy.html"><span>Collect the depreciation they held back</span><span class="time">1 hr</span></a></li><li><a href="guides/money-help-and-relief.html#your-mortgage"><span>Get your mortgage company to release the money</span><span class="time">30 min, then follow-ups</span></a></li><li><a href="guides/10-smoke-water-and-mold.html"><span>Pass clearance testing before you move back</span><span class="time">1–2 weeks</span></a></li></ol></section></div>
+</section>
+
+<div class="band" id="how"><section class="wrap">
+  <div class="stack">
+    <span class="eyebrow">Your AI does the paperwork</span>
+    <h2>You decide. It does the sorting, tracking and drafting.</h2>
+    <p>Works with Claude (recommended), ChatGPT, Gemini or a model on your own computer. Setup takes about 45 minutes, once.</p>
+  </div>
+  <div class="grid3">
+    <div class="step"><span class="n">It gathers</span><h3>One claim folder</h3><p>Photos, receipts, emails and your policy, sorted by room, date and what the insurer will ask for.</p></div>
+    <div class="step"><span class="n">It explains</span><h3>Plain words</h3><p>Your policy and every insurer letter, with deadlines pulled out and warning signs flagged.</p></div>
+    <div class="step"><span class="n">It drafts</span><h3>You send</h3><p>Calm, documented letters. Nothing goes out, gets signed or gets decided without you.</p></div>
+  </div>
+  <p style="margin-top:32px"><a class="btn btn-primary" href="set-up-your-ai.html">Set up your AI</a></p>
+</section></div>
+
+<section class="wrap split">
+  <div class="alert" id="standing">
+    <span class="eyebrow" style="color:var(--warn-ink)">If your house is still standing</span>
+    <h2>Looks fine isn't the same as safe.</h2>
+    <p>Homes that survive with smoke, water, mold or toxic contamination are often the hardest claims. Test before anyone cleans, and use your own independent tester.</p>
+    <a href="guides/10-smoke-water-and-mold.html">Read the standing-home guide</a>
+  </div>
+  <div class="stack">
+    <span class="eyebrow">You'll need people</span>
+    <h2>Who do I need right now?</h2>
+    <p style="color:var(--muted)">Hygienist, contractor, public adjuster, attorney: who, when, and what to ask. Nine questions, two minutes.</p>
+    <p><a class="btn btn-ghost" href="who-do-i-need.html">Take the questionnaire</a></p>
+    <p class="small"><a href="guides/state-notes/index.html">Your state's rules</a> · <a href="guides/money-help-and-relief.html">FEMA, mortgage and tax relief</a> · <a href="guides/warning-signs.html">Warning signs</a></p>
+  </div>
+</section>
 
 <section class="wrap" aria-labelledby="why-now" style="padding-top:0">
   <div class="stack" style="margin-bottom:28px">
-    <span class="eyebrow">Why now</span>
+    <span class="eyebrow">Why this exists</span>
     <h2 id="why-now">More disasters. Insurers backing away. Families left to fight.</h2>
   </div>
   <div class="stats">
@@ -138,49 +187,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
     <div class="stat"><b>23</b><p>billion-dollar weather disasters hit the US in 2025.</p><a href="https://www.climatecentral.org/report/us-billion-dollar-weather-and-climate-disasters-2025">Climate Central, 2026</a></div>
     <div class="stat"><b>50</b><p>states where insurers are dropping homeowners at rising rates.</p><a href="https://www.budget.senate.gov/chairman/newsroom/press/new-data-reveal-climate-change-driven-insurance-crisis-is-spreading">US Senate Budget Committee</a></div>
   </div>
-</section>
-
-<div class="band" id="how"><section class="wrap">
   <div class="stack">
-    <span class="eyebrow">How it works</span>
-    <h2>Every claim is different. The bones are the same.</h2>
-    <p>Policy, inventory, proof of loss, deadlines and a back-and-forth with an adjuster. Claim Kit runs the same playbook every time and fits it to your house, your policy and your story.</p>
-  </div>
-  <div class="grid3">
-    <div class="step"><span class="n">Step 1</span><h3>Gather</h3><p>Upload photos, receipts, emails and your policy. Claim Kit sorts them by room, by date and by what the insurer will ask for.</p></div>
-    <div class="step"><span class="n">Step 2</span><h3>Decode</h3><p>It explains your policy and your adjuster's letters in plain English and flags anything missing or underpaid.</p></div>
-    <div class="step"><span class="n">Step 3</span><h3>Push back</h3><p>It drafts clear, polite, documented letters, keeps every deadline on a timeline, and tells you when to call a professional.</p></div>
-  </div>
-</section></div>
-
-<section class="wrap split">
-  <div class="stack">
-    <span class="eyebrow">Bring your own AI</span>
-    <h2>Works with the AI you already use.</h2>
-    <p>Claim Kit isn't an app and doesn't lock you into any company. It's a set of open instructions, guides and templates you paste into your assistant. If you want your documents to stay on your own machine, run an open model locally.</p>
-    <div class="ai-list"><span class="rec">Claude (recommended)</span><span>ChatGPT</span><span>Gemini</span><span>Open models on your computer</span></div>
-  </div>
-  <div class="alert" id="standing">
-    <span class="eyebrow" style="color:var(--warn-ink)">If your house is still standing</span>
-    <h2>Looks fine isn't the same as safe.</h2>
-    <p>Homes that survive a disaster with smoke, water, mold or toxic contamination are often the hardest claims. If a wildfire burned near you, especially downwind, get your home tested by an independent professional. After the 2025 Eaton Fire, lead turned up in homes miles away, even after professional cleaning.</p>
-    <a href="guides/10-smoke-water-and-mold.html">Read the standing-home guide</a>
-  </div>
-</section>
-
-<section class="wrap" id="guides" style="padding-top:0">
-  <div class="stack" style="margin-bottom:28px">
-    <span class="eyebrow">Guides</span>
-    <h2>Plain English, in the order you'll need it.</h2>
-  </div>
-  <div class="split"><div class="list"><a href="guides/01-shopping-for-insurance.html"><span class="tag">Before</span><strong>Shopping for home insurance</strong><span class="d">Hazard maps, your home&#x27;s age, and comparing quotes on what matters.</span></a><a href="guides/02-insurance-checkup.html"><span class="tag">Before</span><strong>Insurance checkup</strong><span class="d">Is your coverage enough? Raise it as rebuild costs climb.</span></a><a href="guides/03-first-72-hours.html"><span class="tag">After</span><strong>The first 72 hours</strong><span class="d">What to do now that&#x27;s hard to do later.</span></a><a href="guides/04-understand-your-policy.html"><span class="tag">After</span><strong>Understand your policy</strong><span class="d">Coverage A, B, C, D, ALE, code upgrades and the fine print.</span></a><a href="guides/05-organize-your-claim-file.html"><span class="tag">After</span><strong>Set up your claim file</strong><span class="d">Pick one cloud home your AI can reach, then the three trackers.</span></a><a href="guides/06-ale.html"><span class="tag">After</span><strong>ALE: your living costs</strong><span class="d">Getting rent, meals and mileage paid.</span></a></div><div class="list"><a href="guides/07-money-and-budget.html"><span class="tag">After</span><strong>Money and budgeting</strong><span class="d">Your baseline, separate buckets, and a monthly money check.</span></a><a href="guides/08-contents-inventory.html"><span class="tag">After</span><strong>The contents inventory</strong><span class="d">Room by room, with AI doing the heavy lifting.</span></a><a href="guides/09-working-with-your-adjuster.html"><span class="tag">After</span><strong>Working with your adjuster</strong><span class="d">Everything in writing, and calm answers to common moves.</span></a><a href="guides/10-smoke-water-and-mold.html"><span class="tag">After</span><strong>Smoke, water, mold and toxins</strong><span class="d">Hidden damage: testing, drying, clearance and keeping ALE going.</span></a><a href="guides/11-when-to-get-help.html"><span class="tag">After</span><strong>When to get help</strong><span class="d">Public adjusters, attorneys, experts and free help.</span></a></div></div>
-</section>
-
-<section class="wrap" style="padding-top:0">
-  <div class="stack">
-    <span class="eyebrow">The open playbook</span>
-    <h2>What worked for one family is free for the next.</h2>
-    <p style="color:var(--muted)">Survivors, public adjusters and legal aid groups add the letters, tactics and checklists that actually moved claims, with personal details removed. <a href="CONTRIBUTING.html">Add yours</a>.</p>
+    <p style="color:var(--muted)"><strong style="color:var(--ink)">The open playbook.</strong> What worked for one family is free for the next. Survivors and advocates add the letters and tactics that moved claims. <a href="playbook/index.html">Read it</a> or <a href="CONTRIBUTING.html">add yours</a>.</p>
     <p class="small">Claim Kit is a free self-help tool, not legal advice. It doesn't replace a lawyer, a licensed public adjuster or an industrial hygienist. <a href="DISCLAIMER.html">Disclaimer</a>.</p>
   </div>
 </section>

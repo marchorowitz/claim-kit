@@ -1,0 +1,33 @@
+# It just happened
+
+You don't have to understand insurance this week. You have to do a handful of things that are hard to do later. Here they are, in order, with how long each takes.
+
+## Today
+
+1. **Get safe.** Nothing here matters more than you and your people.
+2. **Report the claim and write down the claim number.** *15–30 minutes.* Ask what they'll pay for right now if you can't live at home, and ask for an advance.
+3. **If anything is wet, call a water mitigation company today.** Mold starts within days. See [Build your team](guides/build-your-team.md).
+
+## Days 2 and 3
+
+4. **Photograph and video everything before it's cleaned, moved or thrown out.** *1–2 hours.* Use the [photo shot list](checklists/photo-shot-list.md).
+5. **Start saving every receipt.** *5 minutes a day.* Hotel, food, gas, clothes, pet boarding. A photo of each one is enough.
+6. **Don't let anyone clean yet if there was smoke or ash.** Test first. See [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md).
+
+## Days 4 to 7
+
+7. **Make one claim folder and set up your AI helper.** *45 minutes.* [Set up your AI](set-up-your-ai.md).
+8. **Ask for your full policy in writing.** *10 minutes.* [Letter](templates/letters/01-request-certified-policy.md).
+9. **Register with FEMA and call your mortgage company.** *About 1 hour.* [Money help and relief](guides/money-help-and-relief.md).
+10. **Find out who you need.** *2 minutes.* [Take the questionnaire](who-do-i-need.md).
+
+## Don't do these yet
+
+- Don't sign anything from a contractor, a cleaning company or a public adjuster who knocked on your door.
+- Don't throw damaged things away before they're photographed.
+- Don't give a recorded statement or sign a release without understanding it.
+- Don't accept "we'll just clean it" before independent testing.
+
+More detail: [The first 72 hours](guides/03-first-72-hours.md).
+
+[Do this next: the photo shot list (1–2 hrs)](checklists/photo-shot-list.md){: .do-next }

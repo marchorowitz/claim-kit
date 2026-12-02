@@ -12,39 +12,78 @@ import markdown
 ROOT = os.path.dirname(os.path.abspath(__file__))
 REPO = "https://github.com/marchorowitz/claim-kit"
 
-GUIDES = [  # (file, short title, group)
-    ("01-shopping-for-insurance", "Shopping for home insurance", "Before a disaster"),
-    ("02-insurance-checkup", "Insurance checkup", "Before a disaster"),
-    ("03-first-72-hours", "The first 72 hours", "After a disaster"),
-    ("04-understand-your-policy", "Understand your policy", "After a disaster"),
-    ("05-organize-your-claim-file", "Set up your claim file", "After a disaster"),
-    ("06-ale", "ALE: your living costs", "After a disaster"),
-    ("07-money-and-budget", "Money and budgeting", "After a disaster"),
-    ("08-contents-inventory", "The contents inventory", "After a disaster"),
-    ("09-working-with-your-adjuster", "Working with your adjuster", "After a disaster"),
-    ("10-smoke-water-and-mold", "Smoke, water, mold and toxins", "After a disaster"),
-    ("11-when-to-get-help", "When to get help", "After a disaster"),
+GUIDES = [  # (file, short title, phase, how long it takes)
+    ("01-shopping-for-insurance", "Shopping for home insurance", "Before anything happens", "1–2 hours"),
+    ("02-insurance-checkup", "Insurance checkup", "Before anything happens", "20 minutes"),
+    ("03-first-72-hours", "The first 72 hours", "First 72 hours", "A few hours, spread over 3 days"),
+    ("05-organize-your-claim-file", "Set up your claim file", "First 72 hours", "45 minutes"),
+    ("04-understand-your-policy", "Understand your policy", "First month", "1 hour with your AI"),
+    ("06-ale", "Living costs (ALE)", "First month", "30 minutes, then 15 minutes a week"),
+    ("money-help-and-relief", "Money help and relief", "First month", "2–3 hours, one call at a time"),
+    ("07-money-and-budget", "Money and budgeting", "First month", "1 hour, then 30 minutes a month"),
+    ("build-your-team", "Build your team", "First month", "2–3 weeks of calls"),
+    ("10-smoke-water-and-mold", "Smoke, water, mold and toxins", "First month", "30 minutes to read. Testing takes weeks"),
+    ("08-contents-inventory", "The contents inventory", "Months 2–6", "Weeks to months, in 60–90 minute sessions"),
+    ("09-working-with-your-adjuster", "Working with your adjuster", "Months 2–6", "20 minutes to read"),
+    ("warning-signs", "Warning signs", "Months 2–6", "15 minutes, then 5 minutes a week"),
+    ("11-when-to-get-help", "When to get help", "Months 2–6", "20 minutes"),
 ]
 GUIDE_BLURBS = {
     "01-shopping-for-insurance": "Hazard maps, your home's age, and comparing quotes on what matters.",
     "02-insurance-checkup": "Is your coverage enough? Raise it as rebuild costs climb.",
     "03-first-72-hours": "What to do now that's hard to do later.",
-    "04-understand-your-policy": "Coverage A, B, C, D, ALE, code upgrades and the fine print.",
-    "05-organize-your-claim-file": "Pick one cloud home your AI can reach, then the three trackers.",
+    "04-understand-your-policy": "What the policy pays for: the house, your things, living costs, code upgrades.",
+    "05-organize-your-claim-file": "Pick one cloud folder your AI can reach, then three trackers.",
     "06-ale": "Getting rent, meals and mileage paid.",
+    "money-help-and-relief": "FEMA, mortgage pause, property tax, SBA loans and local aid.",
     "07-money-and-budget": "Your baseline, separate buckets, and a monthly money check.",
-    "08-contents-inventory": "Room by room, with AI doing the heavy lifting.",
+    "build-your-team": "Who to hire, when, and what to ask them.",
+    "08-contents-inventory": "Room by room, with AI doing the first pass.",
     "09-working-with-your-adjuster": "Everything in writing, and calm answers to common moves.",
-    "10-smoke-water-and-mold": "Hidden damage: testing, drying, clearance and keeping ALE going.",
+    "10-smoke-water-and-mold": "Hidden damage: testing, drying and clearance.",
+    "warning-signs": "Spot a claim going off the rails, and what to do about it.",
     "11-when-to-get-help": "Public adjusters, attorneys, experts and free help.",
 }
-NAV = [("index.html", "Home"), ("start.html", "Get started"), ("guides/index.html", "Guides"),
-       ("templates/letters/index.html", "Letters"), ("checklists/index.html", "Checklists"),
-       ("prompts/index.html", "Prompts"), ("playbook/index.html", "Playbook")]
-SECTION_FOR = {"guides": "guides/index.html", "templates": "templates/letters/index.html",
-               "checklists": "checklists/index.html", "prompts": "prompts/index.html",
-               "playbook": "playbook/index.html"}
-SKIP_DIRS = {".git", "site", "assets", "node_modules"}
+# The roadmap: (phase, one-line summary, [(task, time, link)])
+PHASES = [
+    ("First 72 hours", "Get safe, get a claim number, and capture proof before anything moves.", [
+        ("Get safe and report the claim", "30 min", "guides/03-first-72-hours.html"),
+        ("Photograph everything before it's cleaned or moved", "1–2 hrs", "checklists/photo-shot-list.html"),
+        ("Start saving every receipt", "5 min a day", "guides/06-ale.html"),
+        ("Make one claim folder and set up your AI", "45 min", "set-up-your-ai.html"),
+        ("Ask for your full policy in writing", "10 min", "templates/letters/01-request-certified-policy.html"),
+    ]),
+    ("First month", "Get money flowing and find out what you're dealing with.", [
+        ("Learn what your policy pays for", "1 hr", "guides/04-understand-your-policy.html"),
+        ("Get your living costs paid", "30 min", "guides/06-ale.html"),
+        ("Sign up for other help: FEMA, mortgage, taxes", "2–3 hrs", "guides/money-help-and-relief.html"),
+        ("Find out who you need on your team", "2 min", "who-do-i-need.html"),
+        ("Test before anyone cleans", "30 min read", "guides/10-smoke-water-and-mold.html"),
+    ]),
+    ("Months 2–6", "The long middle: the inventory, the estimate, and keeping things in writing.", [
+        ("Build your contents inventory, one room at a time", "60–90 min sessions", "guides/08-contents-inventory.html"),
+        ("Answer the insurer's estimate in writing", "1–2 hrs", "guides/09-working-with-your-adjuster.html"),
+        ("Weekly check-in: deadlines, money, warning signs", "15 min a week", "guides/warning-signs.html"),
+        ("Monthly money check", "30 min a month", "guides/07-money-and-budget.html"),
+        ("Know when to bring in a pro", "20 min", "guides/11-when-to-get-help.html"),
+    ]),
+    ("Rebuild or return", "Getting the work done right, and getting paid in full for it.", [
+        ("Get your own repair estimate", "2–3 weeks", "guides/build-your-team.html#contractor"),
+        ("Ask for code upgrades", "30 min", "templates/letters/07-code-upgrade-request.html"),
+        ("Collect the depreciation they held back", "1 hr", "guides/04-understand-your-policy.html"),
+        ("Get your mortgage company to release the money", "30 min, then follow-ups", "guides/money-help-and-relief.html#your-mortgage"),
+        ("Pass clearance testing before you move back", "1–2 weeks", "guides/10-smoke-water-and-mold.html"),
+    ]),
+]
+NAV = [("index.html", "Home"), ("roadmap.html", "Roadmap"), ("guides/index.html", "Guides"),
+       ("tools.html", "Tools"), ("set-up-your-ai.html", "Set up your AI")]
+SECTION_FOR = {"guides": "guides/index.html", "templates": "tools.html",
+               "checklists": "tools.html", "prompts": "tools.html", "playbook": "tools.html"}
+ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "mid-claim.md": "roadmap.html",
+            "tools.md": "tools.html", "who-do-i-need.md": "tools.html",
+            "set-up-your-ai.md": "set-up-your-ai.html", "SYSTEM_PROMPT.md": "set-up-your-ai.html",
+            "README.md": "set-up-your-ai.html"}
+SKIP_DIRS = {".git", "site", "assets", "node_modules", "skill"}
 
 
 def out_name(rel_md):
@@ -82,18 +121,17 @@ def nav_html(prefix, current):
 
 def sidebar(prefix, current_guide):
     out, group = ['<aside class="side" aria-label="Guides">'], None
-    for i, (slug, title, g) in enumerate(GUIDES, 1):
+    for slug, title, g, _ in GUIDES:
         if g != group:
             if group:
                 out.append("</ol>")
             out.append("<h2>%s</h2><ol>" % g)
             group = g
         cur = ' aria-current="page"' if slug == current_guide else ""
-        out.append('<li><a href="%sguides/%s.html"%s><span class="n">%02d</span>%s</a></li>'
-                   % (prefix, slug, cur, i, html.escape(title)))
-    out.append('</ol><h2>State notes</h2><ol><li><a href="%sguides/state-notes/california.html"%s>'
-               '<span class="n">CA</span>California</a></li></ol></aside>'
-               % (prefix, ' aria-current="page"' if current_guide == "california" else ""))
+        out.append('<li><a href="%sguides/%s.html"%s>%s</a></li>' % (prefix, slug, cur, html.escape(title)))
+    out.append('</ol><h2>Your state</h2><ol><li><a href="%sguides/state-notes/index.html"%s>'
+               'State rules</a></li></ol></aside>'
+               % (prefix, ' aria-current="page"' if current_guide in ("california", "README") else ""))
     return "".join(out)
 
 
@@ -102,13 +140,31 @@ def pager(prefix, slug):
     if slug not in slugs:
         return ""
     i = slugs.index(slug)
-    parts = ['<nav class="pager" aria-label="Previous and next guide">']
-    if i > 0:
-        parts.append('<a href="%sguides/%s.html"><span>Previous</span>%s</a>' % (prefix, GUIDES[i-1][0], GUIDES[i-1][1]))
+    parts = ['<nav class="pager" aria-label="Next step">']
     if i < len(GUIDES) - 1:
-        parts.append('<a class="next" href="%sguides/%s.html"><span>Next</span>%s</a>' % (prefix, GUIDES[i+1][0], GUIDES[i+1][1]))
+        s, title, _, time = GUIDES[i + 1]
+        parts.append('<a class="next" href="%sguides/%s.html"><span>Do this next</span><strong>%s</strong>'
+                     '<em>%s</em></a>' % (prefix, s, html.escape(title), html.escape(time)))
+    else:
+        parts.append('<a class="next" href="%sroadmap.html"><span>Do this next</span><strong>Back to the roadmap</strong>'
+                     '<em>See where you are</em></a>' % prefix)
+    if i > 0:
+        parts.append('<a class="prev" href="%sguides/%s.html">Back: %s</a>' % (prefix, GUIDES[i-1][0], html.escape(GUIDES[i-1][1])))
     parts.append("</nav>")
     return "".join(parts)
+
+
+def roadmap_html(prefix, compact=False):
+    out = ['<div class="phases">']
+    for n, (name, summary, tasks) in enumerate(PHASES, 1):
+        out.append('<section class="phase"><div class="phase-head"><span class="n">Phase %d</span><h3>%s</h3><p>%s</p></div><ol>'
+                   % (n, name, summary))
+        for task, time, href in tasks:
+            out.append('<li><a href="%s%s"><span>%s</span><span class="time">%s</span></a></li>'
+                       % (prefix, href, html.escape(task), html.escape(time)))
+        out.append("</ol></section>")
+    out.append("</div>")
+    return "".join(out)
 
 
 PAGE = """<!doctype html>
@@ -174,10 +230,10 @@ if(all){{all.addEventListener('click',function(){{
 def render(rel_md):
     src_dir = os.path.dirname(rel_md)
     text = open(os.path.join(ROOT, rel_md), encoding="utf-8").read()
-    body = markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists"])
+    body = markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists", "attr_list", "toc"])
     body = re.sub(r"<table>", '<div class="table"><table>', body).replace("</table>", "</table></div>")
     body = rewrite_links(body, src_dir)
-    m = re.search(r"<h1>(.*?)</h1>", body)
+    m = re.search(r"<h1[^>]*>(.*?)</h1>", body)
     title = re.sub("<[^>]+>", "", m.group(1)) if m else os.path.basename(rel_md)
     out = out_name(rel_md)
     depth = out.count(os.sep)
@@ -185,10 +241,14 @@ def render(rel_md):
     top = rel_md.split(os.sep)[0]
     slug = os.path.basename(rel_md)[:-3]
     is_guide = top == "guides"
-    current_nav = SECTION_FOR.get(top, "start.html" if rel_md == "README.md" else "")
+    current_nav = SECTION_FOR.get(top, ROOT_NAV.get(rel_md, ""))
+    body = body.replace("<p>{{ROADMAP}}</p>", roadmap_html(prefix))
+    times = {g[0]: g[3] for g in GUIDES}
+    if is_guide and slug in times:
+        body = re.sub(r"(<h1[^>]*>.*?</h1>)", r'\1<p class="time-badge"><span>Time</span> %s</p>' % html.escape(times[slug]), body, count=1)
     page = PAGE.format(
         title=html.escape(title), prefix=prefix, nav=nav_html(prefix, current_nav),
-        side=sidebar(prefix, slug if is_guide else None) if (is_guide or rel_md == "README.md") else "",
+        side=sidebar(prefix, slug if is_guide else None) if is_guide else "",
         copyall='<button type="button" class="copy-all" id="copy-all">Copy the instructions</button>' if rel_md == "SYSTEM_PROMPT.md" else "",
         body=body, pager=pager(prefix, slug) if is_guide else "", repo=REPO, src=rel_md.replace(os.sep, "/"))
     with open(os.path.join(ROOT, out), "w", encoding="utf-8") as f:
@@ -229,9 +289,19 @@ def main():
             if f.endswith(".md"):
                 built.append(render(os.path.relpath(os.path.join(d, f), ROOT)))
     # listing pages
-    guides = [("%s.html" % s, "%02d · %s" % (i, t)) for i, (s, t, g) in enumerate(GUIDES, 1)]
-    guides.append(("state-notes/california.html", "State notes: California"))
-    index_page("guides", "Guides", "Plain English, in the order you'll need it. Start with the first two **before** anything goes wrong.", guides)
+    lis = []
+    for s, title, g, time in GUIDES:
+        lis.append('<li><a href="%s.html">%s<span class="d">%s</span><span class="time">%s</span></a></li>'
+                   % (s, html.escape(title), html.escape(GUIDE_BLURBS[s]), html.escape(time)))
+    lis.append('<li><a href="state-notes/index.html">Your state\'s rules<span class="d">Pick your state for deadlines and local help.</span></a></li>')
+    gmd = ("# Guides\n\nEvery guide, in the order most people need them. Want just the next step? "
+           "Use the [roadmap](../roadmap.md).\n\n<ul class=\"cards rich\">%s</ul>\n" % "".join(lis))
+    gp = os.path.join(ROOT, "guides", "README.md")
+    open(gp, "w", encoding="utf-8").write(gmd)
+    try:
+        render(os.path.join("guides", "README.md"))
+    finally:
+        os.remove(gp)
     letters = sorted(f for f in os.listdir(os.path.join(ROOT, "templates/letters")) if f.endswith(".md"))
     index_page("templates/letters", "Letter templates",
                "Fill-in-the-blank letters for common situations. Paste one into your AI with your details and ask it to fill in the rest from your claim file.",
@@ -249,18 +319,30 @@ def main():
                "Shot lists and document lists, plus spreadsheet templates. They download and open in Google Sheets, Excel or Numbers.", items)
     # homepage
     home = open(os.path.join(ROOT, "site/home.html"), encoding="utf-8").read()
-    half = (len(GUIDES) + 1) // 2
-    cols = []
-    for chunk in (GUIDES[:half], GUIDES[half:]):
-        rows = "".join(
-            '<a href="guides/%s.html"><span class="tag">%s</span><strong>%s</strong><span class="d">%s</span></a>'
-            % (s, "Before" if g.startswith("Before") else "After", html.escape(t), html.escape(GUIDE_BLURBS[s]))
-            for s, t, g in chunk)
-        cols.append('<div class="list">%s</div>' % rows)
-    home = home.replace("{{GUIDE_LISTS}}", '<div class="split">%s</div>' % "".join(cols))
+    home = home.replace("{{ROADMAP}}", roadmap_html(""))
     home = home.replace("{{NAV}}", nav_html("", "index.html"))
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(home)
+    build_skill()
     print("built %d pages + listings + index.html" % len(built))
+
+
+def build_skill():
+    """Package the kit as a Claude skill: skill/claim-kit.zip."""
+    import zipfile
+    sp = open(os.path.join(ROOT, "SYSTEM_PROMPT.md"), encoding="utf-8").read().split("\n---\n", 1)[1].strip()
+    head = open(os.path.join(ROOT, "skill", "SKILL.head.md"), encoding="utf-8").read()
+    z = zipfile.ZipFile(os.path.join(ROOT, "skill", "claim-kit.zip"), "w", zipfile.ZIP_DEFLATED)
+    def add(arc, data):
+        zi = zipfile.ZipInfo("claim-kit/" + arc, date_time=(2026, 1, 1, 0, 0, 0))
+        zi.compress_type = zipfile.ZIP_DEFLATED
+        zi.external_attr = 0o644 << 16
+        z.writestr(zi, data)
+    add("SKILL.md", head.rstrip() + "\n\n" + sp + "\n")
+    for folder in ("guides", "guides/state-notes", "templates/letters", "checklists", "prompts", "playbook"):
+        for f in sorted(os.listdir(os.path.join(ROOT, folder))):
+            if f.endswith((".md", ".csv", ".xlsx")) and not f.startswith("_"):
+                add(folder + "/" + f, open(os.path.join(ROOT, folder, f), "rb").read())
+    z.close()
 
 
 if __name__ == "__main__":

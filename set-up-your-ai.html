@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set up your AI · Claim Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/a11y.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="a11y" role="region" aria-label="Reading options"><div class="wrap">
+  <div class="grp" role="group" aria-label="Text size"><span class="lbl">Text size</span><button type="button" data-size="1" aria-label="Normal text">A</button><button type="button" data-size="2" aria-label="Larger text" style="font-size:16px">A</button><button type="button" data-size="3" aria-label="Largest text" style="font-size:19px">A</button></div>
+  <button type="button" id="ck-contrast" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>High contrast</button>
+  <button type="button" id="ck-listen" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.5 3.5a6 6 0 0 1 0 9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Listen</span></button>
+  <a class="btn" href="read-in-your-language.html" lang="es"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span lang="en">Language</span> · Idioma · 语言</a>
+</div></div>
+<header><div class="wrap nav">
+  <a class="brand" href="index.html"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="22" rx="2"/><path d="M9 10h10M9 15h10M9 20h6"/></svg>Claim Kit</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="roadmap.html">Roadmap</a><a href="guides/index.html">Guides</a><a href="tools.html">Tools</a><a href="set-up-your-ai.html" aria-current="page">Set up your AI</a><a href="https://github.com/marchorowitz/claim-kit">GitHub</a></nav>
+</div></header>
+<main class="wrap layout" id="main">
+
+<article>
+
+<h1 id="set-up-your-ai">Set up your AI</h1>
+<p>About <strong>45 minutes</strong>, once. After this, your AI knows the kit, can see your claim folder, and can do the sorting, tracking and drafting. You still make every decision.</p>
+<h2 id="what-it-does-and-what-stays-with-you">What it does, and what stays with you</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Your AI does</th>
+<th>You do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sorts photos, receipts and emails into your claim folder</td>
+<td>Decide what's true and what matters</td>
+</tr>
+<tr>
+<td>Explains the policy and every insurer letter in plain words</td>
+<td>Talk to the adjuster</td>
+</tr>
+<tr>
+<td>Keeps the deadline list, money tracker and warning-signs log</td>
+<td>Sign anything</td>
+</tr>
+<tr>
+<td>Does the first pass of the contents inventory from photos</td>
+<td>Send every letter and email</td>
+</tr>
+<tr>
+<td>Drafts letters for you to review</td>
+<td>Make every legal and money decision</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-four-steps">The four steps</h2>
+<ol>
+<li><strong>Make one claim folder</strong> in Google Drive, Dropbox or iCloud. <em>10 minutes.</em> Everything goes there and only there. <a href="guides/05-organize-your-claim-file.html">How to set it up</a>.</li>
+<li><strong>Connect your AI to that folder.</strong> <em>5 minutes.</em> Most assistants have a setting for connecting Google Drive or uploading files. If yours can't connect, upload files as you go.</li>
+<li><strong>Load Claim Kit.</strong> <em>5 minutes.</em> Pick your assistant below.</li>
+<li><strong>Run the first session.</strong> <em>25 minutes.</em> Paste this:</li>
+</ol>
+<blockquote>
+<p>Use Claim Kit. Here's what happened: [what, where, when]. My claim folder is called [name]. Set up the folders and trackers, ask me your opening questions one at a time, and finish with one next step and how long it'll take.</p>
+</blockquote>
+<h2 id="load-claim-kit-into-your-assistant">Load Claim Kit into your assistant</h2>
+<h3 id="claude-recommended">Claude (recommended)</h3>
+<p><strong>As a skill:</strong> download <a href="skill/claim-kit.zip">claim-kit.zip</a> and add it to Claude as a skill. It carries the instructions, every guide, the letters and the trackers, and Claude pulls up the right one when you need it.</p>
+<p><strong>Or as a project:</strong> create a project called "My claim," paste <a href="SYSTEM_PROMPT.html">the instructions</a> into the project instructions, and connect your claim folder.</p>
+<h3 id="chatgpt">ChatGPT</h3>
+<p>Create a project (or a custom GPT) called "My claim." Paste <a href="SYSTEM_PROMPT.html">the instructions</a> into its instructions box. Upload the guides you need from the <a href="skill/claim-kit.zip">zip</a> as project files, and connect your cloud folder if your plan allows it.</p>
+<h3 id="gemini">Gemini</h3>
+<p>Create a Gem called "My claim" and paste <a href="SYSTEM_PROMPT.html">the instructions</a> into it. Gemini reads Google Drive directly, so keep your claim folder there.</p>
+<h3 id="a-model-on-your-own-computer">A model on your own computer</h3>
+<p>If you'd rather your documents never leave your machine, run an open model with a tool like Ollama or LM Studio and paste <a href="SYSTEM_PROMPT.html">the instructions</a> as the system prompt. Expect it to be slower and less capable with long documents.</p>
+<h2 id="if-your-ai-can-take-actions">If your AI can take actions</h2>
+<p>Some assistants can now read your email, create files and work through steps without being asked each time. That's what makes the long jobs bearable. Two rules:</p>
+<ul>
+<li><strong>It drafts, you send.</strong> Nothing goes to the insurer, a contractor or anyone else without you reading it first.</li>
+<li><strong>Keep it inside the claim folder.</strong> Give it access to that folder, not your whole drive, if your assistant lets you choose.</li>
+</ul>
+<h2 id="privacy">Privacy</h2>
+<p>Your claim file is full of private information. Check your assistant's privacy settings and whether it trains on your data before you upload. Never put policy numbers, addresses or account details into the shared playbook.</p>
+<p><a class="do-next" href="roadmap.html">Do this next: the roadmap</a></p>
+
+<p class="meta">Something wrong or out of date? <a href="https://github.com/marchorowitz/claim-kit/blob/main/set-up-your-ai.md">Suggest a fix on GitHub</a>. Claim Kit is a free self-help tool, not legal advice. <a href="DISCLAIMER.html">Disclaimer</a>.</p>
+</article>
+</main>
+<footer><div class="wrap">
+  <span>Claim Kit · open source (<a href="LICENSE.html">CC BY-SA 4.0</a>), community maintained</span>
+  <span>A project by Marc Horowitz · Los Angeles</span>
+</div></footer>
+<script>
+document.querySelectorAll('article blockquote').forEach(function(q){
+  q.classList.add('prompt');
+  var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
+  var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';
+  b.addEventListener('click',function(){
+    var t=Array.from(q.querySelectorAll('p')).map(function(p){return p.innerText}).join('\n\n');
+    navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},function(){b.textContent='Select and copy'});
+  });
+  q.append(b);
+});
+var all=document.getElementById('copy-all');
+if(all){all.addEventListener('click',function(){
+  var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;
+  while(n && !n.classList.contains('pager') && !n.classList.contains('meta')){t.push(n.innerText); n=n.nextElementSibling;}
+  navigator.clipboard.writeText(t.join('\n\n')).then(function(){all.textContent='Copied'},function(){all.textContent='Select the text below and copy it'});
+});}
+</script>
+<script src="assets/a11y.js"></script>
+</body>
+</html>
