@@ -76,13 +76,13 @@ PHASES = [
     ]),
 ]
 NAV = [("index.html", "Home"), ("roadmap.html", "Roadmap"), ("guides/index.html", "Guides"),
-       ("tools.html", "Tools"), ("set-up-your-ai.html", "Set up your AI")]
+       ("tools.html", "Tools"), ("set-up-your-ai.html", "Set up your AI"), ("about.html", "About")]
 SECTION_FOR = {"guides": "guides/index.html", "templates": "tools.html",
                "checklists": "tools.html", "prompts": "tools.html", "playbook": "tools.html"}
 ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "mid-claim.md": "roadmap.html",
             "tools.md": "tools.html", "who-do-i-need.md": "tools.html",
             "set-up-your-ai.md": "set-up-your-ai.html", "SYSTEM_PROMPT.md": "set-up-your-ai.html",
-            "README.md": "set-up-your-ai.html"}
+            "README.md": "set-up-your-ai.html", "about.md": "about.html"}
 SKIP_DIRS = {".git", "site", "assets", "node_modules", "skill"}
 
 
@@ -215,7 +215,7 @@ PAGE = """<!doctype html>
 </main>
 <footer><div class="wrap">
   <span>Claim Kit · open source (<a href="{prefix}LICENSE.html">CC BY-SA 4.0</a>), community maintained</span>
-  <span>A project by Marc Horowitz · Los Angeles</span>
+  <span><a href="{prefix}about.html">A project by Marc Horowitz</a> · Los Angeles</span>
 </div></footer>
 <script>
 document.querySelectorAll('article blockquote').forEach(function(q){{

@@ -1,0 +1,34 @@
+# About
+
+**Claim Kit is built by someone who's still in it.**
+
+I'm Marc Horowitz, an artist in Los Angeles. On January 7, 2025, the Eaton Fire came through Altadena. Our house is still standing. We haven't lived in it since.
+
+There are five of us. We've moved twice. We're looking at three more years, at least, before we can go home.
+
+## What nobody tells you
+
+A claim is a second job. For almost two years it's taken me about 40 hours a week: photos, receipts, inventories, letters, phone calls, experts, deadlines. Nobody hands you a system. I had to invent one, alone, while also being a dad and trying to make a living.
+
+I started using AI to keep up. It sorted thousands of photos, read the policy with me, tracked every dollar and deadline, and drafted letters I could send with a clear head. It didn't replace the lawyer or the experts. It made me organized enough to work with them.
+
+## Why I'm sharing it
+
+I've watched neighbors go back into homes that were never properly tested or cleaned, because they were worn out and didn't know they could ask for more. Insurers can't have it both ways: they can't sell you a promise and then make keeping it your full-time job.
+
+Disasters are getting more common, and insurance is getting harder to hold on to. A lot of us are going to go through this. I think the tools now exist for regular people to stand on level ground with a claims department. Claim Kit is my attempt to hand those tools to the next family, for free.
+
+## What it is, and isn't
+
+- **Free and open source.** Use it, change it, share it.
+- **Works with the AI you already have.** Claude is what I use. It isn't required.
+- **Not a law firm, a public adjuster or an app that wants your data.** It's guides, letters, trackers and instructions for your AI.
+- **Not my case.** My own claim is still open, so nothing here is about my insurer or my file. It's the method, with the personal details taken out.
+
+## About me
+
+I've been making art for 25 years: painting, performance, and projects that get strangers to do things together. My work is in the collections of the Getty and Fondation Louis Vuitton, and I've given talks at Yale, Stanford, Berkeley, the Getty Research Institute and TEDx Lake Como. This is the most useful thing I've made.
+
+If Claim Kit helped you, or something in it is wrong, [tell me on GitHub](https://github.com/marchorowitz/claim-kit/issues) or [add what worked for you](CONTRIBUTING.md).
+
+[Do this next: find where you are on the roadmap](roadmap.md){: .do-next }
