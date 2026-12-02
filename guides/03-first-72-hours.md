@@ -21,6 +21,32 @@ You don't need to have it all figured out. You need to do a few things that are 
 - **Don't give a recorded statement** before you've read your policy and written down your timeline. You can ask to schedule it.
 - **Don't sign a contract with a contractor, remediation company or public adjuster** on the spot. Disasters bring out door-knockers. Take their card and think it over.
 - **Don't guess at numbers** on the phone ("about how much was in the kitchen?"). Say you'll follow up in writing.
+- **Don't let anyone start cleaning yet,** including the company your insurer recommends. See below.
+
+## Stop the damage now. Hold off on the cleaning.
+
+These are two different jobs, and the difference matters early.
+
+**Emergency work happens today.** Getting water out, drying, tarping a roof, boarding up windows. Don't wait on this. Your policy expects it, and it's usually covered.
+
+**Cleaning waits for testing.** If there was smoke, ash or soot, or the house was built before 1980, hold off on any cleaning or "remediation" until an independent hygienist has tested the house and written a cleanup plan.
+
+Here's why this is worth the trouble so early:
+
+- **Your insurer will probably offer a cleaning company fast.** It sounds like help, and sometimes it is. But quality varies a lot, and that company was chosen by the insurer, not by you.
+- **Cleaning without testing is guessing.** Nobody knows yet what's in the house, where it is, or whether it can be cleaned at all. A crew can wipe every surface and leave what's in the attic, the ducts and the walls.
+- **It can make things worse.** The wrong method can spread contamination into clean rooms, push it deeper into materials, or destroy the evidence of what was there.
+- **It can cost you the argument.** Once a house has been "cleaned," an insurer can treat the job as done. Proving it wasn't is much harder than testing first.
+
+**What to do instead**
+
+1. Tell your adjuster, in writing, that you want independent testing before any cleaning, and ask them to pay for it ([letter](../templates/letters/08-testing-and-clearance-request.md)).
+2. Start looking for an independent industrial hygienist. The [team guide](build-your-team.md#cih) has the questions to ask.
+3. Read [Smoke, water and mold](10-smoke-water-and-mold.md) when you have an hour.
+
+You can say this politely: "Thank you. We'd like to test first so the cleaning is done once and done right."
+
+Yes, this opens a bigger conversation earlier than you'd like. It's still easier than reopening it after a cleaning that didn't work.
 
 ## Prompt to paste
 
