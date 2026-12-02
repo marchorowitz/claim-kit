@@ -23,7 +23,9 @@
 
 ## Pick your assistant
 
-### Claude (recommended)
+### Claude
+
+Claim Kit was built and tested on Claude, so this path has had the most use.
 
 **As a skill:** download [claim-kit.zip](skill/claim-kit.zip) and add it to Claude as a skill. It carries the instructions, every guide, the letters and the trackers, and Claude pulls up the right one when you need it.
 
@@ -39,7 +41,7 @@ Create a Gem called "My claim" and paste [the instructions](SYSTEM_PROMPT.md) in
 
 ### A model on your own computer
 
-If you'd rather your documents never leave your machine, run an open model with a tool like Ollama or LM Studio and paste [the instructions](SYSTEM_PROMPT.md) as the system prompt. Expect it to be slower and less capable with long documents.
+If you'd rather your documents never leave your machine, run an open model with a tool like Ollama or LM Studio and paste [the instructions](SYSTEM_PROMPT.md) as the system prompt. Smaller models can struggle with very long documents, so give it one document at a time.
 
 ## If your AI can take actions
 

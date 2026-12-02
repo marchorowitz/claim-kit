@@ -26,7 +26,7 @@ Claim Kit was built from inside a real claim. Its author has spent nearly two ye
 
 Claim Kit isn't an app and doesn't lock you into one company. It's a set of plain-text instructions, guides, letter templates and checklists that work with whatever AI assistant you already use:
 
-- **Claude** (recommended; this kit is built and tested on it)
+- **Claude** (what this kit was built and tested on)
 - ChatGPT
 - Gemini
 - an open model running on your own computer (for example through Ollama or LM Studio), if you want your documents to stay on your machine

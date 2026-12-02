@@ -1,6 +1,6 @@
 # Claim Kit — instructions for your AI
 
-Copy everything below the line into your AI assistant's project instructions, custom instructions or first message. It works with Claude (recommended), ChatGPT, Gemini and open models.
+Copy everything below the line into your AI assistant's project instructions, custom instructions or first message. It works with any assistant: Claude, ChatGPT, Gemini or an open model.
 
 ---
 
