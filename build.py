@@ -20,7 +20,7 @@ GUIDES = [  # (file, short title, phase, how long it takes)
     ("04-understand-your-policy", "Understand your policy", "First month", "1 hour with your AI"),
     ("06-ale", "Living costs (ALE)", "First month", "30 minutes, then 15 minutes a week"),
     ("money-help-and-relief", "Money help and relief", "First month", "2–3 hours, one call at a time"),
-    ("07-money-and-budget", "Money and budgeting", "First month", "1 hour, then 30 minutes a month"),
+    ("07-money-and-budget", "Money and budgeting", "First month", "1 hour, then 15 minutes a week"),
     ("build-your-team", "Build your team", "First month", "2–3 weeks of calls"),
     ("10-smoke-water-and-mold", "Smoke, water, mold and toxins", "First month", "30 minutes to read. Testing takes weeks"),
     ("08-contents-inventory", "The contents inventory", "Months 2–6", "Weeks to months, in 60–90 minute sessions"),
@@ -49,7 +49,7 @@ PHASES = [
     ("First 72 hours", "Get safe, get a claim number, and capture proof before anything moves.", [
         ("Get safe and report the claim", "30 min", "guides/03-first-72-hours.html"),
         ("Photograph everything before it's cleaned or moved", "1–2 hrs", "checklists/photo-shot-list.html"),
-        ("Start saving every receipt", "5 min a day", "guides/06-ale.html"),
+        ("Make your spending record itself: cards, emailed receipts", "1 hr, once", "guides/07-money-and-budget.html#go-digital-in-the-first-week"),
         ("Make one claim folder and set up your AI", "45 min", "set-up-your-ai.html"),
         ("Ask for your full policy in writing", "10 min", "templates/letters/01-request-certified-policy.html"),
     ]),
@@ -64,7 +64,7 @@ PHASES = [
         ("Build your contents inventory, one room at a time", "60–90 min sessions", "guides/08-contents-inventory.html"),
         ("Answer the insurer's estimate in writing", "1–2 hrs", "guides/09-working-with-your-adjuster.html"),
         ("Weekly check-in: deadlines, money, warning signs", "15 min a week", "guides/warning-signs.html"),
-        ("Monthly money check", "30 min a month", "guides/07-money-and-budget.html"),
+        ("Weekly receipts, monthly money check", "15 min a week", "guides/07-money-and-budget.html"),
         ("Know when to bring in a pro", "20 min", "guides/11-when-to-get-help.html"),
     ]),
     ("Rebuild or return", "Getting the work done right, and getting paid in full for it.", [

@@ -17,10 +17,11 @@ It pays the **difference** from normal. If your mortgage keeps going, you still 
 ## How to make it easy to get paid
 
 1. **Ask your adjuster how they want ALE submitted** (monthly? which form?) and get it in writing.
-2. **Keep one ALE log** ([template](../checklists/ale-log.csv)): date, what, amount, receipt link, submitted date, paid date.
-3. **Submit on a regular schedule** (monthly or quarterly) with a one-page cover letter and the receipts in date order ([letter](../templates/letters/04-ale-submission-cover.md)).
-4. **Ask for a written answer on anything they won't pay,** with the policy language.
-5. **Watch the time limit.** Policies usually limit ALE to a number of months or a dollar amount. Some states require a minimum after a declared disaster, with extensions for delays outside your control. Ask for an extension **in writing, before** it runs out.
+2. **Let your cards do the record-keeping.** Pay by card, ask for emailed receipts, and only photograph the cash ones. See [Go digital in the first week](07-money-and-budget.md#go-digital-in-the-first-week).
+3. **Keep one ALE log** ([template](../checklists/ale-log.csv)): date, what, amount, receipt link, submitted date, paid date.
+4. **Submit on a regular schedule** (monthly or quarterly) with a one-page cover letter and the receipts in date order ([letter](../templates/letters/04-ale-submission-cover.md)).
+5. **Ask for a written answer on anything they won't pay,** with the policy language.
+6. **Watch the time limit.** Policies usually limit ALE to a number of months or a dollar amount. Some states require a minimum after a declared disaster, with extensions for delays outside your control. Ask for an extension **in writing, before** it runs out.
 
 ## Prompt to paste
 

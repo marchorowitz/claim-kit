@@ -11,7 +11,7 @@ You don't have to understand insurance this week. You have to do a handful of th
 ## Days 2 and 3
 
 4. **Photograph and video everything before it's cleaned, moved or thrown out.** *1–2 hours.* Use the [photo shot list](checklists/photo-shot-list.md).
-5. **Start saving every receipt.** *5 minutes a day.* Hotel, food, gas, clothes, pet boarding. A photo of each one is enough.
+5. **Make your spending record itself.** *1 hour, once.* Put everything on one or two cards, ask for emailed receipts, and photograph the cash ones. [How to set it up](guides/07-money-and-budget.md#go-digital-in-the-first-week).
 6. **Don't let anyone clean yet if there was smoke or ash.** Test first. See [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md).
 
 ## Days 4 to 7

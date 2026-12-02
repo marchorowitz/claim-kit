@@ -2,6 +2,21 @@
 
 A disaster claim turns your household finances into a second job. Money arrives in pieces, from different places, for different purposes, sometimes years apart. Some of it isn't yours to spend freely: it belongs to the rebuild, or it's held by your mortgage lender. The goal here is simple: always know what you have, what it's for, and what's still owed to you.
 
+## Go digital in the first week
+
+"Save every receipt" is how people end up with a shoebox. Set things up so most spending records itself. *About an hour, once.*
+
+1. **Put everything on one or two cards.** No cash if you can help it. Card statements become your record.
+2. **Ask for emailed receipts** every time one is offered, and send them all to one email label or folder.
+3. **Photograph paper and cash receipts the same day** and drop the photo in your claim folder. These are the only receipts you have to chase.
+4. **Have your bank and card transactions flow into a spreadsheet automatically.** A bank-feed service does this. I use Tiller, a paid service that fills a Google Sheet every day. Free routes: download a CSV from each bank and card once a month, or have your AI read your statements.
+5. **Add three columns to that sheet:** bucket (household, living costs, contents, rebuild, personal), submitted date, paid date. That one sheet is now your budget and your claim record.
+6. **Reconcile once a week.** *15 minutes.* Tag the new rows and match each one to its receipt. Your AI can do the first pass.
+
+If you can afford a few hours of help, a bookkeeper or an organized friend doing the weekly tagging is money well spent.
+
+> Here's this week's export of my bank and card transactions. Tag each row household, living costs, contents, rebuild or personal. Match each row to a receipt in my receipts folder and list the ones with no receipt. Add the living-cost rows to my ALE log.
+
 ## Know your "normal" first
 
 Pull **12 months of bank and credit card statements from before the disaster.** That's your baseline: normal rent or mortgage, groceries, utilities, commute. You need it to:
@@ -41,4 +56,5 @@ Once a month, ask your AI:
 - **Counting money twice.** A check from your mortgage lender is usually a release of insurance money already paid, not new money.
 - **Taxes.** Some disaster payments, casualty losses and relief programs have tax effects. Talk to a tax professional, and keep the paperwork.
 - **Debt creep.** Check whether a disaster loan or a payment deferral has strings attached before you take it.
+- **Bank feeds are private data.** A bank-feed service sees your transactions. Read its privacy terms, and share the sheet only with people who need it.
 - **Burnout.** Pick one day a week for claim and money work, and protect the rest of the week.
