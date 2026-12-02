@@ -118,6 +118,11 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it.
 - Signs I may need a public adjuster, an attorney or an appraisal: big gaps between estimates, repeated delays, refusals to explain, or pressure to settle quickly
 
+## Loans and relief
+
+- Point me to grants before loans, and help me find relief funds for my disaster, my state and my line of work.
+- If I'm considering an SBA disaster loan, tell me plainly that a loan secured by my home adds the SBA as a payee on my insurance checks, which can delay every payment, and that the lien and payee status have to be formally released after payoff. Help me ask the SBA how checks will be handled before I sign.
+
 ## The contents inventory
 
 - Be honest that the inventory takes months: about half a day to a day per room to photograph and the same again to list. If I ask about going into a damaged home to photograph, tell me to check with my hygienist first, and offer the alternatives: the remediation crew shooting room by room to my folder, a live video walkthrough, or old photos and records.
@@ -630,7 +635,8 @@ Rules change by disaster and by state. Use the official sites below, and ask you
 | Call your mortgage company | 1 hr, then follow-ups | Pause or reduce payments without late fees |
 | Ask about property tax relief | 1 hr, plus a form | Lower taxes on a damaged home, sometimes a refund |
 | Talk to a tax professional | 1–2 hours | Disaster losses can cut your tax bill, and deadlines get extended |
-| Look at an SBA disaster loan | Half a day to apply | Low-interest money, with strings. Read below first |
+| Apply for grants | An hour or two each | Money you don't pay back |
+| Look at an SBA disaster loan | Half a day to apply | Low-interest money, with strings. Read below before you sign |
 | Call 211 | 15 min | Local help with housing, food, clothing and cash aid |
 
 ## FEMA
@@ -660,17 +666,41 @@ Many counties will lower your property taxes while your home is damaged, and som
 - The IRS usually extends filing and payment deadlines for disaster areas. See [irs.gov](https://www.irs.gov) and search for your disaster.
 - Some insurance and relief payments can be taxable in some situations. Ask a tax professional before you file, and keep records of every payment and what it was for.
 
+## Grants first: money you don't pay back
+
+Apply for every grant you might qualify for before you borrow. Each one is small next to the loss, but they add up, and none of them puts a claim on your house.
+
+- **FEMA,** above.
+- **Your state and county.** Many set up disaster relief funds after a declared emergency.
+- **Community foundations and relief funds** set up for your specific disaster. Search the disaster's name plus "relief fund."
+- **Your employer, union, professional association or alumni group.** Many have emergency funds. There are relief funds for artists, musicians, restaurant workers, teachers and many other trades.
+- **Faith groups and local nonprofits,** whether or not you're a member.
+- **Ask 211** what's open. New funds appear for months after a disaster.
+
+Read the terms: some grants can't be used for things insurance has already paid for.
+
 ## SBA disaster loans
 
 The Small Business Administration lends to **homeowners and renters,** not just businesses, after a declared disaster. Apply at [sba.gov/disaster](https://www.sba.gov/funding-programs/disaster-assistance).
 
-It's a real option, and often the cheapest borrowing available. Know these things before you sign:
+The rate is low and the terms are long, so it can look like the obvious move. **If you can get by without one, do.** The loan itself isn't the problem. What it does to your insurance checks is.
 
-- **It's a loan, not a grant.** It has to be paid back.
-- **Larger loans are secured by your home.** Above a set amount, the SBA takes a lien on your property. That lien can complicate refinancing and selling, and it can put the SBA's name on your insurance checks.
-- **Insurance money for the same loss may have to go toward the loan.** You can't be paid twice for the same damage.
-- **When you pay it off, the lien doesn't vanish by itself.** Get the lien release in writing and make sure it's recorded with your county.
-- You can apply, see the offer, and decide later. Applying doesn't commit you, and you can accept less than you're offered.
+**What happens when the loan is secured by your home**
+
+- **Above a set amount, the SBA takes a lien on your property** and is added to your insurance policy as a payee.
+- **Every insurance check for the house then needs the SBA's signature,** along with yours, your mortgage company's and anyone else named on it.
+- **That means mailing the original paper check** to an SBA processing center with a cover letter, waiting weeks for it to come back endorsed, and only then sending it on to your mortgage company, which holds it and releases it in stages.
+- **Things go missing.** Checks expire or get lost in the mail and have to be reissued. Mailing addresses change. Each round can add a month or more before money you're owed reaches your contractor.
+- **Insurance money for the same damage may have to go toward the loan,** because you can't be paid twice for one loss.
+- **Paying the loan off doesn't end it.** The SBA stays on your checks until the lien is formally released and your insurer removes it as a payee. Ask for both in writing, and make sure the release is recorded with your county.
+
+**If you still need one**
+
+- **Apply, look at the offer, and decide later.** Applying doesn't commit you.
+- **Ask what loan amount triggers a lien,** and consider borrowing less than you're offered to stay under it.
+- **Ask in writing how insurance checks will be handled** before you sign: where they're sent, how long endorsement takes, and who your contact is.
+- **Send every check by tracked delivery,** keep photos of both sides, and log the dates in your [money tracker](../checklists/money-tracker.csv).
+- **Tell your insurer and your attorney** the moment the loan is paid off, so the next check can be issued without the SBA on it.
 
 ## More help
 

@@ -78,6 +78,11 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it.
 - Signs I may need a public adjuster, an attorney or an appraisal: big gaps between estimates, repeated delays, refusals to explain, or pressure to settle quickly
 
+## Loans and relief
+
+- Point me to grants before loans, and help me find relief funds for my disaster, my state and my line of work.
+- If I'm considering an SBA disaster loan, tell me plainly that a loan secured by my home adds the SBA as a payee on my insurance checks, which can delay every payment, and that the lien and payee status have to be formally released after payoff. Help me ask the SBA how checks will be handled before I sign.
+
 ## The contents inventory
 
 - Be honest that the inventory takes months: about half a day to a day per room to photograph and the same again to list. If I ask about going into a damaged home to photograph, tell me to check with my hygienist first, and offer the alternatives: the remediation crew shooting room by room to my folder, a live video walkthrough, or old photos and records.
