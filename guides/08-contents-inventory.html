@@ -28,15 +28,15 @@
 
 <h1 id="the-contents-inventory">The contents inventory</h1><p class="time-badge"><span>Time</span> Weeks to months, in 60–90 minute sessions</p>
 <p>For a total or near-total loss, insurers usually want a list of everything you owned: what it was, how old, what condition it was in, and what it costs to replace. For a whole house, that can be thousands of lines. It's the part that breaks people. AI makes it far less painful.</p>
-<p><strong>Start from the workbook: <a href="../checklists/contents-inventory.xlsx">contents-inventory.xlsx</a>.</strong> It opens in Excel or Google Sheets and has a cover page, an inventory with a photo beside every item, totals by room, and the depreciation math built in. It's laid out the way professional adjusters' reports are, so it reads as serious from page one.</p>
-<details class="jump"><summary>On this page</summary><ul><li><a href="#how-to-build-it">How to build it</a></li><li><a href="#how-long-this-really-takes">How long this really takes</a></li><li><a href="#matching-photos-to-line-items">Matching photos to line items</a></li><li><a href="#rcv-depreciation-and-acv">RCV, depreciation and ACV</a></li><li><a href="#prompts-to-paste">Prompts to paste</a></li><li><a href="#watch-out-for">Watch out for</a></li></ul></details><h2 id="how-to-build-it">How to build it</h2>
+<p><strong>Start from the workbook: <a href="../checklists/contents-inventory.xlsx">contents-inventory.xlsx</a>.</strong> It works in Google Sheets (upload it to Google Drive and open it), Excel and Numbers. It has a cover page, an inventory with a photo beside every item, totals by room, and the depreciation math built in. It's laid out the way professional adjusters' reports are, so it reads as serious from page one.</p>
+<details class="jump"><summary>On this page</summary><ul><li><a href="#how-to-build-it">How to build it</a></li><li><a href="#how-long-this-really-takes">How long this really takes</a></li><li><a href="#photos-let-your-ai-do-it-in-one-pass">Photos: let your AI do it in one pass</a></li><li><a href="#pricing-with-your-ai">Pricing with your AI</a></li><li><a href="#rcv-depreciation-and-acv">RCV, depreciation and ACV</a></li><li><a href="#the-workbooks-math-and-how-not-to-break-it">The workbook's math, and how not to break it</a></li><li><a href="#sending-it">Sending it</a></li><li><a href="#prompts-to-paste">Prompts to paste</a></li><li><a href="#watch-out-for">Watch out for</a></li></ul></details><h2 id="how-to-build-it">How to build it</h2>
 <ol>
 <li><strong>Fill in the cover page:</strong> claim details, your local sales tax rate, and your Coverage C (contents) limit.</li>
 <li><strong>Go room by room.</strong> List the rooms first, then fill each one.</li>
 <li><strong>Use memory joggers:</strong> photos from your phone, social media and old listings; online order history (Amazon, Target, Home Depot); credit card statements; receipts; videos of birthdays and holidays.</li>
 <li><strong>Don't forget the small stuff:</strong> kitchen drawers, cleaning supplies, linens, the garage, tools, spices, kids' toys, holiday decorations. It adds up to a large share of the total.</li>
-<li><strong>For each item:</strong> description, brand or model, quantity, today's price for a comparable new item (keep the link), age, condition and category.</li>
-<li><strong>Put a photo beside each item</strong> wherever you have one: a pre-loss photo, a screenshot from a video, or the damaged item. In Google Sheets: click the Photo cell, then Insert › Image › Insert image in cell. In Excel: Insert › Pictures › Place in Cell. Or have your AI build the workbook with the photos placed for you.</li>
+<li><strong>For each item:</strong> description, brand or model, quantity, today's price for a comparable new item, age, condition and category.</li>
+<li><strong>Let your AI place the photos.</strong> See the next section. You shouldn't be inserting pictures one by one.</li>
 <li><strong>Ask whether you can use your own format.</strong> Many insurers accept your own spreadsheet. Some states require them to.</li>
 <li><strong>Ask about an advance or a "no-itemization" payment</strong> for contents, especially after a declared disaster. Some states require insurers to offer one. See <a href="state-notes/california.html">state notes</a>.</li>
 </ol>
@@ -48,17 +48,41 @@
 <li><strong>Know when you can stop.</strong> Once your total is clearly past your contents limit, ask your adjuster in writing whether they'll accept it as is. Don't spend 50 more hours documenting money you can't be paid.</li>
 <li><strong>Get help if you can.</strong> A friend or a hired helper photographing while you make decisions roughly doubles your speed.</li>
 </ul>
-<h2 id="matching-photos-to-line-items">Matching photos to line items</h2>
-<p>This is the hardest part: proving that row 412 is the thing in photo 2,317. A simple system fixes it.</p>
+<h2 id="photos-let-your-ai-do-it-in-one-pass">Photos: let your AI do it in one pass</h2>
+<p>Matching photos to rows is the hardest part of the whole inventory when you do it by hand. Don't do it by hand.</p>
+<p><strong>What you do</strong></p>
 <ol>
-<li><strong>Keep inventory photos in their own folder,</strong> one subfolder per room, separate from your house-damage photos.</li>
-<li><strong>Give every photo an ID:</strong> a room code and a number, like <code>KIT-014</code> or <code>GAR-102</code>. Your AI can rename a whole folder in one go.</li>
-<li><strong>Go from photo to row, never from memory to photo.</strong> Hand the AI one room's photos and have it list every item it can see, with the photo ID on each row. An item that shows up in three photos gets all three IDs.</li>
-<li><strong>Shoot wide, then close.</strong> One wide shot per wall or shelf, then close-ups of labels, model plates and anything valuable.</li>
-<li><strong>Merge duplicates at the end of each room,</strong> not as you go.</li>
-<li><strong>Put the photo ID in the Proof column,</strong> and the thumbnail in the Photo column for the items that matter most. Not every row needs a picture in the sheet as long as the ID points to one.</li>
-<li><strong>Flag what the AI guessed.</strong> Have it mark anything it wasn't sure about so your review time goes where it's needed.</li>
+<li><strong>Photograph room by room.</strong> One wide shot per wall or shelf, then close-ups of labels, model plates and anything valuable.</li>
+<li><strong>Upload to your claim folder, one subfolder per room,</strong> separate from your house-damage photos.</li>
+<li><strong>Give your AI this one job:</strong></li>
 </ol>
+<blockquote>
+<p>My inventory photos are in my claim folder under [folder name], one folder per room. Do all of this in one pass. (1) Rename every photo with a room code and a number, like KIT-014 or GAR-102, and keep a list of old names and new names. (2) Fill in my contents-inventory workbook: one row per item you can see, with the room, a description and the brand or model if it's readable. (3) Put a thumbnail of the photo in the Photo column, no wider than 150 pixels. (4) Put the photo ID and a link to the full-size photo in the column beside it. (5) If an item shows up in several photos, use the clearest one and list the other IDs in Notes. (6) Mark anything you weren't sure about. Keep every formula in the workbook.</p>
+</blockquote>
+<p><strong>What you check</strong></p>
+<ul>
+<li>Skim each room's rows against its photos. Fix quantities and anything only you would know, like age.</li>
+<li>Merge duplicates at the end of each room, not as you go.</li>
+<li>Spend your time on the rows the AI marked as unsure.</li>
+</ul>
+<p><strong>Why 150 pixels</strong></p>
+<p>Full-size photos make the file enormous, and you'll need to email this as a PDF at the end. Small thumbnails let you see each item while you work, and the link beside each one opens the full photo when you or the adjuster needs it.</p>
+<p><strong>If your AI can't do all of it</strong></p>
+<p>Assistants differ. One that can work with files in your folder can rename photos and build the workbook. A plain chat assistant may only be able to list the items. If yours can't place thumbnails, have it rename the photos and fill in the photo ID and link on each row. That alone solves the matching problem.</p>
+<h2 id="pricing-with-your-ai">Pricing with your AI</h2>
+<p>This is allowed, and it's the biggest time saver in the inventory. What matters is that every price is real, for a comparable item, and that you've checked it. It's your inventory and your signature.</p>
+<ul>
+<li><strong>Work in batches of about 50 rows.</strong> Bigger batches get sloppy.</li>
+<li><strong>Ask for a link with every price,</strong> so checking takes seconds.</li>
+<li><strong>Check every one.</strong> AI sometimes invents a price or a product that doesn't exist. Open the link. If it's dead or it's the wrong item, fix it.</li>
+<li><strong>Comparable means like kind and quality.</strong> Same brand tier, size and material. Not the cheapest thing with the same name, and not an upgrade.</li>
+<li><strong>Use it for the mystery items.</strong> Send a photo and ask what it is: "What is this, who makes it, and what's a comparable new one?" It's good at tools, kitchen gadgets, toys and fixtures you can't name.</li>
+<li><strong>Don't guess high.</strong> An inflated inventory can sink a claim. An honest one with a link on every row is hard to argue with.</li>
+</ul>
+<blockquote>
+<p>Here are rows [1–50] of my inventory. For each one, find a comparable new item of like kind and quality that's for sale today. Give me the price before tax and a link, and put the link in the price column. If you can't find a close match, say so and leave the price blank. Don't estimate.</p>
+<p>Here's a photo of something from my [room] that I can't identify. What is it, who makes it, and what would a comparable new one cost today? Give me a link.</p>
+</blockquote>
 <h2 id="rcv-depreciation-and-acv">RCV, depreciation and ACV</h2>
 <p>Three numbers for every item:</p>
 <div class="table"><table>
@@ -100,12 +124,25 @@ Term"><strong>ACV</strong> (actual cash value)</td>
 <li><strong>Condition matters.</strong> An item in above-average condition depreciates as if it were younger.</li>
 <li><strong>On a replacement cost policy, depreciation usually comes back.</strong> The insurer pays ACV first and the depreciation once you replace the item. Keep every replacement receipt.</li>
 </ul>
+<h2 id="the-workbooks-math-and-how-not-to-break-it">The workbook's math, and how not to break it</h2>
+<ul>
+<li><strong>Enter your sales tax rate once, on the Cover tab.</strong> Look up the rate for your city or county. Every row uses it.</li>
+<li><strong>The formulas are already in 300 rows.</strong> Type over the three example rows. Don't delete rows or clear the grey cells, because that's where the formulas live.</li>
+<li><strong>Need more rows?</strong> Copy a blank row and paste it below, or ask your AI to extend the sheet.</li>
+<li><strong>Yellow is yours, grey is calculated.</strong></li>
+</ul>
+<h2 id="sending-it">Sending it</h2>
+<p>Insurers generally expect a PDF.</p>
+<ol>
+<li>Export the Cover and Inventory tabs to PDF, landscape.</li>
+<li>Check the size. Many email systems reject anything over about 20 to 25 MB.</li>
+<li>If it's too big, export one room at a time, or send a link to the file in your claim folder and say so in the email.</li>
+<li>Keep the spreadsheet. The version you sent is frozen: save a copy named with the date and don't edit it again.</li>
+</ol>
 <h2 id="prompts-to-paste">Prompts to paste</h2>
 <blockquote>
 <p>Here's a photo of my kitchen from before the fire. List every item you can see that should go on my contents inventory: a comparable new item with price and link, a likely age, condition, and a category from my workbook's Depreciation tab. Mark anything you're guessing at.</p>
 <p>Here's my Amazon order history export. Pull out everything that was in the house at the time of the loss and add it to my inventory, with the room it was most likely in.</p>
-<p>Here are my inventory rows and a folder of photos. Build my contents-inventory workbook with each photo placed in the Photo column beside its item. Keep all the formulas.</p>
-<p>Here are the photos for my [room], named with photo IDs. List every item you can see, one row per item, with the photo IDs it appears in, a comparable new item with price and link, and a likely age, condition and category. Merge duplicates and mark your guesses.</p>
 <p>Here's a typical list of what's in a [kitchen / garage / child's bedroom]. Ask me yes/no questions room by room so I don't forget things.</p>
 </blockquote>
 <h2 id="watch-out-for">Watch out for</h2>
