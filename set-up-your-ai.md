@@ -18,9 +18,19 @@ Paste this into any AI assistant that can open links. It works right now, with n
 
 > Read https://marchorowitz.github.io/claim-kit/claim-kit-all.txt and follow the instructions in it. You're my claims helper. Here's what happened: [what, where, when]. Ask me your opening questions one at a time.
 
-If your AI can't open links, download [the whole kit as one file](claim-kit-all.txt) and upload it with that same message.
+If your AI can't open links, download [the whole kit as one file](claim-kit-all.txt) and upload it with that same message. It's long, about 60 pages, and starts with a contents list so the AI can go straight to the part it needs.
 
 This gets you going today. The full setup below is still worth the two or three hours, because it gives your AI your claim folder and keeps the kit loaded between conversations.
+
+## Which AI model to use
+
+Most assistants let you choose between a faster model and a more capable one. It matters here.
+
+- **Use the most capable model you have** for reading your policy, comparing estimates, drafting letters and pricing the inventory. Mistakes there cost money.
+- **A faster or free model is fine** for sorting photos, renaming files and filling in trackers.
+- **Free plans work, with limits.** They may cap how much you can upload or how long a conversation can run. Work on one guide and one job at a time.
+- **A small model on your own computer** can't hold the whole kit at once. Give it the instructions and one guide at a time. Every page on this site is available as its own short file.
+- **Whatever you use, it can be wrong.** Ask it to quote the page and line it's relying on, and check anything that involves a deadline or a dollar amount.
 
 ## The four steps
 

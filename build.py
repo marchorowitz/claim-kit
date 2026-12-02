@@ -162,9 +162,15 @@ def build_bundle():
     files += ["guides/state-notes/california.md"]
     files += sorted("templates/letters/" + f for f in os.listdir(os.path.join(ROOT, "templates/letters")) if f.endswith(".md"))
     files += sorted("checklists/" + f for f in os.listdir(os.path.join(ROOT, "checklists")) if f.endswith(".md"))
-    for f in files:
+    toc = ["CONTENTS", "Read the instructions first. After that you do not need the whole file for every question:",
+           "find the one section that matches what the user is asking and work from that. Each section is also",
+           "available on its own at the address beside it.", "", "0. INSTRUCTIONS FOR THE AI  " + SITE + "SYSTEM_PROMPT.md"]
+    for n, f in enumerate(files, 1):
+        toc.append("%d. %s  %s%s" % (n, first_heading(os.path.join(ROOT, f)), SITE, f))
+    parts.insert(1, bar + "\n" + "\n".join(toc) + "\n" + bar)
+    for n, f in enumerate(files, 1):
         text = open(os.path.join(ROOT, f), encoding="utf-8").read().strip()
-        parts.append(bar + "\nFILE: %s\nWEB: %s%s\n" % (f, SITE, out_name(f)) + bar + "\n\n" + text)
+        parts.append(bar + "\nSECTION %d  FILE: %s\nWEB: %s%s\n" % (n, f, SITE, out_name(f)) + bar + "\n\n" + text)
     parts.append(bar + "\nTRACKERS (download and copy into the claim folder)\n" + bar + "\n\n" + "\n".join(
         SITE + "checklists/" + f for f in sorted(os.listdir(os.path.join(ROOT, "checklists"))) if f.endswith((".csv", ".xlsx"))))
     open(os.path.join(ROOT, "claim-kit-all.txt"), "w", encoding="utf-8").write("\n\n".join(parts) + "\n")
