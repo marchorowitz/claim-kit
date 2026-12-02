@@ -29,6 +29,14 @@ Disasters are getting more common, and insurance is getting harder to hold on to
 
 I've been making art for 25 years: painting, performance, and projects that get strangers to do things together. My work is in the collections of the Getty and Fondation Louis Vuitton, and I've given talks at Yale, Stanford, Berkeley, the Getty Research Institute and TEDx Lake Como. This is the most useful thing I've made.
 
+## Advisors
+
+Claim Kit is getting an informal group of advisors: people who do this work for a living and tell me when I've got something wrong.
+
+- **Michael S. Davenport,** Attorney at Law, Law Office of Michael Davenport, P.C. A trial attorney with more than twenty years in practice, including insurance claims on the policyholder's side.
+
+Advisors give feedback on the kit. They don't represent or advise the people who use it, and any mistakes here are mine.
+
 If Claim Kit helped you, or something in it is wrong, [tell me on GitHub](https://github.com/marchorowitz/claim-kit/issues) or [add what worked for you](CONTRIBUTING.md).
 
 [Do this next: find where you are on the roadmap](roadmap.md){: .do-next }
