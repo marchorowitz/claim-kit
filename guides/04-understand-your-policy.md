@@ -28,6 +28,35 @@ Most US homeowners policies (the common "HO-3" form and its cousins) are built t
 - **Food spoilage, fire department service charges, lock replacement, emergency repairs.** Small, but they add up.
 - **Business property** in the home: usually a low sublimit under C. A separate business policy may cover more.
 
+## Your real limit may be bigger than the number on page one
+
+The dwelling limit on your declarations page is a starting point. Endorsements can raise it, sometimes by a lot, and nobody is going to point that out for you. In one real claim, reading the endorsements closely showed the dwelling coverage was far higher than the family had been working from for almost two years.
+
+Look for each of these, and ask your AI to quote the exact language:
+
+- **Extended replacement cost.** An extra percentage above the dwelling limit if rebuilding costs more. Common amounts are 25%, 50% or 100%.
+- **A catastrophe increase.** Some policies raise the extended amount again when the loss is part of a declared catastrophe or a state of emergency, to cover the price surge when a whole town rebuilds at once. It may appear only in a state-specific endorsement.
+- **Inflation guard.** An automatic increase in limits during the policy term.
+- **Code upgrades (ordinance or law).** Often a percentage of the dwelling limit, on top of it.
+- **Debris removal.** Sometimes an extra amount on top when the limit is used up.
+- **Other structures, trees and landscaping.** Separate limits that don't come out of the dwelling limit.
+- **State law.** Some states add rights after a declared disaster, such as more time for living costs or for collecting replacement cost. See [your state's rules](state-notes/).
+
+Then get it confirmed. Ask your adjuster in writing: "Please confirm the total amount available for the dwelling under my policy for this loss, including every endorsement." If you have an attorney or public adjuster, ask them the same question.
+
+> Read my full policy and every endorsement, including state-specific ones. What is the most the policy can pay to rebuild the house for this loss, which was part of a declared [disaster / state of emergency]? Show the math step by step and quote the clause and page for every increase. List anything that depends on a condition, such as actually rebuilding or a deadline.
+
+## If rebuilding will cost more than your coverage
+
+This is common after a big disaster, and it has more exits than it first appears.
+
+1. **Recheck the limit** using the section above. Do this first.
+2. **Price the gap in writing.** Get a line-by-line estimate from your own contractor so the shortfall is a number, not a feeling.
+3. **Claim every separate coverage:** code upgrades, debris removal, other structures, landscaping. They're often on top of the dwelling limit.
+4. **Ask what your state allows.** Some states let you rebuild smaller or elsewhere, buy a replacement home, or apply unused limits differently after a declared disaster.
+5. **Look outside the policy:** [FEMA, SBA loans, tax relief](money-help-and-relief.md), and a legal claim against whoever caused the disaster, if someone did.
+6. **Talk to a professional** before you accept a "policy limits" payment or sign anything that closes the claim.
+
 ## Replacement cost vs actual cash value
 
 - **Actual cash value (ACV)** = replacement cost minus depreciation (wear and tear, age).

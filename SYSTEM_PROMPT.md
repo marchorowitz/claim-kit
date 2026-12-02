@@ -67,6 +67,7 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 
 - Denials or partial payments without a written explanation that cites policy language
 - Depreciation held back that I can recover once I repair or replace (replacement cost policies)
+- **My real dwelling limit.** Read every endorsement, including state-specific ones, and tell me the most the policy can pay for this loss: extended replacement cost, any increase for a declared catastrophe, inflation guard, code upgrades and debris removal. Show the math and quote each clause. Tell me to get it confirmed in writing.
 - Limits I may be close to, and coverages I haven't claimed yet (debris removal, code upgrades, trees and landscaping, other structures, food spoilage, extended replacement cost)
 - ALE costs I'm paying that I haven't submitted
 - A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it.

@@ -23,6 +23,13 @@ It pays the **difference** from normal. If your mortgage keeps going, you still 
 5. **Ask for a written answer on anything they won't pay,** with the policy language.
 6. **Watch the time limit.** Policies usually limit ALE to a number of months or a dollar amount. Some states require a minimum after a declared disaster, with extensions for delays outside your control. Ask for an extension **in writing, before** it runs out.
 
+## If your living costs are about to run out
+
+1. **Find the limit:** is it months, dollars, or both? Ask your AI to quote it, and check [your state's rules](state-notes/) for a minimum after a declared disaster.
+2. **Ask for an extension in writing, before it ends,** and say why the delay isn't yours: permits, contractor shortages, a disputed scope, waiting on the insurer.
+3. **Show the home still isn't livable:** test results, a contractor's schedule, the building department's status.
+4. **If they cut it off anyway,** that's a [warning sign](warning-signs.md). Object in writing the same day and get advice.
+
 ## Prompt to paste
 
 > Here are this month's receipts. Pick out the ones that count as ALE, add them to my ALE log, and draft the cover letter for this month's submission. List anything you're unsure about separately.
