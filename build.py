@@ -125,15 +125,16 @@ def label_cells(m):
     return re.sub(r"<tr>.*?</tr>", row, tbl, flags=re.S)
 
 
-# Where page feedback goes. Swap FEEDBACK_FORM for a form link (it gets ?page=<title> added) to take
-# feedback from people without a GitHub account.
-FEEDBACK_FORM = ""
+# Where page feedback goes: a Google Form, opened with the page title filled in, so nobody needs a
+# GitHub account. Set FEEDBACK_FORM to "" to fall back to a pre-filled GitHub issue.
+FEEDBACK_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSdC4QCeAP7FX6S5CeoAx4HvMq7E2kkfbRTBdYJAyuo-njyuXg/viewform?usp=pp_url"
+FEEDBACK_FIELD = "entry.1316754273"  # the form's "Which page?" question
 
 
 def feedback_url(title, rel_md):
     from urllib.parse import quote
     if FEEDBACK_FORM:
-        return "%s%spage=%s" % (FEEDBACK_FORM, "&" if "?" in FEEDBACK_FORM else "?", quote(title))
+        return "%s%s%s=%s" % (FEEDBACK_FORM, "&amp;" if "?" in FEEDBACK_FORM else "?", FEEDBACK_FIELD, quote(title))
     body = ("Page: %s\n\nWhat was missing, wrong or confusing?\n\n\n"
             "What kind of loss is this about? (fire, smoke, flood, wind, other)\n\n\n"
             "State:\n\n\nPlease leave out names, addresses and policy numbers." % rel_md.replace(os.sep, "/"))

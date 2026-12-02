@@ -37,6 +37,6 @@ Claim Kit is getting an informal group of advisors: people who do this work for 
 
 Advisors give feedback on the kit. They don't represent or advise the people who use it, and any mistakes here are mine.
 
-If Claim Kit helped you, or something in it is wrong, [tell me on GitHub](https://github.com/marchorowitz/claim-kit/issues) or [add what worked for you](CONTRIBUTING.md).
+If Claim Kit helped you, or something in it is wrong, [tell me here](https://docs.google.com/forms/d/e/1FAIpQLSdC4QCeAP7FX6S5CeoAx4HvMq7E2kkfbRTBdYJAyuo-njyuXg/viewform?usp=pp_url&entry.1316754273=About) or [add what worked for you](CONTRIBUTING.md).
 
 [Do this next: find where you are on the roadmap](roadmap.md){: .do-next }
