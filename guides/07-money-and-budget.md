@@ -7,7 +7,7 @@ A disaster claim turns your household finances into a second job. Money arrives 
 "Save every receipt" is how people end up with a shoebox. Set things up so most spending records itself. *Two to three hours, once.*
 
 1. **Put everything on one or two cards.** No cash if you can help it. Card statements become your record.
-2. **Ask for emailed receipts** every time one is offered, and send them all to one email label or folder.
+2. **Ask for emailed receipts** every time one is offered, and send them all to one email label or folder. Use an email account your AI can connect to, if yours can read email. Then it can pull the receipts out of that label itself, match them to your card transactions and file them. If it can't connect, forward the label's emails into your claim folder once a week.
 3. **Photograph paper and cash receipts the same day** and drop the photo in your claim folder. These are the only receipts you have to chase.
 4. **Have your bank and card transactions flow into a spreadsheet automatically.** A bank-feed service does this. I use Tiller, a paid service that fills a Google Sheet every day. Free routes: download a CSV from each bank and card once a month, or have your AI read your statements.
 5. **Add three columns to that sheet:** bucket (household, living costs, contents, rebuild, personal), submitted date, paid date. That one sheet is now your budget and your claim record.
@@ -56,5 +56,6 @@ Once a month, ask your AI:
 - **Counting money twice.** A check from your mortgage lender is usually a release of insurance money already paid, not new money.
 - **Taxes.** Some disaster payments, casualty losses and relief programs have tax effects. Talk to a tax professional, and keep the paperwork.
 - **Debt creep.** Check whether a disaster loan or a payment deferral has strings attached before you take it.
+- **Email access is a lot of access.** If you connect your AI to your email, it can see more than receipts. Some people set up a separate address just for the claim and have receipts and insurer emails go there.
 - **Bank feeds are private data.** A bank-feed service sees your transactions. Read its privacy terms, and share the sheet only with people who need it.
 - **Burnout.** Pick one day a week for claim and money work, and protect the rest of the week.
