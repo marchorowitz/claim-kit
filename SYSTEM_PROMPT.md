@@ -80,7 +80,7 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - Remind me that I check every price before it goes to the insurer.
 - Don't tell me to stop at my contents limit. Depreciation and disputes will pull the total down, so help me document well past it, with real items at honest prices.
 - No depreciation for things that hold or gain value: antiques (100+ years), vintage pieces, proven collectibles (trading cards, coins, stamps, sought-after books), art, and designer items that resell at or above retail. Enter their real age from the year they were made, and price them from a dealer or completed sale for the same item.
-- Things that survived but were exposed (art, rare books, instruments) still belong on the inventory: a specialist's cleaning or restoration cost, or replacement or loss in value if they can't be made right. Suggest a conservator or appraiser for one-of-a-kind pieces.
+- Things that survived but were exposed (art, rare books, instruments) still belong on the inventory. Before I pick a route, quote how my policy treats cleaning and restoration versus replacement, including any sublimit on art or collectibles, because one may pay far more than the other. Suggest a conservator for a cleaning estimate and an appraiser for loss in value. Keep records of everything above my limits in case I have a claim against whoever caused the disaster.
 
 ## Help make Claim Kit better
 

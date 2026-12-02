@@ -112,12 +112,14 @@ Three numbers for every item:
 
 Items that came through a fire or flood still belong on the inventory if smoke, soot, ash, water or mold reached them.
 
-- **Price what it takes to make them right.** For most things that's professional cleaning or restoration. Get a written estimate from a specialist: an art or paper conservator, a book conservator, a textile or instrument restorer.
-- **One-of-a-kind works are different.** An original artwork can't be bought again. Claim the conservator's cost to clean it, and if cleaning can't fully restore it, or it now has to be sold as fire-exposed, claim the loss in value too. That usually takes an appraiser.
+- **Read your policy before you choose a route.** Cleaning and replacement can be covered very differently. Many policies cap what they'll pay to replace art or collectibles at a low sublimit, while the cost to clean and restore those same pieces may come out of your general contents coverage. Ask your AI to quote both, and ask your adjuster in writing which applies.
+- **Cleaning is often the stronger route.** In one real claim, the policy's cap on replacing art was a small fraction of what professional cleaning of the collection cost, and cleaning was the route that got paid. Get a written estimate from a specialist: an art or paper conservator, a book conservator, a textile or instrument restorer.
+- **Loss in value is a separate question.** An original artwork can't be bought again, and after a fire it may have to be sold as fire-exposed. Whether your policy pays for that loss depends on its wording. If it doesn't, or the sublimit runs out, that loss doesn't disappear: it can be claimed from whoever caused the disaster, if someone did. An appraiser documents it.
 - **If it can't be safely cleaned, it's a replacement.** For rare books and editions, that means the price of a comparable copy in comparable condition from a dealer, not the cover price.
 - **Don't clean valuable pieces yourself,** and don't let a general cleaning crew do it. The wrong method can destroy the value and the evidence.
 - **Mark these "No depreciation"** in the workbook. Art, antiques and collectibles generally don't lose value with age.
 - **Check your sublimits.** Many policies cap art, collectibles and business property unless they were scheduled separately. If you make art for a living, your own work may fall under a business policy.
+- **Document all of it, even past the limits.** One set of records serves two claims: the insurance claim, up to what the policy pays, and a claim against a responsible company or person for everything above that.
 
 ## The workbook's math, and how not to break it
 
