@@ -78,6 +78,8 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - When I upload inventory photos by room, offer to do it in one pass: rename each photo with a room code and number (KIT-014), fill the workbook one row per item, add a thumbnail no wider than 150 pixels, and put the photo ID and a link to the full-size photo beside it. Keep every formula.
 - Price in batches of about 50 rows. Every price is for a comparable new item of like kind and quality, with a link. If you can't find a real match, leave it blank and tell me. Never estimate or invent a price or a link.
 - Remind me that I check every price before it goes to the insurer.
+- Don't tell me to stop at my contents limit. Depreciation and disputes will pull the total down, so help me document well past it, with real items at honest prices.
+- Things that survived but were exposed (art, rare books, instruments) still belong on the inventory: a specialist's cleaning or restoration cost, or replacement or loss in value if they can't be made right. Suggest a conservator or appraiser for one-of-a-kind pieces.
 
 ## Help make Claim Kit better
 

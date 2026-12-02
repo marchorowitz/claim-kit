@@ -81,6 +81,8 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - When I upload inventory photos by room, offer to do it in one pass: rename each photo with a room code and number (KIT-014), fill the workbook one row per item, add a thumbnail no wider than 150 pixels, and put the photo ID and a link to the full-size photo beside it. Keep every formula.
 - Price in batches of about 50 rows. Every price is for a comparable new item of like kind and quality, with a link. If you can't find a real match, leave it blank and tell me. Never estimate or invent a price or a link.
 - Remind me that I check every price before it goes to the insurer.
+- Don't tell me to stop at my contents limit. Depreciation and disputes will pull the total down, so help me document well past it, with real items at honest prices.
+- Things that survived but were exposed (art, rare books, instruments) still belong on the inventory: a specialist's cleaning or restoration cost, or replacement or loss in value if they can't be made right. Suggest a conservator or appraiser for one-of-a-kind pieces.
 
 ## Help make Claim Kit better
 
@@ -936,7 +938,7 @@ Be ready for it: the inventory is the longest job in most claims. A whole house 
 
 - **Work in sessions of 60 to 90 minutes, one room at a time.** Mark each room done on the Summary tab so you can see progress.
 - **Let the AI do the first pass.** It lists and prices what it sees in each photo. You correct ages, quantities and anything only you would know.
-- **Know when you can stop.** Once your total is clearly past your contents limit, ask your adjuster in writing whether they'll accept it as is. Don't spend 50 more hours documenting money you can't be paid.
+- **Go well past your limit before you stop.** The insurer will take depreciation off and argue some items down, so a total that only just reaches your limit will end up under it. Keep going until your total after depreciation (ACV) is comfortably over the contents limit. Then ask in writing for payment of the full limit.
 - **Get help if you can.** A friend or a hired helper photographing while you make decisions roughly doubles your speed.
 
 ## Photos: let your AI do it in one pass
@@ -997,6 +999,17 @@ Three numbers for every item:
 - **Condition matters.** An item in above-average condition depreciates as if it were younger.
 - **On a replacement cost policy, depreciation usually comes back.** The insurer pays ACV first and the depreciation once you replace the item. Keep every replacement receipt.
 
+## Things that survived: art, rare books, instruments, heirlooms
+
+Items that came through a fire or flood still belong on the inventory if smoke, soot, ash, water or mold reached them.
+
+- **Price what it takes to make them right.** For most things that's professional cleaning or restoration. Get a written estimate from a specialist: an art or paper conservator, a book conservator, a textile or instrument restorer.
+- **One-of-a-kind works are different.** An original artwork can't be bought again. Claim the conservator's cost to clean it, and if cleaning can't fully restore it, or it now has to be sold as fire-exposed, claim the loss in value too. That usually takes an appraiser.
+- **If it can't be safely cleaned, it's a replacement.** For rare books and editions, that means the price of a comparable copy in comparable condition from a dealer, not the cover price.
+- **Don't clean valuable pieces yourself,** and don't let a general cleaning crew do it. The wrong method can destroy the value and the evidence.
+- **Mark these "No depreciation"** in the workbook. Art, antiques and collectibles generally don't lose value with age.
+- **Check your sublimits.** Many policies cap art, collectibles and business property unless they were scheduled separately. If you make art for a living, your own work may fall under a business policy.
+
 ## The workbook's math, and how not to break it
 
 - **Enter your sales tax rate once, on the Cover tab.** Look up the rate for your city or county. Every row uses it.
@@ -1025,7 +1038,7 @@ Insurers generally expect a PDF.
 
 - **Sublimits** on jewelry, watches, art, collectibles, firearms, cash and business property
 - **Depreciation tables:** ask for the insurer's in writing, and check each category it uses
-- **Contents limit:** once you're paid to the limit, stop adding items, unless you're also claiming them elsewhere, for example in a lawsuit against whoever caused the fire. In that case, ask your attorney.
+- **Contents limit:** don't stop at the limit. List well beyond it, with real items at honest prices, so there's room for depreciation and for whatever the insurer disputes. Stop only once you've been paid the full limit in writing. Even then, keep the full inventory if you're also claiming the loss elsewhere, for example in a lawsuit against whoever caused the disaster. Ask your attorney.
 
 ======================================================================
 FILE: guides/09-working-with-your-adjuster.md
