@@ -110,6 +110,20 @@ def rewrite_links(body, src_dir):
     return re.sub(r'href="([^"]+)"', fix, body)
 
 
+def label_cells(m):
+    """Give each cell its column name so phone layouts can show tables as cards."""
+    tbl = m.group(0)
+    heads = [re.sub("<[^>]+>", "", h) for h in re.findall(r"<th[^>]*>(.*?)</th>", tbl, flags=re.S)]
+    def row(r):
+        n = [0]
+        def cell(c):
+            lab = heads[n[0]] if n[0] < len(heads) else ""
+            n[0] += 1
+            return '<td data-label="%s"%s' % (html.escape(lab, quote=True), c.group(1))
+        return re.sub(r"<td([ >])", cell, r.group(0))
+    return re.sub(r"<tr>.*?</tr>", row, tbl, flags=re.S)
+
+
 def nav_html(prefix, current):
     out = ['<nav aria-label="Main">']
     for href, label in NAV:
@@ -233,6 +247,7 @@ def render(rel_md):
     body = markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists", "attr_list", "toc"])
     body = re.sub(r"<table>", '<div class="table"><table>', body).replace("</table>", "</table></div>")
     body = rewrite_links(body, src_dir)
+    body = re.sub(r"<table>.*?</table>", label_cells, body, flags=re.S)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body)
     title = re.sub("<[^>]+>", "", m.group(1)) if m else os.path.basename(rel_md)
     out = out_name(rel_md)
@@ -246,6 +261,11 @@ def render(rel_md):
     times = {g[0]: g[3] for g in GUIDES}
     if is_guide and slug in times:
         body = re.sub(r"(<h1[^>]*>.*?</h1>)", r'\1<p class="time-badge"><span>Time</span> %s</p>' % html.escape(times[slug]), body, count=1)
+    heads = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body)
+    if len(heads) >= 5 and "{{" not in body:
+        jump = ('<details class="jump"><summary>On this page</summary><ul>%s</ul></details>'
+                % "".join('<li><a href="#%s">%s</a></li>' % (i, re.sub("<[^>]+>", "", h)) for i, h in heads))
+        body = re.sub(r"(<h2 )", jump + r"\1", body, count=1)
     page = PAGE.format(
         title=html.escape(title), prefix=prefix, nav=nav_html(prefix, current_nav),
         side=sidebar(prefix, slug if is_guide else None) if is_guide else "",

@@ -1,8 +1,8 @@
 # Set up your AI
 
-About **45 minutes**, once. After this, your AI knows the kit, can see your claim folder, and can do the sorting, tracking and drafting. You still make every decision.
+**45 minutes, once.** Your AI does the sorting, tracking and drafting. You make every decision.
 
-## What it does, and what stays with you
+## Who does what
 
 | Your AI does | You do |
 | --- | --- |
@@ -21,7 +21,7 @@ About **45 minutes**, once. After this, your AI knows the kit, can see your clai
 
 > Use Claim Kit. Here's what happened: [what, where, when]. My claim folder is called [name]. Set up the folders and trackers, ask me your opening questions one at a time, and finish with one next step and how long it'll take.
 
-## Load Claim Kit into your assistant
+## Pick your assistant
 
 ### Claude (recommended)
 

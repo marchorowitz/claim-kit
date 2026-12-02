@@ -1,6 +1,22 @@
 // Claim Kit — accessibility bar. Text size, high contrast and listen (read aloud).
 (function () {
   var root = document.documentElement;
+
+  // Phone menu: one tidy row (brand + Menu), links open underneath
+  var bar = document.querySelector('header .nav'), links = bar && bar.querySelector('nav');
+  if (bar && links) {
+    var mb = document.createElement('button');
+    mb.type = 'button'; mb.className = 'menu-btn'; mb.textContent = 'Menu';
+    mb.setAttribute('aria-expanded', 'false');
+    links.id = links.id || 'site-nav'; mb.setAttribute('aria-controls', links.id);
+    mb.addEventListener('click', function () {
+      var open = bar.classList.toggle('open');
+      mb.setAttribute('aria-expanded', String(open)); mb.textContent = open ? 'Close' : 'Menu';
+    });
+    bar.insertBefore(mb, links); bar.classList.add('has-menu');
+  }
+  var hc = document.getElementById('ck-contrast'); if (hc) hc.setAttribute('aria-label', 'High contrast');
+  var lg = document.querySelector('.a11y a.btn'); if (lg) lg.setAttribute('aria-label', 'Language, Idioma');
   function load(k) { try { return localStorage.getItem('ck-' + k); } catch (e) { return null; } }
   function save(k, v) { try { localStorage.setItem('ck-' + k, v); } catch (e) {} }
 

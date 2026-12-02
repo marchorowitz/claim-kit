@@ -1,6 +1,6 @@
 # Who do I need right now?
 
-Nine quick questions. You'll get a short list of who to call, in order, with what to ask each one. Nothing you answer leaves this page.
+Nine questions, two minutes. You get who to call, in order. Nothing you answer leaves this page.
 
 <div id="quiz" class="quiz"></div>
 <noscript><p class="note">This questionnaire needs JavaScript. You can read the full list in <a href="guides/build-your-team.html">Build your team</a>.</p></noscript>

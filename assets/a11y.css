@@ -16,3 +16,19 @@
 :root[data-contrast="high"] .card,:root[data-contrast="high"] .list,:root[data-contrast="high"] .alert,:root[data-contrast="high"] article blockquote,:root[data-contrast="high"] article table{border:2px solid #000!important;box-shadow:none!important}
 :root[data-contrast="high"] .btn-primary,:root[data-contrast="high"] .copy-all{background:#000!important;color:#fff!important}
 .speaking{outline:3px solid var(--accent);outline-offset:4px;border-radius:4px}
+
+/* Phones: reading options shrink to one row of icons; site links fold into a Menu button */
+.menu-btn{display:none;font:inherit;font-size:15px;font-weight:600;color:var(--ink);background:transparent;border:1.5px solid var(--ink);border-radius:6px;min-height:40px;padding:6px 14px;cursor:pointer}
+@media (max-width:700px){
+  .a11y .wrap{flex-wrap:nowrap;justify-content:space-between;gap:6px;padding-block:5px}
+  .a11y .lbl{display:none}
+  .a11y #ck-contrast,.a11y #ck-listen,.a11y a.btn{font-size:0!important;gap:0;padding:6px;justify-content:center}
+  .a11y svg{width:18px;height:18px}
+  .a11y{border-bottom:0;background:transparent}
+  header .nav{padding-block:10px!important;flex-wrap:wrap}
+  .has-menu .menu-btn{display:inline-flex;align-items:center}
+  .has-menu nav{display:none!important}
+  .has-menu.open nav{display:flex!important;flex-direction:column;flex-basis:100%;gap:0!important;border-top:1px solid var(--line);margin-top:4px}
+  .has-menu.open nav a{padding:12px 2px!important;border-bottom:1px solid var(--line);font-size:17px}
+  .has-menu.open nav a:last-child{border-bottom:0}
+}

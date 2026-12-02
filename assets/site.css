@@ -114,3 +114,26 @@ footer a{color:var(--muted)}
 .note{background:var(--warn-soft);color:var(--ink);border-radius:8px;padding:14px 16px;margin:0 0 16px}
 a.do-next{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:6px;background:var(--accent);color:#fff;font-weight:600;text-decoration:none}
 @media (prefers-color-scheme: dark){a.do-next{color:#0B1110}}
+
+/* jump list for long pages */
+.jump{background:var(--surface);border:1px solid var(--line);border-radius:8px;margin:0 0 28px}
+.jump summary{cursor:pointer;padding:12px 16px;font-weight:600;min-height:44px}
+.jump ul{list-style:none;margin:0;padding:0 16px 12px;display:flex;flex-direction:column;gap:2px}
+.jump li{margin:0}
+.jump a{display:block;padding:6px 0;text-decoration:none}
+article>p:first-of-type{font-size:19px}
+/* Phones: looser rhythm, and tables turn into stacked cards so nothing scrolls sideways */
+@media (max-width:640px){
+  .layout{padding-block:28px 56px;gap:32px}
+  article h1{margin-bottom:14px}
+  article h2{font-size:23px;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+  article li{margin-bottom:10px}
+  .table{overflow:visible}
+  article table,article tbody,article tr,article td{display:block;width:100%}
+  article table{background:none}
+  article thead{position:absolute;left:-9999px}
+  article tr{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+  article td{border:0;padding:3px 0}
+  article td:first-child{font-weight:600;font-size:17px;padding-bottom:6px}
+  article td+td[data-label]::before{content:attr(data-label);display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+}

@@ -28,7 +28,7 @@
 <h1 id="the-contents-inventory">The contents inventory</h1><p class="time-badge"><span>Time</span> Weeks to months, in 60–90 minute sessions</p>
 <p>For a total or near-total loss, insurers usually want a list of everything you owned: what it was, how old, what condition it was in, and what it costs to replace. For a whole house, that can be thousands of lines. It's the part that breaks people. AI makes it far less painful.</p>
 <p><strong>Start from the workbook: <a href="../checklists/contents-inventory.xlsx">contents-inventory.xlsx</a>.</strong> It opens in Excel or Google Sheets and has a cover page, an inventory with a photo beside every item, totals by room, and the depreciation math built in. It's laid out the way professional adjusters' reports are, so it reads as serious from page one.</p>
-<h2 id="how-to-build-it">How to build it</h2>
+<details class="jump"><summary>On this page</summary><ul><li><a href="#how-to-build-it">How to build it</a></li><li><a href="#how-long-this-really-takes">How long this really takes</a></li><li><a href="#matching-photos-to-line-items">Matching photos to line items</a></li><li><a href="#rcv-depreciation-and-acv">RCV, depreciation and ACV</a></li><li><a href="#prompts-to-paste">Prompts to paste</a></li><li><a href="#watch-out-for">Watch out for</a></li></ul></details><h2 id="how-to-build-it">How to build it</h2>
 <ol>
 <li><strong>Fill in the cover page:</strong> claim details, your local sales tax rate, and your Coverage C (contents) limit.</li>
 <li><strong>Go room by room.</strong> List the rooms first, then fill each one.</li>
@@ -70,19 +70,25 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>RCV</strong> (replacement cost value)</td>
-<td>What a comparable new item costs today, with tax</td>
-<td>Qty × Unit price × (1 + Tax rate)</td>
+<td data-label="
+
+Term"><strong>RCV</strong> (replacement cost value)</td>
+<td data-label="What it means">What a comparable new item costs today, with tax</td>
+<td data-label="How the workbook works it out">Qty × Unit price × (1 + Tax rate)</td>
 </tr>
 <tr>
-<td><strong>Depreciation</strong></td>
-<td>Value taken off for age and wear</td>
-<td>RCV × the smaller of (Age × Age factor × Per-year rate) and the category's Max</td>
+<td data-label="
+
+Term"><strong>Depreciation</strong></td>
+<td data-label="What it means">Value taken off for age and wear</td>
+<td data-label="How the workbook works it out">RCV × the smaller of (Age × Age factor × Per-year rate) and the category's Max</td>
 </tr>
 <tr>
-<td><strong>ACV</strong> (actual cash value)</td>
-<td>What it was worth used, on the day of the loss</td>
-<td>RCV − Depreciation</td>
+<td data-label="
+
+Term"><strong>ACV</strong> (actual cash value)</td>
+<td data-label="What it means">What it was worth used, on the day of the loss</td>
+<td data-label="How the workbook works it out">RCV − Depreciation</td>
 </tr>
 </tbody>
 </table></div>
