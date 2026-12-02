@@ -83,7 +83,7 @@ Ask me, one at a time:
 
 1. What happened, and when?
 2. Is this the house I live in? Do I own or rent?
-3. Where will my claim file live? If I haven't picked one cloud folder you can reach (Google Drive is the default suggestion), help me set it up before we go further.
+3. Where will my claim file live? If I haven't picked one cloud folder you can reach (whichever I already use: Dropbox, Google Drive, OneDrive, or a private folder on my own computer), help me set it up before we go further.
 4. Do I have my full policy? If not, help me request a certified copy.
 5. What has the insurer said or paid so far?
 6. What's worrying me most right now?

@@ -8,12 +8,17 @@ Before anything else, choose **one** cloud storage service for your claim. Every
 
 Pick a service your AI can connect to, so it can read your files, sort them and keep your trackers up to date. Uploading things into a chat one at a time doesn't scale for a claim that runs months or years.
 
+**Start with what you already use.** The best choice is the one you won't have to learn this month.
+
 | Service | AI access | Notes |
 | --- | --- | --- |
-| **Google Drive** (our pick) | Claude, ChatGPT and Gemini can connect to it | Free storage to start; Google Sheets works well for the trackers; easy to share a folder with an attorney or public adjuster |
 | **Dropbox** | Claude and ChatGPT can connect to it | Good if you already use it |
+| **Google Drive** | Claude, ChatGPT and Gemini can connect to it | Free storage to start; Google Sheets works well for the trackers |
 | **Microsoft OneDrive** | ChatGPT and Microsoft Copilot can connect to it | Good if you live in Word and Excel |
-| **iCloud Drive** | Few AI assistants can read it directly | Fine for backing up phone photos, but you'll be uploading files to your AI by hand. Consider moving the claim file to one of the above |
+| **iCloud Drive** | Few AI assistants can read it directly | Fine for backing up phone photos, but you'll be uploading files to your AI by hand |
+| **A private or open option** (Proton Drive, Nextcloud, or a folder on your own computer) | Most assistants can't connect; a model running on your own computer can read a local folder | The most private choice. Nothing goes to a big cloud company. Expect more hands-on work |
+
+I used Google Drive for my own claim, because every assistant I tried could read it. That's a report, not a rule. Claim Kit is plain files and works the same in any of these.
 
 AI connections change often. Check your assistant's settings for "connectors," "apps" or "integrations."
 
