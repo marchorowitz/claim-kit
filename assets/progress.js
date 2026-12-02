@@ -1,0 +1,41 @@
+// Claim Kit — remembers which roadmap steps you've ticked. Saved in this browser only; nothing is sent anywhere.
+(function () {
+  var KEY = 'ck-done';
+  function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+  function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
+  var done = load();
+  var ticks = Array.from(document.querySelectorAll('.tick'));
+  function paint() {
+    ticks.forEach(function (b) {
+      var on = !!done[b.dataset.key];
+      b.setAttribute('aria-pressed', String(on));
+      b.parentNode.classList.toggle('done', on);
+    });
+    resume();
+  }
+  function resume() {
+    var box = document.getElementById('resume');
+    if (!box) return;
+    var count = Object.keys(done).filter(function (k) { return done[k]; }).length;
+    box.textContent = '';
+    if (!count) { box.hidden = true; return; }
+    var next = ticks.filter(function (b) { return !done[b.dataset.key]; })[0];
+    var s = document.createElement('span');
+    if (next) {
+      var a = next.parentNode.querySelector('a');
+      s.appendChild(document.createTextNode('Welcome back. ' + count + ' done. Your next step: '));
+      var l = document.createElement('a'); l.href = a.getAttribute('href');
+      l.textContent = a.querySelector('span').textContent + ' (' + a.querySelector('.time').textContent + ')';
+      s.appendChild(l);
+    } else {
+      s.textContent = 'Every step on the roadmap is ticked. That is a lot of work done.';
+    }
+    var r = document.createElement('button'); r.type = 'button'; r.textContent = 'Start over';
+    r.addEventListener('click', function () { done = {}; save(done); paint(); });
+    box.appendChild(s); box.appendChild(r); box.hidden = false;
+  }
+  ticks.forEach(function (b) {
+    b.addEventListener('click', function () { done[b.dataset.key] = !done[b.dataset.key]; save(done); paint(); });
+  });
+  paint();
+})();

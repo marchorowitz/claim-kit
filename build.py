@@ -224,9 +224,10 @@ def roadmap_html(prefix, compact=False):
     for n, (name, summary, tasks) in enumerate(PHASES, 1):
         out.append('<section class="phase"><div class="phase-head"><span class="n">Phase %d</span><h3>%s</h3><p>%s</p></div><ol>'
                    % (n, name, summary))
-        for task, time, href in tasks:
-            out.append('<li><a href="%s%s"><span>%s</span><span class="time">%s</span></a></li>'
-                       % (prefix, href, html.escape(task), html.escape(time)))
+        for k, (task, time, href) in enumerate(tasks, 1):
+            out.append('<li><button type="button" class="tick" data-key="p%d-t%d" aria-pressed="false" '
+                       'aria-label="Mark done: %s"></button><a href="%s%s"><span>%s</span><span class="time">%s</span></a></li>'
+                       % (n, k, html.escape(task, quote=True), prefix, href, html.escape(task), html.escape(time)))
         out.append("</ol></section>")
     out.append("</div>")
     return "".join(out)
@@ -300,6 +301,7 @@ if(all){{all.addEventListener('click',function(){{
 }});}}
 </script>
 <script src="{prefix}assets/a11y.js"></script>
+<script src="{prefix}assets/progress.js"></script>
 </body>
 </html>
 """

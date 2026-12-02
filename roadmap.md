@@ -6,6 +6,9 @@ Times are honest guesses for a first pass. Big losses take longer.
 
 {{ROADMAP}}
 
+Tick a step when it's done. Your ticks are saved on this device only. Nothing is sent anywhere, and there's no account.
+
+
 ## Before anything happens
 
 - [Insurance checkup](guides/02-insurance-checkup.md): would your policy rebuild your home? *1 hour, then 20 minutes a year*
