@@ -63,7 +63,7 @@
       var p=el('p',o.why+' '); if(o.href){var l=el('a',o.linkText+'.'); l.href=o.href; p.appendChild(l);} li.appendChild(p); ol.appendChild(li);
     });
     res.appendChild(ol);
-    res.appendChild(el('p','Finding good people takes two to three weeks of calls. Ask neighbors who are a few months ahead of you, interview at least two for each role, and check every license yourself.'));
+    res.appendChild(el('p','Finding good people takes several weeks of calls. Ask neighbors who are a few months ahead of you, interview at least two for each role, and check every license yourself.'));
     var p=el('p'); var d=el('a','Do this next: read the four rules before you hire (5 min)','do-next'); d.href=G+'#four-rules-before-you-hire-anyone'; p.appendChild(d); res.appendChild(p);
     res.focus(); res.scrollIntoView({block:'start'});
   });

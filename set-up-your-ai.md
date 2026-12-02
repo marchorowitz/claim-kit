@@ -1,6 +1,6 @@
 # Set up your AI
 
-**45 minutes, once.** Your AI does the sorting, tracking and drafting. You make every decision.
+**Two to three hours, once.** Your AI does the sorting, tracking and drafting. You make every decision.
 
 ## Who does what
 
@@ -20,14 +20,14 @@ Paste this into any AI assistant that can open links. It works right now, with n
 
 If your AI can't open links, download [the whole kit as one file](claim-kit-all.txt) and upload it with that same message.
 
-This gets you going today. The full setup below is still worth 45 minutes, because it gives your AI your claim folder and keeps the kit loaded between conversations.
+This gets you going today. The full setup below is still worth the two or three hours, because it gives your AI your claim folder and keeps the kit loaded between conversations.
 
 ## The four steps
 
-1. **Make one claim folder** in Google Drive, Dropbox or iCloud. *10 minutes.* Everything goes there and only there. [How to set it up](guides/05-organize-your-claim-file.md).
-2. **Connect your AI to that folder.** *5 minutes.* Most assistants have a setting for connecting Google Drive or uploading files. If yours can't connect, upload files as you go.
-3. **Load Claim Kit.** *5 minutes.* Pick your assistant below.
-4. **Run the first session.** *25 minutes.* Paste this:
+1. **Make one claim folder** in Google Drive, Dropbox or iCloud. *30 minutes.* Everything goes there and only there. [How to set it up](guides/05-organize-your-claim-file.md).
+2. **Connect your AI to that folder.** *15 minutes.* Most assistants have a setting for connecting Google Drive or uploading files. If yours can't connect, upload files as you go.
+3. **Load Claim Kit.** *10 minutes.* Pick your assistant below.
+4. **Run the first session.** *1–2 hours.* Paste this:
 
 > Use Claim Kit. Here's what happened: [what, where, when]. My claim folder is called [name]. Set up the folders and trackers, ask me your opening questions one at a time, and finish with one next step and how long it'll take.
 

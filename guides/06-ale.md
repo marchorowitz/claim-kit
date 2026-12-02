@@ -33,7 +33,7 @@ Living-cost coverage is meant to keep your **normal standard of living**, not th
 6. **Ask for a written answer on anything they won't pay,** with the policy language.
 7. **Watch the time limit.** Policies usually limit ALE to a number of months or a dollar amount. Some states require a minimum after a declared disaster, with extensions for delays outside your control. Ask for an extension **in writing, before** it runs out.
 
-This part is a grind: small receipts, every month, for a long time. Once the routine is set, it's 15 minutes a week. You've got this.
+This part is a grind: small receipts, every month, for a long time. Even with a routine, plan on a few hours a month to gather, check and send it. You've got this.
 
 ## If your living costs are about to run out
 

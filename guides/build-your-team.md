@@ -1,6 +1,6 @@
 # Build your team
 
-Nobody tells you this part: after a disaster you become a project manager, hiring specialists you've never heard of, in a market full of people who showed up last week. Finding people you can trust is slow. Plan on **two to three weeks** of calls and interviews, and don't let anyone rush you into signing on the spot.
+Nobody tells you this part: after a disaster you become a project manager, hiring specialists you've never heard of, in a market full of people who showed up last week. Finding people you can trust is slow. Plan on **several weeks** of calls and interviews, and don't let anyone rush you into signing on the spot.
 
 Not sure who you need? Take the [2-minute questionnaire](../who-do-i-need.md). It gives you your list, in order.
 

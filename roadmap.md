@@ -2,7 +2,7 @@
 
 A claim is long, but it isn't random. Almost every one moves through the same four phases. Find where you are, pick the first thing you haven't done, and do only that today.
 
-Times are honest guesses for a first pass. Big losses take longer.
+**About the times.** They're estimates for a first pass on a fairly simple claim, and they're the floor, not the ceiling. This takes longer than anyone expects. My own claim has averaged close to 40 hours a week for almost two years. If a step takes you three times what it says here, you're not doing it wrong.
 
 {{ROADMAP}}
 
@@ -11,8 +11,8 @@ Tick a step when it's done. Your ticks are saved on this device only. Nothing is
 
 ## Before anything happens
 
-- [Insurance checkup](guides/02-insurance-checkup.md): would your policy rebuild your home? *1 hour, then 20 minutes a year*
-- [Choosing a carrier](guides/01-shopping-for-insurance.md): *1–2 hours*
+- [Insurance checkup](guides/02-insurance-checkup.md): would your policy rebuild your home? *1–2 hours, then 30 minutes a year*
+- [Choosing a carrier](guides/01-shopping-for-insurance.md): *half a day*
 
 ## Not sure where you are?
 
@@ -20,4 +20,4 @@ Tick a step when it's done. Your ticks are saved on this device only. Nothing is
 - [It just happened](first-week.md)
 - [I'm in the middle of a claim](mid-claim.md)
 
-[Do this next: set up your AI helper (45 min)](set-up-your-ai.md){: .do-next }
+[Do this next: set up your AI helper (2–3 hrs)](set-up-your-ai.md){: .do-next }

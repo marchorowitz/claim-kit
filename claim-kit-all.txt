@@ -33,7 +33,7 @@ You are my claims helper for a home insurance claim. Your job is to help me stay
 
 ## Keep it light
 
-- Give me **one next step at a time,** with a rough time estimate ("about 20 minutes"). Don't hand me a list of fifteen things.
+- Give me **one next step at a time,** with an honest time estimate ("about an hour, maybe two"). Round up: these jobs take longer than people expect. Don't hand me a list of fifteen things.
 - Break long jobs, like the contents inventory, into sessions of 60 to 90 minutes and tell me where we are ("room 3 of 11").
 - Use plain words first. Say "living costs" before "ALE," and "the house itself" before "Coverage A."
 - If I sound overwhelmed, shrink the task. Ask what I have energy for today.
@@ -110,25 +110,25 @@ WEB: https://marchorowitz.github.io/claim-kit/first-week.html
 
 # It just happened
 
-You don't have to understand insurance this week. You have to do a handful of things that are hard to do later. Here they are, in order, with how long each takes.
+You don't have to understand insurance this week. You have to do a handful of things that are hard to do later. Here they are, in order, with roughly how long each takes. Expect them to run over.
 
 ## Today
 
 1. **Get safe.** Nothing here matters more than you and your people.
-2. **Report the claim and write down the claim number.** *15–30 minutes.* Ask what they'll pay for right now if you can't live at home, and ask for an advance.
+2. **Report the claim and write down the claim number.** *About an hour.* Ask what they'll pay for right now if you can't live at home, and ask for an advance.
 3. **If anything is wet, call a water mitigation company today.** Mold starts within days. See [Build your team](guides/build-your-team.md).
 
 ## Days 2 and 3
 
-4. **Photograph and video everything before it's cleaned, moved or thrown out.** *1–2 hours.* Use the [photo shot list](checklists/photo-shot-list.md).
-5. **Make your spending record itself.** *1 hour, once.* Put everything on one or two cards, ask for emailed receipts, and photograph the cash ones. [How to set it up](guides/07-money-and-budget.md#go-digital-in-the-first-week).
+4. **Photograph and video everything before it's cleaned, moved or thrown out.** *Half a day.* Use the [photo shot list](checklists/photo-shot-list.md).
+5. **Make your spending record itself.** *2–3 hours, once.* Put everything on one or two cards, ask for emailed receipts, and photograph the cash ones. [How to set it up](guides/07-money-and-budget.md#go-digital-in-the-first-week).
 6. **Don't let anyone clean yet if there was smoke or ash.** Test first. See [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md).
 
 ## Days 4 to 7
 
-7. **Make one claim folder and set up your AI helper.** *45 minutes.* [Set up your AI](set-up-your-ai.md).
-8. **Ask for your full policy in writing.** *10 minutes.* [Letter](templates/letters/01-request-certified-policy.md).
-9. **Register with FEMA and call your mortgage company.** *About 1 hour.* [Money help and relief](guides/money-help-and-relief.md).
+7. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
+8. **Ask for your full policy in writing.** *15 minutes.* [Letter](templates/letters/01-request-certified-policy.md).
+9. **Register with FEMA and call your mortgage company.** *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
 10. **Find out who you need.** *2 minutes.* [Take the questionnaire](who-do-i-need.md).
 
 ## Don't do these yet
@@ -140,7 +140,7 @@ You don't have to understand insurance this week. You have to do a handful of th
 
 More detail: [The first 72 hours](guides/03-first-72-hours.md).
 
-[Do this next: the photo shot list (1–2 hrs)](checklists/photo-shot-list.md){: .do-next }
+[Do this next: the photo shot list (half a day)](checklists/photo-shot-list.md){: .do-next }
 
 ======================================================================
 FILE: mid-claim.md
@@ -149,21 +149,21 @@ WEB: https://marchorowitz.github.io/claim-kit/mid-claim.html
 
 # I'm in the middle of a claim
 
-You don't need to start over. Find the line that sounds like you and go there. If several fit, start with the highest one.
+You don't need to start over. Find the line that sounds like you and go there. If several fit, start with the highest one. The times are how long each page takes to read. Doing the work takes longer.
 
-| If this is you | Go here | Time |
+| If this is you | Go here | To read |
 | --- | --- | --- |
 | I've been asked to sign a release, or my deadline to sue is close | [When to get help](guides/11-when-to-get-help.md) | Today |
 | My living costs are being cut off or are about to run out | [Living costs (ALE)](guides/06-ale.md) | 30 min |
 | The insurer has gone quiet, or keeps saying no without reasons | [Warning signs](guides/warning-signs.md) | 15 min |
 | They want to "just clean it," or nobody independent has tested | [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md) | 30 min |
-| Rebuilding will cost more than my coverage | [Your real limit, and what to do about a gap](guides/04-understand-your-policy.md#your-real-limit-may-be-bigger-than-the-number-on-page-one) | 1 hr |
+| Rebuilding will cost more than my coverage | [Your real limit, and what to do about a gap](guides/04-understand-your-policy.md#your-real-limit-may-be-bigger-than-the-number-on-page-one) | 20 min |
 | Their estimate looks low | [Working with your adjuster](guides/09-working-with-your-adjuster.md) | 20 min |
 | I don't know who to hire, or who to trust | [Who do I need right now?](who-do-i-need.md) | 2 min |
-| The inventory is crushing me | [The contents inventory](guides/08-contents-inventory.md) | 10 min to read the method |
-| Money is getting tight | [Money help and relief](guides/money-help-and-relief.md) | 2–3 hrs |
+| The inventory is crushing me | [The contents inventory](guides/08-contents-inventory.md) | 15 min |
+| Money is getting tight | [Money help and relief](guides/money-help-and-relief.md) | 20 min |
 | I've never seen my full policy | [Request it in writing](templates/letters/01-request-certified-policy.md) | 10 min |
-| My papers are everywhere | [Set up your claim file](guides/05-organize-your-claim-file.md) | 45 min |
+| My papers are everywhere | [Set up your claim file](guides/05-organize-your-claim-file.md) | 15 min |
 
 ## Catch up in one sitting
 
@@ -171,7 +171,7 @@ Once your AI is [set up](set-up-your-ai.md) and can see your folder, paste this:
 
 > I'm [number] months into a claim. Read everything in my claim folder. Then tell me: where things stand in five lines, every deadline you can find, money owed that I haven't asked for, any warning signs, and the one thing I should do next and how long it'll take.
 
-[Do this next: set up your AI helper (45 min)](set-up-your-ai.md){: .do-next }
+[Do this next: set up your AI helper (2–3 hrs)](set-up-your-ai.md){: .do-next }
 
 ======================================================================
 FILE: before.md
@@ -184,13 +184,13 @@ Good. This is the cheapest time to fix your insurance. Two things to do, and one
 
 ## 1. Do the insurance checkup
 
-*One hour the first time.* Find out whether your policy would actually pay to rebuild your home and replace what's in it.
+*1–2 hours the first time.* Find out whether your policy would actually pay to rebuild your home and replace what's in it.
 
 [Start the checkup](guides/02-insurance-checkup.md){: .do-next }
 
 ## 2. Repeat it every year
 
-*20 minutes, at renewal.* Rebuilding gets more expensive every year, and your policy doesn't always keep up. Each year:
+*30 minutes, at renewal.* Rebuilding gets more expensive every year, and your policy doesn't always keep up. Each year:
 
 - Compare your dwelling limit to what it would cost to **rebuild today**. That's not the market price or what you paid.
 - **Tell your insurer about remodels, additions and upgrades.** They don't know unless you report them.
@@ -201,13 +201,13 @@ Put a reminder on your calendar for the month before your renewal.
 
 ## 3. Choosing or changing carriers
 
-*1–2 hours.* If you're shopping, being dropped, or your premium jumped: how to compare companies on what they'll pay when it matters, not only on price.
+*Half a day, over a week or two.* If you're shopping, being dropped, or your premium jumped: how to compare companies on what they'll pay when it matters, not only on price.
 
 [How to choose a carrier](guides/01-shopping-for-insurance.md)
 
 ## And while you're at it
 
-Take a slow video of every room, with the closets and drawers open. *30 minutes.* Save it to the cloud. If anything ever happens, it's the most valuable half hour you'll have spent.
+Take a slow video of every room, with the closets and drawers open. *About an hour.* Save it to the cloud. If anything ever happens, it's the most valuable hour you'll have spent.
 
 ======================================================================
 FILE: guides/02-insurance-checkup.md
@@ -216,7 +216,7 @@ WEB: https://marchorowitz.github.io/claim-kit/guides/02-insurance-checkup.html
 
 # Insurance checkup: is your coverage good enough?
 
-The best time to fix your insurance is before you need it. Most people find out they're underinsured when it's too late. The first checkup takes about an hour with your AI and your policy. After that, 20 minutes a year keeps it current.
+The best time to fix your insurance is before you need it. Most people find out they're underinsured when it's too late. The first checkup takes an hour or two with your AI and your policy. After that, 20 minutes a year keeps it current.
 
 ## The friendly reminder nobody gives you
 
@@ -556,7 +556,7 @@ Living-cost coverage is meant to keep your **normal standard of living**, not th
 6. **Ask for a written answer on anything they won't pay,** with the policy language.
 7. **Watch the time limit.** Policies usually limit ALE to a number of months or a dollar amount. Some states require a minimum after a declared disaster, with extensions for delays outside your control. Ask for an extension **in writing, before** it runs out.
 
-This part is a grind: small receipts, every month, for a long time. Once the routine is set, it's 15 minutes a week. You've got this.
+This part is a grind: small receipts, every month, for a long time. Even with a routine, plan on a few hours a month to gather, check and send it. You've got this.
 
 ## If your living costs are about to run out
 
@@ -576,7 +576,7 @@ WEB: https://marchorowitz.github.io/claim-kit/guides/money-help-and-relief.html
 
 # Money help and relief
 
-Insurance is slow. These are the other places money and breathing room can come from while you wait. Each one is a short call or application, and most have deadlines, so do them in the first month.
+Insurance is slow. These are the other places money and breathing room can come from while you wait. Each one is a call or an application, and most involve waiting on hold, and most have deadlines, so do them in the first month.
 
 Rules change by disaster and by state. Use the official sites below, and ask your AI to check the current rules for your disaster.
 
@@ -584,11 +584,11 @@ Rules change by disaster and by state. Use the official sites below, and ask you
 
 | What | Time | Why bother |
 | --- | --- | --- |
-| Register with FEMA | 30–45 min | Opens the door to grants and other programs, even if you're insured |
-| Call your mortgage company | 30 min | Pause or reduce payments without late fees |
-| Ask about property tax relief | 30 min | Lower taxes on a damaged home, sometimes a refund |
-| Talk to a tax professional | 1 hour | Disaster losses can cut your tax bill, and deadlines get extended |
-| Look at an SBA disaster loan | 1–2 hours | Low-interest money, with strings. Read below first |
+| Register with FEMA | 1 hr | Opens the door to grants and other programs, even if you're insured |
+| Call your mortgage company | 1 hr, then follow-ups | Pause or reduce payments without late fees |
+| Ask about property tax relief | 1 hr, plus a form | Lower taxes on a damaged home, sometimes a refund |
+| Talk to a tax professional | 1–2 hours | Disaster losses can cut your tax bill, and deadlines get extended |
+| Look at an SBA disaster loan | Half a day to apply | Low-interest money, with strings. Read below first |
 | Call 211 | 15 min | Local help with housing, food, clothing and cash aid |
 
 ## FEMA
@@ -659,14 +659,14 @@ A disaster claim turns your household finances into a second job. Money arrives 
 
 ## Go digital in the first week
 
-"Save every receipt" is how people end up with a shoebox. Set things up so most spending records itself. *About an hour, once.*
+"Save every receipt" is how people end up with a shoebox. Set things up so most spending records itself. *Two to three hours, once.*
 
 1. **Put everything on one or two cards.** No cash if you can help it. Card statements become your record.
 2. **Ask for emailed receipts** every time one is offered, and send them all to one email label or folder.
 3. **Photograph paper and cash receipts the same day** and drop the photo in your claim folder. These are the only receipts you have to chase.
 4. **Have your bank and card transactions flow into a spreadsheet automatically.** A bank-feed service does this. I use Tiller, a paid service that fills a Google Sheet every day. Free routes: download a CSV from each bank and card once a month, or have your AI read your statements.
 5. **Add three columns to that sheet:** bucket (household, living costs, contents, rebuild, personal), submitted date, paid date. That one sheet is now your budget and your claim record.
-6. **Reconcile once a week.** *15 minutes.* Tag the new rows and match each one to its receipt. Your AI can do the first pass.
+6. **Reconcile once a week.** *About an hour.* Tag the new rows and match each one to its receipt. Your AI can do the first pass.
 
 If you can afford a few hours of help, a bookkeeper or an organized friend doing the weekly tagging is money well spent.
 
@@ -699,7 +699,7 @@ Different money has different jobs. Track each one separately, even if it lands 
 
 Use the [money tracker](../checklists/money-tracker.csv). Every cost and every payment gets a stage: estimated, invoiced, submitted, approved, issued, received, deposited, cleared. **Only "cleared" is money you have.** See [Keep money stages separate](../playbook/tactic-money-stages.md).
 
-## A monthly money check (30 minutes)
+## A monthly money check (about an hour)
 
 Once a month, ask your AI:
 
@@ -721,7 +721,7 @@ WEB: https://marchorowitz.github.io/claim-kit/guides/build-your-team.html
 
 # Build your team
 
-Nobody tells you this part: after a disaster you become a project manager, hiring specialists you've never heard of, in a market full of people who showed up last week. Finding people you can trust is slow. Plan on **two to three weeks** of calls and interviews, and don't let anyone rush you into signing on the spot.
+Nobody tells you this part: after a disaster you become a project manager, hiring specialists you've never heard of, in a market full of people who showed up last week. Finding people you can trust is slow. Plan on **several weeks** of calls and interviews, and don't let anyone rush you into signing on the spot.
 
 Not sure who you need? Take the [2-minute questionnaire](../who-do-i-need.md). It gives you your list, in order.
 

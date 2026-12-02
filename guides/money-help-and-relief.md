@@ -1,6 +1,6 @@
 # Money help and relief
 
-Insurance is slow. These are the other places money and breathing room can come from while you wait. Each one is a short call or application, and most have deadlines, so do them in the first month.
+Insurance is slow. These are the other places money and breathing room can come from while you wait. Each one is a call or an application, and most involve waiting on hold, and most have deadlines, so do them in the first month.
 
 Rules change by disaster and by state. Use the official sites below, and ask your AI to check the current rules for your disaster.
 
@@ -8,11 +8,11 @@ Rules change by disaster and by state. Use the official sites below, and ask you
 
 | What | Time | Why bother |
 | --- | --- | --- |
-| Register with FEMA | 30–45 min | Opens the door to grants and other programs, even if you're insured |
-| Call your mortgage company | 30 min | Pause or reduce payments without late fees |
-| Ask about property tax relief | 30 min | Lower taxes on a damaged home, sometimes a refund |
-| Talk to a tax professional | 1 hour | Disaster losses can cut your tax bill, and deadlines get extended |
-| Look at an SBA disaster loan | 1–2 hours | Low-interest money, with strings. Read below first |
+| Register with FEMA | 1 hr | Opens the door to grants and other programs, even if you're insured |
+| Call your mortgage company | 1 hr, then follow-ups | Pause or reduce payments without late fees |
+| Ask about property tax relief | 1 hr, plus a form | Lower taxes on a damaged home, sometimes a refund |
+| Talk to a tax professional | 1–2 hours | Disaster losses can cut your tax bill, and deadlines get extended |
+| Look at an SBA disaster loan | Half a day to apply | Low-interest money, with strings. Read below first |
 | Call 211 | 15 min | Local help with housing, food, clothing and cash aid |
 
 ## FEMA

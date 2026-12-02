@@ -1,24 +1,24 @@
 # It just happened
 
-You don't have to understand insurance this week. You have to do a handful of things that are hard to do later. Here they are, in order, with how long each takes.
+You don't have to understand insurance this week. You have to do a handful of things that are hard to do later. Here they are, in order, with roughly how long each takes. Expect them to run over.
 
 ## Today
 
 1. **Get safe.** Nothing here matters more than you and your people.
-2. **Report the claim and write down the claim number.** *15–30 minutes.* Ask what they'll pay for right now if you can't live at home, and ask for an advance.
+2. **Report the claim and write down the claim number.** *About an hour.* Ask what they'll pay for right now if you can't live at home, and ask for an advance.
 3. **If anything is wet, call a water mitigation company today.** Mold starts within days. See [Build your team](guides/build-your-team.md).
 
 ## Days 2 and 3
 
-4. **Photograph and video everything before it's cleaned, moved or thrown out.** *1–2 hours.* Use the [photo shot list](checklists/photo-shot-list.md).
-5. **Make your spending record itself.** *1 hour, once.* Put everything on one or two cards, ask for emailed receipts, and photograph the cash ones. [How to set it up](guides/07-money-and-budget.md#go-digital-in-the-first-week).
+4. **Photograph and video everything before it's cleaned, moved or thrown out.** *Half a day.* Use the [photo shot list](checklists/photo-shot-list.md).
+5. **Make your spending record itself.** *2–3 hours, once.* Put everything on one or two cards, ask for emailed receipts, and photograph the cash ones. [How to set it up](guides/07-money-and-budget.md#go-digital-in-the-first-week).
 6. **Don't let anyone clean yet if there was smoke or ash.** Test first. See [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md).
 
 ## Days 4 to 7
 
-7. **Make one claim folder and set up your AI helper.** *45 minutes.* [Set up your AI](set-up-your-ai.md).
-8. **Ask for your full policy in writing.** *10 minutes.* [Letter](templates/letters/01-request-certified-policy.md).
-9. **Register with FEMA and call your mortgage company.** *About 1 hour.* [Money help and relief](guides/money-help-and-relief.md).
+7. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
+8. **Ask for your full policy in writing.** *15 minutes.* [Letter](templates/letters/01-request-certified-policy.md).
+9. **Register with FEMA and call your mortgage company.** *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
 10. **Find out who you need.** *2 minutes.* [Take the questionnaire](who-do-i-need.md).
 
 ## Don't do these yet
@@ -30,4 +30,4 @@ You don't have to understand insurance this week. You have to do a handful of th
 
 More detail: [The first 72 hours](guides/03-first-72-hours.md).
 
-[Do this next: the photo shot list (1–2 hrs)](checklists/photo-shot-list.md){: .do-next }
+[Do this next: the photo shot list (half a day)](checklists/photo-shot-list.md){: .do-next }

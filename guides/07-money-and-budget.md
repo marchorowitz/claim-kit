@@ -4,14 +4,14 @@ A disaster claim turns your household finances into a second job. Money arrives 
 
 ## Go digital in the first week
 
-"Save every receipt" is how people end up with a shoebox. Set things up so most spending records itself. *About an hour, once.*
+"Save every receipt" is how people end up with a shoebox. Set things up so most spending records itself. *Two to three hours, once.*
 
 1. **Put everything on one or two cards.** No cash if you can help it. Card statements become your record.
 2. **Ask for emailed receipts** every time one is offered, and send them all to one email label or folder.
 3. **Photograph paper and cash receipts the same day** and drop the photo in your claim folder. These are the only receipts you have to chase.
 4. **Have your bank and card transactions flow into a spreadsheet automatically.** A bank-feed service does this. I use Tiller, a paid service that fills a Google Sheet every day. Free routes: download a CSV from each bank and card once a month, or have your AI read your statements.
 5. **Add three columns to that sheet:** bucket (household, living costs, contents, rebuild, personal), submitted date, paid date. That one sheet is now your budget and your claim record.
-6. **Reconcile once a week.** *15 minutes.* Tag the new rows and match each one to its receipt. Your AI can do the first pass.
+6. **Reconcile once a week.** *About an hour.* Tag the new rows and match each one to its receipt. Your AI can do the first pass.
 
 If you can afford a few hours of help, a bookkeeper or an organized friend doing the weekly tagging is money well spent.
 
@@ -44,7 +44,7 @@ Different money has different jobs. Track each one separately, even if it lands 
 
 Use the [money tracker](../checklists/money-tracker.csv). Every cost and every payment gets a stage: estimated, invoiced, submitted, approved, issued, received, deposited, cleared. **Only "cleared" is money you have.** See [Keep money stages separate](../playbook/tactic-money-stages.md).
 
-## A monthly money check (30 minutes)
+## A monthly money check (about an hour)
 
 Once a month, ask your AI:
 
