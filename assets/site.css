@@ -184,3 +184,7 @@ article blockquote.note-quote{background:var(--warn-soft);border-color:transpare
 footer.page-end{border-bottom:0}
 
 .cheer{margin:0 0 4px;font-size:16px;color:var(--muted);font-style:italic}
+/* feedback gets its card back; the disclaimer stays quiet below it */
+.page-end .feedback{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.page-end .feedback strong{font-size:19px}
+.page-end .feedback p{color:var(--ink)}
