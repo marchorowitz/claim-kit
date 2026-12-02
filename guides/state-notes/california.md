@@ -4,6 +4,8 @@
 
 ## Rules worth knowing about
 
+- **Wildfire smoke damage (new in 2027).** The Smoke Damage Recovery Act (AB 1795) and its companion AB 1642 were signed in September 2026 and take effect January 1, 2027. For homes that survive inside a wildfire impact zone, they create a presumption that smoke damage came from the wildfire, address the insurer's responsibility for necessary testing, set an inspection timeline, and tie the end of living-cost payments to the home being restored and cleared to live in. As written they apply to claims arising on or after the effective date, so they may not cover an earlier fire. Ask an attorney whether they reach your claim, and read the [Department of Insurance](https://www.insurance.ca.gov) guidance. *Checked December 2026.*
+
 - **Fair claims practices** (California Code of Regulations, Title 10, §2695 and following) set time limits for insurers: for example, acknowledging and responding to your communications, and accepting or denying a claim after receiving proof of claim. Ask your AI to find the current text and add the deadlines to your tracker.
 - **Time to collect full replacement cost** after a declared state of emergency is longer than in an ordinary claim (Insurance Code §2051.5). Check the current length before assuming any deadline.
 - **ALE after a declared state of emergency** has a minimum duration, plus extensions when delays are outside your control (Insurance Code §2060). Ask for any extension in writing, before your ALE runs out.
