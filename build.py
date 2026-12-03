@@ -436,7 +436,7 @@ def main():
         lis.append('<li><a href="%s.html">%s<span class="d">%s</span><span class="time">%s</span></a></li>'
                    % (s, html.escape(title), html.escape(GUIDE_BLURBS[s]), html.escape(time)))
     lis.append('<li><a href="state-notes/index.html">Your state\'s rules<span class="d">Pick your state for deadlines and local help.</span></a></li>')
-    gmd = ("# Guides\n\nEvery guide, in the order most people need them. Want just the next step? "
+    gmd = ("# Guides\n\nEvery claim, insurer, adjuster and state is different. These guides give you the structure; your AI and your experts help you fit it to your claim.\n\nEvery guide, in the order most people need them. Want just the next step? "
            "Use the [roadmap](../roadmap.md).\n\n<ul class=\"cards rich\">%s</ul>\n" % "".join(lis))
     gp = os.path.join(ROOT, "guides", "README.md")
     open(gp, "w", encoding="utf-8").write(gmd)

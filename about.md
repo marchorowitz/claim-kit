@@ -16,6 +16,8 @@ I started using AI to keep up. It sorted thousands of photos, read the policy wi
 
 I've watched neighbors go back into homes that were never properly tested or cleaned, because they were worn out and didn't know they could ask for more. Insurers can't have it both ways: they can't sell you a promise and then make keeping it your full-time job.
 
+Every claim is different. Every disagreement has its own details, every insurer and every adjuster works a little differently, and every state has its own laws. It's a complicated system. But nobody should have to walk into it blind and dazed, learning a whole new field with no guidebook, at the worst moment of their life. Claim Kit won't make your claim simple. It gives you a solid structure to run it from, so you can keep it moving and not get lowballed or steamrolled.
+
 Disasters are getting more common, and insurance is getting harder to hold on to. A lot of us are going to go through this. I think the tools now exist for regular people to stand on level ground with a claims department. Claim Kit is my attempt to hand those tools to the next family, for free.
 
 ## What it is, and isn't
