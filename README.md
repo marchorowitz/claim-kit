@@ -72,7 +72,15 @@ Your AI can work with you in Spanish, Chinese, Korean, Armenian, Tagalog, Vietna
 
 ## Privacy
 
-Your claim file is full of private information. Before uploading documents to any AI service, check its privacy settings and whether it uses your data for training. If that matters to you, use an AI that runs on your own computer. **Never** put your own policy numbers, addresses or account details into the shared playbook.
+To do this work, your AI will see private things: your policy, photos of your home, receipts, bank statements, letters from your insurer. That's the point. It can't organize what it can't see. So treat your AI account like your bank account:
+
+- **Lock it down.** A strong password you don't use anywhere else, plus two-step sign-in or a passkey.
+- **Turn off training.** In your AI's privacy or data settings, turn off the option that lets it use your chats to train its models.
+- **Keep it in one place.** Put your claim in one project or folder, and only share it with people you'd hand the paper file to.
+- **Leave out what it doesn't need.** Full Social Security, card and bank account numbers almost never help. Black them out, or keep the last four digits.
+- **Want more control?** An AI that runs on your own computer keeps everything off the internet. It takes more setup.
+
+One exception: the shared playbook is public. When you add what worked for you, leave out your name, address, policy numbers and account details.
 
 ## Contribute
 
