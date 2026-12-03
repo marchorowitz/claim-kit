@@ -1,5 +1,5 @@
 CLAIM KIT: the whole kit in one file
-https://marchorowitz.github.io/claim-kit/
+https://theclaimkit.com/
 Free, open source (CC BY-SA 4.0). Self-help, not legal advice.
 
 
@@ -9,36 +9,36 @@ Read the instructions first. After that you do not need the whole file for every
 find the one section that matches what the user is asking and work from that. Each section is also
 available on its own at the address beside it.
 
-0. INSTRUCTIONS FOR THE AI  https://marchorowitz.github.io/claim-kit/SYSTEM_PROMPT.md
-1. It just happened  https://marchorowitz.github.io/claim-kit/first-week.md
-2. I'm in the middle of a claim  https://marchorowitz.github.io/claim-kit/mid-claim.md
-3. Nothing's happened yet  https://marchorowitz.github.io/claim-kit/before.md
-4. Insurance checkup: is your coverage good enough?  https://marchorowitz.github.io/claim-kit/guides/02-insurance-checkup.md
-5. Shopping for home insurance  https://marchorowitz.github.io/claim-kit/guides/01-shopping-for-insurance.md
-6. The first 72 hours  https://marchorowitz.github.io/claim-kit/guides/03-first-72-hours.md
-7. Set up your claim file  https://marchorowitz.github.io/claim-kit/guides/05-organize-your-claim-file.md
-8. Understand your policy  https://marchorowitz.github.io/claim-kit/guides/04-understand-your-policy.md
-9. ALE: getting your living costs paid  https://marchorowitz.github.io/claim-kit/guides/06-ale.md
-10. Money help and relief  https://marchorowitz.github.io/claim-kit/guides/money-help-and-relief.md
-11. Money: budgeting through a claim  https://marchorowitz.github.io/claim-kit/guides/07-money-and-budget.md
-12. Build your team  https://marchorowitz.github.io/claim-kit/guides/build-your-team.md
-13. Smoke, water, mold and toxins in a standing home  https://marchorowitz.github.io/claim-kit/guides/10-smoke-water-and-mold.md
-14. The contents inventory  https://marchorowitz.github.io/claim-kit/guides/08-contents-inventory.md
-15. Working with your adjuster  https://marchorowitz.github.io/claim-kit/guides/09-working-with-your-adjuster.md
-16. Warning signs  https://marchorowitz.github.io/claim-kit/guides/warning-signs.md
-17. When to get help, and from whom  https://marchorowitz.github.io/claim-kit/guides/11-when-to-get-help.md
-18. State notes: California  https://marchorowitz.github.io/claim-kit/guides/state-notes/california.md
-19. Request a certified copy of your policy  https://marchorowitz.github.io/claim-kit/templates/letters/01-request-certified-policy.md
-20. Ask for a written explanation of a denial or partial payment  https://marchorowitz.github.io/claim-kit/templates/letters/02-request-written-explanation.md
-21. Ask for more time on the contents inventory  https://marchorowitz.github.io/claim-kit/templates/letters/03-contents-inventory-extension.md
-22. ALE submission cover letter  https://marchorowitz.github.io/claim-kit/templates/letters/04-ale-submission-cover.md
-23. Ask for a re-inspection or scope change  https://marchorowitz.github.io/claim-kit/templates/letters/05-scope-reinspection.md
-24. Same-day recap after a phone call  https://marchorowitz.github.io/claim-kit/templates/letters/06-call-recap.md
-25. Ask for code upgrade (ordinance or law) coverage  https://marchorowitz.github.io/claim-kit/templates/letters/07-code-upgrade-request.md
-26. Ask for independent testing and clearance testing (standing homes)  https://marchorowitz.github.io/claim-kit/templates/letters/08-testing-and-clearance-request.md
-27. Request a release plan from your mortgage company  https://marchorowitz.github.io/claim-kit/templates/letters/09-mortgage-release-plan.md
-28. Documents to collect  https://marchorowitz.github.io/claim-kit/checklists/documents-to-collect.md
-29. Photo and video shot list  https://marchorowitz.github.io/claim-kit/checklists/photo-shot-list.md
+0. INSTRUCTIONS FOR THE AI  https://theclaimkit.com/SYSTEM_PROMPT.md
+1. It just happened  https://theclaimkit.com/first-week.md
+2. I'm in the middle of a claim  https://theclaimkit.com/mid-claim.md
+3. Nothing's happened yet  https://theclaimkit.com/before.md
+4. Insurance checkup: is your coverage good enough?  https://theclaimkit.com/guides/02-insurance-checkup.md
+5. Shopping for home insurance  https://theclaimkit.com/guides/01-shopping-for-insurance.md
+6. The first 72 hours  https://theclaimkit.com/guides/03-first-72-hours.md
+7. Set up your claim file  https://theclaimkit.com/guides/05-organize-your-claim-file.md
+8. Understand your policy  https://theclaimkit.com/guides/04-understand-your-policy.md
+9. ALE: getting your living costs paid  https://theclaimkit.com/guides/06-ale.md
+10. Money help and relief  https://theclaimkit.com/guides/money-help-and-relief.md
+11. Money: budgeting through a claim  https://theclaimkit.com/guides/07-money-and-budget.md
+12. Build your team  https://theclaimkit.com/guides/build-your-team.md
+13. Smoke, water, mold and toxins in a standing home  https://theclaimkit.com/guides/10-smoke-water-and-mold.md
+14. The contents inventory  https://theclaimkit.com/guides/08-contents-inventory.md
+15. Working with your adjuster  https://theclaimkit.com/guides/09-working-with-your-adjuster.md
+16. Warning signs  https://theclaimkit.com/guides/warning-signs.md
+17. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
+18. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
+19. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
+20. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
+21. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
+22. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
+23. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
+24. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
+25. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
+26. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
+27. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
+28. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
+29. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
 ======================================================================
 
 ======================================================================
@@ -156,7 +156,7 @@ Then give me a short, numbered plan for the next two weeks.
 
 ======================================================================
 SECTION 1  FILE: first-week.md
-WEB: https://marchorowitz.github.io/claim-kit/first-week.html
+WEB: https://theclaimkit.com/first-week.html
 ======================================================================
 
 # It just happened
@@ -196,7 +196,7 @@ More detail: [The first 72 hours](guides/03-first-72-hours.md).
 
 ======================================================================
 SECTION 2  FILE: mid-claim.md
-WEB: https://marchorowitz.github.io/claim-kit/mid-claim.html
+WEB: https://theclaimkit.com/mid-claim.html
 ======================================================================
 
 # I'm in the middle of a claim
@@ -229,7 +229,7 @@ Once your AI is [set up](set-up-your-ai.md) and can see your folder, paste this:
 
 ======================================================================
 SECTION 3  FILE: before.md
-WEB: https://marchorowitz.github.io/claim-kit/before.html
+WEB: https://theclaimkit.com/before.html
 ======================================================================
 
 # Nothing's happened yet
@@ -265,7 +265,7 @@ Take a slow video of every room, with the closets and drawers open. *About an ho
 
 ======================================================================
 SECTION 4  FILE: guides/02-insurance-checkup.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/02-insurance-checkup.html
+WEB: https://theclaimkit.com/guides/02-insurance-checkup.html
 ======================================================================
 
 # Insurance checkup: is your coverage good enough?
@@ -308,7 +308,7 @@ Upload your declarations page and full policy, then work through these with your
 
 ======================================================================
 SECTION 5  FILE: guides/01-shopping-for-insurance.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/01-shopping-for-insurance.html
+WEB: https://theclaimkit.com/guides/01-shopping-for-insurance.html
 ======================================================================
 
 # Shopping for home insurance
@@ -358,7 +358,7 @@ In high-risk areas, private insurers may decline or not renew you. Most states h
 
 ======================================================================
 SECTION 6  FILE: guides/03-first-72-hours.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/03-first-72-hours.html
+WEB: https://theclaimkit.com/guides/03-first-72-hours.html
 ======================================================================
 
 # The first 72 hours
@@ -417,7 +417,7 @@ Yes, this opens a bigger conversation earlier than you'd like. It's still easier
 
 ======================================================================
 SECTION 7  FILE: guides/05-organize-your-claim-file.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/05-organize-your-claim-file.html
+WEB: https://theclaimkit.com/guides/05-organize-your-claim-file.html
 ======================================================================
 
 # Set up your claim file
@@ -499,7 +499,7 @@ Spreadsheet templates are in [`checklists/`](../checklists/):
 
 ======================================================================
 SECTION 8  FILE: guides/04-understand-your-policy.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/04-understand-your-policy.html
+WEB: https://theclaimkit.com/guides/04-understand-your-policy.html
 ======================================================================
 
 # Understand your policy
@@ -598,7 +598,7 @@ Get the building department's requirements **in writing** and send them to your 
 
 ======================================================================
 SECTION 9  FILE: guides/06-ale.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/06-ale.html
+WEB: https://theclaimkit.com/guides/06-ale.html
 ======================================================================
 
 # ALE: getting your living costs paid
@@ -651,7 +651,7 @@ This part is a grind: small receipts, every month, for a long time. Even with a 
 
 ======================================================================
 SECTION 10  FILE: guides/money-help-and-relief.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/money-help-and-relief.html
+WEB: https://theclaimkit.com/guides/money-help-and-relief.html
 ======================================================================
 
 # Money help and relief
@@ -797,7 +797,7 @@ Log every dollar by where it came from: insurance, FEMA, loan, grant, donation. 
 
 ======================================================================
 SECTION 11  FILE: guides/07-money-and-budget.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/07-money-and-budget.html
+WEB: https://theclaimkit.com/guides/07-money-and-budget.html
 ======================================================================
 
 # Money: budgeting through a claim
@@ -872,7 +872,7 @@ A claim is closer to a job than a chore. Expect it to take real hours every week
 
 ======================================================================
 SECTION 12  FILE: guides/build-your-team.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/build-your-team.html
+WEB: https://theclaimkit.com/guides/build-your-team.html
 ======================================================================
 
 # Build your team
@@ -1039,7 +1039,7 @@ A listing in a directory isn't an endorsement. Always check the license yourself
 
 ======================================================================
 SECTION 13  FILE: guides/10-smoke-water-and-mold.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/10-smoke-water-and-mold.html
+WEB: https://theclaimkit.com/guides/10-smoke-water-and-mold.html
 ======================================================================
 
 # Smoke, water, mold and toxins in a standing home
@@ -1094,7 +1094,7 @@ Water damage comes with many disasters, and with fires too: fire hoses, sprinkle
 
 ======================================================================
 SECTION 14  FILE: guides/08-contents-inventory.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/08-contents-inventory.html
+WEB: https://theclaimkit.com/guides/08-contents-inventory.html
 ======================================================================
 
 # The contents inventory
@@ -1302,7 +1302,7 @@ You're rebuilding the list from memory and records. Work through these in order,
 
 ======================================================================
 SECTION 15  FILE: guides/09-working-with-your-adjuster.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/09-working-with-your-adjuster.html
+WEB: https://theclaimkit.com/guides/09-working-with-your-adjuster.html
 ======================================================================
 
 # Working with your adjuster
@@ -1352,7 +1352,7 @@ It's frustrating, and it's common. After a big disaster, insurers bring in tempo
 
 ======================================================================
 SECTION 16  FILE: guides/warning-signs.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/warning-signs.html
+WEB: https://theclaimkit.com/guides/warning-signs.html
 ======================================================================
 
 # Warning signs
@@ -1405,7 +1405,7 @@ You can also file a free complaint with your state's department of insurance. It
 
 ======================================================================
 SECTION 17  FILE: guides/11-when-to-get-help.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/11-when-to-get-help.html
+WEB: https://theclaimkit.com/guides/11-when-to-get-help.html
 ======================================================================
 
 # When to get help, and from whom
@@ -1441,7 +1441,7 @@ Most policies have an **appraisal** clause for disputes over the **amount** of t
 
 ======================================================================
 SECTION 18  FILE: guides/state-notes/california.md
-WEB: https://marchorowitz.github.io/claim-kit/guides/state-notes/california.html
+WEB: https://theclaimkit.com/guides/state-notes/california.html
 ======================================================================
 
 # State notes: California
@@ -1469,7 +1469,7 @@ WEB: https://marchorowitz.github.io/claim-kit/guides/state-notes/california.html
 
 ======================================================================
 SECTION 19  FILE: templates/letters/01-request-certified-policy.md
-WEB: https://marchorowitz.github.io/claim-kit/templates/letters/01-request-certified-policy.html
+WEB: https://theclaimkit.com/templates/letters/01-request-certified-policy.html
 ======================================================================
 
 # Request a certified copy of your policy
@@ -1491,7 +1491,7 @@ Thank you,
 
 ======================================================================
 SECTION 20  FILE: templates/letters/02-request-written-explanation.md
-WEB: https://marchorowitz.github.io/claim-kit/templates/letters/02-request-written-explanation.html
+WEB: https://theclaimkit.com/templates/letters/02-request-written-explanation.html
 ======================================================================
 
 # Ask for a written explanation of a denial or partial payment
@@ -1522,7 +1522,7 @@ Thank you,
 
 ======================================================================
 SECTION 21  FILE: templates/letters/03-contents-inventory-extension.md
-WEB: https://marchorowitz.github.io/claim-kit/templates/letters/03-contents-inventory-extension.html
+WEB: https://theclaimkit.com/templates/letters/03-contents-inventory-extension.html
 ======================================================================
 
 # Ask for more time on the contents inventory
@@ -1545,7 +1545,7 @@ Thank you,
 
 ======================================================================
 SECTION 22  FILE: templates/letters/04-ale-submission-cover.md
-WEB: https://marchorowitz.github.io/claim-kit/templates/letters/04-ale-submission-cover.html
+WEB: https://theclaimkit.com/templates/letters/04-ale-submission-cover.html
 ======================================================================
 
 # ALE submission cover letter
@@ -1574,7 +1574,7 @@ Thank you,
 
 ======================================================================
 SECTION 23  FILE: templates/letters/05-scope-reinspection.md
-WEB: https://marchorowitz.github.io/claim-kit/templates/letters/05-scope-reinspection.html
+WEB: https://theclaimkit.com/templates/letters/05-scope-reinspection.html
 ======================================================================
 
 # Ask for a re-inspection or scope change
@@ -1603,7 +1603,7 @@ Thank you,
 
 ======================================================================
 SECTION 24  FILE: templates/letters/06-call-recap.md
-WEB: https://marchorowitz.github.io/claim-kit/templates/letters/06-call-recap.html
+WEB: https://theclaimkit.com/templates/letters/06-call-recap.html
 ======================================================================
 
 # Same-day recap after a phone call
@@ -1630,7 +1630,7 @@ Thank you,
 
 ======================================================================
 SECTION 25  FILE: templates/letters/07-code-upgrade-request.md
-WEB: https://marchorowitz.github.io/claim-kit/templates/letters/07-code-upgrade-request.html
+WEB: https://theclaimkit.com/templates/letters/07-code-upgrade-request.html
 ======================================================================
 
 # Ask for code upgrade (ordinance or law) coverage
@@ -1654,7 +1654,7 @@ Thank you,
 
 ======================================================================
 SECTION 26  FILE: templates/letters/08-testing-and-clearance-request.md
-WEB: https://marchorowitz.github.io/claim-kit/templates/letters/08-testing-and-clearance-request.html
+WEB: https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.html
 ======================================================================
 
 # Ask for independent testing and clearance testing (standing homes)
@@ -1678,7 +1678,7 @@ Thank you,
 
 ======================================================================
 SECTION 27  FILE: templates/letters/09-mortgage-release-plan.md
-WEB: https://marchorowitz.github.io/claim-kit/templates/letters/09-mortgage-release-plan.html
+WEB: https://theclaimkit.com/templates/letters/09-mortgage-release-plan.html
 ======================================================================
 
 # Request a release plan from your mortgage company
@@ -1743,7 +1743,7 @@ Thank you,
 
 ======================================================================
 SECTION 28  FILE: checklists/documents-to-collect.md
-WEB: https://marchorowitz.github.io/claim-kit/checklists/documents-to-collect.html
+WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 ======================================================================
 
 # Documents to collect
@@ -1764,7 +1764,7 @@ WEB: https://marchorowitz.github.io/claim-kit/checklists/documents-to-collect.ht
 
 ======================================================================
 SECTION 29  FILE: checklists/photo-shot-list.md
-WEB: https://marchorowitz.github.io/claim-kit/checklists/photo-shot-list.html
+WEB: https://theclaimkit.com/checklists/photo-shot-list.html
 ======================================================================
 
 # Photo and video shot list
@@ -1808,11 +1808,11 @@ This list documents the house and the damage. Photos of your belongings for the 
 TRACKERS (download and copy into the claim folder)
 ======================================================================
 
-https://marchorowitz.github.io/claim-kit/checklists/ale-log.csv
-https://marchorowitz.github.io/claim-kit/checklists/communications-log.csv
-https://marchorowitz.github.io/claim-kit/checklists/contents-inventory.xlsx
-https://marchorowitz.github.io/claim-kit/checklists/deadline-tracker.csv
-https://marchorowitz.github.io/claim-kit/checklists/money-tracker.csv
-https://marchorowitz.github.io/claim-kit/checklists/team-interview-log.csv
-https://marchorowitz.github.io/claim-kit/checklists/test-results-by-location.csv
-https://marchorowitz.github.io/claim-kit/checklists/warning-signs-log.csv
+https://theclaimkit.com/checklists/ale-log.csv
+https://theclaimkit.com/checklists/communications-log.csv
+https://theclaimkit.com/checklists/contents-inventory.xlsx
+https://theclaimkit.com/checklists/deadline-tracker.csv
+https://theclaimkit.com/checklists/money-tracker.csv
+https://theclaimkit.com/checklists/team-interview-log.csv
+https://theclaimkit.com/checklists/test-results-by-location.csv
+https://theclaimkit.com/checklists/warning-signs-log.csv

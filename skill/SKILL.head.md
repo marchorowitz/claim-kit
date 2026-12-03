@@ -5,7 +5,7 @@ description: Help with a home insurance claim after a fire, flood or storm. Orga
 
 # Claim Kit
 
-This skill bundles Claim Kit (https://marchorowitz.github.io/claim-kit/), a free, open-source toolkit. The instructions below are written by the user, to you.
+This skill bundles Claim Kit (https://theclaimkit.com/), a free, open-source toolkit. The instructions below are written by the user, to you.
 
 ## Files in this skill
 

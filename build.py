@@ -11,7 +11,7 @@ import markdown
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 REPO = "https://github.com/marchorowitz/claim-kit"
-SITE = "https://marchorowitz.github.io/claim-kit/"
+SITE = "https://theclaimkit.com/"
 
 GUIDES = [  # (file, short title, phase, how long it takes)
     ("02-insurance-checkup", "Insurance checkup", "Before anything happens", "1–2 hours the first time, then 30 minutes a year"),
