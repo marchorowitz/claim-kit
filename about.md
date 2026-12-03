@@ -45,7 +45,7 @@ Advisors give feedback on the kit. They don't represent or advise the people who
 
 ## Contact
 
-Email me at **hello@theclaimkit.com**. I can't advise on individual claims, but I read everything.
+Email me at [hello@theclaimkit.com](mailto:hello@theclaimkit.com). I can't advise on individual claims, but I read everything.
 
 If Claim Kit helped you, or something in it is wrong, [tell me here](https://docs.google.com/forms/d/e/1FAIpQLSdC4QCeAP7FX6S5CeoAx4HvMq7E2kkfbRTBdYJAyuo-njyuXg/viewform?usp=pp_url&entry.1316754273=About) or [add what worked for you](CONTRIBUTING.md).
 
