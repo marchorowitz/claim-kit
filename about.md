@@ -27,7 +27,13 @@ Disasters are getting more common, and insurance is getting harder to hold on to
 
 ## About me
 
-I've been making art for 25 years: painting, performance, and projects that get strangers to do things together. My work is in the collections of the Getty and Fondation Louis Vuitton, and I've given talks at Yale, Stanford, Berkeley, the Getty Research Institute and TEDx Lake Como. This is the most useful thing I've made.
+I'm an artist with a business degree. I studied marketing at Indiana University's Kelley School of Business, got my MFA at USC, and later taught there, at Otis and at California College of the Arts.
+
+For more than 20 years my work has been about getting ordinary people to take part in big systems. I slipped my phone number into a Crate & Barrel catalog and spent a year having dinner with the strangers who called. I let online voters run my life for a month. I co-created and starred in a $55 million Nissan campaign that started with a week I spent living in a Sentra. I've written strategy for brands through my own creative agency, IRL, and my work is in the collections of the Getty and Fondation Louis Vuitton.
+
+Since 2024 I've been in OpenAI's Artist Program, testing AI tools before they're released. I've lectured on art after AI at the Getty Research Institute, and I've given talks at Yale, Stanford, Berkeley and TEDx Lake Como.
+
+This is the most useful thing I've made.
 
 ## Advisors
 
