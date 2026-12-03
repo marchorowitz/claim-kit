@@ -2,6 +2,8 @@
 
 **Two to three hours, once.** Your AI does the sorting, tracking and drafting. You make every decision.
 
+**Works in your language.** Write or talk to your AI in Spanish, Chinese, Korean, Armenian, Tagalog, Vietnamese or any language it speaks, and it answers in that language. Claim Kit's instructions tell it to. [More languages](read-in-your-language.md)
+
 ## Who does what
 
 | Your AI does | You do |
