@@ -61,7 +61,21 @@ This is common after a big disaster, and it has more exits than it first appears
 
 - **Actual cash value (ACV)** = replacement cost minus depreciation (wear and tear, age).
 - **Replacement cost value (RCV)** = what it costs to replace new, with no depreciation.
-- With an RCV policy, insurers often pay ACV first and **hold back depreciation** until you repair or replace. That held-back money is usually **recoverable**. Keep proof of what you rebuilt and bought, and claim it before the deadline.
+- With an RCV policy, insurers often pay ACV first and **hold back depreciation** until you repair or replace. That held-back money is usually **recoverable**. On a big claim it can be a large share of what you're owed.
+
+## Getting held-back depreciation back {#depreciation}
+
+You collect it near the end, but you set it up now.
+
+**Do these early:**
+
+1. **Ask how much they're holding back.** In writing, for the house and for contents, and what proof they need to release it.
+2. **Find the deadline.** Your policy says how long you have to repair or replace. Some states set a minimum, longer after a declared disaster. See [your state's rules](state-notes/). Ask for an extension in writing before it runs out.
+3. **Keep proof of every replacement:** receipts, order confirmations, card statements, contractor invoices. Note which inventory item each one replaces.
+
+**Then collect in batches.** After a round of buying, or a finished phase of repairs, send the insurer a list: the inventory item, what you bought, what you paid, and the proof. Ask whether a replacement that isn't identical still counts. It often does.
+
+> Here are my replacement purchases and my contents inventory. Match each purchase to an inventory line, total the depreciation that should now be released, and draft a short request to my adjuster with the list attached.
 
 ## What triggers code upgrades
 

@@ -13,7 +13,7 @@ You don't need to have it all figured out. You need to do a few things that are 
 7. **Don't throw anything away** until the adjuster has seen it or agreed in writing that you can.
 8. **Request a certified copy of your full policy** ([letter](../templates/letters/01-request-certified-policy.md)).
 9. **Start one claim folder** and one notebook or notes file. See [Set up your claim file](05-organize-your-claim-file.md).
-10. **Keep every receipt** from now on, for everything. Sort it later.
+10. **Keep every receipt** from now on, for everything, including what you buy to replace things. Those receipts get you [held-back depreciation](04-understand-your-policy.md#depreciation) later. Sort it later.
 
 ## Don't do these yet
 

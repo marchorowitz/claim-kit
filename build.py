@@ -71,7 +71,7 @@ PHASES = [
     ("Rebuild or return", "Getting the work done right, and getting paid in full for it.", [
         ("Get your own repair estimate", "3–6 weeks", "guides/build-your-team.html#contractor"),
         ("Ask for code upgrades", "1–2 hrs", "templates/letters/07-code-upgrade-request.html"),
-        ("Collect the depreciation they held back", "2 hrs, per batch", "guides/04-understand-your-policy.html"),
+        ("Collect the depreciation they held back", "2 hrs, per batch", "guides/04-understand-your-policy.html#depreciation"),
         ("Get your mortgage company to release the money", "1 hr, then many follow-ups", "guides/money-help-and-relief.html#your-mortgage"),
         ("Pass clearance testing before you move back", "Weeks", "guides/10-smoke-water-and-mold.html"),
     ]),
