@@ -33,7 +33,7 @@ I've been making art for 25 years: painting, performance, and projects that get 
 
 Claim Kit is getting an informal group of advisors: people who do this work for a living and tell me when I've got something wrong.
 
-- **Michael S. Davenport,** Attorney at Law, Law Office of Michael Davenport, P.C. A trial attorney with more than twenty years in practice, including insurance claims on the policyholder's side.
+- **Michael S. Davenport,** Attorney at Law, Law Office of Michael Davenport, P.C. A trial attorney with 35 years in practice, including insurance claims on the policyholder's side.
 
 Advisors give feedback on the kit. They don't represent or advise the people who use it, and any mistakes here are mine.
 
