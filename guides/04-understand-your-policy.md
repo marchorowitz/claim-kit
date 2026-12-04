@@ -64,6 +64,8 @@ This is common after a big disaster, and it has more exits than it first appears
 
 You collect it near the end, but you set it up now.
 
+**First, check whether it's worth it.** Collecting depreciation can mean months of matching receipts to inventory lines. It only pays if there's room left under your limit. If what you've already been paid reaches your limit for that coverage (Coverage C for contents, A for the house), the policy won't pay more however many receipts you send, so skip this. Ask your adjuster in writing: "How much depreciation is being held back, and how much room is left under my limit?" If the room is small, weigh it against the hours.
+
 **Do these early:**
 
 1. **Ask how much they're holding back.** In writing, for the house and for contents, and what proof they need to release it.
