@@ -29,7 +29,7 @@ Your AI can watch for these if you ask it to. Claim Kit's instructions tell it t
 | **Living costs cut off early*** | Housing payments stop while the home still isn't livable | Object in writing right away and ask for the policy language. Check your state's rules |
 | **Pressure to sign*** | A release, a "final" payment, or a deadline to accept | Don't sign. Ask what rights you'd give up. Get advice first |
 | **The policy misquoted*** | The insurer's description of your coverage doesn't match the policy | Quote the actual language back, with the page number |
-| **The clock running out*** | Your policy's deadline to sue is within a few months | Talk to an attorney now. This one can't wait |
+| **The clock running out*** | Your policy's deadline to sue is within a few months | Talk to an attorney now, and ask about a [tolling agreement](11-when-to-get-help.md#deadline-to-sue). This one can't wait |
 | **Accusations*** | A "reservation of rights" letter, a request to be examined under oath, or hints of fraud | Stop and get an attorney before you respond |
 
 Starred signs are the ones to act on immediately.

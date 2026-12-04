@@ -121,7 +121,7 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - **My real dwelling limit.** Read every endorsement, including state-specific ones, and tell me the most the policy can pay for this loss: extended replacement cost, any increase for a declared catastrophe, inflation guard, code upgrades and debris removal. Show the math and quote each clause. Tell me to get it confirmed in writing.
 - Limits I may be close to, and coverages I haven't claimed yet (debris removal, code upgrades, trees and landscaping, other structures, food spoilage, extended replacement cost)
 - ALE costs I'm paying that I haven't submitted
-- A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it.
+- A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it, including whether to ask the insurer for a written tolling agreement. Never tell me the deadline is paused or extended unless I have that in writing.
 - **The insurer's repair estimate.** When I share it, go room by room: check their measurements against mine, which surfaces are included and which are missing or partial (check square feet against the room's size), "clean" or "seal" where my testing report says remove, materials that don't match what I had, and prices below my contractor's quotes. Give me a table with the biggest gaps first and questions for the adjuster. Say so if you can't read a line
 - Signs I may need a public adjuster, an attorney or an appraisal: big gaps between estimates, repeated delays, refusals to explain, or pressure to settle quickly
 
@@ -652,7 +652,7 @@ Get the building department's requirements **in writing** and send them to your 
 
 - **Duties after loss:** what you must do and by when (notice, protecting the property, inventory, proof of loss, recorded statement or examination under oath)
 - **Proof of loss:** whether one is required, and the deadline
-- **Suit against us / legal action against us:** how long you have to sue. Can be as short as one or two years. **Ask an attorney about this early.**
+- **Suit against us / legal action against us:** how long you have to sue. Can be as short as one or two years. **Ask an attorney about this early,** and about a [tolling agreement](11-when-to-get-help.md#deadline-to-sue) if the date is getting close.
 - **Appraisal:** a process for settling disagreements over the **amount** of loss
 - **Exclusions:** flood, earth movement and mold are common. Smoke, ash and soot damage from a wildfire is usually covered as fire.
 - **Deductible:** one per occurrence, or a special percentage deductible for wildfire, wind or hurricane
@@ -1525,7 +1525,7 @@ Your AI can watch for these if you ask it to. Claim Kit's instructions tell it t
 | **Living costs cut off early*** | Housing payments stop while the home still isn't livable | Object in writing right away and ask for the policy language. Check your state's rules |
 | **Pressure to sign*** | A release, a "final" payment, or a deadline to accept | Don't sign. Ask what rights you'd give up. Get advice first |
 | **The policy misquoted*** | The insurer's description of your coverage doesn't match the policy | Quote the actual language back, with the page number |
-| **The clock running out*** | Your policy's deadline to sue is within a few months | Talk to an attorney now. This one can't wait |
+| **The clock running out*** | Your policy's deadline to sue is within a few months | Talk to an attorney now, and ask about a [tolling agreement](11-when-to-get-help.md#deadline-to-sue). This one can't wait |
 | **Accusations*** | A "reservation of rights" letter, a request to be examined under oath, or hints of fraud | Stop and get an attorney before you respond |
 
 Starred signs are the ones to act on immediately.
@@ -1570,6 +1570,18 @@ Claim Kit helps you do a lot yourself. Some situations need a professional. Know
 | **State department of insurance** | Takes complaints about how a claim is handled; free | Free |
 | **Nonprofits** | Free guidance and community support. [United Policyholders](https://uphelp.org) runs "Roadmap to Recovery" programs after disasters | Free |
 
+## The deadline to sue, and tolling agreements {#deadline-to-sue}
+
+Your policy sets a deadline for suing the insurer. Look for "suit against us" or "legal action against us." It can be as short as one year from the loss. Some states give you longer after a declared disaster. Miss it and you can lose the right to sue, even if the claim is still open and everyone is being friendly.
+
+Three things to know:
+
+- **An open claim doesn't stop the clock.** In some states the clock pauses while the insurer is still deciding. The rules for when it stops and restarts are technical, so don't count the days yourself.
+- **A tolling agreement pauses it on paper.** It's a short written agreement, signed by you and the insurer, that pauses or extends the deadline while you keep working the claim. Insurers often agree, because the other choice is being sued now.
+- **It has to be in writing and signed.** An adjuster saying "don't worry about the deadline" on the phone protects nothing.
+
+**Talk to a policyholder attorney about this, months before the deadline.** They can tell you your real date, ask the insurer for a tolling agreement, and check its wording: which claims it covers, when it starts, and how it ends. If the insurer won't sign one, the attorney can file in time.
+
 ## Appraisal
 
 Most policies have an **appraisal** clause for disputes over the **amount** of the loss, not whether something is covered. Each side picks an appraiser, and they pick an umpire. It can be faster than a lawsuit, but it has costs and consequences. Talk to a professional before invoking it.
@@ -1593,6 +1605,7 @@ WEB: https://theclaimkit.com/guides/state-notes/california.html
 
 - **Fair claims practices** (California Code of Regulations, Title 10, §2695 and following) set time limits for insurers: for example, acknowledging and responding to your communications, and accepting or denying a claim after receiving proof of claim. Ask your AI to find the current text and add the deadlines to your tracker.
 - **Time to collect full replacement cost** after a declared state of emergency is longer than in an ordinary claim (Insurance Code §2051.5). Check the current length before assuming any deadline.
+- **Deadline to sue your insurer:** the standard policy gives you 12 months from the loss, or 24 months when the loss is tied to a declared state of emergency (Insurance Code §2071). The clock can pause while the insurer is still deciding your claim, and those rules are technical. Have an attorney confirm your date, and ask about a [tolling agreement](../11-when-to-get-help.md#deadline-to-sue) well before it.
 - **ALE after a declared state of emergency** has a minimum duration, plus extensions when delays are outside your control (Insurance Code §2060). Ask for any extension in writing, before your ALE runs out.
 - **Contents after a declared disaster:** insurers must offer an advance payment on contents without a full itemized inventory in many total-loss cases, and must accept an inventory in a reasonable format rather than only their own form. The percentages and caps were changed in 2025. Check the current numbers.
 - **Complaints:** the California Department of Insurance takes complaints about claim handling, free: 1-800-927-4357, [insurance.ca.gov](https://www.insurance.ca.gov).

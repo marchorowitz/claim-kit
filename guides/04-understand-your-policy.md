@@ -93,7 +93,7 @@ Get the building department's requirements **in writing** and send them to your 
 
 - **Duties after loss:** what you must do and by when (notice, protecting the property, inventory, proof of loss, recorded statement or examination under oath)
 - **Proof of loss:** whether one is required, and the deadline
-- **Suit against us / legal action against us:** how long you have to sue. Can be as short as one or two years. **Ask an attorney about this early.**
+- **Suit against us / legal action against us:** how long you have to sue. Can be as short as one or two years. **Ask an attorney about this early,** and about a [tolling agreement](11-when-to-get-help.md#deadline-to-sue) if the date is getting close.
 - **Appraisal:** a process for settling disagreements over the **amount** of loss
 - **Exclusions:** flood, earth movement and mold are common. Smoke, ash and soot damage from a wildfire is usually covered as fire.
 - **Deductible:** one per occurrence, or a special percentage deductible for wildfire, wind or hurricane

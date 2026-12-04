@@ -21,6 +21,18 @@ Claim Kit helps you do a lot yourself. Some situations need a professional. Know
 | **State department of insurance** | Takes complaints about how a claim is handled; free | Free |
 | **Nonprofits** | Free guidance and community support. [United Policyholders](https://uphelp.org) runs "Roadmap to Recovery" programs after disasters | Free |
 
+## The deadline to sue, and tolling agreements {#deadline-to-sue}
+
+Your policy sets a deadline for suing the insurer. Look for "suit against us" or "legal action against us." It can be as short as one year from the loss. Some states give you longer after a declared disaster. Miss it and you can lose the right to sue, even if the claim is still open and everyone is being friendly.
+
+Three things to know:
+
+- **An open claim doesn't stop the clock.** In some states the clock pauses while the insurer is still deciding. The rules for when it stops and restarts are technical, so don't count the days yourself.
+- **A tolling agreement pauses it on paper.** It's a short written agreement, signed by you and the insurer, that pauses or extends the deadline while you keep working the claim. Insurers often agree, because the other choice is being sued now.
+- **It has to be in writing and signed.** An adjuster saying "don't worry about the deadline" on the phone protects nothing.
+
+**Talk to a policyholder attorney about this, months before the deadline.** They can tell you your real date, ask the insurer for a tolling agreement, and check its wording: which claims it covers, when it starts, and how it ends. If the insurer won't sign one, the attorney can file in time.
+
 ## Appraisal
 
 Most policies have an **appraisal** clause for disputes over the **amount** of the loss, not whether something is covered. Each side picks an appraiser, and they pick an umpire. It can be faster than a lawsuit, but it has costs and consequences. Talk to a professional before invoking it.
