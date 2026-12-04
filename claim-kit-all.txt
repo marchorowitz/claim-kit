@@ -580,12 +580,9 @@ Most US homeowners policies (the common "HO-3" form and its cousins) are built t
 
 ### Coverages people forget to claim
 
-- **Ordinance or law (code upgrade) coverage.** When you rebuild or repair, the building department may require you to bring parts of the house up to **current code**: new electrical panel, fire sprinklers, energy code windows and insulation, accessibility, seismic bracing, new setbacks. The standard policy often excludes that extra cost unless you have this coverage. It's often a percentage of Coverage A (10% is common; more can be bought). See "What triggers code upgrades" below.
-- **Debris removal.** Hauling away the damaged house and contents. Sometimes it's inside your limits, and sometimes an extra percentage on top.
-- **Extended replacement cost.** Pays above your Coverage A limit (often 25% to 50% more, sometimes doubled after a catastrophe) if rebuilding costs more than the limit. Read the conditions; you usually have to actually rebuild.
-- **Trees, shrubs and landscaping.** Usually a small percentage of A, with a per-tree cap.
 - **Food spoilage, fire department service charges, lock replacement, emergency repairs.** Small, but they add up.
 - **Business property** in the home: usually a low sublimit under C. A separate business policy may cover more.
+- **The extras that sit on top of the dwelling limit** (code upgrades, debris removal, extended replacement cost, trees and landscaping) are in the next section.
 
 ## Your real limit may be bigger than the number on page one
 
@@ -593,12 +590,12 @@ The dwelling limit on your declarations page is a starting point. Endorsements c
 
 Look for each of these, and ask your AI to quote the exact language:
 
-- **Extended replacement cost.** An extra percentage above the dwelling limit if rebuilding costs more. Common amounts are 25%, 50% or 100%.
+- **Extended replacement cost.** An extra percentage above the dwelling limit if rebuilding costs more than the limit. Common amounts are 25%, 50% or 100%. Read the conditions: you usually have to actually rebuild.
 - **A catastrophe increase.** Some policies raise the extended amount again when the loss is part of a declared catastrophe or a state of emergency, to cover the price surge when a whole town rebuilds at once. It may appear only in a state-specific endorsement.
 - **Inflation guard.** An automatic increase in limits during the policy term.
-- **Code upgrades (ordinance or law).** Often a percentage of the dwelling limit, on top of it.
-- **Debris removal.** Sometimes an extra amount on top when the limit is used up.
-- **Other structures, trees and landscaping.** Separate limits that don't come out of the dwelling limit.
+- **Code upgrades (ordinance or law).** When you rebuild or repair, the building department may require you to bring parts of the house up to **current code**: a new electrical panel, fire sprinklers, energy code windows and insulation, accessibility, seismic bracing, new setbacks. The standard policy often excludes that extra cost unless you have this coverage. It's usually a percentage of the dwelling limit, on top of it (10% is common; more can be bought). See [what triggers code upgrades](#what-triggers-code-upgrades).
+- **Debris removal.** Hauling away the damaged house and contents. Sometimes it's inside your limits, sometimes an extra amount on top.
+- **Other structures, trees and landscaping.** Separate limits that don't come out of the dwelling limit. Trees usually have a per-tree cap.
 - **State law.** Some states add rights after a declared disaster, such as more time for living costs or for collecting replacement cost. See [your state's rules](state-notes/).
 
 Then get it confirmed. Ask your adjuster in writing: "Please confirm the total amount available for the dwelling under my policy for this loss, including every endorsement." If you have an attorney or public adjuster, ask them the same question.
@@ -611,7 +608,7 @@ This is common after a big disaster, and it has more exits than it first appears
 
 1. **Recheck the limit** using the section above. Do this first.
 2. **Price the gap in writing.** Get a line-by-line estimate from your own contractor so the shortfall is a number, not a feeling.
-3. **Claim every separate coverage:** code upgrades, debris removal, other structures, landscaping. They're often on top of the dwelling limit.
+3. **Claim every separate coverage** from the list above. Each one is often on top of the dwelling limit.
 4. **Ask what your state allows.** Some states let you rebuild smaller or elsewhere, buy a replacement home, or apply unused limits differently after a declared disaster.
 5. **Look outside the policy:** [FEMA, SBA loans, tax relief](money-help-and-relief.md), and a legal claim against whoever caused the disaster, if someone did.
 6. **Talk to a professional** before you accept a "policy limits" payment or sign anything that closes the claim.
