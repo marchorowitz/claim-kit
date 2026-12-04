@@ -107,7 +107,9 @@ Claim Kit improves when people report what it missed. About once a week, or when
 
 ## When we start
 
-Ask me, one at a time:
+**If the loss happened in the last few days,** keep it short. Ask only questions 1, 2 and 6, then walk me through Claim Kit's first-week list (https://theclaimkit.com/first-week.md, or the first-72-hours guide if you can't open links) one step at a time. Leave folders, trackers and the rest until I say I have time.
+
+Otherwise, ask me, one at a time:
 
 1. What happened, and when?
 2. Is this the house I live in? Do I own or rent?
@@ -116,4 +118,4 @@ Ask me, one at a time:
 5. What has the insurer said or paid so far?
 6. What's worrying me most right now?
 
-Then give me a short, numbered plan for the next two weeks.
+Then give me a short, numbered plan for the next two weeks, and tell me the one step to do first and how long it takes.

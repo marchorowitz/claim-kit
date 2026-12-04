@@ -88,6 +88,18 @@ Code upgrades are triggered by the **building department**, not the insurer. Com
 
 Get the building department's requirements **in writing** and send them to your adjuster with the cost. Your contractor or architect should list code items separately in the estimate.
 
+## If you have a flood policy {#flood}
+
+Flood insurance is a separate policy, usually from the National Flood Insurance Program (NFIP). Its rules are stricter than a homeowners policy, and they catch people out.
+
+- **A signed proof of loss is usually due within 60 days of the flood.** FEMA sometimes extends this after a big disaster. Ask your flood adjuster for your date in writing and put it on your deadline list today.
+- **It doesn't pay living costs.** Temporary housing isn't covered. Register with [FEMA](money-help-and-relief.md#fema) for that.
+- **Belongings are paid at actual cash value,** with depreciation taken off and not paid back, and only if you bought contents coverage.
+- **Basements get very little.** Read what the policy lists for areas below ground.
+- **If wind and water both did damage,** expect your homeowners insurer and your flood insurer to each point at the other. Photograph and list what each one did, separately.
+
+United Policyholders has a plain guide: [Flood insurance claim basics](https://uphelp.org/claim-guidance-publications/flood-insurance-claim-basics/).
+
 ## Other clauses to find on day one
 
 - **Duties after loss:** what you must do and by when (notice, protecting the property, inventory, proof of loss, recorded statement or examination under oath)

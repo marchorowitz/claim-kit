@@ -39,7 +39,7 @@ Send them to your adjuster and ask for the estimate to be revised to match what 
 
 When something is missing, partial or underpriced, ask your adjuster to explain it or fix it, in writing, and to cite the policy language for anything they won't include. For example:
 
-> The estimate replaces drywall on two walls of the living room. Our testing found contamination on all four walls and the ceiling. Please revise the estimate, or explain in writing, with the policy language, why the rest is left out.
+> **Example, to your adjuster:** The estimate replaces drywall on two walls of the living room. Our testing found contamination on all four walls and the ceiling. Please revise the estimate, or explain in writing, with the policy language, why the rest is left out.
 
 Use the [re-inspection letter](../templates/letters/05-scope-reinspection.md). You don't need to assume bad faith, and you don't need to assume they're right. Ask, get the answer in writing, and keep going.
 

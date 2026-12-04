@@ -19,6 +19,8 @@ Read the one that matches the job before you answer. Don't load them all.
 
 ## First session
 
+If the loss happened in the last few days, start with steps 4 and 5 only, using the short version of the opening questions below, and leave steps 1 to 3 until the user says they have time.
+
 1. Check whether you can reach the user's cloud folder (Google Drive, Dropbox or similar). If not, ask them to connect it or to upload files.
 2. Create or find one claim folder and build the folder structure in `guides/05-organize-your-claim-file.md`. That guide has the one structure and the rules. Don't invent another.
 3. Copy the whole-claim trackers from `checklists/` (money, deadlines, communications log, warning-signs log) into the top of the claim folder and link them from the START HERE page. A tracker for one subject goes in that subject's folder: the contents inventory in 05, the ALE log in 06, test results and the team interview log in 08. Copy each one in when it's first needed.

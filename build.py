@@ -169,7 +169,9 @@ def build_bundle():
     files += sorted("checklists/" + f for f in os.listdir(os.path.join(ROOT, "checklists")) if f.endswith(".md"))
     toc = ["CONTENTS", "Read the instructions first. After that you do not need the whole file for every question:",
            "find the one section that matches what the user is asking and work from that. Each section is also",
-           "available on its own at the address beside it.", "", "0. INSTRUCTIONS FOR THE AI  " + SITE + "SYSTEM_PROMPT.md"]
+           "available on its own at the address beside it.",
+           "This file is long. If your tool could only read part of it, say so to the user in one line, then open",
+           "the address beside the section you need. Never guess at a section you could not read.", "", "0. INSTRUCTIONS FOR THE AI  " + SITE + "SYSTEM_PROMPT.md"]
     for n, f in enumerate(files, 1):
         toc.append("%d. %s  %s%s" % (n, first_heading(os.path.join(ROOT, f)), SITE, f))
     parts.insert(1, bar + "\n" + "\n".join(toc) + "\n" + bar)
