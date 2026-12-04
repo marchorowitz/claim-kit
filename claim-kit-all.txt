@@ -1185,6 +1185,17 @@ For a total or near-total loss, insurers usually want a list of everything you o
 7. **Ask whether you can use your own format.** Many insurers accept your own spreadsheet. Some states require them to.
 8. **Ask about an advance or a "no-itemization" payment** for contents, especially after a declared disaster. Some states require insurers to offer one. See [your state's rules](state-notes/).
 
+## Rather use a dedicated tool? {#tools}
+
+Some free tools do the first pass of the inventory for you. [Bevel](https://www.bevelmade.com/) was started after the founder's parents lost their home in the 2025 Palisades Fire. You upload photos, videos and old pictures, its AI pulls out the items and suggests prices, and you get a spreadsheet to send your insurer. It's free for disaster survivors.
+
+Before you choose one:
+
+- **Know who runs it.** Bevel is a venture-funded company, not a nonprofit. Read its privacy policy and ask what happens to your photos and data before you upload.
+- **Your photos go to its servers.** With the method below, everything stays in your own claim folder.
+- **The checks still apply.** Whatever builds the list, check every price, the small stuff, RCV and depreciation before you send it.
+- **You can mix.** Let a tool do the first pass, then put its spreadsheet in your claim folder and finish it with your AI and the workbook.
+
 ## How long this really takes
 
 This is the biggest job in the claim, and the one most people underestimate. For a full house, plan on **months**.
