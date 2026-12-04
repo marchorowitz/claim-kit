@@ -683,7 +683,7 @@ Additional Living Expense (ALE), part of Coverage D or "loss of use," pays the *
 - Laundry, storage units, pet boarding
 - Sometimes a temporary workspace, if you worked from home
 
-It pays the **difference** from normal. If your mortgage keeps going, you still pay it; ALE pays the rent on top. The same goes for food: your normal grocery bill is yours, and only the increase is covered.
+It pays the **difference** from normal. If your mortgage keeps going, you still pay it; ALE pays the rent on top.
 
 ## Like for like, and get the number in writing
 
@@ -702,13 +702,13 @@ Living-cost coverage is meant to keep your **normal standard of living**, not th
 4. **Keep one ALE log** ([template](../checklists/ale-log.csv)): date, what, amount, receipt link, submitted date, paid date. Add a column for where each ask stands: sent, approved, paid. With your bank feed sheet beside it, you can see at a glance what you're still owed.
 5. **Submit on a regular schedule** (monthly or quarterly) with a one-page cover letter and the receipts in date order ([letter](../templates/letters/04-ale-submission-cover.md)).
 6. **Ask for a written answer on anything they won't pay,** with the policy language.
-7. **Watch the time limit.** Policies usually limit ALE to a number of months or a dollar amount. Some states require a minimum after a declared disaster, with extensions for delays outside your control. Ask for an extension **in writing, before** it runs out.
+7. **Watch the time limit.** Policies usually limit ALE to a number of months or a dollar amount. See [If your living costs are about to run out](#if-your-living-costs-are-about-to-run-out), and read it before you're close.
 
 This part is a grind: small receipts, every month, for a long time. Even with a routine, plan on a few hours a month to gather, check and send it. You've got this.
 
 ## If your living costs are about to run out
 
-1. **Find the limit:** is it months, dollars, or both? Ask your AI to quote it, and check [your state's rules](state-notes/) for a minimum after a declared disaster.
+1. **Find the limit:** is it months, dollars, or both? Ask your AI to quote it, and check [your state's rules](state-notes/). Some states require a minimum after a declared disaster, with extensions for delays outside your control.
 2. **Ask for an extension in writing, before it ends,** and say why the delay isn't yours: permits, contractor shortages, a disputed scope, waiting on the insurer.
 3. **Show the home still isn't livable:** test results, a contractor's schedule, the building department's status.
 4. **If they cut it off anyway,** that's a [warning sign](warning-signs.md). Object in writing the same day and get advice.
@@ -1314,20 +1314,19 @@ Three numbers for every item:
 - **Price these at what one costs today** from a dealer, an auction result or a completed sale for the same item in similar condition, not the original price. Keep the link or a screenshot.
 - **Expect pushback, and be ready.** Adjusters often depreciate everything by default. A sold listing or a dealer price showing the item sells for as much or more with age is the answer.
 - **Condition matters.** An item in above-average condition depreciates as if it were younger.
-- **On a replacement cost policy, depreciation usually comes back.** The insurer pays ACV first and the depreciation once you replace the item. Keep every replacement receipt.
+- **On a replacement cost policy, depreciation usually comes back.** The insurer pays ACV first and the depreciation once you replace the item. Keep every replacement receipt, and check [whether collecting it is worth the work](04-understand-your-policy.md#depreciation).
 
 ## Things that survived: art, rare books, instruments, heirlooms
 
 Items that came through a fire or flood still belong on the inventory if smoke, soot, ash, water or mold reached them.
 
-- **Read your policy before you choose a route.** Cleaning and replacement can be covered very differently. Many policies cap what they'll pay to replace art or collectibles at a low sublimit, while the cost to clean and restore those same pieces may come out of your general contents coverage. Ask your AI to quote both, and ask your adjuster in writing which applies.
-- **Cleaning is often the stronger route.** Art replacement is often capped at a fraction of what professional cleaning costs, so cleaning can be the stronger route. Get a written estimate from a specialist: an art or paper conservator, a book conservator, a textile or instrument restorer.
+- **Read your policy before you choose a route.** Cleaning and replacement can be covered very differently. Many policies cap what they'll pay to replace art or collectibles at a low sublimit unless the pieces were scheduled separately, while the cost to clean and restore those same pieces may come out of your general contents coverage. Ask your AI to quote both, and ask your adjuster in writing which applies.
+- **Compare the two.** Art replacement is often capped at a fraction of what professional cleaning costs, so cleaning can be the stronger route. Get a written estimate from a specialist: an art or paper conservator, a book conservator, a textile or instrument restorer.
 - **Loss in value is a separate question.** An original artwork can't be bought again, and after a fire it may have to be sold as fire-exposed. Whether your policy pays for that loss depends on its wording. If it doesn't, or the sublimit runs out, that loss doesn't disappear: it can be claimed from whoever caused the disaster, if someone did. An appraiser documents it.
 - **If it can't be safely cleaned, it's a replacement.** For rare books and editions, that means the price of a comparable copy in comparable condition from a dealer, not the cover price.
 - **Don't clean valuable pieces yourself,** and don't let a general cleaning crew do it. The wrong method can destroy the value and the evidence.
-- **Mark these "No depreciation"** in the workbook. Art, antiques and collectibles generally don't lose value with age.
-- **Check your sublimits.** Many policies cap art, collectibles and business property unless they were scheduled separately. If you make art for a living, your own work may fall under a business policy.
-- **Document all of it, even past the limits.** One set of records serves two claims: the insurance claim, up to what the policy pays, and a claim against a responsible company or person for everything above that.
+- **Mark these "No depreciation"** in the workbook. See [the list above](#rcv-depreciation-and-acv).
+- **If you make art for a living,** your own work may fall under a business policy, or a low business-property sublimit in this one.
 
 ## The workbook's math, and how not to break it
 
@@ -1379,7 +1378,7 @@ You're rebuilding the list from memory and records. Work through these in order,
 
 - **Sublimits** on jewelry, watches, art, collectibles, firearms, cash and business property
 - **Depreciation tables:** ask for the insurer's in writing, and check each category it uses
-- **Contents limit:** don't stop at the limit. List well beyond it, with real items at honest prices, so there's room for depreciation and for whatever the insurer disputes. Stop only once you've been paid the full limit in writing. Even then, keep the full inventory if you're also claiming the loss elsewhere, for example in a lawsuit against whoever caused the disaster. Ask your attorney.
+- **Contents limit:** don't stop at the limit ([why](#how-long-this-really-takes)). Stop only once you've been paid the full limit in writing. Even then, keep the full inventory if you're also claiming the loss elsewhere, for example in a lawsuit against whoever caused the disaster. Ask your attorney.
 
 ======================================================================
 SECTION 15  FILE: guides/09-working-with-your-adjuster.md

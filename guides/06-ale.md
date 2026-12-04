@@ -12,7 +12,7 @@ Additional Living Expense (ALE), part of Coverage D or "loss of use," pays the *
 - Laundry, storage units, pet boarding
 - Sometimes a temporary workspace, if you worked from home
 
-It pays the **difference** from normal. If your mortgage keeps going, you still pay it; ALE pays the rent on top. The same goes for food: your normal grocery bill is yours, and only the increase is covered.
+It pays the **difference** from normal. If your mortgage keeps going, you still pay it; ALE pays the rent on top.
 
 ## Like for like, and get the number in writing
 
@@ -31,13 +31,13 @@ Living-cost coverage is meant to keep your **normal standard of living**, not th
 4. **Keep one ALE log** ([template](../checklists/ale-log.csv)): date, what, amount, receipt link, submitted date, paid date. Add a column for where each ask stands: sent, approved, paid. With your bank feed sheet beside it, you can see at a glance what you're still owed.
 5. **Submit on a regular schedule** (monthly or quarterly) with a one-page cover letter and the receipts in date order ([letter](../templates/letters/04-ale-submission-cover.md)).
 6. **Ask for a written answer on anything they won't pay,** with the policy language.
-7. **Watch the time limit.** Policies usually limit ALE to a number of months or a dollar amount. Some states require a minimum after a declared disaster, with extensions for delays outside your control. Ask for an extension **in writing, before** it runs out.
+7. **Watch the time limit.** Policies usually limit ALE to a number of months or a dollar amount. See [If your living costs are about to run out](#if-your-living-costs-are-about-to-run-out), and read it before you're close.
 
 This part is a grind: small receipts, every month, for a long time. Even with a routine, plan on a few hours a month to gather, check and send it. You've got this.
 
 ## If your living costs are about to run out
 
-1. **Find the limit:** is it months, dollars, or both? Ask your AI to quote it, and check [your state's rules](state-notes/) for a minimum after a declared disaster.
+1. **Find the limit:** is it months, dollars, or both? Ask your AI to quote it, and check [your state's rules](state-notes/). Some states require a minimum after a declared disaster, with extensions for delays outside your control.
 2. **Ask for an extension in writing, before it ends,** and say why the delay isn't yours: permits, contractor shortages, a disputed scope, waiting on the insurer.
 3. **Show the home still isn't livable:** test results, a contractor's schedule, the building department's status.
 4. **If they cut it off anyway,** that's a [warning sign](warning-signs.md). Object in writing the same day and get advice.

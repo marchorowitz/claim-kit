@@ -145,20 +145,19 @@ Three numbers for every item:
 - **Price these at what one costs today** from a dealer, an auction result or a completed sale for the same item in similar condition, not the original price. Keep the link or a screenshot.
 - **Expect pushback, and be ready.** Adjusters often depreciate everything by default. A sold listing or a dealer price showing the item sells for as much or more with age is the answer.
 - **Condition matters.** An item in above-average condition depreciates as if it were younger.
-- **On a replacement cost policy, depreciation usually comes back.** The insurer pays ACV first and the depreciation once you replace the item. Keep every replacement receipt.
+- **On a replacement cost policy, depreciation usually comes back.** The insurer pays ACV first and the depreciation once you replace the item. Keep every replacement receipt, and check [whether collecting it is worth the work](04-understand-your-policy.md#depreciation).
 
 ## Things that survived: art, rare books, instruments, heirlooms
 
 Items that came through a fire or flood still belong on the inventory if smoke, soot, ash, water or mold reached them.
 
-- **Read your policy before you choose a route.** Cleaning and replacement can be covered very differently. Many policies cap what they'll pay to replace art or collectibles at a low sublimit, while the cost to clean and restore those same pieces may come out of your general contents coverage. Ask your AI to quote both, and ask your adjuster in writing which applies.
-- **Cleaning is often the stronger route.** Art replacement is often capped at a fraction of what professional cleaning costs, so cleaning can be the stronger route. Get a written estimate from a specialist: an art or paper conservator, a book conservator, a textile or instrument restorer.
+- **Read your policy before you choose a route.** Cleaning and replacement can be covered very differently. Many policies cap what they'll pay to replace art or collectibles at a low sublimit unless the pieces were scheduled separately, while the cost to clean and restore those same pieces may come out of your general contents coverage. Ask your AI to quote both, and ask your adjuster in writing which applies.
+- **Compare the two.** Art replacement is often capped at a fraction of what professional cleaning costs, so cleaning can be the stronger route. Get a written estimate from a specialist: an art or paper conservator, a book conservator, a textile or instrument restorer.
 - **Loss in value is a separate question.** An original artwork can't be bought again, and after a fire it may have to be sold as fire-exposed. Whether your policy pays for that loss depends on its wording. If it doesn't, or the sublimit runs out, that loss doesn't disappear: it can be claimed from whoever caused the disaster, if someone did. An appraiser documents it.
 - **If it can't be safely cleaned, it's a replacement.** For rare books and editions, that means the price of a comparable copy in comparable condition from a dealer, not the cover price.
 - **Don't clean valuable pieces yourself,** and don't let a general cleaning crew do it. The wrong method can destroy the value and the evidence.
-- **Mark these "No depreciation"** in the workbook. Art, antiques and collectibles generally don't lose value with age.
-- **Check your sublimits.** Many policies cap art, collectibles and business property unless they were scheduled separately. If you make art for a living, your own work may fall under a business policy.
-- **Document all of it, even past the limits.** One set of records serves two claims: the insurance claim, up to what the policy pays, and a claim against a responsible company or person for everything above that.
+- **Mark these "No depreciation"** in the workbook. See [the list above](#rcv-depreciation-and-acv).
+- **If you make art for a living,** your own work may fall under a business policy, or a low business-property sublimit in this one.
 
 ## The workbook's math, and how not to break it
 
@@ -210,4 +209,4 @@ You're rebuilding the list from memory and records. Work through these in order,
 
 - **Sublimits** on jewelry, watches, art, collectibles, firearms, cash and business property
 - **Depreciation tables:** ask for the insurer's in writing, and check each category it uses
-- **Contents limit:** don't stop at the limit. List well beyond it, with real items at honest prices, so there's room for depreciation and for whatever the insurer disputes. Stop only once you've been paid the full limit in writing. Even then, keep the full inventory if you're also claiming the loss elsewhere, for example in a lawsuit against whoever caused the disaster. Ask your attorney.
+- **Contents limit:** don't stop at the limit ([why](#how-long-this-really-takes)). Stop only once you've been paid the full limit in writing. Even then, keep the full inventory if you're also claiming the loss elsewhere, for example in a lawsuit against whoever caused the disaster. Ask your attorney.
