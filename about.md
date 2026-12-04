@@ -30,6 +30,8 @@ Disasters are getting more common, and insurance is getting harder to hold on to
 
 ## About me
 
+<figure style="margin:0 0 20px"><img src="assets/marc-studio.jpg" width="1200" height="900" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block" alt="Marc Horowitz in his painting studio, holding a brush, with large paintings on the wall beside him."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">In the studio.</figcaption></figure>
+
 I'm an artist with a business degree. I studied marketing at Indiana University's Kelley School of Business, got my MFA at USC, and later taught there, at Otis and at California College of the Arts.
 
 For more than 20 years my work has been about getting ordinary people to take part in big systems. I slipped my phone number into a Crate & Barrel catalog and spent a year having dinner with the strangers who called. I let online voters run my life for a month. I co-created and starred in a $55 million Nissan campaign that started with a week I spent living in a Sentra. I've written strategy for brands through my own creative agency, IRL, and my work is in the collections of the Getty and Fondation Louis Vuitton.
@@ -42,7 +44,7 @@ This is the most useful thing I've made.
 
 Claim Kit is getting an informal group of advisors: people who do this work for a living and tell me when I've got something wrong.
 
-- **Michael S. Davenport,** Attorney at Law, Law Office of Michael Davenport, P.C. A trial attorney with 35 years in practice, including insurance claims on the policyholder's side.
+<div style="display:flex;gap:16px;align-items:flex-start;margin:8px 0 16px"><img src="assets/davenport.jpg" width="400" height="400" loading="lazy" style="width:88px;height:88px;border-radius:50%;flex:none;object-fit:cover" alt="Michael S. Davenport"><p style="margin:0;min-width:0"><strong>Michael S. Davenport,</strong> Attorney at Law, Law Office of Michael Davenport, P.C. A trial attorney with 35 years in practice, including insurance claims on the policyholder's side.</p></div>
 
 Advisors give feedback on the kit. They don't represent or advise the people who use it, and any mistakes here are mine.
 
