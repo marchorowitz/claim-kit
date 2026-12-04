@@ -463,6 +463,7 @@ if(all){{all.addEventListener('click',function(){{
 </script>
 <script src="{prefix}assets/a11y.js"></script>
 <script src="{prefix}assets/progress.js"></script>
+<script data-goatcounter="https://claimkit.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
 """
