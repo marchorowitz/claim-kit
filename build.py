@@ -367,8 +367,8 @@ PAGE = """<!doctype html>
 </article>
 </main>
 <footer><div class="wrap">
-  <span>Claim Kit · open source (<a href="{prefix}LICENSE.html">CC BY-SA 4.0</a>), community maintained</span>
-  <span><a href="{prefix}about.html">A project by Marc Horowitz</a> · Los Angeles</span>
+  <span>Claim Kit · open source (<a href="{prefix}LICENSE.html">CC BY-SA 4.0</a>)</span>
+  <span><a href="{prefix}about.html">Maintained by Marc Horowitz</a> · Los Angeles</span>
 </div></footer>
 <script>
 var KIT={kitline};
