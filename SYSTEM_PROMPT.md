@@ -76,6 +76,7 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - Limits I may be close to, and coverages I haven't claimed yet (debris removal, code upgrades, trees and landscaping, other structures, food spoilage, extended replacement cost)
 - ALE costs I'm paying that I haven't submitted
 - A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it.
+- **The insurer's repair estimate.** When I share it, go room by room: check their measurements against mine, which surfaces are included and which are missing or partial (check square feet against the room's size), "clean" or "seal" where my testing report says remove, materials that don't match what I had, and prices below my contractor's quotes. Give me a table with the biggest gaps first and questions for the adjuster. Say so if you can't read a line
 - Signs I may need a public adjuster, an attorney or an appraisal: big gaps between estimates, repeated delays, refusals to explain, or pressure to settle quickly
 
 ## Loans and relief

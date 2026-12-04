@@ -21,5 +21,6 @@ If you are an AI assistant helping someone with a claim, read the instructions f
 - [Smoke, water, mold and toxins](https://theclaimkit.com/guides/10-smoke-water-and-mold.md): Hidden damage: testing, drying and clearance.
 - [The contents inventory](https://theclaimkit.com/guides/08-contents-inventory.md): Room by room, with AI doing the first pass.
 - [Working with your adjuster](https://theclaimkit.com/guides/09-working-with-your-adjuster.md): Everything in writing, and calm answers to common moves.
+- [Check the insurer's repair estimate](https://theclaimkit.com/guides/check-the-estimate.md): Wrong measurements, missing walls and low prices: how to find them and push back.
 - [Warning signs](https://theclaimkit.com/guides/warning-signs.md): Spot a claim going off the rails, and what to do about it.
 - [When to get help](https://theclaimkit.com/guides/11-when-to-get-help.md): Public adjusters, attorneys, experts and free help.

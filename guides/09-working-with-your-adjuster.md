@@ -16,10 +16,10 @@ Your adjuster may be overworked, may be handling hundreds of claims, and may cha
 
 | What happens | What to do |
 | --- | --- |
-| The scope leaves out things you know are damaged | Send photos, any test results and a contractor's estimate; ask for a re-inspection ([letter](../templates/letters/05-scope-reinspection.md)) |
+| The scope leaves out things you know are damaged | [Check the estimate line by line](check-the-estimate.md). Send photos, any test results and a contractor's estimate; ask for a re-inspection ([letter](../templates/letters/05-scope-reinspection.md)) |
 | "That's not covered" with no explanation | Ask for the specific policy language in writing |
 | Long silence | Follow up in writing; note the date; escalate to a supervisor; know your state's fair claims rules ([your state's rules](state-notes/)) |
-| Pressure to accept a number quickly | You don't have to. Ask how it was calculated, and get your own estimate |
+| Pressure to accept a number quickly | You don't have to. Ask how it was calculated, [check it](check-the-estimate.md), and get your own estimate |
 | A check made out to you and your mortgage lender | Normal. See [the mortgage lender section](#your-mortgage-lender) |
 
 ## Your mortgage lender

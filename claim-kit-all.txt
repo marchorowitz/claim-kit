@@ -25,20 +25,21 @@ available on its own at the address beside it.
 13. Smoke, water, mold and toxins in a standing home  https://theclaimkit.com/guides/10-smoke-water-and-mold.md
 14. The contents inventory  https://theclaimkit.com/guides/08-contents-inventory.md
 15. Working with your adjuster  https://theclaimkit.com/guides/09-working-with-your-adjuster.md
-16. Warning signs  https://theclaimkit.com/guides/warning-signs.md
-17. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
-18. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
-19. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
-20. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
-21. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
-22. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
-23. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
-24. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
-25. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
-26. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
-27. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
-28. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
-29. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
+16. Check the insurer's repair estimate  https://theclaimkit.com/guides/check-the-estimate.md
+17. Warning signs  https://theclaimkit.com/guides/warning-signs.md
+18. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
+19. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
+20. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
+21. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
+22. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
+23. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
+24. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
+25. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
+26. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
+27. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
+28. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
+29. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
+30. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
 ======================================================================
 
 ======================================================================
@@ -117,6 +118,7 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - Limits I may be close to, and coverages I haven't claimed yet (debris removal, code upgrades, trees and landscaping, other structures, food spoilage, extended replacement cost)
 - ALE costs I'm paying that I haven't submitted
 - A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it.
+- **The insurer's repair estimate.** When I share it, go room by room: check their measurements against mine, which surfaces are included and which are missing or partial (check square feet against the room's size), "clean" or "seal" where my testing report says remove, materials that don't match what I had, and prices below my contractor's quotes. Give me a table with the biggest gaps first and questions for the adjuster. Say so if you can't read a line
 - Signs I may need a public adjuster, an attorney or an appraisal: big gaps between estimates, repeated delays, refusals to explain, or pressure to settle quickly
 
 ## Loans and relief
@@ -212,7 +214,7 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | Rebuilding will cost more than my coverage | [Your real limit, and what to do about a gap](guides/04-understand-your-policy.md#your-real-limit-may-be-bigger-than-the-number-on-page-one) | 20 min |
 | I'm thinking about a disaster loan | [SBA loans: read this before you sign](guides/money-help-and-relief.md#sba-disaster-loans) | 10 min |
 | My mortgage company is holding my insurance money | [When the bank holds your insurance money](guides/money-help-and-relief.md#when-the-bank-holds-your-insurance-money) | 10 min |
-| Their estimate looks low | [Working with your adjuster](guides/09-working-with-your-adjuster.md) | 20 min |
+| Their estimate looks low, or you can't tell what's in it | [Check the insurer's repair estimate](guides/check-the-estimate.md) | Half a day |
 | I don't know who to hire, or who to trust | [Who do I need right now?](who-do-i-need.md) | 2 min |
 | The inventory is crushing me | [The contents inventory](guides/08-contents-inventory.md) | 15 min |
 | Money is getting tight | [Money help and relief](guides/money-help-and-relief.md) | 20 min |
@@ -997,6 +999,7 @@ A listing in a directory isn't an endorsement. Always check the license yourself
 
 - Have you rebuilt or repaired after this kind of disaster before? In this town, with this building department?
 - Will your estimate be line by line, with code upgrades listed separately?
+- Will you compare it with the insurer's estimate and tell me what's missing or underpriced? ([How to check it](check-the-estimate.md))
 - Are you willing to explain your estimate to my adjuster?
 - What's your timeline, and how many jobs are you running at once?
 
@@ -1337,10 +1340,10 @@ Your adjuster may be overworked, may be handling hundreds of claims, and may cha
 
 | What happens | What to do |
 | --- | --- |
-| The scope leaves out things you know are damaged | Send photos, any test results and a contractor's estimate; ask for a re-inspection ([letter](../templates/letters/05-scope-reinspection.md)) |
+| The scope leaves out things you know are damaged | [Check the estimate line by line](check-the-estimate.md). Send photos, any test results and a contractor's estimate; ask for a re-inspection ([letter](../templates/letters/05-scope-reinspection.md)) |
 | "That's not covered" with no explanation | Ask for the specific policy language in writing |
 | Long silence | Follow up in writing; note the date; escalate to a supervisor; know your state's fair claims rules ([your state's rules](state-notes/)) |
-| Pressure to accept a number quickly | You don't have to. Ask how it was calculated, and get your own estimate |
+| Pressure to accept a number quickly | You don't have to. Ask how it was calculated, [check it](check-the-estimate.md), and get your own estimate |
 | A check made out to you and your mortgage lender | Normal. See [the mortgage lender section](#your-mortgage-lender) |
 
 ## Your mortgage lender
@@ -1365,7 +1368,76 @@ It's frustrating, and it's common. After a big disaster, insurers bring in tempo
 > Here's my adjuster's latest letter and my policy. Explain in plain English what they're saying, what they agreed to, what they denied, and whether they quoted policy language for each denial. Then draft a calm reply asking for anything that's missing.
 
 ======================================================================
-SECTION 16  FILE: guides/warning-signs.md
+SECTION 16  FILE: guides/check-the-estimate.md
+WEB: https://theclaimkit.com/guides/check-the-estimate.html
+======================================================================
+
+# Check the insurer's repair estimate
+
+At some point your adjuster sends a repair estimate for the house. It may be called the estimate, the scope, or the scope of loss. It's usually dozens of pages of codes and numbers, and it decides what you're paid to fix your home.
+
+**Don't accept it blindly.** These estimates are written fast, often from one visit. Rooms get measured wrong. Walls, ceilings and whole areas get left out. Prices run low. None of that is easy to see, and nobody will point it out to you.
+
+**Time: half a day with your AI for a first pass. Getting your own quotes takes weeks.**
+
+## What you're looking at
+
+Most insurers write estimates in a program called Xactimate. Each room gets its measurements, then a list of line items. A line item has:
+
+- **What they'll do:** remove, replace, clean, seal, paint. "R&R" means remove and replace. "D&R" means take it off and put the same one back.
+- **How much:** a quantity and a unit. SF is square feet, LF is feet of length, EA is each.
+- **A unit price and a total.**
+
+At the end: the contractor's overhead and profit, tax, depreciation, and what they'll pay now.
+
+## Check it in this order
+
+1. **Get the whole thing.** You want every line item and the "sketch," the floor plan with their measurements. If you got a summary page, ask for the full estimate in writing.
+2. **Check the measurements.** Compare each room's size against your own tape measure, plans, appraisal or county record. Adjusters measure quickly and get it wrong, and every wrong number makes the payment smaller.
+3. **Look for what's missing, room by room.** For each room, check the floor, every wall, the ceiling, insulation, trim, doors, windows, cabinets, fixtures, wiring and ducts. Then the attic, crawlspace, garage, exterior and any other buildings. Common gaps: only some walls or ceilings in a room, insulation, what's under or behind a surface, permits, hauling debris, protecting your things during the work.
+4. **Do the math on square feet.** A 12 by 15 foot room with 8 foot ceilings has about 430 square feet of wall and 180 of ceiling. If the estimate shows 120 square feet of drywall for that room, they're replacing part of it. Ask why.
+5. **Clean or replace?** If you have a testing report and a cleanup plan from a hygienist, compare them line by line. Look for "clean" or "seal" where your plan says remove.
+6. **Same kind and quality.** Plaster isn't drywall. Hardwood isn't laminate. Custom cabinets aren't stock ones. The estimate should match what you had.
+7. **Check that a general contractor's overhead and profit is included** when the job needs several trades. Ask if it isn't.
+
+## The prices will probably be low
+
+The program's price list often runs below what local contractors charge, and prices jump after a disaster. You can't win this with a feeling. You need numbers:
+
+- **A line-by-line estimate from your own general contractor** for the same work. See [the contractor questions](build-your-team.md#contractor).
+- **Written quotes from the trades** for the big pieces: electrician, plumber, heating and air, roofer, plaster, flooring.
+
+Send them to your adjuster and ask for the estimate to be revised to match what the work costs where you live.
+
+## Ask why, in writing
+
+When something is missing, partial or underpriced, ask your adjuster to explain it or fix it, in writing, and to cite the policy language for anything they won't include. For example:
+
+> The estimate replaces drywall on two walls of the living room. Our testing found contamination on all four walls and the ceiling. Please revise the estimate, or explain in writing, with the policy language, why the rest is left out.
+
+Use the [re-inspection letter](../templates/letters/05-scope-reinspection.md). You don't need to assume bad faith, and you don't need to assume they're right. Ask, get the answer in writing, and keep going.
+
+## Measured drawings and 3D scans {#drawings}
+
+If the work is extensive, such as gutting rooms or rebuilding, get the house properly measured before anything is torn out:
+
+- **As-built drawings:** measured plans of the house as it stands today, drawn by a drafter, architect or surveyor.
+- **A 3D scan** (Matterport is the common one): a walk-through record of every room.
+
+They settle arguments about measurements. They record details you'll want when rebuilding: trim, built-ins, finishes, where things were. And you'll usually need drawings for permits anyway. Ask your insurer to pay for them. If the insurer already scanned your house, ask for a copy.
+
+## Prompt to paste
+
+> Here's the insurer's repair estimate, and [my room measurements or floor plan], [my testing report and cleanup plan], [my contractor's estimate]. Go through it room by room. For each room, tell me: whether their measurements match mine; which surfaces are included (floor, each wall, ceiling) and which are missing or only partly covered, checking their square feet against the room's size; where it says clean or seal and my report says remove; what's in my contractor's estimate and not in theirs; and the biggest price gaps. Put it in a table with the biggest dollar gaps first, then draft my questions for the adjuster. If you can't read a line, say so. Don't guess.
+
+**Check your AI's work.** AI sometimes misreads numbers in long tables. Before you send anything, check the figures it flags against the estimate yourself.
+
+## If you're still far apart
+
+Ask for a re-inspection with your contractor there. If the gap stays large, it may be time for a public adjuster, an appraisal or an attorney. See [When to get help](11-when-to-get-help.md).
+
+======================================================================
+SECTION 17  FILE: guides/warning-signs.md
 WEB: https://theclaimkit.com/guides/warning-signs.html
 ======================================================================
 
@@ -1418,7 +1490,7 @@ You can also file a free complaint with your state's department of insurance. It
 > Do my weekly check-in, and include any new warning signs since last week.
 
 ======================================================================
-SECTION 17  FILE: guides/11-when-to-get-help.md
+SECTION 18  FILE: guides/11-when-to-get-help.md
 WEB: https://theclaimkit.com/guides/11-when-to-get-help.html
 ======================================================================
 
@@ -1454,7 +1526,7 @@ Most policies have an **appraisal** clause for disputes over the **amount** of t
 > Here's a summary of where my claim stands: [paste]. Based on Claim Kit's guide, what kind of professional help, if any, does this situation call for, and what should I ask them on a first call? Make me a one-page summary to bring to that call.
 
 ======================================================================
-SECTION 18  FILE: guides/state-notes/california.md
+SECTION 19  FILE: guides/state-notes/california.md
 WEB: https://theclaimkit.com/guides/state-notes/california.html
 ======================================================================
 
@@ -1482,7 +1554,7 @@ WEB: https://theclaimkit.com/guides/state-notes/california.html
 - [United Policyholders](https://uphelp.org), a San Francisco-based nonprofit, runs free Roadmap to Recovery workshops after disasters
 
 ======================================================================
-SECTION 19  FILE: templates/letters/01-request-certified-policy.md
+SECTION 20  FILE: templates/letters/01-request-certified-policy.md
 WEB: https://theclaimkit.com/templates/letters/01-request-certified-policy.html
 ======================================================================
 
@@ -1504,7 +1576,7 @@ Thank you,
 [PHONE]
 
 ======================================================================
-SECTION 20  FILE: templates/letters/02-request-written-explanation.md
+SECTION 21  FILE: templates/letters/02-request-written-explanation.md
 WEB: https://theclaimkit.com/templates/letters/02-request-written-explanation.html
 ======================================================================
 
@@ -1535,7 +1607,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 21  FILE: templates/letters/03-contents-inventory-extension.md
+SECTION 22  FILE: templates/letters/03-contents-inventory-extension.md
 WEB: https://theclaimkit.com/templates/letters/03-contents-inventory-extension.html
 ======================================================================
 
@@ -1558,7 +1630,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 22  FILE: templates/letters/04-ale-submission-cover.md
+SECTION 23  FILE: templates/letters/04-ale-submission-cover.md
 WEB: https://theclaimkit.com/templates/letters/04-ale-submission-cover.html
 ======================================================================
 
@@ -1587,7 +1659,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 23  FILE: templates/letters/05-scope-reinspection.md
+SECTION 24  FILE: templates/letters/05-scope-reinspection.md
 WEB: https://theclaimkit.com/templates/letters/05-scope-reinspection.html
 ======================================================================
 
@@ -1616,7 +1688,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 24  FILE: templates/letters/06-call-recap.md
+SECTION 25  FILE: templates/letters/06-call-recap.md
 WEB: https://theclaimkit.com/templates/letters/06-call-recap.html
 ======================================================================
 
@@ -1643,7 +1715,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 25  FILE: templates/letters/07-code-upgrade-request.md
+SECTION 26  FILE: templates/letters/07-code-upgrade-request.md
 WEB: https://theclaimkit.com/templates/letters/07-code-upgrade-request.html
 ======================================================================
 
@@ -1667,7 +1739,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 26  FILE: templates/letters/08-testing-and-clearance-request.md
+SECTION 27  FILE: templates/letters/08-testing-and-clearance-request.md
 WEB: https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.html
 ======================================================================
 
@@ -1691,7 +1763,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 27  FILE: templates/letters/09-mortgage-release-plan.md
+SECTION 28  FILE: templates/letters/09-mortgage-release-plan.md
 WEB: https://theclaimkit.com/templates/letters/09-mortgage-release-plan.html
 ======================================================================
 
@@ -1756,7 +1828,7 @@ Thank you,
 - If the reply date passes, follow up the next day and copy the executive office.
 
 ======================================================================
-SECTION 28  FILE: checklists/documents-to-collect.md
+SECTION 29  FILE: checklists/documents-to-collect.md
 WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 ======================================================================
 
@@ -1777,7 +1849,7 @@ WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 - [ ] Disaster declarations (state and federal) for your area and dates
 
 ======================================================================
-SECTION 29  FILE: checklists/photo-shot-list.md
+SECTION 30  FILE: checklists/photo-shot-list.md
 WEB: https://theclaimkit.com/checklists/photo-shot-list.html
 ======================================================================
 

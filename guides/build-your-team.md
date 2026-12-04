@@ -106,6 +106,7 @@ A listing in a directory isn't an endorsement. Always check the license yourself
 
 - Have you rebuilt or repaired after this kind of disaster before? In this town, with this building department?
 - Will your estimate be line by line, with code upgrades listed separately?
+- Will you compare it with the insurer's estimate and tell me what's missing or underpriced? ([How to check it](check-the-estimate.md))
 - Are you willing to explain your estimate to my adjuster?
 - What's your timeline, and how many jobs are you running at once?
 
