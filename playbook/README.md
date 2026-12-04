@@ -4,7 +4,7 @@ What actually worked, from survivors, advocates, public adjusters and legal aid 
 
 ## How to add an entry
 
-Copy [`_template.md`](_template.md), fill it in, and open a pull request (or send it to the maintainers). See [CONTRIBUTING.md](../CONTRIBUTING.md).
+Email what worked to [hello@theclaimkit.com](mailto:hello@theclaimkit.com), in your own words. Leave out names, addresses and policy numbers. If you use GitHub, copy [the template](_template.md) and open a pull request. More in [Contributing](../CONTRIBUTING.md).
 
 ## Entries
 

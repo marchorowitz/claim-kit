@@ -33,7 +33,7 @@ Claim Kit isn't an app and doesn't lock you into one company. It's a set of plai
 
 If any AI company disappears tomorrow, the kit still works.
 
-## Start in 5 minutes
+## Quick start
 
 1. **Pick one home for your claim file,** a cloud folder your AI can read. Use whichever you already have: Dropbox, Google Drive, OneDrive, or a private folder on your own computer. Everything goes there, and only there. See [Set up your claim file](guides/05-organize-your-claim-file.md).
 2. **Open your AI assistant.** If it supports projects or custom instructions (Claude Projects, ChatGPT custom GPTs or Projects, Gemini Gems), create one called "My claim."

@@ -20,4 +20,6 @@ Claim Kit gets better every time someone shares what worked. Survivors, public a
 
 ## How
 
-Open a pull request on GitHub, or open an issue and paste your entry in. No GitHub account? Email it to the maintainers.
+The easiest way: email it to [hello@theclaimkit.com](mailto:hello@theclaimkit.com). Plain text is fine, and I'll format it.
+
+If you use GitHub, open a pull request, or open an issue and paste your entry in.

@@ -1,6 +1,6 @@
 # Prompts
 
-Copy and paste these into your AI after loading [`SYSTEM_PROMPT.md`](../SYSTEM_PROMPT.md). Replace anything in [brackets].
+Copy and paste these into your AI once it's [set up](../set-up-your-ai.md). Replace anything in [brackets].
 
 ## Getting started
 > Here's what happened: [ ]. Here's my policy. Give me a numbered plan for the next two weeks and start my deadline list.

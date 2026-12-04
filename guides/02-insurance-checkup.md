@@ -1,6 +1,6 @@
 # Insurance checkup: is your coverage good enough?
 
-The best time to fix your insurance is before you need it. Most people find out they're underinsured when it's too late. The first checkup takes an hour or two with your AI and your policy. After that, 20 minutes a year keeps it current.
+The best time to fix your insurance is before you need it. Most people find out they're underinsured when it's too late. The first checkup takes an hour or two with your AI and your policy. After that, 30 minutes a year keeps it current.
 
 ## The friendly reminder nobody gives you
 

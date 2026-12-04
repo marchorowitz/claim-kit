@@ -270,7 +270,7 @@ WEB: https://theclaimkit.com/guides/02-insurance-checkup.html
 
 # Insurance checkup: is your coverage good enough?
 
-The best time to fix your insurance is before you need it. Most people find out they're underinsured when it's too late. The first checkup takes an hour or two with your AI and your policy. After that, 20 minutes a year keeps it current.
+The best time to fix your insurance is before you need it. Most people find out they're underinsured when it's too late. The first checkup takes an hour or two with your AI and your policy. After that, 30 minutes a year keeps it current.
 
 ## The friendly reminder nobody gives you
 
@@ -1126,7 +1126,7 @@ For a total or near-total loss, insurers usually want a list of everything you o
 5. **For each item:** description, brand or model, quantity, today's price for a comparable new item, age, condition and category.
 6. **Let your AI place the photos.** See the next section. You shouldn't be inserting pictures one by one.
 7. **Ask whether you can use your own format.** Many insurers accept your own spreadsheet. Some states require them to.
-8. **Ask about an advance or a "no-itemization" payment** for contents, especially after a declared disaster. Some states require insurers to offer one. See [state notes](state-notes/california.md).
+8. **Ask about an advance or a "no-itemization" payment** for contents, especially after a declared disaster. Some states require insurers to offer one. See [your state's rules](state-notes/).
 
 ## How long this really takes
 
@@ -1339,7 +1339,7 @@ Your adjuster may be overworked, may be handling hundreds of claims, and may cha
 | --- | --- |
 | The scope leaves out things you know are damaged | Send photos, any test results and a contractor's estimate; ask for a re-inspection ([letter](../templates/letters/05-scope-reinspection.md)) |
 | "That's not covered" with no explanation | Ask for the specific policy language in writing |
-| Long silence | Follow up in writing; note the date; escalate to a supervisor; know your state's fair claims rules ([state notes](state-notes/california.md)) |
+| Long silence | Follow up in writing; note the date; escalate to a supervisor; know your state's fair claims rules ([your state's rules](state-notes/)) |
 | Pressure to accept a number quickly | You don't have to. Ask how it was calculated, and get your own estimate |
 | A check made out to you and your mortgage lender | Normal. See [the mortgage lender section](#your-mortgage-lender) |
 

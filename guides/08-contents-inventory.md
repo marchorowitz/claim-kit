@@ -13,7 +13,7 @@ For a total or near-total loss, insurers usually want a list of everything you o
 5. **For each item:** description, brand or model, quantity, today's price for a comparable new item, age, condition and category.
 6. **Let your AI place the photos.** See the next section. You shouldn't be inserting pictures one by one.
 7. **Ask whether you can use your own format.** Many insurers accept your own spreadsheet. Some states require them to.
-8. **Ask about an advance or a "no-itemization" payment** for contents, especially after a declared disaster. Some states require insurers to offer one. See [state notes](state-notes/california.md).
+8. **Ask about an advance or a "no-itemization" payment** for contents, especially after a declared disaster. Some states require insurers to offer one. See [your state's rules](state-notes/).
 
 ## How long this really takes
 

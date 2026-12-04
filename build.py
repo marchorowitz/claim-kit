@@ -271,6 +271,38 @@ def pager(prefix, slug):
     return "".join(parts)
 
 
+BACK = {"templates": ("templates/letters/index.html", "All letters"), "checklists": ("checklists/index.html", "All checklists and trackers"),
+        "playbook": ("playbook/index.html", "The playbook"), "prompts": ("tools.html", "All tools"), "research": ("guides/10-smoke-water-and-mold.html", "Smoke, water, mold and toxins")}
+
+
+def back_links(prefix, rel_md, out):
+    """Letters, checklists and playbook entries used to end with nowhere to go. Give each a way back."""
+    top = rel_md.split(os.sep)[0]
+    parts = []
+    if top in BACK and not out.endswith(BACK[top][0]):
+        parts.append('<a class="prev" href="%s%s">Back: %s</a>' % (prefix, BACK[top][0], BACK[top][1]))
+    elif top in BACK:
+        parts.append('<a class="prev" href="%stools.html">Back: All tools</a>' % prefix)
+    if rel_md.replace(os.sep, "/").startswith("guides/state-notes/") and not out.endswith("state-notes/index.html"):
+        parts.append('<a class="prev" href="%sguides/state-notes/index.html">Back: Your state\'s rules</a>' % prefix)
+    if not parts:
+        return ""
+    parts.append('<a class="next" href="%sroadmap.html"><span>Where am I?</span><strong>The roadmap</strong></a>' % prefix)
+    return '<nav class="pager" aria-label="Where next">%s</nav>' % "".join(parts)
+
+
+def describe(body, title):
+    """First real paragraph of the page, as plain text, for search results and link previews."""
+    for m in re.finditer(r"<p>(.*?)</p>", body, flags=re.S):
+        t = html.unescape(re.sub("<[^>]+>", "", m.group(1))).strip()
+        t = re.sub(r"\s+", " ", t)
+        if len(t) > 40 and "{{" not in t and "[" not in t and not t.startswith("Subject:"):
+            if len(t) > 158:
+                t = t[:155].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+            return html.escape(t, quote=True)
+    return html.escape("%s. Free help for your home insurance claim after a disaster." % title, quote=True)
+
+
 def roadmap_html(prefix, compact=False):
     out = ['<div class="phases">']
     for n, (name, summary, tasks) in enumerate(PHASES, 1):
@@ -291,6 +323,15 @@ PAGE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · Claim Kit</title>
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{canon}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Claim Kit">
+<meta property="og:title" content="{title} · Claim Kit">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{canon}">
+<meta property="og:image" content="{site}assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
 <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
@@ -388,11 +429,15 @@ def render(rel_md):
         jump = ('<details class="jump"><summary>On this page</summary><ul>%s</ul></details>'
                 % "".join('<li><a href="#%s">%s</a></li>' % (i, re.sub("<[^>]+>", "", h)) for i, h in heads))
         body = re.sub(r"(<h2 )", jump + r"\1", body, count=1)
+    is_state = rel_md.replace(os.sep, "/").startswith("guides/state-notes/")
+    extra = "" if (is_guide and not is_state and pager(prefix, slug)) else back_links(prefix, rel_md, out)
+    canon = SITE + ("" if out == "index.html" else out.replace(os.sep, "/"))
     page = PAGE.format(
+        desc=describe(body, title), canon=canon, site=SITE,
         title=html.escape(title), prefix=prefix, nav=nav_html(prefix, current_nav),
         side=sidebar(prefix, slug if is_guide else None) if is_guide else "",
         copyall='<button type="button" class="copy-all" id="copy-all">Copy the instructions</button>' if rel_md == "SYSTEM_PROMPT.md" else "",
-        solo="" if is_guide else " solo", feedback=feedback_url(title, rel_md), kitline=kit_line(rel_md), body=body, pager=pager(prefix, slug) if is_guide else "", repo=REPO, src=rel_md.replace(os.sep, "/"))
+        solo="" if is_guide else " solo", feedback=feedback_url(title, rel_md), kitline=kit_line(rel_md), body=body, pager=(pager(prefix, slug) if is_guide else "") + extra, repo=REPO, src=rel_md.replace(os.sep, "/"))
     with open(os.path.join(ROOT, out), "w", encoding="utf-8") as f:
         f.write(stamp(page))
     return out
@@ -465,6 +510,20 @@ def main():
     home = home.replace("{{NAV}}", nav_html("", "index.html"))
     home = stamp(home)
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(home)
+    # 404 page: GitHub Pages serves it from any address, so its links must not be relative
+    p404 = os.path.join(ROOT, "404.html")
+    if os.path.exists(p404):
+        t = open(p404, encoding="utf-8").read()
+        t = re.sub(r'((?:href|src)=")(?!https?:|mailto:|#|/)', r"\1/", t)
+        t = t.replace('<link rel="canonical" href="%s404.html">' % SITE, '<meta name="robots" content="noindex">')
+        open(p404, "w", encoding="utf-8").write(t)
+    skip = ("404.html", "start.html", "playbook/_template.html", "LICENSE.html")
+    urls = sorted(set(["index.html"] + [b.replace(os.sep, "/") for b in built] + ["guides/index.html", "templates/letters/index.html", "checklists/index.html"]))
+    urls = [u for u in urls if u not in skip]
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    sm += ["<url><loc>%s%s</loc></url>" % (SITE, "" if u == "index.html" else u) for u in urls]
+    open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm + ["</urlset>"]) + "\n")
+    open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8").write("User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n" % SITE)
     build_skill()
     build_bundle()
     print("built %d pages + listings + index.html" % len(built))
