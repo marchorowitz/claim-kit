@@ -35,7 +35,7 @@ GUIDE_BLURBS = {
     "02-insurance-checkup": "Is your coverage enough? Raise it as rebuild costs climb.",
     "03-first-72-hours": "What to do now that's hard to do later.",
     "04-understand-your-policy": "What the policy pays for: the house, your things, living costs, code upgrades.",
-    "05-organize-your-claim-file": "Pick one cloud folder your AI can reach, then three trackers.",
+    "05-organize-your-claim-file": "Pick one cloud folder your AI can reach, then set up the trackers.",
     "06-ale": "Getting rent, meals and mileage paid.",
     "money-help-and-relief": "FEMA, mortgage pause, property tax, SBA loans and local aid.",
     "07-money-and-budget": "Your baseline, separate buckets, and a monthly money check.",
