@@ -36,13 +36,17 @@ Then:
 2. **One record of truth for each kind of information:** one money tracker, one deadline list, one contents inventory. Update them in place. Never start "v2" next to "v1."
 3. **Documents beat summaries.** If your notes say $4,000 and the check says $3,600, the check is right.
 4. **Never delete. Archive.** Old versions go into a "History" folder. The version you actually sent to the insurer is frozen. Don't edit it afterward.
-5. **One inbox.** New files land in one "Inbox" folder. Once a week, file them.
+5. **One inbox.** New files land in one "Inbox" folder. Once a week, file them. A paper in the Inbox still counts, filed or not.
+6. **Label what you retire.** When a file is replaced, rename it "RETIRED [date], replaced by [file]" and move it to History.
+
+Some AI connections can read your files but can't move or rename the ones you uploaded. When that happens, have your AI list where each file goes, and move them yourself.
 
 ## A folder structure that works
 
 ```
 MY CLAIM/
-  00 START HERE (one page: claim numbers, adjuster contacts, links to the trackers)
+  00 START HERE (the one status page, see below)
+  Money tracker, deadline tracker, communications log (kept here at the top)
   01 Policy (certified policy, endorsements, dec pages)
   02 Photos + video (house damage, by phase: before, damage, cleanup, repair, testing)
   03 Dwelling - Coverage A (estimates, scope, contractor bids, payments)
@@ -60,6 +64,44 @@ MY CLAIM/
 Keep **house damage photos** and **contents inventory photos** in separate folders. Mixing them is a classic mess.
 
 Name files with the date first so they sort: `2025-03-14 Adjuster letter - scope.pdf`.
+
+## START HERE: the one status page {#start-here}
+
+One page at the top of the folder says where everything stands. You, your AI and anyone helping you read it first. It's the only place status gets written.
+
+It holds:
+
+- **Claim number and contacts.**
+- **Open items.** Three lines each: where it stands, the next step, the date. Give each a name, not a number.
+- **Where each coverage stands.** One line each: the house, other structures, contents, living costs.
+- **Links to the trackers.**
+- **A session log.** One line per work session: the date, what changed, and "Next time: ..." for anything left undone.
+
+Two rules keep it useful:
+
+- **No numbers copied from the trackers.** Link to the tracker. A number written in two places will be wrong in one of them.
+- **Keep it to one page.** When the log gets long, move the old lines to History.
+
+```
+START HERE
+
+Claim number, adjuster, phone, email
+
+OPEN
+Roof estimate: waiting on revised estimate. Follow up Friday. Mar 14.
+Living costs: March sent. Check for payment. Mar 20.
+
+COVERAGES
+The house: estimate disputed, see money tracker
+Contents: inventory at room 4 of 11
+Living costs: paid through February
+
+TRACKERS
+Money tracker (link) · Deadlines (link) · Communications log (link)
+
+LOG
+Mar 14: sent re-inspection letter. Next time: price kitchen rows.
+```
 
 ## The three trackers
 

@@ -22,7 +22,7 @@ Copy and paste these into your AI once it's [set up](../set-up-your-ai.md). Repl
 > Using Claim Kit's [template name], draft a letter to my adjuster about [ ]. Use my policy language and attach-list from my claim file. Keep it polite, factual and specific.
 
 ## Weekly check-in
-> It's my weekly check-in. Tell me: deadlines in the next 30 days, money submitted but not yet paid, letters waiting for a reply for more than 15 days, and the one thing I should do this week.
+> It's my weekly check-in. Do these in order. File everything in the Inbox. Post the new papers to the trackers. Collect every "Next time" note from the START HERE log. Check that the links on START HERE open and that the trackers agree with each other. Then tell me: deadlines in the next 30 days, money submitted but not yet paid, letters waiting for a reply for more than 15 days, and the one thing I should do this week.
 
 ## Standing home, smoke or toxins
 > My house survived the [ ] fire about [distance] away. It looks OK. Using Claim Kit's smoke guide, explain whether I should get testing, what to test for, how to ask my insurer to cover it, and draft that letter.

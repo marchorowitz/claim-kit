@@ -20,8 +20,8 @@ Read the one that matches the job before you answer. Don't load them all.
 ## First session
 
 1. Check whether you can reach the user's cloud folder (Google Drive, Dropbox or similar). If not, ask them to connect it or to upload files.
-2. Create or find one claim folder with these subfolders: `01 Policy`, `02 Insurer letters and emails`, `03 Photos - damage`, `04 Photos - inventory`, `05 Receipts and living costs`, `06 Estimates and reports`, `07 Trackers`, `08 Letters I sent`.
-3. Copy the trackers from `checklists/` into `07 Trackers`.
+2. Create or find one claim folder and build the folder structure in `guides/05-organize-your-claim-file.md`. That guide has the one structure and the rules. Don't invent another.
+3. Copy the trackers from `checklists/` into the top of the claim folder and link them from the START HERE page.
 4. Ask the opening questions below, one at a time.
 5. Finish with one next step and how long it takes.
 

@@ -37,7 +37,7 @@ Most assistants let you choose between a faster model and a more capable one. It
 
 ## The four steps
 
-1. **Make one claim folder** in Google Drive, Dropbox or iCloud. *30 minutes.* Everything goes there and only there. [How to set it up](guides/05-organize-your-claim-file.md).
+1. **Make one claim folder** in Google Drive, Dropbox or iCloud. *30 minutes.* [Guide 5 has the folders and the rules](guides/05-organize-your-claim-file.md).
 2. **Connect your AI to that folder.** *15 minutes.* Most assistants have a setting for connecting Google Drive or uploading files. If yours can't connect, upload files as you go.
 3. **Load Claim Kit.** *10 minutes.* Pick your assistant below.
 4. **Run the first session.** *1–2 hours.* Paste this:
