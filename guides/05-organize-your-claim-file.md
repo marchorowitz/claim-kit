@@ -46,7 +46,7 @@ Some AI connections can read your files but can't move or rename the ones you up
 ```
 MY CLAIM/
   00 START HERE (the one status page, see below)
-  Money tracker, deadline tracker, communications log (kept here at the top)
+  Money tracker, deadline tracker, communications log, warning-signs log (kept here at the top)
   01 Policy (certified policy, endorsements, dec pages)
   02 Photos + video (house damage, by phase: before, damage, cleanup, repair, testing)
   03 Dwelling - Coverage A (estimates, scope, contractor bids, payments)
@@ -97,19 +97,24 @@ Contents: inventory at room 4 of 11
 Living costs: paid through February
 
 TRACKERS
-Money tracker (link) · Deadlines (link) · Communications log (link)
+Money tracker (link) · Deadlines (link) · Communications log (link) · Warning signs (link)
 
 LOG
 Mar 14: sent re-inspection letter. Next time: price kitchen rows.
 ```
 
-## The three trackers
+## The trackers
 
 Spreadsheet templates are in [`checklists/`](../checklists/):
 
 - **[Money tracker](../checklists/money-tracker.csv):** every cost and every payment, with its coverage and its stage (estimated, invoiced, submitted, approved, issued, received, deposited, cleared)
 - **[Deadline tracker](../checklists/deadline-tracker.csv):** every deadline with its source
 - **[Communications log](../checklists/communications-log.csv):** every call, email and letter: date, who, what, next step
+- **[Warning-signs log](../checklists/warning-signs-log.csv):** each warning sign, with its date and the document that shows it
+
+These four cover the whole claim, so they sit at the top of the folder, next to START HERE.
+
+A tracker for one subject goes in that subject's folder: the [contents inventory](../checklists/contents-inventory.xlsx) in 05, the [ALE log](../checklists/ale-log.csv) in 06, [test results](../checklists/test-results-by-location.csv) and the [team interview log](../checklists/team-interview-log.csv) in 08. Copy each one in when you first need it.
 
 ## Let the AI do the sorting
 

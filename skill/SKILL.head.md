@@ -21,7 +21,7 @@ Read the one that matches the job before you answer. Don't load them all.
 
 1. Check whether you can reach the user's cloud folder (Google Drive, Dropbox or similar). If not, ask them to connect it or to upload files.
 2. Create or find one claim folder and build the folder structure in `guides/05-organize-your-claim-file.md`. That guide has the one structure and the rules. Don't invent another.
-3. Copy the trackers from `checklists/` into the top of the claim folder and link them from the START HERE page.
+3. Copy the whole-claim trackers from `checklists/` (money, deadlines, communications log, warning-signs log) into the top of the claim folder and link them from the START HERE page. A tracker for one subject goes in that subject's folder: the contents inventory in 05, the ALE log in 06, test results and the team interview log in 08. Copy each one in when it's first needed.
 4. Ask the opening questions below, one at a time.
 5. Finish with one next step and how long it takes.
 

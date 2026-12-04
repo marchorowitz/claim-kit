@@ -22,6 +22,6 @@ You don't need to start over. Find the line that sounds like you and go there. I
 
 Once your AI is [set up](set-up-your-ai.md) and can see your folder, paste this:
 
-> I'm [number] months into a claim. Read everything in my claim folder. Then tell me: where things stand in five lines, every deadline you can find, money owed that I haven't asked for, any warning signs, and the one thing I should do next and how long it'll take.
+> I'm [number] months into a claim. Read everything in my claim folder. Then tell me: where things stand in five lines, every deadline you can find, money owed that I haven't asked for, any warning signs, and the one thing I should do next and how long it'll take. Write the five-line status into START HERE.
 
 [Do this next: set up your AI helper (2–3 hrs)](set-up-your-ai.md){: .do-next }
