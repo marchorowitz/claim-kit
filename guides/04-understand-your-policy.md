@@ -27,7 +27,7 @@ Most US homeowners policies (the common "HO-3" form and its cousins) are built t
 
 ## Your real limit may be bigger than the number on page one
 
-The dwelling limit on your declarations page is a starting point. Endorsements can raise it, sometimes by a lot, and nobody is going to point that out for you. In one real claim, reading the endorsements closely showed the dwelling coverage was far higher than the family had been working from for almost two years.
+The dwelling limit on your declarations page is a starting point. Endorsements can raise it, sometimes by a lot, and nobody is going to point that out for you. Families commonly work from the wrong number for months.
 
 Look for each of these, and ask your AI to quote the exact language:
 
