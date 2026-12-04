@@ -24,7 +24,8 @@ Disasters are getting more common, and insurance is getting harder to hold on to
 
 - **Free and open source.** Use it, change it, share it.
 - **Works with the AI you already have.** Claude is what I use. It isn't required.
-- **Not a law firm, a public adjuster or an app that wants your data.** It's guides, letters, trackers and instructions for your AI.
+- **Not a law firm or a public adjuster.** It's guides, letters, trackers and instructions for your AI.
+- **Your data stays yours.** Nothing here asks for your data unless you choose to sign up for updates.
 - **Not my case.** My own claim is still open, so nothing here is about my insurer or my file. It's the method, with the personal details taken out.
 
 ## About me
