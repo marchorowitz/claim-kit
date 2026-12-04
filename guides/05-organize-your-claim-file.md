@@ -41,6 +41,8 @@ Then:
 
 Some AI connections can read your files but can't move or rename the ones you uploaded. When that happens, have your AI list where each file goes, and move them yourself.
 
+Some can't edit files at all. Then your AI gives you the new START HERE text and the new tracker rows, and you paste them in. It's slower, and it still works.
+
 ## A folder structure that works
 
 ```
@@ -67,7 +69,7 @@ Name files with the date first so they sort: `2025-03-14 Adjuster letter - scope
 
 ## START HERE: the one status page {#start-here}
 
-One page at the top of the folder says where everything stands. You, your AI and anyone helping you read it first. It's the only place status gets written.
+One page at the top of the folder says where everything stands. Make it a Google Doc in Google Drive, or a Word or text file in Dropbox or OneDrive. You, your AI and anyone helping you read it first. It's the only place status gets written.
 
 It holds:
 
@@ -112,7 +114,7 @@ Spreadsheet templates are in [`checklists/`](../checklists/):
 - **[Communications log](../checklists/communications-log.csv):** every call, email and letter: date, who, what, next step
 - **[Warning-signs log](../checklists/warning-signs-log.csv):** each warning sign, with its date and the document that shows it
 
-These four cover the whole claim, so they sit at the top of the folder, next to START HERE.
+These four cover the whole claim, so they sit at the top of the folder, next to START HERE. In Google Drive, open each one as a Google Sheet so you and your AI can edit it in place. In Dropbox or OneDrive, keep them as Excel files.
 
 A tracker for one subject goes in that subject's folder: the [contents inventory](../checklists/contents-inventory.xlsx) in 05, the [ALE log](../checklists/ale-log.csv) in 06, [test results](../checklists/test-results-by-location.csv) and the [team interview log](../checklists/team-interview-log.csv) in 08. Copy each one in when you first need it.
 
