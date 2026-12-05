@@ -105,6 +105,26 @@ LOG
 Mar 14: sent re-inspection letter. Next time: price kitchen rows.
 ```
 
+## When to start a new chat {#new-chat}
+
+Long chats go bad. After enough back-and-forth, an AI starts forgetting what you told it early on, mixing up details and slowing down. Starting fresh fixes it, and it costs you nothing, because START HERE carries the claim from one chat to the next. You don't need a separate handoff file.
+
+Start a new chat:
+
+- **For each new job.** The inventory, a letter to your adjuster and a policy question each get their own chat.
+- **Each week,** for the weekly check-in.
+- **When the AI slips:** it repeats itself, contradicts something it said earlier, forgets a detail you gave it, or gets slow.
+
+Before you close a chat, say:
+
+> Before we stop: update START HERE with where things stand and a "Next time" note. If you can't edit my files, give me the text to paste in.
+
+Open the next one with:
+
+> Use Claim Kit. Read the START HERE page in my claim folder, then [what you want to do today].
+
+No claim folder yet? Ask the AI for the five-line status and the "Next time" note, save them in your phone's notes, and paste them in at the top of the next chat.
+
 ## The trackers
 
 Spreadsheet templates are in [`checklists/`](../checklists/):
