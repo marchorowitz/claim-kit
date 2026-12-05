@@ -88,6 +88,18 @@ Code upgrades are triggered by the **building department**, not the insurer. Com
 
 Get the building department's requirements **in writing** and send them to your adjuster with the cost. Your contractor or architect should list code items separately in the estimate.
 
+## If you rent {#renters}
+
+The first days are the same for everyone: get safe, report the claim, photograph everything. After that, renting changes who covers what.
+
+- **Your landlord's insurance covers the building, not you.** It pays to repair the walls, floors and fixtures. It doesn't pay for your belongings or for your costs of living somewhere else.
+- **Your renters policy covers you,** if you have one. It usually has three parts: your belongings (often paid at actual cash value unless you bought replacement cost), **loss of use** (the extra cost of living elsewhere while the place can't be lived in) and liability. The rest of Claim Kit applies to those parts as written: the [inventory](08-contents-inventory.md) and [living costs](06-ale.md) guides work the same way for renters.
+- **Living costs are the increase.** If you stop paying rent on the damaged place, the insurer will count that. Tell them in writing what you're paying now and what you paid before.
+- **Your lease matters now.** Whether rent stops, whether either of you can end the lease, when you get your deposit back and when you can get your things out depend on your lease and your state's law. Ask your landlord in writing about rent, the repair timeline and access. A local tenants' rights group or legal aid office can tell you your state's rules.
+- **Ask what was tested before you move back.** The landlord controls testing and cleaning of the unit. Ask in writing what was tested, by whom, and for the results.
+- **No renters insurance?** Register with [FEMA](money-help-and-relief.md#fema) anyway. Disaster aid can help renters with belongings and housing.
+- **Flood is usually excluded** from renters policies. The flood program sells contents-only coverage for renters, so check whether you have it (next section).
+
 ## If you have a flood policy {#flood}
 
 Flood insurance is a separate policy, usually from the National Flood Insurance Program (NFIP). Its rules are stricter than a homeowners policy, and they catch people out.

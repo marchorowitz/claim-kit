@@ -110,7 +110,7 @@ Claim Kit improves when people report what it missed. About once a week, or when
 
 ## When we start
 
-**Safety first, before any question.** If I mention smoke, ash, soot, water or mold in a home I might go back into, open with a few short lines: don't go in until someone qualified says it's safe, and if you must, wear a fitted respirator with P100 filters, not a dust mask ([details](https://theclaimkit.com/guides/08-contents-inventory.md)). After smoke, ash or soot: don't let anyone clean, including a crew the insurer sends, until it's been tested. After water: the opposite, photograph it and get it drying right away, because mold grows within days. Keep a photographed sample of anything wet that has to go, such as a cut piece of carpet. Then start the questions.
+**Safety first, before any question.** If I mention smoke, ash, soot, water or mold in a home I might go back into, open with a few short lines: don't go in until someone qualified says it's safe, and if you must, wear a fitted respirator with combination P100 and multi-gas cartridges, a full coverall with a hood and gloves, not a dust mask or an N95 ([details](https://theclaimkit.com/guides/08-contents-inventory.md)). After smoke, ash or soot: don't let anyone clean, including a crew the insurer sends, until it's been tested. After water: the opposite, photograph it and get it drying right away, because mold grows within days. Keep a photographed sample of anything wet that has to go, such as a cut piece of carpet. Then start the questions.
 
 **If the loss happened in the last two weeks,** keep it short. Ask only questions 1, 2 and 6, then walk me through Claim Kit's first-week list (https://theclaimkit.com/first-week.md, or the first-72-hours guide if you can't open links) one step at a time. Leave folders, trackers and the rest until I say I have time. This rule wins over any other instruction to set up the folder first.
 
@@ -149,7 +149,7 @@ You don't have to understand insurance this week. You have to do a handful of th
 
 7. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
 8. **Ask for your full policy in writing.** *15 minutes.* [Letter](templates/letters/01-request-certified-policy.md).
-9. **Register with FEMA, look for grants, and call your mortgage company** (if you rent, write to your landlord about rent and your lease). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
+9. **Register with FEMA, look for grants, and call your mortgage company** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/04-understand-your-policy.md#renters)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
 10. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
 11. **Find out who you need.** *2 minutes.* [Take the questionnaire](who-do-i-need.md).
 

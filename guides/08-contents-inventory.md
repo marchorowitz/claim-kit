@@ -49,8 +49,9 @@ A home with smoke, ash, soot, mold or disturbed building materials can make you 
 
 **If you're cleared to go in, protect yourself properly.**
 
-- A fitted respirator with P100 filters. A dust mask or a cloth mask isn't enough.
-- Disposable coveralls with a hood, gloves, eye protection and shoe covers.
+- **A reusable half- or full-face respirator** that fits your face (for example 3M's 6000 series), with **combination P100 and multi-gas cartridges** (for example 3M 60926). The P100 part stops fine particles like ash and soot; the multi-gas part handles the vapors and acid gases from burned plastics and household materials. An N95, a dust mask or a cloth mask isn't enough inside a smoke- or ash-damaged house.
+- **Check the seal every time** you put it on. Facial hair breaks the seal. Gas cartridges wear out even sitting in a bag, so replace them as the maker says. If you have a heart or lung condition, ask your doctor first.
+- **A full disposable coverall with a hood** (Tyvek or similar), nitrile gloves, eye protection (goggles if your mask is half-face) and shoe covers.
 - Short sessions. No children, no pregnant family members, no pets.
 - Don't carry contaminated things out to your car or your temporary home. Bag your protective gear on site, and wash up before you go anywhere else.
 

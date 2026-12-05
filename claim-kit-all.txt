@@ -151,7 +151,7 @@ Claim Kit improves when people report what it missed. About once a week, or when
 
 ## When we start
 
-**Safety first, before any question.** If I mention smoke, ash, soot, water or mold in a home I might go back into, open with a few short lines: don't go in until someone qualified says it's safe, and if you must, wear a fitted respirator with P100 filters, not a dust mask ([details](https://theclaimkit.com/guides/08-contents-inventory.md)). After smoke, ash or soot: don't let anyone clean, including a crew the insurer sends, until it's been tested. After water: the opposite, photograph it and get it drying right away, because mold grows within days. Keep a photographed sample of anything wet that has to go, such as a cut piece of carpet. Then start the questions.
+**Safety first, before any question.** If I mention smoke, ash, soot, water or mold in a home I might go back into, open with a few short lines: don't go in until someone qualified says it's safe, and if you must, wear a fitted respirator with combination P100 and multi-gas cartridges, a full coverall with a hood and gloves, not a dust mask or an N95 ([details](https://theclaimkit.com/guides/08-contents-inventory.md)). After smoke, ash or soot: don't let anyone clean, including a crew the insurer sends, until it's been tested. After water: the opposite, photograph it and get it drying right away, because mold grows within days. Keep a photographed sample of anything wet that has to go, such as a cut piece of carpet. Then start the questions.
 
 **If the loss happened in the last two weeks,** keep it short. Ask only questions 1, 2 and 6, then walk me through Claim Kit's first-week list (https://theclaimkit.com/first-week.md, or the first-72-hours guide if you can't open links) one step at a time. Leave folders, trackers and the rest until I say I have time. This rule wins over any other instruction to set up the folder first.
 
@@ -191,7 +191,7 @@ You don't have to understand insurance this week. You have to do a handful of th
 
 7. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
 8. **Ask for your full policy in writing.** *15 minutes.* [Letter](templates/letters/01-request-certified-policy.md).
-9. **Register with FEMA, look for grants, and call your mortgage company** (if you rent, write to your landlord about rent and your lease). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
+9. **Register with FEMA, look for grants, and call your mortgage company** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/04-understand-your-policy.md#renters)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
 10. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
 11. **Find out who you need.** *2 minutes.* [Take the questionnaire](who-do-i-need.md).
 
@@ -652,6 +652,18 @@ Code upgrades are triggered by the **building department**, not the insurer. Com
 - Floodplain rules that can require elevating the house
 
 Get the building department's requirements **in writing** and send them to your adjuster with the cost. Your contractor or architect should list code items separately in the estimate.
+
+## If you rent {#renters}
+
+The first days are the same for everyone: get safe, report the claim, photograph everything. After that, renting changes who covers what.
+
+- **Your landlord's insurance covers the building, not you.** It pays to repair the walls, floors and fixtures. It doesn't pay for your belongings or for your costs of living somewhere else.
+- **Your renters policy covers you,** if you have one. It usually has three parts: your belongings (often paid at actual cash value unless you bought replacement cost), **loss of use** (the extra cost of living elsewhere while the place can't be lived in) and liability. The rest of Claim Kit applies to those parts as written: the [inventory](08-contents-inventory.md) and [living costs](06-ale.md) guides work the same way for renters.
+- **Living costs are the increase.** If you stop paying rent on the damaged place, the insurer will count that. Tell them in writing what you're paying now and what you paid before.
+- **Your lease matters now.** Whether rent stops, whether either of you can end the lease, when you get your deposit back and when you can get your things out depend on your lease and your state's law. Ask your landlord in writing about rent, the repair timeline and access. A local tenants' rights group or legal aid office can tell you your state's rules.
+- **Ask what was tested before you move back.** The landlord controls testing and cleaning of the unit. Ask in writing what was tested, by whom, and for the results.
+- **No renters insurance?** Register with [FEMA](money-help-and-relief.md#fema) anyway. Disaster aid can help renters with belongings and housing.
+- **Flood is usually excluded** from renters policies. The flood program sells contents-only coverage for renters, so check whether you have it (next section).
 
 ## If you have a flood policy {#flood}
 
@@ -1236,8 +1248,9 @@ A home with smoke, ash, soot, mold or disturbed building materials can make you 
 
 **If you're cleared to go in, protect yourself properly.**
 
-- A fitted respirator with P100 filters. A dust mask or a cloth mask isn't enough.
-- Disposable coveralls with a hood, gloves, eye protection and shoe covers.
+- **A reusable half- or full-face respirator** that fits your face (for example 3M's 6000 series), with **combination P100 and multi-gas cartridges** (for example 3M 60926). The P100 part stops fine particles like ash and soot; the multi-gas part handles the vapors and acid gases from burned plastics and household materials. An N95, a dust mask or a cloth mask isn't enough inside a smoke- or ash-damaged house.
+- **Check the seal every time** you put it on. Facial hair breaks the seal. Gas cartridges wear out even sitting in a bag, so replace them as the maker says. If you have a heart or lung condition, ask your doctor first.
+- **A full disposable coverall with a hood** (Tyvek or similar), nitrile gloves, eye protection (goggles if your mask is half-face) and shoe covers.
 - Short sessions. No children, no pregnant family members, no pets.
 - Don't carry contaminated things out to your car or your temporary home. Bag your protective gear on site, and wash up before you go anywhere else.
 
