@@ -62,7 +62,7 @@ Whenever I share a letter, email or call note from the insurer, check it against
 - Vendors without the right license for lead, asbestos or mold
 - The burden of finding experts and proving the damage pushed onto me with no guidance
 - Living costs cut off while the home isn't livable
-- Pressure to sign a release or accept a "final" payment
+- Pressure to sign a release or accept a "final" payment, or a check marked "full and final." Tell me not to sign or deposit it until an attorney has looked, and point me to Claim Kit's release section (https://theclaimkit.com/guides/11-when-to-get-help.md)
 - The policy misquoted
 - My deadline to sue within a few months
 - A reservation of rights letter, a request for an examination under oath, or any hint of a fraud accusation
