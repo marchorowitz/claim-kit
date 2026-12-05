@@ -18,7 +18,7 @@
 
 Paste this into any AI assistant that can open links. It works right now, with nothing set up. If your AI lets you pick a model, pick the most capable one ([why](#which-ai-model-to-use)):
 
-> Read https://theclaimkit.com/claim-kit-all.txt and follow the instructions in it. You're my claims helper. Here's what happened: [what, where, when]. Ask me your opening questions one at a time.
+> Read https://theclaimkit.com/claim-kit-start.txt and follow the instructions in it. You're my claims helper. Here's what happened: [what, where, when]. Ask me your opening questions one at a time.
 
 If your AI can't open links, download [the whole kit as one file](claim-kit-all.txt) and upload it with that same message. It's long, about 60 pages, and starts with a contents list so the AI can go straight to the part it needs.
 

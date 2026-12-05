@@ -5,7 +5,7 @@ You don't have to understand insurance this week. You have to do a handful of th
 ## Today
 
 1. **Get safe.** Nothing here matters more than you and your people.
-2. **Report the claim and write down the claim number.** *About an hour.* Ask what they'll pay for right now if you can't live at home, and ask for an advance.
+2. **Report the claim to every policy that might cover it, and write down each claim number.** Flood insurance is a separate policy with its own deadlines. *About an hour.* Ask what they'll pay for right now if you can't live at home, and ask for an advance.
 3. **If anything is wet, call a water mitigation company today.** Mold starts within days. See [Build your team](guides/build-your-team.md).
 
 ## Days 2 and 3
@@ -18,14 +18,14 @@ You don't have to understand insurance this week. You have to do a handful of th
 
 7. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
 8. **Ask for your full policy in writing.** *15 minutes.* [Letter](templates/letters/01-request-certified-policy.md).
-9. **Register with FEMA, look for grants, and call your mortgage company.** *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
+9. **Register with FEMA, look for grants, and call your mortgage company** (if you rent, write to your landlord about rent and your lease). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
 10. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
 11. **Find out who you need.** *2 minutes.* [Take the questionnaire](who-do-i-need.md).
 
 ## Don't do these yet
 
 - Don't sign anything from a contractor, a cleaning company or a public adjuster who knocked on your door.
-- Don't throw damaged things away until they're photographed and your adjuster has seen them or agreed in writing.
+- Don't throw damaged things away until they're photographed and your adjuster has seen them or agreed in writing. Wet things that will grow mold can't wait: photograph them, keep a sample (like a cut piece of carpet) and let the adjuster know.
 - Don't give a recorded statement or sign a release without understanding it.
 - Don't accept "we'll just clean it" before independent testing.
 

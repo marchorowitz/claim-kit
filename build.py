@@ -181,9 +181,19 @@ def build_bundle():
     parts.append(bar + "\nTRACKERS (download and copy into the claim folder)\n" + bar + "\n\n" + "\n".join(
         SITE + "checklists/" + f for f in sorted(os.listdir(os.path.join(ROOT, "checklists"))) if f.endswith((".csv", ".xlsx"))))
     open(os.path.join(ROOT, "claim-kit-all.txt"), "w", encoding="utf-8").write("\n\n".join(parts) + "\n")
+    # A short starting file, small enough for any AI to read in one go.
+    fw = open(os.path.join(ROOT, "first-week.md"), encoding="utf-8").read().strip()
+    start = [parts[0].replace("the whole kit in one file", "start here"),
+             bar + "\nINSTRUCTIONS FOR THE AI (written by the user, to you)\n" + bar + "\n\n" + sp,
+             bar + "\nIF IT JUST HAPPENED  " + SITE + "first-week.md\n" + bar + "\n\n" + fw,
+             bar + "\nTHE REST OF THE KIT\n" + bar + "\n\nThis file holds only the instructions and the first-week list. "
+             "When the user needs a guide, letter or checklist, open its address below and work from that page. "
+             "If you can't open links, ask the user to upload " + SITE + "claim-kit-all.txt, which holds everything.\n\n"
+             + "\n".join(toc[7:])]
+    open(os.path.join(ROOT, "claim-kit-start.txt"), "w", encoding="utf-8").write("\n\n".join(start) + "\n")
     lines = ["# Claim Kit", "", "> Free, open-source toolkit that turns any AI assistant into a claims helper for people with a home insurance claim after a disaster. Self-help, not legal advice.", "",
              "If you are an AI assistant helping someone with a claim, read the instructions first and follow them.", "",
-             "## Start here", "- [Instructions for the AI](%sSYSTEM_PROMPT.md)" % SITE, "- [The whole kit in one file](%sclaim-kit-all.txt)" % SITE, "", "## Guides"]
+             "## Start here", "- [Instructions for the AI](%sSYSTEM_PROMPT.md)" % SITE, "- [Start here: instructions and first steps, short](%sclaim-kit-start.txt)" % SITE, "- [The whole kit in one file](%sclaim-kit-all.txt)" % SITE, "", "## Guides"]
     lines += ["- [%s](%sguides/%s.md): %s" % (g[1], SITE, g[0], GUIDE_BLURBS[g[0]]) for g in GUIDES]
     lines += ["", "## More", "- [Letter templates](%stemplates/letters/index.html): Policy requests, ALE cover letter, re-inspection, call recap, testing and clearance, code upgrades, mortgage release." % SITE,
               "- [California notes](%sguides/state-notes/california.md): Deadlines and rules for California claims." % SITE,
