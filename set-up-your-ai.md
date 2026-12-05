@@ -16,7 +16,7 @@
 
 ## In a hurry? One line
 
-Paste this into any AI assistant that can open links. It works right now, with nothing set up:
+Paste this into any AI assistant that can open links. It works right now, with nothing set up. If your AI lets you pick a model, pick the most capable one ([why](#which-ai-model-to-use)):
 
 > Read https://theclaimkit.com/claim-kit-all.txt and follow the instructions in it. You're my claims helper. Here's what happened: [what, where, when]. Ask me your opening questions one at a time.
 
