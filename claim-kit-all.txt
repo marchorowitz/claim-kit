@@ -446,8 +446,8 @@ Pick a service your AI can connect to, so it can read your files, sort them and 
 
 | Service | AI access | Notes |
 | --- | --- | --- |
-| **Dropbox** | Claude and ChatGPT can connect to it | Good if you already use it |
-| **Google Drive** | Claude, ChatGPT and Gemini can connect to it | Free storage to start; Google Sheets works well for the trackers |
+| **Dropbox** | ChatGPT and Claude can connect to it | Good if you already use it |
+| **Google Drive** | ChatGPT, Claude and Gemini can connect to it | Free storage to start; Google Sheets works well for the trackers |
 | **Microsoft OneDrive** | ChatGPT and Microsoft Copilot can connect to it | Good if you live in Word and Excel |
 | **iCloud Drive** | Few AI assistants can read it directly | Fine for backing up phone photos, but you'll be uploading files to your AI by hand |
 | **A private or open option** (Proton Drive, Nextcloud, or a folder on your own computer) | Most assistants can't connect; a model running on your own computer can read a local folder | The most private choice. Nothing goes to a big cloud company. Expect more hands-on work |
