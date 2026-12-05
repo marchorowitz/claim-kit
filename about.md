@@ -23,7 +23,7 @@ Disasters are getting more common, and insurance is getting harder to hold on to
 ## What it is, and isn't
 
 - **Free and open source.** Use it, change it, share it.
-- **Works with the AI you already have.** Claude is what I use. It isn't required.
+- **Works with the AI you already have.** I've run my own claim on both ChatGPT and Claude. Gemini or an open model on your own computer work too.
 - **Not a law firm or a public adjuster.** It's guides, letters, trackers and instructions for your AI.
 - **Your data stays yours.** Nothing here asks for your data unless you choose to sign up for updates. The site counts visits with [GoatCounter](https://www.goatcounter.com/), which uses no cookies and collects nothing that identifies you.
 - **Not my case.** My own claim is still open, so nothing here is about my insurer or my file. It's the method, with the personal details taken out.

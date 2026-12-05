@@ -46,9 +46,13 @@ Most assistants let you choose between a faster model and a more capable one. It
 
 ## Pick your assistant
 
-### Claude
+Any of these works. Use the one you already know or pay for.
 
-Claim Kit was built and tested on Claude, so this path has had the most use.
+### ChatGPT
+
+Create a project (or a custom GPT) called "My claim." Paste [the instructions](SYSTEM_PROMPT.md) into its instructions box. Upload [the whole kit as one file](claim-kit-all.txt) as a project file, and connect your cloud folder if your plan allows it.
+
+### Claude
 
 **As a skill.** A skill is a bundle Claude keeps on hand and uses when the conversation calls for it. This one carries the instructions, every guide, the letters and the trackers.
 
@@ -61,10 +65,6 @@ Claim Kit was built and tested on Claude, so this path has had the most use.
 Menus move around. If yours look different, Anthropic's own steps are in [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 **Or as a project:** create a project called "My claim," paste [the instructions](SYSTEM_PROMPT.md) into the project instructions, and connect your claim folder.
-
-### ChatGPT
-
-Create a project (or a custom GPT) called "My claim." Paste [the instructions](SYSTEM_PROMPT.md) into its instructions box. Upload the guides you need from the [zip](skill/claim-kit.zip) as project files, and connect your cloud folder if your plan allows it.
 
 ### Gemini
 
