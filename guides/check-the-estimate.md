@@ -58,6 +58,10 @@ They settle arguments about measurements. They record details you'll want when r
 
 **Check your AI's work.** AI sometimes misreads numbers in long tables. Before you send anything, check the figures it flags against the estimate yourself.
 
+## If your contractor gave you one total
+
+A single number can't be compared with a line-by-line estimate, and adjusters won't negotiate against it. Ask your contractor to break it out room by room and trade by trade, with code-required items listed separately (those go in a [code upgrade request](../templates/letters/07-code-upgrade-request.md)). Many contractors can write it in the same estimating software insurers use, which makes the comparison line by line.
+
 ## If you're still far apart
 
 Ask for a re-inspection with your contractor there. If the gap stays large, it may be time for a public adjuster, an appraisal or an attorney. See [When to get help](11-when-to-get-help.md).

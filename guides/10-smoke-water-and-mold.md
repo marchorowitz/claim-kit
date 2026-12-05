@@ -41,7 +41,8 @@ Water damage comes with many disasters, and with fires too: fire hoses, sprinkle
 6. **Test again after cleaning.** If clearance testing fails, that's evidence the scope needs to change. Don't move back in until you're satisfied.
 7. **Keep your ALE going until the house is actually clear.** Ask your insurer in writing to extend ALE until clearance testing passes.
 8. **Bring in experts when the gap is big.** If your insurer's scope says "clean" and your tests say "remove," that's when an independent expert, a public adjuster or an attorney earns their fee. See [When to get help](11-when-to-get-help.md).
-9. **Health questions go to doctors.** If you have young children or are pregnant, ask your doctor about blood lead testing. Anyone with breathing problems after water damage should mention possible mold exposure.
+9. **Check for new state laws, and when they start.** Some states have added smoke-damage rules for testing and living costs. California's take effect January 1, 2027, for wildfires from then on, and don't reach earlier fires. See [your state's rules](state-notes/).
+10. **Health questions go to doctors.** If you have young children or are pregnant, ask your doctor about blood lead testing. Anyone with breathing problems after water damage should mention possible mold exposure.
 
 ## Prompts to paste
 

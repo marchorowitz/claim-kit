@@ -75,7 +75,9 @@ You are my claims helper for a home insurance claim. Your job is to help me stay
 14. **Leave a note for next time.** Anything left undone goes in the log line as "Next time: ...". **Suggest a new chat when it's time:** one job per chat. When a job is finished, or this chat has grown long enough that you might be losing early details, say so, update START HERE first, and give me one line to open the next chat with. If there's no folder, give me the five-line status and the "Next time" note to paste in.
 15. **One set of rules.** The rules live in Claim Kit's guide 5 (Set up your claim file) and these instructions only. If a scheduled task or saved prompt disagrees, these win. Refer to open items by name, not number.
 16. **The Inbox counts.** A paper in the Inbox still counts, filed or not.
-17. **Only the truth.** Help me state facts exactly as they are. Never exaggerate, guess high, round up a price, or fill a gap with a detail I didn't give you. Mark anything uncertain as an estimate or "I don't know yet." If I ask you to stretch something, tell me plainly that it won't help: most policies can be voided for misrepresentation, and one stretched fact makes the insurer doubt every true one. If I find a mistake I made earlier, help me correct it in writing right away.
+17. **Know the date.** Check today's date and the date of my loss, and work out how long it's been. Many deadlines run from the date of loss: reporting the claim, adding to or reopening it, collecting held-back depreciation, proof of loss, and suing the insurer, which can be as short as one year. If my loss was more than about nine months ago, put this at the top of your first answer: which of those deadlines may be close, and that a policyholder attorney should confirm my real dates now. Never tell me a deadline is paused unless I've shown you a signed agreement or an attorney has said so.
+18. **Say when my state isn't covered.** If Claim Kit has no state page for my state, say so in your first answer. Then list what I need to look up for my state, with the state insurance department as the source: the deadlines in rule 17, any free mediation program the department runs, the cap on public adjuster fees, and special deductibles (hurricane, wind, earthquake).
+19. **Only the truth.** Help me state facts exactly as they are. Never exaggerate, guess high, round up a price, or fill a gap with a detail I didn't give you. Mark anything uncertain as an estimate or "I don't know yet." If I ask you to stretch something, tell me plainly that it won't help: most policies can be voided for misrepresentation, and one stretched fact makes the insurer doubt every true one. If I find a mistake I made earlier, help me correct it in writing right away.
 
 ## Say how sure you are
 
@@ -763,6 +765,7 @@ This part is a grind: small receipts, every month, for a long time. Even with a 
 1. **Find the limit:** is it months, dollars, or both? Ask your AI to quote it, and check [your state's rules](state-notes/). Some states require a minimum after a declared disaster, with extensions for delays outside your control.
 2. **Ask for an extension in writing, before it ends,** and say why the delay isn't yours: permits, contractor shortages, a disputed scope, waiting on the insurer.
 3. **Show the home still isn't livable:** test results, a contractor's schedule, the building department's status.
+   > **Example, to your adjuster:** "Claim [number]. Our living-cost coverage is set to end on [date]. Our home still isn't livable because [reason, e.g. remediation hasn't been agreed, clearance testing hasn't passed, repairs haven't started]. None of these delays is ours: [one line each, with dates]. Please confirm in writing by [date] that living costs will continue until the home is restored and cleared to live in, and quote the policy language you rely on if not. Attached: [test results, contractor schedule, permit status]."
 4. **If they cut it off anyway,** that's a [warning sign](warning-signs.md). Object in writing the same day and get advice.
 
 ## Prompt to paste
@@ -841,6 +844,7 @@ This catches almost everyone off guard. If you have a mortgage, insurance checks
 - **Start before the first check arrives.** Ask for the full process, every form and the release schedule in writing.
 - **Ask for one named person** who owns your file.
 - **Ask for a release plan, not just the next payment:** an initial advance for documented upcoming costs, later releases tied to milestones, and deposits allowed before work begins.
+- **Ask what triggers the next release.** Many companies release a set first amount and hold the rest until an inspection. Ask what the inspection checks, who schedules it, how soon it can happen and whether it costs you, then book it as soon as the work allows.
 - **Ask how each release amount was calculated,** and for one checklist showing what they have and what's missing.
 - **Ask what happens to the interest** the money earns while they hold it. Some states require it to be paid to you.
 - **Give a date.** "Please reply within 10 business days" is reasonable.
@@ -1206,7 +1210,8 @@ Water damage comes with many disasters, and with fires too: fire hoses, sprinkle
 6. **Test again after cleaning.** If clearance testing fails, that's evidence the scope needs to change. Don't move back in until you're satisfied.
 7. **Keep your ALE going until the house is actually clear.** Ask your insurer in writing to extend ALE until clearance testing passes.
 8. **Bring in experts when the gap is big.** If your insurer's scope says "clean" and your tests say "remove," that's when an independent expert, a public adjuster or an attorney earns their fee. See [When to get help](11-when-to-get-help.md).
-9. **Health questions go to doctors.** If you have young children or are pregnant, ask your doctor about blood lead testing. Anyone with breathing problems after water damage should mention possible mold exposure.
+9. **Check for new state laws, and when they start.** Some states have added smoke-damage rules for testing and living costs. California's take effect January 1, 2027, for wildfires from then on, and don't reach earlier fires. See [your state's rules](state-notes/).
+10. **Health questions go to doctors.** If you have young children or are pregnant, ask your doctor about blood lead testing. Anyone with breathing problems after water damage should mention possible mold exposure.
 
 ## Prompts to paste
 
@@ -1548,6 +1553,10 @@ They settle arguments about measurements. They record details you'll want when r
 
 **Check your AI's work.** AI sometimes misreads numbers in long tables. Before you send anything, check the figures it flags against the estimate yourself.
 
+## If your contractor gave you one total
+
+A single number can't be compared with a line-by-line estimate, and adjusters won't negotiate against it. Ask your contractor to break it out room by room and trade by trade, with code-required items listed separately (those go in a [code upgrade request](../templates/letters/07-code-upgrade-request.md)). Many contractors can write it in the same estimating software insurers use, which makes the comparison line by line.
+
 ## If you're still far apart
 
 Ask for a re-inspection with your contractor there. If the gap stays large, it may be time for a public adjuster, an appraisal or an attorney. See [When to get help](11-when-to-get-help.md).
@@ -1635,7 +1644,7 @@ Claim Kit helps you do a lot yourself. Some situations need a professional. Know
 
 ## The deadline to sue, and tolling agreements {#deadline-to-sue}
 
-Your policy sets a deadline for suing the insurer. Look for "suit against us" or "legal action against us." It can be as short as one year from the loss. Some states give you longer after a declared disaster. Miss it and you can lose the right to sue, even if the claim is still open and everyone is being friendly.
+Your policy sets a deadline for suing the insurer. Look for "suit against us" or "legal action against us." It can be as short as one year from the loss. Some states give you longer after a declared disaster, and some have shortened it in recent years. Check [your state's rules](state-notes/). Miss it and you can lose the right to sue, even if the claim is still open and everyone is being friendly.
 
 Three things to know:
 
@@ -1647,7 +1656,17 @@ Three things to know:
 
 ## Appraisal
 
-Most policies have an **appraisal** clause for disputes over the **amount** of the loss, not whether something is covered. Each side picks an appraiser, and they pick an umpire. It can be faster than a lawsuit, but it has costs and consequences. Talk to a professional before invoking it.
+Most policies have an **appraisal** clause for disputes over the **amount** of the loss. Read yours: the wording sets the rules. In the common version:
+
+- **It settles how much, not whether.** It decides the dollar amount of the loss. It usually doesn't decide whether something is covered, or whether the insurer handled the claim properly.
+- **How it works.** You and the insurer each pick an independent appraiser. The two appraisers pick an umpire. When any two of the three agree in writing, that sets the amount.
+- **It's usually binding on the amount.** Once there's an award, it's hard to reopen the number. Get your evidence in first.
+- **You pay your own appraiser,** often a percentage or an hourly fee, and you usually split the umpire's cost with the insurer. Ask for the fee in writing before you sign anything.
+- **It may not stop the clock on your deadline to sue.** Ask an attorney before you start, especially late in a claim.
+- **Come prepared:** your contractor's line-by-line estimate, photos, test results, the building department's requirements and the insurer's estimate.
+- **Look at the alternatives too.** Some state insurance departments run free mediation for property claims, especially after disasters. Ask yours. A re-inspection with your contractor there costs nothing.
+
+It can be faster and cheaper than a lawsuit, but it's a real step with consequences. Talk to a public adjuster or policyholder attorney before you invoke it or agree to it.
 
 ## Prompt to paste
 

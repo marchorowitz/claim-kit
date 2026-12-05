@@ -40,6 +40,7 @@ This part is a grind: small receipts, every month, for a long time. Even with a 
 1. **Find the limit:** is it months, dollars, or both? Ask your AI to quote it, and check [your state's rules](state-notes/). Some states require a minimum after a declared disaster, with extensions for delays outside your control.
 2. **Ask for an extension in writing, before it ends,** and say why the delay isn't yours: permits, contractor shortages, a disputed scope, waiting on the insurer.
 3. **Show the home still isn't livable:** test results, a contractor's schedule, the building department's status.
+   > **Example, to your adjuster:** "Claim [number]. Our living-cost coverage is set to end on [date]. Our home still isn't livable because [reason, e.g. remediation hasn't been agreed, clearance testing hasn't passed, repairs haven't started]. None of these delays is ours: [one line each, with dates]. Please confirm in writing by [date] that living costs will continue until the home is restored and cleared to live in, and quote the policy language you rely on if not. Attached: [test results, contractor schedule, permit status]."
 4. **If they cut it off anyway,** that's a [warning sign](warning-signs.md). Object in writing the same day and get advice.
 
 ## Prompt to paste

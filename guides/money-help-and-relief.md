@@ -65,6 +65,7 @@ This catches almost everyone off guard. If you have a mortgage, insurance checks
 - **Start before the first check arrives.** Ask for the full process, every form and the release schedule in writing.
 - **Ask for one named person** who owns your file.
 - **Ask for a release plan, not just the next payment:** an initial advance for documented upcoming costs, later releases tied to milestones, and deposits allowed before work begins.
+- **Ask what triggers the next release.** Many companies release a set first amount and hold the rest until an inspection. Ask what the inspection checks, who schedules it, how soon it can happen and whether it costs you, then book it as soon as the work allows.
 - **Ask how each release amount was calculated,** and for one checklist showing what they have and what's missing.
 - **Ask what happens to the interest** the money earns while they hold it. Some states require it to be paid to you.
 - **Give a date.** "Please reply within 10 business days" is reasonable.

@@ -23,7 +23,7 @@ Claim Kit helps you do a lot yourself. Some situations need a professional. Know
 
 ## The deadline to sue, and tolling agreements {#deadline-to-sue}
 
-Your policy sets a deadline for suing the insurer. Look for "suit against us" or "legal action against us." It can be as short as one year from the loss. Some states give you longer after a declared disaster. Miss it and you can lose the right to sue, even if the claim is still open and everyone is being friendly.
+Your policy sets a deadline for suing the insurer. Look for "suit against us" or "legal action against us." It can be as short as one year from the loss. Some states give you longer after a declared disaster, and some have shortened it in recent years. Check [your state's rules](state-notes/). Miss it and you can lose the right to sue, even if the claim is still open and everyone is being friendly.
 
 Three things to know:
 
@@ -35,7 +35,17 @@ Three things to know:
 
 ## Appraisal
 
-Most policies have an **appraisal** clause for disputes over the **amount** of the loss, not whether something is covered. Each side picks an appraiser, and they pick an umpire. It can be faster than a lawsuit, but it has costs and consequences. Talk to a professional before invoking it.
+Most policies have an **appraisal** clause for disputes over the **amount** of the loss. Read yours: the wording sets the rules. In the common version:
+
+- **It settles how much, not whether.** It decides the dollar amount of the loss. It usually doesn't decide whether something is covered, or whether the insurer handled the claim properly.
+- **How it works.** You and the insurer each pick an independent appraiser. The two appraisers pick an umpire. When any two of the three agree in writing, that sets the amount.
+- **It's usually binding on the amount.** Once there's an award, it's hard to reopen the number. Get your evidence in first.
+- **You pay your own appraiser,** often a percentage or an hourly fee, and you usually split the umpire's cost with the insurer. Ask for the fee in writing before you sign anything.
+- **It may not stop the clock on your deadline to sue.** Ask an attorney before you start, especially late in a claim.
+- **Come prepared:** your contractor's line-by-line estimate, photos, test results, the building department's requirements and the insurer's estimate.
+- **Look at the alternatives too.** Some state insurance departments run free mediation for property claims, especially after disasters. Ask yours. A re-inspection with your contractor there costs nothing.
+
+It can be faster and cheaper than a lawsuit, but it's a real step with consequences. Talk to a public adjuster or policyholder attorney before you invoke it or agree to it.
 
 ## Prompt to paste
 
