@@ -30,13 +30,21 @@ Your AI can watch for these if you ask it to. Claim Kit's instructions tell it t
 | **Pressure to sign*** | A release, a "final" payment, or a deadline to accept | Don't sign. Ask what rights you'd give up. Get advice first |
 | **The policy misquoted*** | The insurer's description of your coverage doesn't match the policy | Quote the actual language back, with the page number |
 | **The clock running out*** | Your policy's deadline to sue is within a few months | Talk to an attorney now, and ask about a [tolling agreement](11-when-to-get-help.md#deadline-to-sue). This one can't wait |
-| **Accusations*** | A "reservation of rights" letter, a request to be examined under oath, or hints of fraud | Stop and get an attorney before you respond. [What they mean](#reservation-of-rights) |
+| **Accusations*** | A "reservation of rights" letter, a request to be examined under oath, a call from the special investigations unit, or hints of fraud | Stop and get an attorney before you respond. [What they mean](#reservation-of-rights) |
 
 Starred signs are the ones to act on immediately.
 
 ## Keep a sent log {#sent-log}
 
 Every time you send the insurer something, add a line to your [communications log](../checklists/communications-log.csv): the date, what you sent, who to, and how (email, portal upload, certified mail with tracking). Send by email or with tracking whenever you can, so there's proof it arrived. When they ask again, answer with the log line: "Sent to [name] by email on [date]; attached again."
+
+## Stay calm, and keep the record clean {#stay-calm}
+
+When the delays and denials pile up, you'll want to scream. Do it somewhere else. In writing and on calls, stay calm, collected and professional. Every email and call note is part of a record that a supervisor, a regulator, an attorney or a judge may read later. The calm, organized side of that record is the stronger one.
+
+- **Write it, then wait.** Draft the angry version if it helps, then sleep on it. Send the factual one. Your AI can turn a rant into a calm letter.
+- **Facts, dates, documents.** What happened, when, what you're asking for, and by when.
+- **A pattern of delay and denial is a reason to get an attorney,** not a reason to fight harder on your own. Calling in an attorney is a calm, professional step too.
 
 ## If you get a reservation of rights letter {#reservation-of-rights}
 
@@ -49,6 +57,17 @@ An examination under oath (EUO) is formal questioning by the insurer's attorney,
 - **Talk to a policyholder attorney first.** You can usually bring one, and you should.
 - **Ask in writing** for a reasonable date and place, the list of documents they want in advance, and a copy of the transcript to review.
 - **Tell the truth, exactly.** "I don't know" and "I'd have to check my records" are fine answers. Guessing isn't. A wrong guess under oath can do more damage than the original dispute.
+
+## If a special investigator calls {#siu}
+
+Insurers have a special investigations unit (SIU) that looks into claims flagged for a closer look. Being flagged isn't an accusation. Claims get flagged for ordinary things: a business run from home, a rental, high-value items, a big contents list, past claims, or details that don't line up between documents. Many claims go through it and come out fine.
+
+It can escalate if it's handled badly, so:
+
+- **Talk to a policyholder attorney before the interview,** whether you own or rent.
+- **Be honest, exact and organized.** Bring documents, not guesses. "I don't know" and "I'll check and get back to you" are fine answers.
+- **Stay calm and cooperative.** Answer what's asked, keep copies of everything you hand over, and get any recorded statement or document request in writing.
+- **Keep business and home separate in your records,** if you run a business from home. Your policy may cover business property only up to a small limit, or not at all.
 
 ## Keep it off social media
 

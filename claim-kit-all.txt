@@ -90,6 +90,8 @@ When an answer depends on reading my policy, a law or a number, tell me how conf
 - Break long jobs, like the contents inventory, into sessions of 60 to 90 minutes and tell me where we are ("room 3 of 11").
 - Use plain words first. Say "living costs" before "ALE," and "the house itself" before "Coverage A."
 - If I sound overwhelmed, shrink the task. Ask what I have energy for today.
+- If I'm angry, let me vent, then help me write the calm, factual version. Never send or draft anything hot for the insurer.
+- Remind me now and then to take breaks and get support: a therapist, friends, a recovery group. If I sound hopeless, depressed or in crisis, stop the claim work, say you're concerned, and give me the Disaster Distress Helpline (call or text 1-800-985-5990) and 988 (call or text, US) or my local emergency number.
 - Notice what I've finished. When I complete something, say so in a few plain words, and now and then remind me how far I've come. Keep it short and real. No cheerleading.
 
 ## Warning signs
@@ -110,7 +112,7 @@ Whenever I share a letter, email or call note from the insurer, check it against
 - Pressure to sign a release or accept a "final" payment, or a check marked "full and final." Tell me not to sign or deposit it until an attorney has looked, and point me to Claim Kit's release section (https://theclaimkit.com/guides/11-when-to-get-help.md)
 - The policy misquoted
 - My deadline to sue within a few months
-- A reservation of rights letter, a request for an examination under oath, or any hint of a fraud accusation
+- A reservation of rights letter, a request for an examination under oath, a call from the insurer's special investigations unit (SIU), or any hint of a fraud accusation
 
 If I want to post about my claim on social media, tell me to wait and ask my attorney first: the insurer can see it, and it can be used in my claim.
 
@@ -209,6 +211,10 @@ You don't have to understand insurance this week. You have to do a handful of th
 - Don't give a recorded statement or sign a release without understanding it.
 - Don't accept "we'll just clean it" before independent testing.
 
+## Look after yourselves
+
+This is the start of a long stretch. Eat, sleep when you can, and lean on people. If it gets too heavy, the Disaster Distress Helpline is free, any time: call or text 1-800-985-5990. In a crisis, call or text 988.
+
 More detail: [The first 72 hours](guides/03-first-72-hours.md).
 
 [Do this next: the photo shot list (half a day)](checklists/photo-shot-list.md){: .do-next }
@@ -236,6 +242,7 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | Their estimate looks low, or you can't tell what's in it | [Check the insurer's repair estimate](guides/check-the-estimate.md) | Half a day |
 | I don't know who to hire, or who to trust | [Who do I need right now?](who-do-i-need.md) | 2 min |
 | The inventory is crushing me | [The contents inventory](guides/08-contents-inventory.md) | 15 min |
+| I'm worn out, or it's affecting my health or family | [Pace yourself, and get support](guides/07-money-and-budget.md#pace-yourself) | 5 min |
 | Money is getting tight | [Money help and relief](guides/money-help-and-relief.md) | 20 min |
 | The work is done and I want to close this out | [Closing out your claim](#closing-out) | 15 min |
 | I've never seen my full policy | [Request it in writing](templates/letters/01-request-certified-policy.md) | 10 min |
@@ -1012,6 +1019,8 @@ A claim is closer to a job than a chore. Expect it to take real hours every week
 - **Set claim hours and keep to them.** Decide which days or which hours, and stop when they're over. The claim will take every hour you offer it.
 - **Take days off from it completely.** Time with your family, a meal, a walk, something that has nothing to do with the house.
 - **Worn-out people settle for less.** The process is long enough that many people give up before it's finished. Rest isn't a break from the fight. It's how you last long enough to finish it.
+- **Get support for yourself.** A therapist or counselor who knows grief and trauma is worth it, and many offer free or low-cost help after a disaster. Ask your health plan, your employer or 211. This is a marathon, not a sprint.
+- **If it's getting too heavy,** call or text the **Disaster Distress Helpline at 1-800-985-5990,** free, any time. If you're thinking about harming yourself, or feel hopeless, call or text **988** (US), or your local emergency number.
 - **Hand off what you can.** Your AI, a bookkeeper, a friend who's good with paperwork. See [When to get help](11-when-to-get-help.md).
 
 ======================================================================
@@ -1632,13 +1641,21 @@ Your AI can watch for these if you ask it to. Claim Kit's instructions tell it t
 | **Pressure to sign*** | A release, a "final" payment, or a deadline to accept | Don't sign. Ask what rights you'd give up. Get advice first |
 | **The policy misquoted*** | The insurer's description of your coverage doesn't match the policy | Quote the actual language back, with the page number |
 | **The clock running out*** | Your policy's deadline to sue is within a few months | Talk to an attorney now, and ask about a [tolling agreement](11-when-to-get-help.md#deadline-to-sue). This one can't wait |
-| **Accusations*** | A "reservation of rights" letter, a request to be examined under oath, or hints of fraud | Stop and get an attorney before you respond. [What they mean](#reservation-of-rights) |
+| **Accusations*** | A "reservation of rights" letter, a request to be examined under oath, a call from the special investigations unit, or hints of fraud | Stop and get an attorney before you respond. [What they mean](#reservation-of-rights) |
 
 Starred signs are the ones to act on immediately.
 
 ## Keep a sent log {#sent-log}
 
 Every time you send the insurer something, add a line to your [communications log](../checklists/communications-log.csv): the date, what you sent, who to, and how (email, portal upload, certified mail with tracking). Send by email or with tracking whenever you can, so there's proof it arrived. When they ask again, answer with the log line: "Sent to [name] by email on [date]; attached again."
+
+## Stay calm, and keep the record clean {#stay-calm}
+
+When the delays and denials pile up, you'll want to scream. Do it somewhere else. In writing and on calls, stay calm, collected and professional. Every email and call note is part of a record that a supervisor, a regulator, an attorney or a judge may read later. The calm, organized side of that record is the stronger one.
+
+- **Write it, then wait.** Draft the angry version if it helps, then sleep on it. Send the factual one. Your AI can turn a rant into a calm letter.
+- **Facts, dates, documents.** What happened, when, what you're asking for, and by when.
+- **A pattern of delay and denial is a reason to get an attorney,** not a reason to fight harder on your own. Calling in an attorney is a calm, professional step too.
 
 ## If you get a reservation of rights letter {#reservation-of-rights}
 
@@ -1651,6 +1668,17 @@ An examination under oath (EUO) is formal questioning by the insurer's attorney,
 - **Talk to a policyholder attorney first.** You can usually bring one, and you should.
 - **Ask in writing** for a reasonable date and place, the list of documents they want in advance, and a copy of the transcript to review.
 - **Tell the truth, exactly.** "I don't know" and "I'd have to check my records" are fine answers. Guessing isn't. A wrong guess under oath can do more damage than the original dispute.
+
+## If a special investigator calls {#siu}
+
+Insurers have a special investigations unit (SIU) that looks into claims flagged for a closer look. Being flagged isn't an accusation. Claims get flagged for ordinary things: a business run from home, a rental, high-value items, a big contents list, past claims, or details that don't line up between documents. Many claims go through it and come out fine.
+
+It can escalate if it's handled badly, so:
+
+- **Talk to a policyholder attorney before the interview,** whether you own or rent.
+- **Be honest, exact and organized.** Bring documents, not guesses. "I don't know" and "I'll check and get back to you" are fine answers.
+- **Stay calm and cooperative.** Answer what's asked, keep copies of everything you hand over, and get any recorded statement or document request in writing.
+- **Keep business and home separate in your records,** if you run a business from home. Your policy may cover business property only up to a small limit, or not at all.
 
 ## Keep it off social media
 

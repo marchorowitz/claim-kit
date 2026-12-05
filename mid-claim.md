@@ -16,6 +16,7 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | Their estimate looks low, or you can't tell what's in it | [Check the insurer's repair estimate](guides/check-the-estimate.md) | Half a day |
 | I don't know who to hire, or who to trust | [Who do I need right now?](who-do-i-need.md) | 2 min |
 | The inventory is crushing me | [The contents inventory](guides/08-contents-inventory.md) | 15 min |
+| I'm worn out, or it's affecting my health or family | [Pace yourself, and get support](guides/07-money-and-budget.md#pace-yourself) | 5 min |
 | Money is getting tight | [Money help and relief](guides/money-help-and-relief.md) | 20 min |
 | The work is done and I want to close this out | [Closing out your claim](#closing-out) | 15 min |
 | I've never seen my full policy | [Request it in writing](templates/letters/01-request-certified-policy.md) | 10 min |

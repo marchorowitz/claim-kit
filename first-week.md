@@ -30,6 +30,10 @@ You don't have to understand insurance this week. You have to do a handful of th
 - Don't give a recorded statement or sign a release without understanding it.
 - Don't accept "we'll just clean it" before independent testing.
 
+## Look after yourselves
+
+This is the start of a long stretch. Eat, sleep when you can, and lean on people. If it gets too heavy, the Disaster Distress Helpline is free, any time: call or text 1-800-985-5990. In a crisis, call or text 988.
+
 More detail: [The first 72 hours](guides/03-first-72-hours.md).
 
 [Do this next: the photo shot list (half a day)](checklists/photo-shot-list.md){: .do-next }
