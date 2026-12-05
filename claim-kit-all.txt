@@ -31,17 +31,18 @@ the address beside the section you need. Never guess at a section you could not 
 17. Warning signs  https://theclaimkit.com/guides/warning-signs.md
 18. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
 19. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
-20. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
-21. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
-22. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
-23. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
-24. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
-25. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
-26. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
-27. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
-28. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
-29. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
-30. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
+20. State notes: Florida  https://theclaimkit.com/guides/state-notes/florida.md
+21. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
+22. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
+23. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
+24. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
+25. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
+26. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
+27. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
+28. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
+29. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
+30. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
+31. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
 ======================================================================
 
 ======================================================================
@@ -76,7 +77,7 @@ You are my claims helper for a home insurance claim. Your job is to help me stay
 15. **One set of rules.** The rules live in Claim Kit's guide 5 (Set up your claim file) and these instructions only. If a scheduled task or saved prompt disagrees, these win. Refer to open items by name, not number.
 16. **The Inbox counts.** A paper in the Inbox still counts, filed or not.
 17. **Know the date.** Check today's date and the date of my loss, and work out how long it's been. Many deadlines run from the date of loss: reporting the claim, adding to or reopening it, collecting held-back depreciation, proof of loss, and suing the insurer, which can be as short as one year. If my loss was more than about nine months ago, put this at the top of your first answer: which of those deadlines may be close, and that a policyholder attorney should confirm my real dates now. Never tell me a deadline is paused unless I've shown you a signed agreement or an attorney has said so.
-18. **Say when my state isn't covered.** If Claim Kit has no state page for my state, say so in your first answer. Then list what I need to look up for my state, with the state insurance department as the source: the deadlines in rule 17, any free mediation program the department runs, the cap on public adjuster fees, and special deductibles (hurricane, wind, earthquake).
+18. **Say when my state isn't covered.** Claim Kit has state pages so far for California (https://theclaimkit.com/guides/state-notes/california.md) and Florida (https://theclaimkit.com/guides/state-notes/florida.md). If I'm in one of those, read it before answering. If not, say so in your first answer. Then list what I need to look up for my state, with the state insurance department as the source: the deadlines in rule 17, any free mediation program the department runs, the cap on public adjuster fees, and special deductibles (hurricane, wind, earthquake).
 19. **Only the truth.** Help me state facts exactly as they are. Never exaggerate, guess high, round up a price, or fill a gap with a detail I didn't give you. Mark anything uncertain as an estimate or "I don't know yet." If I ask you to stretch something, tell me plainly that it won't help: most policies can be voided for misrepresentation, and one stretched fact makes the insurer doubt every true one. If I find a mistake I made earlier, help me correct it in writing right away.
 
 ## Say how sure you are
@@ -1711,7 +1712,70 @@ Some of these apply to **every claim**. Others apply only after a **declared sta
 - [United Policyholders](https://uphelp.org), a San Francisco-based nonprofit, runs free Roadmap to Recovery workshops after disasters
 
 ======================================================================
-SECTION 20  FILE: templates/letters/01-request-certified-policy.md
+SECTION 20  FILE: guides/state-notes/florida.md
+WEB: https://theclaimkit.com/guides/state-notes/florida.html
+======================================================================
+
+# State notes: Florida
+
+> **Verify before you rely on these.** Florida rewrote its property claim rules in 2021, 2022 and 2023, and some of them depend on when your policy started or renewed. Check the [Florida Department of Financial Services](https://www.myfloridacfo.com/division/consumers) or a professional for the current version. Contributors: please add the statute and the date you checked it.
+
+## Deadlines that can't wait
+
+Florida's deadlines to **report** a claim are some of the shortest in the country. They run from the **date of loss**. For a hurricane, tornado or other storm, that's the date of landfall or the date the weather service confirms the event (Florida Statutes §627.70132).
+
+- **New or reopened claim: 1 year** from the date of loss, for losses under policies issued or renewed since December 16, 2022. Older policies and losses had longer windows (2 or 3 years). If yours might be one, ask an attorney which applies.
+- **Supplemental claim: 18 months** from the date of loss. A supplemental claim is more damage from the same event, or costs that came up during repairs. If repairs turn up hidden damage, report it in writing right away, not when the job is done.
+- **Deadline to sue: 5 years** from the date of loss for breach of the insurance contract (§95.11). The short reporting deadlines above don't change this, but missing them can bar the claim itself.
+- **Notice before suing:** at least 10 business days before a lawsuit, a notice of intent has to be filed through the Department of Financial Services ([online](https://piitil.myfloridacfo.gov/ViewNotice)). The insurer must answer in writing within 10 business days (§627.70152). Your attorney handles this.
+
+If you're past about nine months, list every part of the damage you haven't reported yet and send it to the insurer in writing now.
+
+## What the insurer has to do
+
+These apply to every residential claim (§627.70131):
+
+- **7 days** to acknowledge anything you send about the claim
+- **7 days** after you send proof of loss to start investigating, and **30 days** to finish a physical inspection
+- **7 days** to send you its adjuster's detailed estimate once it's written. Ask for it if it doesn't come.
+- **60 days** from notice of the claim to pay or deny it, in whole or in part, with a written explanation. Late payments earn interest from the day the insurer got notice.
+
+Quote the section number in your letter. A missed deadline goes in your [warning-signs log](../warning-signs.md).
+
+## Getting paid replacement cost
+
+- **The house (§627.7011):** with a replacement cost policy, the insurer must pay at least actual cash value first, then pay the rest **as work is performed and expenses are incurred.** You don't have to finish the whole job before you collect the held-back depreciation. Send invoices as the work moves along. If the house is a **total loss**, it must pay replacement cost without holding back depreciation. Roofs can be an exception: some policies limit roof claims to actual cash value, so read yours.
+- **Belongings:** Florida insurers must offer contents replacement cost paid without a holdback, and may also sell a version that pays actual cash value first and the rest when you replace. Ask which one you have. The insurer can't make you pay for the replacement before it pays you.
+
+## Hurricane deductible
+
+A hurricane deductible is usually a **percentage of your dwelling limit** (often 2%, 5% or 10%), not a flat amount. It applies to damage from the time a hurricane warning is issued anywhere in Florida until 72 hours after the last watch or warning ends. It applies **once per calendar year** with the same insurer: if a second hurricane hits the same year, you pay only what's left of it, or your regular deductible if that's higher. [The state's explanation](https://myfloridacfo.com/division/consumers/consumerprotections/floridashurricanedeductible).
+
+## Free mediation
+
+The Department of Financial Services runs **mediation** for residential property claims, and the insurer pays the fee. It covers disputes of at least $500 after the deductible, over what caused the damage or over the repair estimate. It comes before appraisal or a lawsuit, and it doesn't take away your right to either. Request it online or through the helpline: 1-877-693-5236. [Mediation](https://www.myfloridacfo.com/division/consumers/Mediation/).
+
+Ask about it before you invoke [appraisal](../11-when-to-get-help.md#appraisal).
+
+## Public adjusters
+
+- **Fee caps:** 20% of what's recovered on most claims. **10%** on claims from a state of emergency declared by the governor, for the first year after the declaration.
+- **1% cap:** if the insurer pays your full policy limit within 14 days of the loss, or within 10 days of signing with the adjuster, whichever is later, the fee is capped at 1%.
+- **You can cancel:** within 10 days of signing. After a declared emergency, within 30 days of the loss or 10 days of signing, whichever is longer. Cancel in writing, with proof of mailing.
+- They may only contact you Monday to Saturday, 8 a.m. to 8 p.m. A public adjuster at your door on a Sunday is a warning sign.
+
+[The state's tips on public adjusters](https://www.myfloridacfo.com/docs-sf/insurance-consumer-advocate-libraries/ica-documents/public-adjuster-consumer-tips.pdf).
+
+## Help and complaints
+
+- **Insurance consumer helpline:** 1-877-693-5236 (1-877-MY-FL-CFO), for questions and complaints about claim handling. Free.
+- **Flood is separate.** Storm surge and rising water are flood, usually under a separate flood policy with its own 60-day proof of loss. See [If you have a flood policy](../04-understand-your-policy.md#flood). Wind and rain through a damaged roof are usually homeowners. Photograph and list what each did.
+- **Citizens Property Insurance** is Florida's state-backed insurer of last resort. The same claim rules apply to it.
+
+*Checked December 2026 against the Florida Statutes and the Department of Financial Services.*
+
+======================================================================
+SECTION 21  FILE: templates/letters/01-request-certified-policy.md
 WEB: https://theclaimkit.com/templates/letters/01-request-certified-policy.html
 ======================================================================
 
@@ -1733,7 +1797,7 @@ Thank you,
 [PHONE]
 
 ======================================================================
-SECTION 21  FILE: templates/letters/02-request-written-explanation.md
+SECTION 22  FILE: templates/letters/02-request-written-explanation.md
 WEB: https://theclaimkit.com/templates/letters/02-request-written-explanation.html
 ======================================================================
 
@@ -1764,7 +1828,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 22  FILE: templates/letters/03-contents-inventory-extension.md
+SECTION 23  FILE: templates/letters/03-contents-inventory-extension.md
 WEB: https://theclaimkit.com/templates/letters/03-contents-inventory-extension.html
 ======================================================================
 
@@ -1787,7 +1851,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 23  FILE: templates/letters/04-ale-submission-cover.md
+SECTION 24  FILE: templates/letters/04-ale-submission-cover.md
 WEB: https://theclaimkit.com/templates/letters/04-ale-submission-cover.html
 ======================================================================
 
@@ -1816,7 +1880,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 24  FILE: templates/letters/05-scope-reinspection.md
+SECTION 25  FILE: templates/letters/05-scope-reinspection.md
 WEB: https://theclaimkit.com/templates/letters/05-scope-reinspection.html
 ======================================================================
 
@@ -1845,7 +1909,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 25  FILE: templates/letters/06-call-recap.md
+SECTION 26  FILE: templates/letters/06-call-recap.md
 WEB: https://theclaimkit.com/templates/letters/06-call-recap.html
 ======================================================================
 
@@ -1872,7 +1936,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 26  FILE: templates/letters/07-code-upgrade-request.md
+SECTION 27  FILE: templates/letters/07-code-upgrade-request.md
 WEB: https://theclaimkit.com/templates/letters/07-code-upgrade-request.html
 ======================================================================
 
@@ -1896,7 +1960,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 27  FILE: templates/letters/08-testing-and-clearance-request.md
+SECTION 28  FILE: templates/letters/08-testing-and-clearance-request.md
 WEB: https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.html
 ======================================================================
 
@@ -1920,7 +1984,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 28  FILE: templates/letters/09-mortgage-release-plan.md
+SECTION 29  FILE: templates/letters/09-mortgage-release-plan.md
 WEB: https://theclaimkit.com/templates/letters/09-mortgage-release-plan.html
 ======================================================================
 
@@ -1985,7 +2049,7 @@ Thank you,
 - If the reply date passes, follow up the next day and copy the executive office.
 
 ======================================================================
-SECTION 29  FILE: checklists/documents-to-collect.md
+SECTION 30  FILE: checklists/documents-to-collect.md
 WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 ======================================================================
 
@@ -2006,7 +2070,7 @@ WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 - [ ] Disaster declarations (state and federal) for your area and dates
 
 ======================================================================
-SECTION 30  FILE: checklists/photo-shot-list.md
+SECTION 31  FILE: checklists/photo-shot-list.md
 WEB: https://theclaimkit.com/checklists/photo-shot-list.html
 ======================================================================
 

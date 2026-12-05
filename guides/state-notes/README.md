@@ -4,7 +4,7 @@ Insurance is regulated state by state. The deadlines your insurer has to meet, h
 
 <div class="picker"><label for="state">Pick your state</label><select id="state"><option value="">Choose…</option></select></div>
 <div id="state-out" aria-live="polite"></div>
-<noscript><p class="note">Written so far: <a href="california.html">California</a>. For other states, find your insurance department at <a href="https://content.naic.org/state-insurance-departments">naic.org</a>.</p></noscript>
+<noscript><p class="note">Written so far: <a href="california.html">California</a>, <a href="florida.html">Florida</a>. For other states, find your insurance department at <a href="https://content.naic.org/state-insurance-departments">naic.org</a>.</p></noscript>
 <script src="../../assets/states.js"></script>
 
 ## What to look up in any state

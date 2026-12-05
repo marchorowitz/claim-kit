@@ -1,7 +1,7 @@
 (function(){
   var S=["Alabama","Alaska","Arizona","Arkansas","California","Colorado","Connecticut","Delaware","District of Columbia","Florida","Georgia","Hawaii","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland","Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Ohio","Oklahoma","Oregon","Pennsylvania","Puerto Rico","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah","Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"];
-  var WRITTEN={"California":"california.html"};
-  var NEXT=["Florida","Texas","Louisiana","North Carolina","Colorado","Hawaii","New York","New Jersey"];
+  var WRITTEN={"California":"california.html","Florida":"florida.html"};
+  var NEXT=["Texas","Louisiana","North Carolina","Colorado","Hawaii","New York","New Jersey"];
   var sel=document.getElementById('state'), out=document.getElementById('state-out');
   if(!sel||!out) return;
   S.forEach(function(s){var o=document.createElement('option');o.value=s;o.textContent=s+(WRITTEN[s]?' (ready)':'');sel.appendChild(o);});

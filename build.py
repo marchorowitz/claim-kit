@@ -164,7 +164,7 @@ def build_bundle():
     sp = open(os.path.join(ROOT, "SYSTEM_PROMPT.md"), encoding="utf-8").read().split("\n---\n", 1)[1].strip()
     parts.append(bar + "\nINSTRUCTIONS FOR THE AI (written by the user, to you)\n" + bar + "\n\n" + sp)
     files = ["first-week.md", "mid-claim.md", "before.md"] + ["guides/%s.md" % g[0] for g in GUIDES]
-    files += ["guides/state-notes/california.md"]
+    files += ["guides/state-notes/california.md", "guides/state-notes/florida.md"]
     files += sorted("templates/letters/" + f for f in os.listdir(os.path.join(ROOT, "templates/letters")) if f.endswith(".md"))
     files += sorted("checklists/" + f for f in os.listdir(os.path.join(ROOT, "checklists")) if f.endswith(".md"))
     toc = ["CONTENTS", "Read the instructions first. After that you do not need the whole file for every question:",
@@ -197,6 +197,7 @@ def build_bundle():
     lines += ["- [%s](%sguides/%s.md): %s" % (g[1], SITE, g[0], GUIDE_BLURBS[g[0]]) for g in GUIDES]
     lines += ["", "## More", "- [Letter templates](%stemplates/letters/index.html): Policy requests, ALE cover letter, re-inspection, call recap, testing and clearance, code upgrades, mortgage release." % SITE,
               "- [California notes](%sguides/state-notes/california.md): Deadlines and rules for California claims." % SITE,
+              "- [Florida notes](%sguides/state-notes/florida.md): Deadlines and rules for Florida claims, including hurricanes." % SITE,
               "- [Research](%sresearch/README.md): Studies on smoke, lead and contamination in homes that survived the 2025 Los Angeles fires." % SITE,
               "", "## About",
               "- Built by Marc Horowitz, an Eaton Fire survivor running his own claim, from that experience. Free under CC BY-SA 4.0. Not a law firm or public adjuster. [About](%sabout.html) · [Source](https://github.com/marchorowitz/claim-kit)" % SITE,
@@ -270,7 +271,7 @@ def sidebar(prefix, current_guide):
         out.append('<li><a href="%sguides/%s.html"%s>%s</a></li>' % (prefix, slug, cur, html.escape(title)))
     out.append('</ol><h2>Your state</h2><ol><li><a href="%sguides/state-notes/index.html"%s>'
                'State rules</a></li></ol></aside>'
-               % (prefix, ' aria-current="page"' if current_guide in ("california", "README") else ""))
+               % (prefix, ' aria-current="page"' if current_guide in ("california", "florida", "README") else ""))
     return "".join(out)
 
 
@@ -360,6 +361,7 @@ SEO_TITLES = {
     "guides/warning-signs.md": "Warning signs your home insurance claim is going wrong",
     "guides/money-help-and-relief.md": "Disaster money help: FEMA, SBA loans, mortgage and property tax relief",
     "guides/state-notes/california.md": "California home insurance claim rules after a wildfire",
+    "guides/state-notes/florida.md": "Florida home insurance claim deadlines and rules after a hurricane",
     "templates/letters/README.md": "Home insurance claim letter templates",
     "research/README.md": "Research: wildfire smoke, lead and contamination in standing homes",
 }
