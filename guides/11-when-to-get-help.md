@@ -27,7 +27,7 @@ Your policy sets a deadline for suing the insurer. Look for "suit against us" or
 
 Three things to know:
 
-- **An open claim doesn't stop the clock.** In some states the clock pauses while the insurer is still deciding. The rules for when it stops and restarts are technical, so don't count the days yourself.
+- **An open claim doesn't stop the clock on its own.** In some states, California among them, the clock can pause while the insurer is still deciding. The rules for when it stops and restarts are technical, so don't count the days yourself.
 - **A tolling agreement pauses it on paper.** It's a short written agreement, signed by you and the insurer, that pauses or extends the deadline while you keep working the claim. Insurers often agree, because the other choice is being sued now.
 - **It has to be in writing and signed.** An adjuster saying "don't worry about the deadline" on the phone protects nothing.
 
