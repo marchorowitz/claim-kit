@@ -33,6 +33,22 @@ Three things to know:
 
 **Talk to a policyholder attorney about this, months before the deadline.** They can tell you your real date, ask the insurer for a tolling agreement, and check its wording: which claims it covers, when it starts, and how it ends. If the insurer won't sign one, the attorney can file in time.
 
+## Before you sign a release or cash a "final" check {#release}
+
+A **release** usually ends your whole claim for good, including damage you find later and money still owed on other coverages. Don't sign one until every coverage is settled: the house, contents, living costs, code upgrades and held-back depreciation.
+
+A **check marked "full and final"** can be a trap too. In many states, depositing it while you still disagree can count as accepting it as a settlement, even if you never signed anything. Before you deposit it:
+
+- **Ask an attorney** whether cashing it in your state could end the claim.
+- **Write to the insurer:** say you accept the money only as a partial payment of the undisputed amount, list what's still owed (with amounts and sources), and ask them to reissue the check without the "final" wording or confirm in writing that it's partial.
+- **Ask what the release gives up,** in writing, and for the policy language behind calling this payment final.
+
+Being tired is a real reason to want it over. It's also exactly what a final offer counts on. One hour with an attorney first is cheap.
+
+## If a deadline has already passed {#missed-deadline}
+
+Don't assume the claim is over. Some deadlines pause while the insurer is still deciding, some states extend them after a declared disaster, and insurers sometimes waive them in writing or by their own conduct. Write down which deadline you think you missed and when, and take it to a policyholder attorney before you contact the insurer about it.
+
 ## Appraisal
 
 Most policies have an **appraisal** clause for disputes over the **amount** of the loss. Read yours: the wording sets the rules. In the common version:
