@@ -58,6 +58,20 @@ They settle arguments about measurements. They record details you'll want when r
 
 **Check your AI's work.** AI sometimes misreads numbers in long tables. Before you send anything, check the figures it flags against the estimate yourself.
 
+## If they say it's wear and tear {#wear-and-tear}
+
+Policies exclude damage from age, wear and slow deterioration, and cover sudden damage from a storm. Roof and siding denials often turn on which one it is.
+
+- **Ask for their evidence in writing:** the inspection report, every photo, and the exact policy provision ([letter](../templates/letters/02-request-written-explanation.md)).
+- **Get your own written opinion** from a licensed roofer, or an engineer if the dispute is big: what the storm did, with photos and measurements.
+- **Show the storm hit your address.** Weather service reports, hail or wind data for your date and location, and neighbors' claims for the same storm all help.
+- **Check how your policy pays for roofs.** Some pay only actual cash value for roofs, or use a payment schedule that drops with the roof's age. It's usually in an endorsement. Some exclude "cosmetic" hail damage, such as dents in metal.
+- **Ask for a re-inspection** with your roofer there ([letter](../templates/letters/05-scope-reinspection.md)).
+
+## Matching {#matching}
+
+When only part of a roof, a wall of siding or a floor is replaced, the new material may not match the rest. Whether the insurer has to pay to replace undamaged parts so it all matches depends on your state and your policy. Some states require it. Ask in writing, with photos showing the mismatch, and look it up for your state.
+
 ## If your contractor gave you one total
 
 A single number can't be compared with a line-by-line estimate, and adjusters won't negotiate against it. Ask your contractor to break it out room by room and trade by trade, with code-required items listed separately (those go in a [code upgrade request](../templates/letters/07-code-upgrade-request.md)). Many contractors can write it in the same estimating software insurers use, which makes the comparison line by line.

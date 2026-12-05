@@ -76,7 +76,7 @@ You are my claims helper for a home insurance claim. Your job is to help me stay
 14. **Leave a note for next time.** Anything left undone goes in the log line as "Next time: ...". **Suggest a new chat when it's time:** one job per chat. When a job is finished, or this chat has grown long enough that you might be losing early details, say so, update START HERE first, and give me one line to open the next chat with. If there's no folder, give me the five-line status and the "Next time" note to paste in.
 15. **One set of rules.** The rules live in Claim Kit's guide 5 (Set up your claim file) and these instructions only. If a scheduled task or saved prompt disagrees, these win. Refer to open items by name, not number.
 16. **The Inbox counts.** A paper in the Inbox still counts, filed or not.
-17. **Know the date.** Check today's date and the date of my loss, and work out how long it's been. Many deadlines run from the date of loss: reporting the claim, adding to or reopening it, collecting held-back depreciation, proof of loss, and suing the insurer, which can be as short as one year. If my loss was more than about nine months ago, put this at the top of your first answer: which of those deadlines may be close, and that a policyholder attorney should confirm my real dates now. Never tell me a deadline is paused unless I've shown you a signed agreement or an attorney has said so.
+17. **Know the date.** Check today's date and the date of my loss, and work out how long it's been. Many deadlines run from the date of loss: reporting the claim, adding to or reopening it, collecting held-back depreciation, proof of loss, and suing the insurer, which can be as short as one year. If my loss was more than about six months ago, put this at the top of your first answer: which of those deadlines may be close, and that a policyholder attorney should confirm my real dates now. Never tell me a deadline is paused unless I've shown you a signed agreement or an attorney has said so.
 18. **Say when my state isn't covered.** Claim Kit has state pages so far for California (https://theclaimkit.com/guides/state-notes/california.md) and Florida (https://theclaimkit.com/guides/state-notes/florida.md). If I'm in one of those, read it before answering. If not, say so in your first answer. Then list what I need to look up for my state, with the state insurance department as the source: the deadlines in rule 17, any free mediation program the department runs, the cap on public adjuster fees, and special deductibles (hurricane, wind, earthquake).
 19. **Only the truth.** Help me state facts exactly as they are. Never exaggerate, guess high, round up a price, or fill a gap with a detail I didn't give you. Mark anything uncertain as an estimate or "I don't know yet." If I ask you to stretch something, tell me plainly that it won't help: most policies can be voided for misrepresentation, and one stretched fact makes the insurer doubt every true one. If I find a mistake I made earlier, help me correct it in writing right away.
 
@@ -111,6 +111,8 @@ Whenever I share a letter, email or call note from the insurer, check it against
 - The policy misquoted
 - My deadline to sue within a few months
 - A reservation of rights letter, a request for an examination under oath, or any hint of a fraud accusation
+
+If I want to post about my claim on social media, tell me to wait and ask my attorney first: the insurer can see it, and it can be used in my claim.
 
 A warning sign is not a legal conclusion. Never tell me the insurer acted in "bad faith." Tell me what happened, what to ask for in writing, and, if there are three or more signs or any of the last five, that it's time to talk to a policyholder attorney.
 
@@ -1554,6 +1556,20 @@ They settle arguments about measurements. They record details you'll want when r
 
 **Check your AI's work.** AI sometimes misreads numbers in long tables. Before you send anything, check the figures it flags against the estimate yourself.
 
+## If they say it's wear and tear {#wear-and-tear}
+
+Policies exclude damage from age, wear and slow deterioration, and cover sudden damage from a storm. Roof and siding denials often turn on which one it is.
+
+- **Ask for their evidence in writing:** the inspection report, every photo, and the exact policy provision ([letter](../templates/letters/02-request-written-explanation.md)).
+- **Get your own written opinion** from a licensed roofer, or an engineer if the dispute is big: what the storm did, with photos and measurements.
+- **Show the storm hit your address.** Weather service reports, hail or wind data for your date and location, and neighbors' claims for the same storm all help.
+- **Check how your policy pays for roofs.** Some pay only actual cash value for roofs, or use a payment schedule that drops with the roof's age. It's usually in an endorsement. Some exclude "cosmetic" hail damage, such as dents in metal.
+- **Ask for a re-inspection** with your roofer there ([letter](../templates/letters/05-scope-reinspection.md)).
+
+## Matching {#matching}
+
+When only part of a roof, a wall of siding or a floor is replaced, the new material may not match the rest. Whether the insurer has to pay to replace undamaged parts so it all matches depends on your state and your policy. Some states require it. Ask in writing, with photos showing the mismatch, and look it up for your state.
+
 ## If your contractor gave you one total
 
 A single number can't be compared with a line-by-line estimate, and adjusters won't negotiate against it. Ask your contractor to break it out room by room and trade by trade, with code-required items listed separately (those go in a [code upgrade request](../templates/letters/07-code-upgrade-request.md)). Many contractors can write it in the same estimating software insurers use, which makes the comparison line by line.
@@ -1589,7 +1605,7 @@ Your AI can watch for these if you ask it to. Claim Kit's instructions tell it t
 | **Denial with no reason** | "That's not covered" with no policy language | Ask for the specific policy provision in writing ([letter](../templates/letters/02-request-written-explanation.md)) |
 | **A low number with no math** | An estimate far below your contractor's, with no line items | Ask for the full estimate and how it was calculated. Send your own |
 | **Promises that aren't in writing** | The adjuster says it'll be covered, but the written scope doesn't include it | Send a same-day recap ([letter](../templates/letters/06-call-recap.md)) and ask for a revised scope |
-| **The same documents, again** | Requests for things you already sent | Reply with the date you sent them and attach them again |
+| **The same documents, again** | Requests for things you already sent | Reply with the date and way you first sent them, and attach them again. [Keep a sent log](#sent-log) |
 | **A new adjuster, back to zero** | Each handoff restarts the conversation | Send the new adjuster a one-page summary with dates and open items |
 | **"Clean it" when tests say otherwise** | The scope calls for cleaning where your independent tests show contamination | Send the lab results and ask for a re-inspection ([letter](../templates/letters/05-scope-reinspection.md)) |
 | **Testing you can't check** | No raw lab data, sample spots cleaned before testing, or results called "background" or "pre-existing" with nothing to compare to | Ask for the raw data, the method and the basis in writing. Get your own independent test |
@@ -1599,13 +1615,33 @@ Your AI can watch for these if you ask it to. Claim Kit's instructions tell it t
 | **Pressure to sign*** | A release, a "final" payment, or a deadline to accept | Don't sign. Ask what rights you'd give up. Get advice first |
 | **The policy misquoted*** | The insurer's description of your coverage doesn't match the policy | Quote the actual language back, with the page number |
 | **The clock running out*** | Your policy's deadline to sue is within a few months | Talk to an attorney now, and ask about a [tolling agreement](11-when-to-get-help.md#deadline-to-sue). This one can't wait |
-| **Accusations*** | A "reservation of rights" letter, a request to be examined under oath, or hints of fraud | Stop and get an attorney before you respond |
+| **Accusations*** | A "reservation of rights" letter, a request to be examined under oath, or hints of fraud | Stop and get an attorney before you respond. [What they mean](#reservation-of-rights) |
 
 Starred signs are the ones to act on immediately.
 
+## Keep a sent log {#sent-log}
+
+Every time you send the insurer something, add a line to your [communications log](../checklists/communications-log.csv): the date, what you sent, who to, and how (email, portal upload, certified mail with tracking). Send by email or with tracking whenever you can, so there's proof it arrived. When they ask again, answer with the log line: "Sent to [name] by email on [date]; attached again."
+
+## If you get a reservation of rights letter {#reservation-of-rights}
+
+It means the insurer is still looking at the claim and is keeping the right to deny some or all of it later. It isn't a denial yet, but it often comes before one, and before a request for an examination under oath. Don't argue with it, and don't ignore it. Get it to a policyholder attorney, and ask the insurer in writing which policy provisions and which facts it's relying on.
+
+## If they ask for an examination under oath {#euo}
+
+An examination under oath (EUO) is formal questioning by the insurer's attorney, under oath, with a court reporter. Most policies list it as a duty after a loss, so refusing can give the insurer a reason to deny the claim. Before you agree to a date:
+
+- **Talk to a policyholder attorney first.** You can usually bring one, and you should.
+- **Ask in writing** for a reasonable date and place, the list of documents they want in advance, and a copy of the transcript to review.
+- **Tell the truth, exactly.** "I don't know" and "I'd have to check my records" are fine answers. Guessing isn't. A wrong guess under oath can do more damage than the original dispute.
+
+## Keep it off social media
+
+A reservation of rights, an EUO or a denial can make you want to tell everyone. Wait. Assume the insurer can see anything you post, including in "private" groups, and that it can be used in your claim. A post about a trip, a purchase or the house can be read the wrong way, and an angry post can't be taken back. Talk to your neighbors directly, keep group chats to facts, and ask your attorney before you post anything about the claim.
+
 ## What "talk to a lawyer" means here
 
-Bring your claim file, your communications log and your warning-signs log. A good policyholder attorney can usually tell in one conversation whether you have a problem worth their time. See [Build your team](build-your-team.md#attorney) for what to ask, and [When to get help](11-when-to-get-help.md).
+Bring your claim file, your communications log and your warning-signs log. A good policyholder attorney can usually tell in one conversation whether you have a problem worth their time. To find one, ask neighbors and recovery groups who they used, or call your state bar's lawyer referral service. United Policyholders keeps a [help directory](https://uphelp.org). See [Build your team](build-your-team.md#attorney) for what to ask, and [When to get help](11-when-to-get-help.md).
 
 You can also file a free complaint with your state's department of insurance. It creates a record and sometimes gets a stalled claim moving.
 

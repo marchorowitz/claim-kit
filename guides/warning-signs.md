@@ -20,7 +20,7 @@ Your AI can watch for these if you ask it to. Claim Kit's instructions tell it t
 | **Denial with no reason** | "That's not covered" with no policy language | Ask for the specific policy provision in writing ([letter](../templates/letters/02-request-written-explanation.md)) |
 | **A low number with no math** | An estimate far below your contractor's, with no line items | Ask for the full estimate and how it was calculated. Send your own |
 | **Promises that aren't in writing** | The adjuster says it'll be covered, but the written scope doesn't include it | Send a same-day recap ([letter](../templates/letters/06-call-recap.md)) and ask for a revised scope |
-| **The same documents, again** | Requests for things you already sent | Reply with the date you sent them and attach them again |
+| **The same documents, again** | Requests for things you already sent | Reply with the date and way you first sent them, and attach them again. [Keep a sent log](#sent-log) |
 | **A new adjuster, back to zero** | Each handoff restarts the conversation | Send the new adjuster a one-page summary with dates and open items |
 | **"Clean it" when tests say otherwise** | The scope calls for cleaning where your independent tests show contamination | Send the lab results and ask for a re-inspection ([letter](../templates/letters/05-scope-reinspection.md)) |
 | **Testing you can't check** | No raw lab data, sample spots cleaned before testing, or results called "background" or "pre-existing" with nothing to compare to | Ask for the raw data, the method and the basis in writing. Get your own independent test |
@@ -30,13 +30,33 @@ Your AI can watch for these if you ask it to. Claim Kit's instructions tell it t
 | **Pressure to sign*** | A release, a "final" payment, or a deadline to accept | Don't sign. Ask what rights you'd give up. Get advice first |
 | **The policy misquoted*** | The insurer's description of your coverage doesn't match the policy | Quote the actual language back, with the page number |
 | **The clock running out*** | Your policy's deadline to sue is within a few months | Talk to an attorney now, and ask about a [tolling agreement](11-when-to-get-help.md#deadline-to-sue). This one can't wait |
-| **Accusations*** | A "reservation of rights" letter, a request to be examined under oath, or hints of fraud | Stop and get an attorney before you respond |
+| **Accusations*** | A "reservation of rights" letter, a request to be examined under oath, or hints of fraud | Stop and get an attorney before you respond. [What they mean](#reservation-of-rights) |
 
 Starred signs are the ones to act on immediately.
 
+## Keep a sent log {#sent-log}
+
+Every time you send the insurer something, add a line to your [communications log](../checklists/communications-log.csv): the date, what you sent, who to, and how (email, portal upload, certified mail with tracking). Send by email or with tracking whenever you can, so there's proof it arrived. When they ask again, answer with the log line: "Sent to [name] by email on [date]; attached again."
+
+## If you get a reservation of rights letter {#reservation-of-rights}
+
+It means the insurer is still looking at the claim and is keeping the right to deny some or all of it later. It isn't a denial yet, but it often comes before one, and before a request for an examination under oath. Don't argue with it, and don't ignore it. Get it to a policyholder attorney, and ask the insurer in writing which policy provisions and which facts it's relying on.
+
+## If they ask for an examination under oath {#euo}
+
+An examination under oath (EUO) is formal questioning by the insurer's attorney, under oath, with a court reporter. Most policies list it as a duty after a loss, so refusing can give the insurer a reason to deny the claim. Before you agree to a date:
+
+- **Talk to a policyholder attorney first.** You can usually bring one, and you should.
+- **Ask in writing** for a reasonable date and place, the list of documents they want in advance, and a copy of the transcript to review.
+- **Tell the truth, exactly.** "I don't know" and "I'd have to check my records" are fine answers. Guessing isn't. A wrong guess under oath can do more damage than the original dispute.
+
+## Keep it off social media
+
+A reservation of rights, an EUO or a denial can make you want to tell everyone. Wait. Assume the insurer can see anything you post, including in "private" groups, and that it can be used in your claim. A post about a trip, a purchase or the house can be read the wrong way, and an angry post can't be taken back. Talk to your neighbors directly, keep group chats to facts, and ask your attorney before you post anything about the claim.
+
 ## What "talk to a lawyer" means here
 
-Bring your claim file, your communications log and your warning-signs log. A good policyholder attorney can usually tell in one conversation whether you have a problem worth their time. See [Build your team](build-your-team.md#attorney) for what to ask, and [When to get help](11-when-to-get-help.md).
+Bring your claim file, your communications log and your warning-signs log. A good policyholder attorney can usually tell in one conversation whether you have a problem worth their time. To find one, ask neighbors and recovery groups who they used, or call your state bar's lawyer referral service. United Policyholders keeps a [help directory](https://uphelp.org). See [Build your team](build-your-team.md#attorney) for what to ask, and [When to get help](11-when-to-get-help.md).
 
 You can also file a free complaint with your state's department of insurance. It creates a record and sometimes gets a stalled claim moving.
 
