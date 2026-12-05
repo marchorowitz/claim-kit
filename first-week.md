@@ -26,6 +26,7 @@ You don't have to understand insurance this week. You have to do a handful of th
 
 - Don't sign anything from a contractor, a cleaning company or a public adjuster who knocked on your door.
 - Don't throw damaged things away until they're photographed and your adjuster has seen them or agreed in writing. Wet things that will grow mold can't wait: photograph them, keep a sample (like a cut piece of carpet) and let the adjuster know.
+- Don't stretch the truth, even a little. Say "about" or "I don't know yet" instead of guessing. A stretched fact can void your whole claim, and an honest, documented one is hard to argue with.
 - Don't give a recorded statement or sign a release without understanding it.
 - Don't accept "we'll just clean it" before independent testing.
 
