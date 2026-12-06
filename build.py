@@ -414,6 +414,8 @@ PAGE = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
 <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="{prefix}assets/favicon-192.png">
+<link rel="apple-touch-icon" href="{prefix}apple-touch-icon.png">
 <link rel="stylesheet" href="{prefix}assets/site.css">
 <link rel="stylesheet" href="{prefix}assets/a11y.css">
 </head>
