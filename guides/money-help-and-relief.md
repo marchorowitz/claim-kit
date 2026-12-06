@@ -95,7 +95,7 @@ A licensed real estate appraiser can value your home **as of the day before the 
 - **A legal claim against whoever caused the disaster,** if someone did. Loss in value can be part of what you claim. Ask your attorney before you hire an appraiser, since they may want to choose one.
 - **Deciding whether to rebuild, buy or sell.** See [Rebuild, buy elsewhere or sell](04-understand-your-policy.md#rebuild-or-buy).
 
-Do it early, before repairs change the house, and give the appraiser your photos and test results. A contaminated house that looks fine still loses value, and the report should say why. The fee usually isn't tax-deductible, so ask what it costs up front.
+Line it up early, before repairs change the house, but expect it to take a while. The "after" value depends on the full scope of damage, and in a standing-home dispute that can stay unsettled for months. An appraisal based on half the scope undervalues the loss. Get the appraiser in to see the house early, then give them the full scope, test results and photos once you have them, and ask whether they can finalize or update the report then. A contaminated house that looks fine still loses value, and the report should say why. The fee usually isn't tax-deductible, so ask what it costs up front.
 
 This is a different thing from the **appraisal clause** in your policy, which settles disputes with your insurer over the amount of a claim ([more](11-when-to-get-help.md#appraisal)).
 
