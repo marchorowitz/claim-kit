@@ -362,6 +362,7 @@ A claim comes with its own language, and nobody stops to explain it. Here's what
 - **Reservation of rights.** A letter saying the insurer is still looking and may deny some or all of the claim later. Not a denial, but a reason to call an attorney. [More](guides/warning-signs.md#reservation-of-rights).
 - **Examination under oath (EUO).** Formal sworn questioning by the insurer's attorney, with a court reporter. Get an attorney first. [More](guides/warning-signs.md#euo).
 - **Appraisal.** A process in most policies for settling a dispute over the **amount** of the loss, using two appraisers and an umpire. [More](guides/11-when-to-get-help.md#appraisal).
+- **Before-and-after appraisal.** A real estate appraiser's report on what your home was worth just before the disaster and what it's worth now. Used for taxes, property tax relief and legal claims. Not the same as the policy's appraisal process. [More](guides/money-help-and-relief.md#before-and-after).
 - **Mediation.** A neutral person helps you and the insurer reach agreement. Some states run it free.
 - **Clearance testing.** Testing after cleanup to show it worked. Done by someone independent of the cleaning company.
 - **Release.** A document that usually ends your whole claim for good. Don't sign one until everything is settled. [More](guides/11-when-to-get-help.md#release).
@@ -982,13 +983,26 @@ There's a letter for this: [Request a release plan from your mortgage company](.
 
 ## Property taxes
 
-Many counties will lower your property taxes while your home is damaged, and some refund part of what you've paid. Call your county assessor and ask about **disaster or calamity reassessment.** There's usually a deadline to file, sometimes within 12 months of the damage.
+Many counties will lower your property taxes while your home is damaged, and some refund part of what you've paid. Call your county assessor and ask about **disaster or calamity reassessment.** There's usually a deadline to file, sometimes within 12 months of the damage. A [before-and-after appraisal](#before-and-after) helps.
 
 ## Income taxes
 
 - Losses from a federally declared disaster may be deductible, and you can sometimes claim them on the prior year's return to get money back sooner.
 - The IRS usually extends filing and payment deadlines for disaster areas. See [irs.gov](https://www.irs.gov) and search for your disaster.
 - **Insurance money that replaces what you lost is usually not taxable.** That includes payments for your belongings and your house, and living-cost payments that cover your extra costs. There are exceptions, for example if you're paid more than the property's tax basis and don't use it to replace or rebuild within the time allowed. Ask a tax professional before you file, and keep records of every payment and what it was for.
+
+## A before-and-after appraisal {#before-and-after}
+
+A licensed real estate appraiser can value your home **as of the day before the disaster** and **as it is now.** The difference is the drop in value, and that number gets used in several places:
+
+- **Income taxes.** A casualty loss from a federally declared disaster is measured by the drop in fair market value (or your cost basis, if lower), minus insurance and other reimbursement. The IRS expects a competent appraisal, and also allows some simpler methods. See [IRS Publication 547](https://www.irs.gov/publications/p547).
+- **Property taxes.** It supports a request to lower your assessment while the home is damaged (above).
+- **A legal claim against whoever caused the disaster,** if someone did. Loss in value can be part of what you claim. Ask your attorney before you hire an appraiser, since they may want to choose one.
+- **Deciding whether to rebuild, buy or sell.** See [Rebuild, buy elsewhere or sell](04-understand-your-policy.md#rebuild-or-buy).
+
+Do it early, before repairs change the house, and give the appraiser your photos and test results. A contaminated house that looks fine still loses value, and the report should say why. The fee usually isn't tax-deductible, so ask what it costs up front.
+
+This is a different thing from the **appraisal clause** in your policy, which settles disputes with your insurer over the amount of a claim ([more](11-when-to-get-help.md#appraisal)).
 
 ## Grants first: money you don't pay back
 

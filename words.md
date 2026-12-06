@@ -46,6 +46,7 @@ A claim comes with its own language, and nobody stops to explain it. Here's what
 - **Reservation of rights.** A letter saying the insurer is still looking and may deny some or all of the claim later. Not a denial, but a reason to call an attorney. [More](guides/warning-signs.md#reservation-of-rights).
 - **Examination under oath (EUO).** Formal sworn questioning by the insurer's attorney, with a court reporter. Get an attorney first. [More](guides/warning-signs.md#euo).
 - **Appraisal.** A process in most policies for settling a dispute over the **amount** of the loss, using two appraisers and an umpire. [More](guides/11-when-to-get-help.md#appraisal).
+- **Before-and-after appraisal.** A real estate appraiser's report on what your home was worth just before the disaster and what it's worth now. Used for taxes, property tax relief and legal claims. Not the same as the policy's appraisal process. [More](guides/money-help-and-relief.md#before-and-after).
 - **Mediation.** A neutral person helps you and the insurer reach agreement. Some states run it free.
 - **Clearance testing.** Testing after cleanup to show it worked. Done by someone independent of the cleaning company.
 - **Release.** A document that usually ends your whole claim for good. Don't sign one until everything is settled. [More](guides/11-when-to-get-help.md#release).
