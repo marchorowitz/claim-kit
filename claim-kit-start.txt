@@ -186,31 +186,32 @@ This file holds only the instructions and the first-week list. When the user nee
 1. It just happened  https://theclaimkit.com/first-week.md
 2. I'm in the middle of a claim  https://theclaimkit.com/mid-claim.md
 3. Nothing's happened yet  https://theclaimkit.com/before.md
-4. Insurance checkup: is your coverage good enough?  https://theclaimkit.com/guides/02-insurance-checkup.md
-5. Shopping for home insurance  https://theclaimkit.com/guides/01-shopping-for-insurance.md
-6. The first 72 hours  https://theclaimkit.com/guides/03-first-72-hours.md
-7. Set up your claim file  https://theclaimkit.com/guides/05-organize-your-claim-file.md
-8. Understand your policy  https://theclaimkit.com/guides/04-understand-your-policy.md
-9. ALE: getting your living costs paid  https://theclaimkit.com/guides/06-ale.md
-10. Money help and relief  https://theclaimkit.com/guides/money-help-and-relief.md
-11. Money: budgeting through a claim  https://theclaimkit.com/guides/07-money-and-budget.md
-12. Build your team  https://theclaimkit.com/guides/build-your-team.md
-13. Smoke, water, mold and toxins in a standing home  https://theclaimkit.com/guides/10-smoke-water-and-mold.md
-14. The contents inventory  https://theclaimkit.com/guides/08-contents-inventory.md
-15. Working with your adjuster  https://theclaimkit.com/guides/09-working-with-your-adjuster.md
-16. Check the insurer's repair estimate  https://theclaimkit.com/guides/check-the-estimate.md
-17. Warning signs  https://theclaimkit.com/guides/warning-signs.md
-18. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
-19. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
-20. State notes: Florida  https://theclaimkit.com/guides/state-notes/florida.md
-21. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
-22. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
-23. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
-24. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
-25. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
-26. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
-27. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
-28. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
-29. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
-30. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
-31. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
+4. Words you'll hear  https://theclaimkit.com/words.md
+5. Insurance checkup: is your coverage good enough?  https://theclaimkit.com/guides/02-insurance-checkup.md
+6. Shopping for home insurance  https://theclaimkit.com/guides/01-shopping-for-insurance.md
+7. The first 72 hours  https://theclaimkit.com/guides/03-first-72-hours.md
+8. Set up your claim file  https://theclaimkit.com/guides/05-organize-your-claim-file.md
+9. Understand your policy  https://theclaimkit.com/guides/04-understand-your-policy.md
+10. ALE: getting your living costs paid  https://theclaimkit.com/guides/06-ale.md
+11. Money help and relief  https://theclaimkit.com/guides/money-help-and-relief.md
+12. Money: budgeting through a claim  https://theclaimkit.com/guides/07-money-and-budget.md
+13. Build your team  https://theclaimkit.com/guides/build-your-team.md
+14. Smoke, water, mold and toxins in a standing home  https://theclaimkit.com/guides/10-smoke-water-and-mold.md
+15. The contents inventory  https://theclaimkit.com/guides/08-contents-inventory.md
+16. Working with your adjuster  https://theclaimkit.com/guides/09-working-with-your-adjuster.md
+17. Check the insurer's repair estimate  https://theclaimkit.com/guides/check-the-estimate.md
+18. Warning signs  https://theclaimkit.com/guides/warning-signs.md
+19. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
+20. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
+21. State notes: Florida  https://theclaimkit.com/guides/state-notes/florida.md
+22. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
+23. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
+24. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
+25. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
+26. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
+27. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
+28. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
+29. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
+30. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
+31. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
+32. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md

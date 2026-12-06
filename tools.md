@@ -3,6 +3,7 @@
 Everything you can copy, download or fill in.
 
 <ul class="cards rich">
+<li><a href="words.html">Words you'll hear<span class="d">Adjuster, CIH, ACV, ALE, EUO and the rest, in plain English.</span><span class="time">Look up as needed</span></a></li>
 <li><a href="who-do-i-need.html">Who do I need right now?<span class="d">Answer nine questions, get your team in order.</span><span class="time">2 min</span></a></li>
 <li><a href="before.html">Insurance checkup<span class="d">Is your coverage enough, and is your carrier the right one?</span><span class="time">1–2 hrs, then 30 min a year</span></a></li>
 <li><a href="guides/state-notes/index.html">Your state's rules<span class="d">Pick your state for deadlines and local help.</span></a></li>

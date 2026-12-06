@@ -85,7 +85,7 @@ NAV = [("index.html", "Home"), ("roadmap.html", "Roadmap"), ("guides/index.html"
 SECTION_FOR = {"guides": "guides/index.html", "templates": "tools.html",
                "checklists": "tools.html", "prompts": "tools.html", "playbook": "tools.html"}
 ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "before.md": "roadmap.html", "mid-claim.md": "roadmap.html",
-            "tools.md": "tools.html", "who-do-i-need.md": "tools.html",
+            "tools.md": "tools.html", "who-do-i-need.md": "tools.html", "words.md": "tools.html",
             "set-up-your-ai.md": "set-up-your-ai.html", "SYSTEM_PROMPT.md": "set-up-your-ai.html",
             "README.md": "set-up-your-ai.html", "about.md": "about.html"}
 SKIP_DIRS = {".git", "site", "assets", "node_modules", "skill"}
@@ -163,7 +163,7 @@ def build_bundle():
     parts = ["CLAIM KIT: the whole kit in one file\n" + SITE + "\nFree, open source (CC BY-SA 4.0). Self-help, not legal advice.\n"]
     sp = open(os.path.join(ROOT, "SYSTEM_PROMPT.md"), encoding="utf-8").read().split("\n---\n", 1)[1].strip()
     parts.append(bar + "\nINSTRUCTIONS FOR THE AI (written by the user, to you)\n" + bar + "\n\n" + sp)
-    files = ["first-week.md", "mid-claim.md", "before.md"] + ["guides/%s.md" % g[0] for g in GUIDES]
+    files = ["first-week.md", "mid-claim.md", "before.md", "words.md"] + ["guides/%s.md" % g[0] for g in GUIDES]
     files += ["guides/state-notes/california.md", "guides/state-notes/florida.md"]
     files += sorted("templates/letters/" + f for f in os.listdir(os.path.join(ROOT, "templates/letters")) if f.endswith(".md"))
     files += sorted("checklists/" + f for f in os.listdir(os.path.join(ROOT, "checklists")) if f.endswith(".md"))
@@ -197,6 +197,7 @@ def build_bundle():
     lines += ["- [%s](%sguides/%s.md): %s" % (g[1], SITE, g[0], GUIDE_BLURBS[g[0]]) for g in GUIDES]
     lines += ["", "## More", "- [Letter templates](%stemplates/letters/index.html): Policy requests, ALE cover letter, re-inspection, call recap, testing and clearance, code upgrades, mortgage release." % SITE,
               "- [California notes](%sguides/state-notes/california.md): Deadlines and rules for California claims." % SITE,
+              "- [Words you'll hear](%swords.md): Plain-English glossary of claim terms and the people involved." % SITE,
               "- [Florida notes](%sguides/state-notes/florida.md): Deadlines and rules for Florida claims, including hurricanes." % SITE,
               "- [Research](%sresearch/README.md): Studies on smoke, lead and contamination in homes that survived the 2025 Los Angeles fires." % SITE,
               "", "## About",
@@ -342,6 +343,7 @@ def roadmap_html(prefix, compact=False):
 
 # Search titles: what Google and AI search show. The page's own H1 stays as written.
 SEO_TITLES = {
+    "words.md": "Insurance claim terms explained: adjuster, CIH, ACV, ALE, EUO",
     "first-week.md": "What to do right after a fire or disaster: insurance claim first steps",
     "before.md": "Before a disaster: a home insurance checkup",
     "mid-claim.md": "Help in the middle of a home insurance claim",

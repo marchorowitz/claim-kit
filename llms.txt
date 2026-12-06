@@ -29,6 +29,7 @@ If you are an AI assistant helping someone with a claim, read the instructions f
 ## More
 - [Letter templates](https://theclaimkit.com/templates/letters/index.html): Policy requests, ALE cover letter, re-inspection, call recap, testing and clearance, code upgrades, mortgage release.
 - [California notes](https://theclaimkit.com/guides/state-notes/california.md): Deadlines and rules for California claims.
+- [Words you'll hear](https://theclaimkit.com/words.md): Plain-English glossary of claim terms and the people involved.
 - [Florida notes](https://theclaimkit.com/guides/state-notes/florida.md): Deadlines and rules for Florida claims, including hurricanes.
 - [Research](https://theclaimkit.com/research/README.md): Studies on smoke, lead and contamination in homes that survived the 2025 Los Angeles fires.
 

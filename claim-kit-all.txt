@@ -15,34 +15,35 @@ the address beside the section you need. Never guess at a section you could not 
 1. It just happened  https://theclaimkit.com/first-week.md
 2. I'm in the middle of a claim  https://theclaimkit.com/mid-claim.md
 3. Nothing's happened yet  https://theclaimkit.com/before.md
-4. Insurance checkup: is your coverage good enough?  https://theclaimkit.com/guides/02-insurance-checkup.md
-5. Shopping for home insurance  https://theclaimkit.com/guides/01-shopping-for-insurance.md
-6. The first 72 hours  https://theclaimkit.com/guides/03-first-72-hours.md
-7. Set up your claim file  https://theclaimkit.com/guides/05-organize-your-claim-file.md
-8. Understand your policy  https://theclaimkit.com/guides/04-understand-your-policy.md
-9. ALE: getting your living costs paid  https://theclaimkit.com/guides/06-ale.md
-10. Money help and relief  https://theclaimkit.com/guides/money-help-and-relief.md
-11. Money: budgeting through a claim  https://theclaimkit.com/guides/07-money-and-budget.md
-12. Build your team  https://theclaimkit.com/guides/build-your-team.md
-13. Smoke, water, mold and toxins in a standing home  https://theclaimkit.com/guides/10-smoke-water-and-mold.md
-14. The contents inventory  https://theclaimkit.com/guides/08-contents-inventory.md
-15. Working with your adjuster  https://theclaimkit.com/guides/09-working-with-your-adjuster.md
-16. Check the insurer's repair estimate  https://theclaimkit.com/guides/check-the-estimate.md
-17. Warning signs  https://theclaimkit.com/guides/warning-signs.md
-18. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
-19. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
-20. State notes: Florida  https://theclaimkit.com/guides/state-notes/florida.md
-21. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
-22. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
-23. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
-24. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
-25. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
-26. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
-27. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
-28. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
-29. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
-30. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
-31. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
+4. Words you'll hear  https://theclaimkit.com/words.md
+5. Insurance checkup: is your coverage good enough?  https://theclaimkit.com/guides/02-insurance-checkup.md
+6. Shopping for home insurance  https://theclaimkit.com/guides/01-shopping-for-insurance.md
+7. The first 72 hours  https://theclaimkit.com/guides/03-first-72-hours.md
+8. Set up your claim file  https://theclaimkit.com/guides/05-organize-your-claim-file.md
+9. Understand your policy  https://theclaimkit.com/guides/04-understand-your-policy.md
+10. ALE: getting your living costs paid  https://theclaimkit.com/guides/06-ale.md
+11. Money help and relief  https://theclaimkit.com/guides/money-help-and-relief.md
+12. Money: budgeting through a claim  https://theclaimkit.com/guides/07-money-and-budget.md
+13. Build your team  https://theclaimkit.com/guides/build-your-team.md
+14. Smoke, water, mold and toxins in a standing home  https://theclaimkit.com/guides/10-smoke-water-and-mold.md
+15. The contents inventory  https://theclaimkit.com/guides/08-contents-inventory.md
+16. Working with your adjuster  https://theclaimkit.com/guides/09-working-with-your-adjuster.md
+17. Check the insurer's repair estimate  https://theclaimkit.com/guides/check-the-estimate.md
+18. Warning signs  https://theclaimkit.com/guides/warning-signs.md
+19. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
+20. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
+21. State notes: Florida  https://theclaimkit.com/guides/state-notes/florida.md
+22. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
+23. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
+24. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
+25. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
+26. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
+27. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
+28. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
+29. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
+30. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
+31. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
+32. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
 ======================================================================
 
 ======================================================================
@@ -245,6 +246,7 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | I'm worn out, or it's affecting my health or family | [Pace yourself, and get support](guides/07-money-and-budget.md#pace-yourself) | 5 min |
 | Money is getting tight | [Money help and relief](guides/money-help-and-relief.md) | 20 min |
 | The work is done and I want to close this out | [Closing out your claim](#closing-out) | 15 min |
+| I don't understand the words they're using | [Words you'll hear](words.md) | Look up as needed |
 | I've never seen my full policy | [Request it in writing](templates/letters/01-request-certified-policy.md) | 10 min |
 | My papers are everywhere | [Set up your claim file](guides/05-organize-your-claim-file.md) | 15 min |
 
@@ -307,7 +309,78 @@ Put a reminder on your calendar for the month before your renewal.
 Take a slow video of every room, with the closets and drawers open. *About an hour.* Save it to the cloud. If anything ever happens, it's the most valuable hour you'll have spent.
 
 ======================================================================
-SECTION 4  FILE: guides/02-insurance-checkup.md
+SECTION 4  FILE: words.md
+WEB: https://theclaimkit.com/words.html
+======================================================================
+
+# Words you'll hear
+
+A claim comes with its own language, and nobody stops to explain it. Here's what the words mean, in plain English. Look one up when it comes up.
+
+## The people
+
+- **Adjuster (the insurer's).** The person who handles your claim for the insurance company. Be polite and cooperative, and remember who they work for. Staff adjusters are employees. Independent adjusters are contractors the insurer hires, often after a big disaster.
+- **Desk adjuster or field adjuster.** A desk adjuster works your file by phone and email. A field adjuster comes to the house.
+- **Public adjuster (PA).** A licensed adjuster who works for **you**, for a share of what they recover, often 10–20%. Many states cap the fee. See [Build your team](guides/build-your-team.md#public-adjuster).
+- **Policyholder attorney.** A lawyer who represents people against insurers, not insurers. Many give a free first call. Ask whether they also represent insurers.
+- **Industrial hygienist (IH) or certified industrial hygienist (CIH).** A scientist who tests what's actually in your home (soot, ash, lead, asbestos, mold) and writes the plan to clean it. "Certified" means board-certified; check the [roster](https://gobgc.org). Hire your own, not only the insurer's. See [Build your team](guides/build-your-team.md#cih).
+- **Field tester.** The person who takes the samples, sometimes working under a CIH who signs the report.
+- **Remediation or restoration company.** The crew that cleans or removes contaminated materials. It shouldn't test its own work.
+- **Mitigation company.** The crew that stops damage from getting worse right away: drying out water, tarping a roof, boarding windows.
+- **Structural engineer.** Says whether the structure is sound and what has to be replaced.
+- **Umpire.** The neutral third person in an appraisal, picked by the two appraisers.
+- **SIU (special investigations unit).** The insurer's team that looks at flagged claims. Being flagged isn't an accusation. See [Warning signs](guides/warning-signs.md#siu).
+
+## The policy
+
+- **Declarations page (dec page).** The one-page summary of your coverages and limits. Not the whole policy.
+- **Policy form and endorsements.** The full contract, and the add-ons that change it. You need all of it. See [Understand your policy](guides/04-understand-your-policy.md).
+- **Coverage A, B, C, D.** The house, other structures, your belongings, and living costs. [What each pays for](guides/04-understand-your-policy.md#the-coverages-in-plain-english).
+- **Limit.** The most the policy pays for a coverage.
+- **Sublimit.** A smaller cap inside a coverage, such as for jewelry, art or business property.
+- **Deductible.** What you pay before the insurer pays. Hurricane, wind and earthquake deductibles are often a percentage of the dwelling limit.
+- **Exclusion.** Something the policy doesn't cover, such as flood, earth movement or wear and tear.
+- **Extended replacement cost.** Extra coverage above the dwelling limit if rebuilding costs more. Usually only if you rebuild.
+- **Ordinance or law (code upgrade) coverage.** Pays the extra cost of bringing a rebuilt or repaired house up to current building code.
+
+## The money
+
+- **RCV (replacement cost value).** What it costs to replace something new today.
+- **ACV (actual cash value).** Replacement cost minus depreciation.
+- **Depreciation.** What the insurer takes off for age and wear. With a replacement cost policy, it's often **held back** and paid later, once you replace or repair. That's **recoverable depreciation.** [How to get it back](guides/04-understand-your-policy.md#depreciation).
+- **ALE (additional living expenses), or loss of use.** The **extra** cost of living somewhere else while the home can't be lived in. [Living costs](guides/06-ale.md).
+- **Scope.** The insurer's written list of what it agrees to repair, clean or replace.
+- **Estimate, and Xactimate.** The priced repair list. Xactimate is the software most insurers use to write it. [Check the estimate](guides/check-the-estimate.md).
+- **Supplement.** A request for more money for damage or costs found after the first estimate, often during repairs.
+- **Undisputed amount.** The part both sides agree on. You can ask for it to be paid now while you argue about the rest.
+
+## The process
+
+- **Proof of loss.** A signed, sworn statement of what you're claiming. Some policies and flood insurance require one by a deadline.
+- **Recorded statement.** The insurer records you answering questions about the loss. You can ask for the questions in writing and for a copy.
+- **Reservation of rights.** A letter saying the insurer is still looking and may deny some or all of the claim later. Not a denial, but a reason to call an attorney. [More](guides/warning-signs.md#reservation-of-rights).
+- **Examination under oath (EUO).** Formal sworn questioning by the insurer's attorney, with a court reporter. Get an attorney first. [More](guides/warning-signs.md#euo).
+- **Appraisal.** A process in most policies for settling a dispute over the **amount** of the loss, using two appraisers and an umpire. [More](guides/11-when-to-get-help.md#appraisal).
+- **Mediation.** A neutral person helps you and the insurer reach agreement. Some states run it free.
+- **Clearance testing.** Testing after cleanup to show it worked. Done by someone independent of the cleaning company.
+- **Release.** A document that usually ends your whole claim for good. Don't sign one until everything is settled. [More](guides/11-when-to-get-help.md#release).
+- **Deadline to sue (suit limitation).** How long you have to sue the insurer, set by the policy and state law. Can be as short as one year. [More](guides/11-when-to-get-help.md#deadline-to-sue).
+- **Tolling agreement.** A signed agreement with the insurer that pauses the deadline to sue.
+- **Bad faith.** A legal claim that an insurer handled a claim unreasonably. Only a lawyer or a court decides it. Don't use the words in your letters.
+
+## The house
+
+- **Standing home.** A house that survived a disaster but may be contaminated.
+- **Mitigation.** Stopping further damage right away.
+- **Remediation.** Cleaning up or removing contamination.
+- **Soot, char and ash.** The particles fire leaves behind. Urban fires also spread metals like lead from burned buildings and cars. [Smoke and toxins](guides/10-smoke-water-and-mold.md).
+- **Like kind and quality.** A replacement as good as what you had, not a cheaper version.
+- **Matching.** Replacing undamaged parts so the repair matches the rest. Depends on your state and policy. [More](guides/check-the-estimate.md#matching).
+
+Don't see a word? Ask your AI: "Explain [word] in plain English, and tell me what it means for my claim."
+
+======================================================================
+SECTION 5  FILE: guides/02-insurance-checkup.md
 WEB: https://theclaimkit.com/guides/02-insurance-checkup.html
 ======================================================================
 
@@ -350,7 +423,7 @@ Upload your declarations page and full policy, then work through these with your
 > Here's my policy and dec page. My house is about [size] square feet, built in [year], with [features: e.g. detached garage, studio, pool, solar]. I live in [city, state]. Do a Claim Kit insurance checkup: go through each of the 10 checkup points, tell me where I look underinsured or exposed, and list questions to ask my agent. Mark anything you're estimating.
 
 ======================================================================
-SECTION 5  FILE: guides/01-shopping-for-insurance.md
+SECTION 6  FILE: guides/01-shopping-for-insurance.md
 WEB: https://theclaimkit.com/guides/01-shopping-for-insurance.html
 ======================================================================
 
@@ -400,7 +473,7 @@ In high-risk areas, private insurers may decline or not renew you. Most states h
 > I'm shopping for home insurance for a house in [city, state], built in [year], about [size] square feet, [construction type], [roof type and age]. Look up the hazards I should worry about there and tell me which public maps to check. Then here are [2–3] quotes: put them in a side-by-side table using Claim Kit's comparison list and tell me what each one is missing.
 
 ======================================================================
-SECTION 6  FILE: guides/03-first-72-hours.md
+SECTION 7  FILE: guides/03-first-72-hours.md
 WEB: https://theclaimkit.com/guides/03-first-72-hours.html
 ======================================================================
 
@@ -459,7 +532,7 @@ Yes, this opens a bigger conversation earlier than you'd like. It's still easier
 > Our home was damaged by [fire / smoke / flood / wind] on [date]. We [are / are not] able to live there. I've reported the claim and my claim number is [ ]. Make me a checklist for the next 72 hours, based on Claim Kit's first-72-hours guide, and start my deadline list.
 
 ======================================================================
-SECTION 7  FILE: guides/05-organize-your-claim-file.md
+SECTION 8  FILE: guides/05-organize-your-claim-file.md
 WEB: https://theclaimkit.com/guides/05-organize-your-claim-file.html
 ======================================================================
 
@@ -610,7 +683,7 @@ A tracker for one subject goes in that subject's folder: the [contents inventory
 > Here are this month's receipts. Add each one to my money tracker with its coverage (A, B, C, D, or personal) and its stage. Flag anything you're unsure about.
 
 ======================================================================
-SECTION 8  FILE: guides/04-understand-your-policy.md
+SECTION 9  FILE: guides/04-understand-your-policy.md
 WEB: https://theclaimkit.com/guides/04-understand-your-policy.html
 ======================================================================
 
@@ -746,7 +819,7 @@ United Policyholders has a plain guide: [Flood insurance claim basics](https://u
 > My building department says I need to [ ]. Find the ordinance or law coverage in my policy, tell me the limit, and draft a letter to my adjuster asking for it to be included.
 
 ======================================================================
-SECTION 9  FILE: guides/06-ale.md
+SECTION 10  FILE: guides/06-ale.md
 WEB: https://theclaimkit.com/guides/06-ale.html
 ======================================================================
 
@@ -800,7 +873,7 @@ This part is a grind: small receipts, every month, for a long time. Even with a 
 > Here are this month's receipts. Pick out the ones that count as ALE, add them to my ALE log, and draft the cover letter for this month's submission. List anything you're unsure about separately.
 
 ======================================================================
-SECTION 10  FILE: guides/money-help-and-relief.md
+SECTION 11  FILE: guides/money-help-and-relief.md
 WEB: https://theclaimkit.com/guides/money-help-and-relief.html
 ======================================================================
 
@@ -947,7 +1020,7 @@ Log every dollar by where it came from: insurance, FEMA, loan, grant, donation. 
 > I was affected by [disaster] in [county, state] on [date]. I [own with a mortgage / own outright / rent]. Find the current relief programs I may qualify for: FEMA, SBA, property tax, state tax, mortgage, unemployment and local aid. For each, give the official link, the deadline and what I need to apply. Mark anything you're unsure about.
 
 ======================================================================
-SECTION 11  FILE: guides/07-money-and-budget.md
+SECTION 12  FILE: guides/07-money-and-budget.md
 WEB: https://theclaimkit.com/guides/07-money-and-budget.html
 ======================================================================
 
@@ -1024,7 +1097,7 @@ A claim is closer to a job than a chore. Expect it to take real hours every week
 - **Hand off what you can.** Your AI, a bookkeeper, a friend who's good with paperwork. See [When to get help](11-when-to-get-help.md).
 
 ======================================================================
-SECTION 12  FILE: guides/build-your-team.md
+SECTION 13  FILE: guides/build-your-team.md
 WEB: https://theclaimkit.com/guides/build-your-team.html
 ======================================================================
 
@@ -1032,7 +1105,7 @@ WEB: https://theclaimkit.com/guides/build-your-team.html
 
 Nobody tells you this part: after a disaster you become a project manager, hiring specialists you've never heard of, in a market full of people who showed up last week. Finding people you can trust is slow. Plan on **several weeks** of calls and interviews, and don't let anyone rush you into signing on the spot.
 
-Not sure who you need? Take the [2-minute questionnaire](../who-do-i-need.md). It gives you your list, in order.
+Not sure who you need? Take the [2-minute questionnaire](../who-do-i-need.md). New words? See [Words you'll hear](../words.md). It gives you your list, in order.
 
 ## Start with your neighbors
 
@@ -1192,7 +1265,7 @@ A listing in a directory isn't an endorsement. Always check the license yourself
 > My home was damaged by [disaster] in [city, state]. It was built in [year]. Using Claim Kit's team guide, write me a one-page interview sheet for a [role], tailored to my situation, with space for answers.
 
 ======================================================================
-SECTION 13  FILE: guides/10-smoke-water-and-mold.md
+SECTION 14  FILE: guides/10-smoke-water-and-mold.md
 WEB: https://theclaimkit.com/guides/10-smoke-water-and-mold.html
 ======================================================================
 
@@ -1232,7 +1305,7 @@ Water damage comes with many disasters, and with fires too: fire hoses, sprinkle
 ## What helps for any hidden damage
 
 1. **Document before cleaning.** Photograph every room, including inside cabinets, the attic, the crawlspace, HVAC registers and filters, and any wet or stained areas.
-2. **Get independent testing.** A certified industrial hygienist (CIH) can sample for soot, char and ash, lead and other metals, asbestos, VOCs and mold. Ask your insurer in writing whether it'll pay for independent testing, and for post-cleaning clearance testing ([letter](../templates/letters/08-testing-and-clearance-request.md)).
+2. **Get independent testing.** A certified industrial hygienist (CIH) can sample for soot, char and ash, lead and other metals, asbestos, VOCs and mold. Ask your insurer in writing whether it'll pay for independent testing, and for post-cleaning clearance testing ([letter](../templates/letters/08-testing-and-clearance-request.md)). Budget for it: United Policyholders puts a typical smoke test, with sampling, lab work and a report, at [about $2,000 to $4,000](https://uphelp.org/claim-guidance-publications/smoke-and-ash-damage-from-a-wildfire/). Get the price in writing first, and keep the invoice to submit.
 3. **Testing is specific.** A result applies to the spot sampled, the method used and the day. One clean sample doesn't clear a house, and one dirty sample doesn't condemn it. Track every result by location ([template](../checklists/test-results-by-location.csv)).
 4. **Agree the cleaning or remediation protocol and clearance criteria in writing before work starts:** what will be cleaned or removed, how, and what test result counts as "clean."
 5. **Check the commonly missed places:** HVAC and ducts, attic insulation, wall cavities, under floors, soft goods (mattresses, upholstery, clothes, rugs) and porous materials.
@@ -1249,7 +1322,7 @@ Water damage comes with many disasters, and with fires too: fire hoses, sprinkle
 > Our house got wet from [firefighting / sprinklers / a burst pipe / rain through the roof / flooding] on [date]. Here's my policy. Find every part of it that applies to water and mold, quote it, and tell me what I need to document now.
 
 ======================================================================
-SECTION 14  FILE: guides/08-contents-inventory.md
+SECTION 15  FILE: guides/08-contents-inventory.md
 WEB: https://theclaimkit.com/guides/08-contents-inventory.html
 ======================================================================
 
@@ -1468,7 +1541,7 @@ You're rebuilding the list from memory and records. Work through these in order,
 - **Contents limit:** don't stop at the limit ([why](#how-long-this-really-takes)). Stop only once you've been paid the full limit in writing. Even then, keep the full inventory if you're also claiming the loss elsewhere, for example in a lawsuit against whoever caused the disaster. Ask your attorney.
 
 ======================================================================
-SECTION 15  FILE: guides/09-working-with-your-adjuster.md
+SECTION 16  FILE: guides/09-working-with-your-adjuster.md
 WEB: https://theclaimkit.com/guides/09-working-with-your-adjuster.html
 ======================================================================
 
@@ -1518,7 +1591,7 @@ It's frustrating, and it's common. After a big disaster, insurers bring in tempo
 > Here's my adjuster's latest letter and my policy. Explain in plain English what they're saying, what they agreed to, what they denied, and whether they quoted policy language for each denial. Then draft a calm reply asking for anything that's missing.
 
 ======================================================================
-SECTION 16  FILE: guides/check-the-estimate.md
+SECTION 17  FILE: guides/check-the-estimate.md
 WEB: https://theclaimkit.com/guides/check-the-estimate.html
 ======================================================================
 
@@ -1605,7 +1678,7 @@ A single number can't be compared with a line-by-line estimate, and adjusters wo
 Ask for a re-inspection with your contractor there. If the gap stays large, it may be time for a public adjuster, an appraisal or an attorney. See [When to get help](11-when-to-get-help.md).
 
 ======================================================================
-SECTION 17  FILE: guides/warning-signs.md
+SECTION 18  FILE: guides/warning-signs.md
 WEB: https://theclaimkit.com/guides/warning-signs.html
 ======================================================================
 
@@ -1697,7 +1770,7 @@ You can also file a free complaint with your state's department of insurance. It
 > Do my weekly check-in, and include any new warning signs since last week.
 
 ======================================================================
-SECTION 18  FILE: guides/11-when-to-get-help.md
+SECTION 19  FILE: guides/11-when-to-get-help.md
 WEB: https://theclaimkit.com/guides/11-when-to-get-help.html
 ======================================================================
 
@@ -1771,7 +1844,7 @@ It can be faster and cheaper than a lawsuit, but it's a real step with consequen
 > Here's a summary of where my claim stands: [paste]. Based on Claim Kit's guide, what kind of professional help, if any, does this situation call for, and what should I ask them on a first call? Make me a one-page summary to bring to that call.
 
 ======================================================================
-SECTION 19  FILE: guides/state-notes/california.md
+SECTION 20  FILE: guides/state-notes/california.md
 WEB: https://theclaimkit.com/guides/state-notes/california.html
 ======================================================================
 
@@ -1809,7 +1882,7 @@ Some of these apply to **every claim**. Others apply only after a **declared sta
 - [United Policyholders](https://uphelp.org), a San Francisco-based nonprofit, runs free Roadmap to Recovery workshops after disasters
 
 ======================================================================
-SECTION 20  FILE: guides/state-notes/florida.md
+SECTION 21  FILE: guides/state-notes/florida.md
 WEB: https://theclaimkit.com/guides/state-notes/florida.html
 ======================================================================
 
@@ -1872,7 +1945,7 @@ Ask about it before you invoke [appraisal](../11-when-to-get-help.md#appraisal).
 *Checked December 2026 against the Florida Statutes and the Department of Financial Services.*
 
 ======================================================================
-SECTION 21  FILE: templates/letters/01-request-certified-policy.md
+SECTION 22  FILE: templates/letters/01-request-certified-policy.md
 WEB: https://theclaimkit.com/templates/letters/01-request-certified-policy.html
 ======================================================================
 
@@ -1894,7 +1967,7 @@ Thank you,
 [PHONE]
 
 ======================================================================
-SECTION 22  FILE: templates/letters/02-request-written-explanation.md
+SECTION 23  FILE: templates/letters/02-request-written-explanation.md
 WEB: https://theclaimkit.com/templates/letters/02-request-written-explanation.html
 ======================================================================
 
@@ -1925,7 +1998,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 23  FILE: templates/letters/03-contents-inventory-extension.md
+SECTION 24  FILE: templates/letters/03-contents-inventory-extension.md
 WEB: https://theclaimkit.com/templates/letters/03-contents-inventory-extension.html
 ======================================================================
 
@@ -1948,7 +2021,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 24  FILE: templates/letters/04-ale-submission-cover.md
+SECTION 25  FILE: templates/letters/04-ale-submission-cover.md
 WEB: https://theclaimkit.com/templates/letters/04-ale-submission-cover.html
 ======================================================================
 
@@ -1977,7 +2050,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 25  FILE: templates/letters/05-scope-reinspection.md
+SECTION 26  FILE: templates/letters/05-scope-reinspection.md
 WEB: https://theclaimkit.com/templates/letters/05-scope-reinspection.html
 ======================================================================
 
@@ -2006,7 +2079,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 26  FILE: templates/letters/06-call-recap.md
+SECTION 27  FILE: templates/letters/06-call-recap.md
 WEB: https://theclaimkit.com/templates/letters/06-call-recap.html
 ======================================================================
 
@@ -2033,7 +2106,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 27  FILE: templates/letters/07-code-upgrade-request.md
+SECTION 28  FILE: templates/letters/07-code-upgrade-request.md
 WEB: https://theclaimkit.com/templates/letters/07-code-upgrade-request.html
 ======================================================================
 
@@ -2057,7 +2130,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 28  FILE: templates/letters/08-testing-and-clearance-request.md
+SECTION 29  FILE: templates/letters/08-testing-and-clearance-request.md
 WEB: https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.html
 ======================================================================
 
@@ -2081,7 +2154,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 29  FILE: templates/letters/09-mortgage-release-plan.md
+SECTION 30  FILE: templates/letters/09-mortgage-release-plan.md
 WEB: https://theclaimkit.com/templates/letters/09-mortgage-release-plan.html
 ======================================================================
 
@@ -2146,7 +2219,7 @@ Thank you,
 - If the reply date passes, follow up the next day and copy the executive office.
 
 ======================================================================
-SECTION 30  FILE: checklists/documents-to-collect.md
+SECTION 31  FILE: checklists/documents-to-collect.md
 WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 ======================================================================
 
@@ -2167,7 +2240,7 @@ WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 - [ ] Disaster declarations (state and federal) for your area and dates
 
 ======================================================================
-SECTION 31  FILE: checklists/photo-shot-list.md
+SECTION 32  FILE: checklists/photo-shot-list.md
 WEB: https://theclaimkit.com/checklists/photo-shot-list.html
 ======================================================================
 
