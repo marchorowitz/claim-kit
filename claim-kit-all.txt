@@ -322,7 +322,7 @@ A claim comes with its own language, and nobody stops to explain it. Here's what
 - **Adjuster (the insurer's).** The person who handles your claim for the insurance company. Be polite and cooperative, and remember who they work for. Staff adjusters are employees. Independent adjusters are contractors the insurer hires, often after a big disaster.
 - **Desk adjuster or field adjuster.** A desk adjuster works your file by phone and email. A field adjuster comes to the house.
 - **Public adjuster (PA).** A licensed adjuster who works for **you**, for a share of what they recover, often 10–20%. Many states cap the fee. See [Build your team](guides/build-your-team.md#public-adjuster).
-- **Policyholder attorney.** A lawyer who represents people against insurers, not insurers. Many give a free first call. Ask whether they also represent insurers.
+- **Policyholder attorney.** A lawyer who works for people with insurance claims. Many give a free first call. Some lawyers work both sides, so ask: "Do you ever represent insurance companies?" You want one who doesn't.
 - **Industrial hygienist (IH) or certified industrial hygienist (CIH).** A scientist who tests what's actually in your home (soot, ash, lead, asbestos, mold) and writes the plan to clean it. "Certified" means board-certified; check the [roster](https://gobgc.org). Hire your own, not only the insurer's. See [Build your team](guides/build-your-team.md#cih).
 - **Field tester.** The person who takes the samples, sometimes working under a CIH who signs the report.
 - **Remediation or restoration company.** The crew that cleans or removes contaminated materials. It shouldn't test its own work.
