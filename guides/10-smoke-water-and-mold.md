@@ -34,15 +34,20 @@ Water damage comes with many disasters, and with fires too: fire hoses, sprinkle
 ## What helps for any hidden damage
 
 1. **Document before cleaning.** Photograph every room, including inside cabinets, the attic, the crawlspace, HVAC registers and filters, and any wet or stained areas.
-2. **Get independent testing.** A certified industrial hygienist (CIH) can sample for soot, char and ash, lead and other metals, asbestos, VOCs and mold. Ask your insurer in writing whether it'll pay for independent testing, and for post-cleaning clearance testing ([letter](../templates/letters/08-testing-and-clearance-request.md)). Budget for it: United Policyholders puts a typical smoke test, with sampling, lab work and a report, at [about $2,000 to $4,000](https://uphelp.org/claim-guidance-publications/smoke-and-ash-damage-from-a-wildfire/). Get the price in writing first, and keep the invoice to submit.
-3. **Testing is specific.** A result applies to the spot sampled, the method used and the day. One clean sample doesn't clear a house, and one dirty sample doesn't condemn it. Track every result by location ([template](../checklists/test-results-by-location.csv)).
-4. **Agree the cleaning or remediation protocol and clearance criteria in writing before work starts:** what will be cleaned or removed, how, and what test result counts as "clean."
-5. **Check the commonly missed places:** HVAC and ducts, attic insulation, wall cavities, under floors, soft goods (mattresses, upholstery, clothes, rugs) and porous materials.
-6. **Test again after cleaning.** If clearance testing fails, that's evidence the scope needs to change. Don't move back in until you're satisfied.
-7. **Keep your ALE going until the house is actually clear.** Ask your insurer in writing to extend ALE until clearance testing passes.
-8. **Bring in experts when the gap is big.** If your insurer's scope says "clean" and your tests say "remove," that's when an independent expert, a public adjuster or an attorney earns their fee. See [When to get help](11-when-to-get-help.md).
-9. **Check for new state laws, and when they start.** Some states have added smoke-damage rules for testing and living costs. California's take effect January 1, 2027, for wildfires from then on, and don't reach earlier fires. See [your state's rules](state-notes/).
-10. **Health questions go to doctors.** If you have young children or are pregnant, ask your doctor about blood lead testing. Anyone with breathing problems after water damage should mention possible mold exposure.
+2. **Get independent testing.** A certified industrial hygienist (CIH) can sample for soot, char and ash, lead and other metals, asbestos, VOCs and mold. Ask your insurer in writing whether it'll pay for independent testing, and for post-cleaning clearance testing ([letter](../templates/letters/08-testing-and-clearance-request.md)). Budget for it: United Policyholders puts a basic smoke test, with sampling, lab work and a report, at [about $2,000 to $4,000](https://uphelp.org/claim-guidance-publications/smoke-and-ash-damage-from-a-wildfire/). A thorough whole-house test often costs more. Get the price in writing first, and keep the invoice to submit.
+3. **Test the whole house, and don't skimp.** This first round is the snapshot that proves how far the contamination went. It's expensive, and it's the evidence everything else rests on.
+    - **Every room,** plus the attic, crawlspace, garage, HVAC system and ducts.
+    - **Floors, not just countertops.** Dust settles on floors and stays there. Counters get wiped, so a clean counter can hide a dirty house.
+    - **Where it came in:** windows, doors, vents, the attic and the HVAC intake.
+    - **Hidden spaces:** inside wall cavities, under floors, behind appliances.
+4. **Testing is specific.** A result applies to the spot sampled, the method used and the day. One clean sample doesn't clear a house, and one dirty sample doesn't condemn it. Track every result by location ([template](../checklists/test-results-by-location.csv)).
+5. **Agree the cleaning or remediation protocol and clearance criteria in writing before work starts:** what will be cleaned or removed, how, and what test result counts as "clean."
+6. **Check the commonly missed places:** HVAC and ducts, attic insulation, wall cavities, under floors, soft goods (mattresses, upholstery, clothes, rugs) and porous materials.
+7. **Test again after cleaning.** If clearance testing fails, that's evidence the scope needs to change. Don't move back in until you're satisfied.
+8. **Keep your ALE going until the house is actually clear.** Ask your insurer in writing to extend ALE until clearance testing passes.
+9. **Bring in experts when the gap is big.** If your insurer's scope says "clean" and your tests say "remove," that's when an independent expert, a public adjuster or an attorney earns their fee. See [When to get help](11-when-to-get-help.md).
+10. **Check for new state laws, and when they start.** Some states have added smoke-damage rules for testing and living costs. California's take effect January 1, 2027, for wildfires from then on, and don't reach earlier fires. See [your state's rules](state-notes/).
+11. **Health questions go to doctors.** If you have young children or are pregnant, ask your doctor about blood lead testing. Anyone with breathing problems after water damage should mention possible mold exposure.
 
 ## Prompts to paste
 
