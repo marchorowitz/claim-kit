@@ -34,12 +34,13 @@ Water damage comes with many disasters, and with fires too: fire hoses, sprinkle
 ## What helps for any hidden damage
 
 1. **Document before cleaning.** Photograph every room, including inside cabinets, the attic, the crawlspace, HVAC registers and filters, and any wet or stained areas.
-2. **Get independent testing.** A certified industrial hygienist (CIH) can sample for soot, char and ash, lead and other metals, asbestos, VOCs and mold. Ask your insurer in writing whether it'll pay for independent testing, and for post-cleaning clearance testing ([letter](../templates/letters/08-testing-and-clearance-request.md)). Budget for it: United Policyholders puts a basic smoke test, with sampling, lab work and a report, at [about $2,000 to $4,000](https://uphelp.org/claim-guidance-publications/smoke-and-ash-damage-from-a-wildfire/). A thorough whole-house test often costs more. Get the price in writing first, and keep the invoice to submit.
-3. **Test the whole house, and don't skimp.** This first round is the snapshot that proves how far the contamination went. It's expensive, and it's the evidence everything else rests on.
-    - **Every room,** plus the attic, crawlspace, garage, HVAC system and ducts.
+2. **Get independent testing.** A certified industrial hygienist (CIH) can sample for soot, char and ash, lead and other metals, asbestos, VOCs and mold. Ask your insurer in writing whether it'll pay for independent testing, and for post-cleaning clearance testing ([letter](../templates/letters/08-testing-and-clearance-request.md)). Budget for it: United Policyholders puts a basic smoke test, with sampling, lab work and a report, at [about $2,000 to $4,000](https://uphelp.org/claim-guidance-publications/smoke-and-ash-damage-from-a-wildfire/). In our experience, a thorough test of a whole house can run $2,000 to $9,000. Get the price in writing first, and keep the invoice to submit.
+3. **Get a house-wide read, and don't skimp.** This first round is the snapshot that proves how far the contamination went. It's expensive, and it's the evidence everything else rests on. You don't need samples from every room. A good hygienist picks the places that tell the story, which is why finding a good one matters ([how](build-your-team.md#cih)). Ask about:
     - **Floors, not just countertops.** Dust settles on floors and stays there. Counters get wiped, so a clean counter can hide a dirty house.
-    - **Where it came in:** windows, doors, vents, the attic and the HVAC intake.
-    - **Hidden spaces:** inside wall cavities, under floors, behind appliances.
+    - **Where it came in:** windows, doors, vents and the attic.
+    - **The HVAC system and ducts.** Especially if it ran during or after the fire, or came back on by itself when the power was restored. Even when it's off, the ducts can hold contamination and spread it when it runs.
+    - **Hidden spaces:** inside wall cavities, the attic, the crawlspace, under floors.
+    - **Enough spread** across the house to show the whole picture, not one or two rooms.
 4. **Testing is specific.** A result applies to the spot sampled, the method used and the day. One clean sample doesn't clear a house, and one dirty sample doesn't condemn it. Track every result by location ([template](../checklists/test-results-by-location.csv)).
 5. **Agree the cleaning or remediation protocol and clearance criteria in writing before work starts:** what will be cleaned or removed, how, and what test result counts as "clean."
 6. **Check the commonly missed places:** HVAC and ducts, attic insulation, wall cavities, under floors, soft goods (mattresses, upholstery, clothes, rugs) and porous materials.

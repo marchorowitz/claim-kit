@@ -72,7 +72,8 @@ A listing in a directory isn't an endorsement. Always check the license yourself
 
 - Are you a certified industrial hygienist, or working under one who signs the report?
 - What will you test for, and why those things? What won't you test for?
-- How do you decide where to sample? Will you cover every room, test floors (not just counters), sample where contamination came in, and include hidden spaces: attic, wall cavities, ducts, crawlspace?
+- How do you decide where to sample? Will you test floors (not just counters), where contamination came in, the HVAC system, and hidden spaces like the attic, wall cavities and crawlspace, with enough spread to show the whole house?
+- Did the HVAC run during or after the fire, or restart when the power came back? How will you test for that?
 - Which lab do you use? Is it accredited? Will I get the raw lab data and chain-of-custody forms?
 - What standard or threshold will you compare results to, and where does it come from?
 - Will you write the cleanup plan and the clearance criteria, and come back to do clearance testing?
