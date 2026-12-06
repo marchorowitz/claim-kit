@@ -17,4 +17,6 @@ Insurance is regulated state by state. The deadlines your insurer has to meet, h
 6. Whether the insurer must match undamaged materials
 7. How to file a complaint with the state insurance department
 
+United Policyholders keeps [state-by-state help](https://uphelp.org/recovery/state-by-state-help/) with each state's rules and contacts. It's a good place to start for a state Claim Kit hasn't written yet.
+
 Claim Kit is adding states one at a time, each checked by someone who works there. [Help write yours](../../CONTRIBUTING.md).

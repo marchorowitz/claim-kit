@@ -63,6 +63,16 @@ Most policies have an **appraisal** clause for disputes over the **amount** of t
 
 It can be faster and cheaper than a lawsuit, but it's a real step with consequences. Talk to a public adjuster or policyholder attorney before you invoke it or agree to it.
 
+## Free help from United Policyholders {#united-policyholders}
+
+[United Policyholders](https://uphelp.org) is a nonprofit that has helped disaster survivors with insurance since 1991. Claim Kit leans on its work. All of this is free:
+
+- **[Ask an Expert](https://uphelp.org/ask-an-expert/):** questions answered by attorneys, adjusters, contractors, tax professionals and survivor volunteers.
+- **[Workshop videos](https://uphelp.org/media/videos/):** recorded talks on insurance, debris removal, documenting losses, rebuilding and taxes.
+- **[Survivor to Survivor](https://uphelp.org/recovery/):** peer mentors who've been through a claim, by phone, email or in person.
+- **[Sample letters](https://uphelp.org/claim-guidance-publications/sample-letters-and-examples/)** and the **[Disaster Recovery Handbook](https://uphelp.org/disaster-recovery-handbook/)**.
+- **[Find a professional](https://uphelp.org/recovery/professional-help-directory/):** attorneys, public adjusters and other experts. A listing isn't an endorsement, so interview them the same way.
+
 ## Prompt to paste
 
 > Here's a summary of where my claim stands: [paste]. Based on Claim Kit's guide, what kind of professional help, if any, does this situation call for, and what should I ask them on a first call? Make me a one-page summary to bring to that call.
