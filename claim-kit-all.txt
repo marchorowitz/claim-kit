@@ -238,6 +238,7 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | The insurer has gone quiet, or keeps saying no without reasons | [Warning signs](guides/warning-signs.md) | 15 min |
 | They want to "just clean it," or nobody independent has tested | [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md) | 30 min |
 | Rebuilding will cost more than my coverage | [Your real limit, and what to do about a gap](guides/04-understand-your-policy.md#your-real-limit-may-be-bigger-than-the-number-on-page-one) | 20 min |
+| I'm deciding whether to rebuild, buy elsewhere or sell | [Rebuild, buy elsewhere or sell](guides/04-understand-your-policy.md#rebuild-or-buy) | 15 min |
 | I'm thinking about a disaster loan | [SBA loans: read this before you sign](guides/money-help-and-relief.md#sba-disaster-loans) | 10 min |
 | My mortgage company is holding my insurance money | [When the bank holds your insurance money](guides/money-help-and-relief.md#when-the-bank-holds-your-insurance-money) | 10 min |
 | Their estimate looks low, or you can't tell what's in it | [Check the insurer's repair estimate](guides/check-the-estimate.md) | Half a day |
@@ -739,9 +740,33 @@ This is common after a big disaster, and it has more exits than it first appears
 1. **Recheck the limit** using the section above. Do this first.
 2. **Price the gap in writing.** Get a line-by-line estimate from your own contractor so the shortfall is a number, not a feeling.
 3. **Claim every separate coverage** from the list above. Each one is often on top of the dwelling limit.
-4. **Ask what your state allows.** Some states let you rebuild smaller or elsewhere, buy a replacement home, or apply unused limits differently after a declared disaster.
+4. **Ask what your state allows.** Some states let you rebuild smaller or elsewhere, buy a replacement home, or apply unused limits differently after a declared disaster. See [Rebuild, buy elsewhere or sell](#rebuild-or-buy).
 5. **Look outside the policy:** [FEMA, SBA loans, tax relief](money-help-and-relief.md), and a legal claim against whoever caused the disaster, if someone did.
 6. **Talk to a professional** before you accept a "policy limits" payment or sign anything that closes the claim.
+
+## Rebuild, buy elsewhere or sell {#rebuild-or-buy}
+
+This is one of the biggest decisions in a claim, and there's no rush to make it on day one. Get these facts first.
+
+**If the house is gone**
+
+- **Ask whether you can buy instead of rebuild.** Some states let you use the rebuilding money to buy a replacement home somewhere else. In California, you can collect the full cost to rebuild at the original site, including extended replacement cost, and put it toward a home elsewhere, as long as the new home costs at least that much. United Policyholders' [Buy or rebuild FAQs](https://uphelp.org/claim-guidance-publications/buy-or-rebuild/) explain how it works.
+- **Agree on the rebuild cost first.** Whatever you decide, the number starts with a line-by-line estimate of what rebuilding would cost. Get your own ([how](check-the-estimate.md)).
+
+**If the house is standing but contaminated**
+
+- **Test results follow the house.** Most states require sellers to disclose known problems with a home, and many require landlords to tell tenants about known hazards. For homes built before 1978, federal law requires sellers and landlords to disclose known lead hazards and hand over any reports. Once you have results showing contamination, assume you'll have to share them with a buyer or tenant. Ask a real estate attorney what your state requires.
+- **So clearance matters for selling, too.** A house that has been cleaned and passed clearance testing is one you can live in, rent or sell without a big discount. A house with contamination results and no clearance usually sells for much less, if it sells.
+- **Never skip testing to avoid disclosure.** It doesn't protect you, it can expose you to a lawsuit later, and it leaves your family living with whatever's there.
+
+**Either way: the mortgage doesn't stop**
+
+- **You still owe the mortgage** on a house that's contaminated or gone. Ask about [forbearance](money-help-and-relief.md#your-mortgage) if you need it.
+- **Selling means paying off the loan at closing.** Get the payoff amount in writing before you list. If the sale won't cover it, talk to the lender and an attorney first.
+- **A low-rate mortgage makes the choice harder.** Selling and buying again can mean a much higher rate. Run the numbers on both paths before you decide.
+- **Taxes change with the choice:** gain on the sale, deadlines to reinvest insurance money in a replacement home, and whether your property tax base can move with you. United Policyholders has a guide to the [financial side of selling your lot or rebuilding](https://uphelp.org/wp-content/uploads/2026/06/FINAL-Financial-Considerations-Related-to-Selling-Your-Lot-or-Rebuilding-6-25-26-1.pdf). Talk to a tax professional before you sign anything.
+
+> Help me compare rebuilding, buying elsewhere and selling. Use my policy limits, my insurer's and my contractor's rebuild estimates, my mortgage balance and rate, and what I know about the house's condition. For each path, list what the insurance pays, what I'd owe, the deadlines and the questions to take to an attorney and a tax professional.
 
 ## Replacement cost vs actual cash value
 

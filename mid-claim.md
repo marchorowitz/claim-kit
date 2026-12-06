@@ -11,6 +11,7 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | The insurer has gone quiet, or keeps saying no without reasons | [Warning signs](guides/warning-signs.md) | 15 min |
 | They want to "just clean it," or nobody independent has tested | [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md) | 30 min |
 | Rebuilding will cost more than my coverage | [Your real limit, and what to do about a gap](guides/04-understand-your-policy.md#your-real-limit-may-be-bigger-than-the-number-on-page-one) | 20 min |
+| I'm deciding whether to rebuild, buy elsewhere or sell | [Rebuild, buy elsewhere or sell](guides/04-understand-your-policy.md#rebuild-or-buy) | 15 min |
 | I'm thinking about a disaster loan | [SBA loans: read this before you sign](guides/money-help-and-relief.md#sba-disaster-loans) | 10 min |
 | My mortgage company is holding my insurance money | [When the bank holds your insurance money](guides/money-help-and-relief.md#when-the-bank-holds-your-insurance-money) | 10 min |
 | Their estimate looks low, or you can't tell what's in it | [Check the insurer's repair estimate](guides/check-the-estimate.md) | Half a day |

@@ -50,9 +50,33 @@ This is common after a big disaster, and it has more exits than it first appears
 1. **Recheck the limit** using the section above. Do this first.
 2. **Price the gap in writing.** Get a line-by-line estimate from your own contractor so the shortfall is a number, not a feeling.
 3. **Claim every separate coverage** from the list above. Each one is often on top of the dwelling limit.
-4. **Ask what your state allows.** Some states let you rebuild smaller or elsewhere, buy a replacement home, or apply unused limits differently after a declared disaster.
+4. **Ask what your state allows.** Some states let you rebuild smaller or elsewhere, buy a replacement home, or apply unused limits differently after a declared disaster. See [Rebuild, buy elsewhere or sell](#rebuild-or-buy).
 5. **Look outside the policy:** [FEMA, SBA loans, tax relief](money-help-and-relief.md), and a legal claim against whoever caused the disaster, if someone did.
 6. **Talk to a professional** before you accept a "policy limits" payment or sign anything that closes the claim.
+
+## Rebuild, buy elsewhere or sell {#rebuild-or-buy}
+
+This is one of the biggest decisions in a claim, and there's no rush to make it on day one. Get these facts first.
+
+**If the house is gone**
+
+- **Ask whether you can buy instead of rebuild.** Some states let you use the rebuilding money to buy a replacement home somewhere else. In California, you can collect the full cost to rebuild at the original site, including extended replacement cost, and put it toward a home elsewhere, as long as the new home costs at least that much. United Policyholders' [Buy or rebuild FAQs](https://uphelp.org/claim-guidance-publications/buy-or-rebuild/) explain how it works.
+- **Agree on the rebuild cost first.** Whatever you decide, the number starts with a line-by-line estimate of what rebuilding would cost. Get your own ([how](check-the-estimate.md)).
+
+**If the house is standing but contaminated**
+
+- **Test results follow the house.** Most states require sellers to disclose known problems with a home, and many require landlords to tell tenants about known hazards. For homes built before 1978, federal law requires sellers and landlords to disclose known lead hazards and hand over any reports. Once you have results showing contamination, assume you'll have to share them with a buyer or tenant. Ask a real estate attorney what your state requires.
+- **So clearance matters for selling, too.** A house that has been cleaned and passed clearance testing is one you can live in, rent or sell without a big discount. A house with contamination results and no clearance usually sells for much less, if it sells.
+- **Never skip testing to avoid disclosure.** It doesn't protect you, it can expose you to a lawsuit later, and it leaves your family living with whatever's there.
+
+**Either way: the mortgage doesn't stop**
+
+- **You still owe the mortgage** on a house that's contaminated or gone. Ask about [forbearance](money-help-and-relief.md#your-mortgage) if you need it.
+- **Selling means paying off the loan at closing.** Get the payoff amount in writing before you list. If the sale won't cover it, talk to the lender and an attorney first.
+- **A low-rate mortgage makes the choice harder.** Selling and buying again can mean a much higher rate. Run the numbers on both paths before you decide.
+- **Taxes change with the choice:** gain on the sale, deadlines to reinvest insurance money in a replacement home, and whether your property tax base can move with you. United Policyholders has a guide to the [financial side of selling your lot or rebuilding](https://uphelp.org/wp-content/uploads/2026/06/FINAL-Financial-Considerations-Related-to-Selling-Your-Lot-or-Rebuilding-6-25-26-1.pdf). Talk to a tax professional before you sign anything.
+
+> Help me compare rebuilding, buying elsewhere and selling. Use my policy limits, my insurer's and my contractor's rebuild estimates, my mortgage balance and rate, and what I know about the house's condition. For each path, list what the insurance pays, what I'd owe, the deadlines and the questions to take to an attorney and a tax professional.
 
 ## Replacement cost vs actual cash value
 
