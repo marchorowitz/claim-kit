@@ -451,7 +451,7 @@ PAGE = """<!doctype html>
 </main>
 <footer><div class="wrap">
   <span>Claim Kit · open source (<a href="{prefix}LICENSE.html">CC BY-SA 4.0</a>)</span>
-  <span><a href="{prefix}about.html">Maintained by Marc Horowitz</a> · Los Angeles</span>
+  <span><a href="https://docs.google.com/forms/d/e/1FAIpQLSeRukv-XNaCUmzDXPZAsbb9CWKe4EgpbKk9mJtFB0BznAeTNw/viewform" target="_blank" rel="noopener">Get updates</a> · <a href="{prefix}about.html">Maintained by Marc Horowitz</a> · Los Angeles</span>
 </div></footer>
 <script>
 var KIT={kitline};

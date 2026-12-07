@@ -52,6 +52,8 @@ Advisors give feedback on the kit. They don't represent or advise the people who
 
 Email me at [hello@theclaimkit.com](mailto:hello@theclaimkit.com). I can't advise on individual claims, but I read everything.
 
+**[Get updates](https://docs.google.com/forms/d/e/1FAIpQLSeRukv-XNaCUmzDXPZAsbb9CWKe4EgpbKk9mJtFB0BznAeTNw/viewform).** An occasional email when Claim Kit adds something new. No spam, and you can unsubscribe any time.
+
 If Claim Kit helped you, or something in it is wrong, [tell me here](https://docs.google.com/forms/d/e/1FAIpQLSdC4QCeAP7FX6S5CeoAx4HvMq7E2kkfbRTBdYJAyuo-njyuXg/viewform?usp=pp_url&entry.1316754273=About) or [add what worked for you](CONTRIBUTING.md).
 
 [Do this next: find where you are on the roadmap](roadmap.md){: .do-next }
