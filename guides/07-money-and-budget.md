@@ -67,5 +67,6 @@ A claim is closer to a job than a chore. Expect it to take real hours every week
 - **Take days off from it completely.** Time with your family, a meal, a walk, something that has nothing to do with the house.
 - **Worn-out people settle for less.** The process is long enough that many people give up before it's finished. Rest isn't a break from the fight. It's how you last long enough to finish it.
 - **Get support for yourself.** A therapist or counselor who knows grief and trauma is worth it, and many offer free or low-cost help after a disaster. Ask your health plan, your employer or 211. This is a marathon, not a sprint.
+- **Talk to people who've been through it.** [Extreme Weather Survivors](https://www.extremeweathersurvivors.org/) is a nonprofit that runs free peer support and an online community for survivors of fires, floods, hurricanes and other disasters, in English and Spanish.
 - **If it's getting too heavy,** call or text the **Disaster Distress Helpline at 1-800-985-5990,** free, any time. If you're thinking about harming yourself, or feel hopeless, call or text **988** (US), or your local emergency number.
 - **Hand off what you can.** Your AI, a bookkeeper, a friend who's good with paperwork. See [When to get help](11-when-to-get-help.md).
