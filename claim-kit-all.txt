@@ -233,6 +233,7 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | --- | --- | --- |
 | I've been asked to sign a release, or got a check marked "full and final" | [Before you sign or cash it](guides/11-when-to-get-help.md#release) | Today |
 | My deadline to sue is close, or I think I missed a deadline | [The deadline to sue](guides/11-when-to-get-help.md#deadline-to-sue) | Today |
+| I'm in a lawsuit, or waiting to see if a new law applies to me | [Set up a watch](guides/11-when-to-get-help.md#watch) | 10 min |
 | I got a reservation of rights letter, or they want an examination under oath | [What they mean](guides/warning-signs.md#reservation-of-rights) | Today |
 | My living costs are being cut off or are about to run out | [Living costs (ALE)](guides/06-ale.md) | 30 min |
 | The insurer has gone quiet, or keeps saying no without reasons | [Warning signs](guides/warning-signs.md) | 15 min |
@@ -1887,6 +1888,27 @@ Most policies have an **appraisal** clause for disputes over the **amount** of t
 - **Look at the alternatives too.** Some state insurance departments run free mediation for property claims, especially after disasters. Ask yours. A re-inspection with your contractor there costs nothing.
 
 It can be faster and cheaper than a lawsuit, but it's a real step with consequences. Talk to a public adjuster or policyholder attorney before you invoke it or agree to it.
+
+## Optional: set up a watch {#watch}
+
+If you're in a lawsuit against whoever caused the disaster, or a long claim where a new law could matter, an AI can check the news for you once or twice a week and tell you only when something actually changed. Most people don't need this.
+
+**What it watches:** court orders in your case and related ones; new laws and regulations, and whether they reach your disaster; insurance department bulletins; deadlines for FEMA, SBA and property tax programs; and new research on contamination.
+
+**The rules that make it trustworthy:**
+
+- **A motion, a hearing or a news story isn't an order.** It only reports a ruling or a date change when it can point to the signed order. Many court sites are behind logins it can't get past, so it will say when it can't see the source.
+- **Proposed isn't passed.** Every legal item gets a label: changes your rights, affects only the other side, or just talk.
+- **Opinions stay labeled.** A law firm's blog is commentary, not a ruling.
+- **It reads and reports, nothing else.** It never contacts anyone and never changes your files.
+- **Public facts only.** Your disaster, date, case name and number, and the kind of loss. No strategy, settlement numbers or anything your attorney told you.
+- **It's not legal advice.** It gives you better questions for your attorney.
+
+**Setting it up:** some assistants can run a prompt on a schedule (look for "scheduled tasks" or "tasks"). If yours can't, paste the prompt yourself once a week. Keep one document as the log.
+
+> Act as my claim watch. My disaster: [name], [date], [city, state]. My loss: [total loss / standing home with smoke damage / flood / other]. My case, if any: [case name and number]. Questions I'm tracking: [for example, "Does the new smoke law apply to my fire?"]. Check for new court orders, laws and regulations, insurance department guidance, program deadlines and research since your last entry in my log. Add a short dated entry at the top of the log: what changed, with sources and links; label each legal item as "changes my rights," "affects only the other side" or "just talk"; list questions for my attorney; carry forward open items. If nothing changed, write three lines and don't alert me. Never report a ruling or date change without the signed order, never contact anyone, and never include private strategy.
+
+Every few weeks, skim the questions for your attorney and actually ask them.
 
 ## Free help from United Policyholders {#united-policyholders}
 
