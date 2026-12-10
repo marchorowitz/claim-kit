@@ -28,3 +28,5 @@ Put a reminder on your calendar for the month before your renewal.
 ## And while you're at it
 
 Take a slow video of every room, with the closets and drawers open. *About an hour.* Save it to the cloud. If anything ever happens, it's the most valuable hour you'll have spent.
+
+If you live where wildfires happen, install [Watch Duty](https://www.watchduty.org/), a free nonprofit app with real-time fire maps and evacuation alerts, and sign up for your county's emergency alerts. *Five minutes.*

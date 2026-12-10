@@ -309,6 +309,8 @@ Put a reminder on your calendar for the month before your renewal.
 
 Take a slow video of every room, with the closets and drawers open. *About an hour.* Save it to the cloud. If anything ever happens, it's the most valuable hour you'll have spent.
 
+If you live where wildfires happen, install [Watch Duty](https://www.watchduty.org/), a free nonprofit app with real-time fire maps and evacuation alerts, and sign up for your county's emergency alerts. *Five minutes.*
+
 ======================================================================
 SECTION 4  FILE: words.md
 WEB: https://theclaimkit.com/words.html
@@ -485,7 +487,7 @@ You don't need to have it all figured out. You need to do a few things that are 
 
 ## Do these first
 
-1. **Get safe.** Nothing in this kit matters more than you and your people.
+1. **Get safe.** Nothing in this kit matters more than you and your people. Follow evacuation orders. For a wildfire, the free [Watch Duty](https://www.watchduty.org/) app shows fire maps, evacuation zones and when areas reopen.
 2. **Report the claim.** Call your insurer or use their app. Write down the claim number, the date, and the name of anyone you speak to. If you also have flood insurance, report to it separately: it's its own policy with its own deadlines ([flood policies](04-understand-your-policy.md#flood)).
 3. **Ask for ALE (Coverage D) right away** if you can't live at home. Ask what they'll pay for now (hotel, rent, meals over your normal costs) and how to submit receipts. See [ALE](06-ale.md).
 4. **Ask for an advance.** Many insurers will advance money for living costs and contents, especially after a declared disaster. Ask, and get the answer in writing.

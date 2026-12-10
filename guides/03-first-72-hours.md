@@ -4,7 +4,7 @@ You don't need to have it all figured out. You need to do a few things that are 
 
 ## Do these first
 
-1. **Get safe.** Nothing in this kit matters more than you and your people.
+1. **Get safe.** Nothing in this kit matters more than you and your people. Follow evacuation orders. For a wildfire, the free [Watch Duty](https://www.watchduty.org/) app shows fire maps, evacuation zones and when areas reopen.
 2. **Report the claim.** Call your insurer or use their app. Write down the claim number, the date, and the name of anyone you speak to. If you also have flood insurance, report to it separately: it's its own policy with its own deadlines ([flood policies](04-understand-your-policy.md#flood)).
 3. **Ask for ALE (Coverage D) right away** if you can't live at home. Ask what they'll pay for now (hotel, rent, meals over your normal costs) and how to submit receipts. See [ALE](06-ale.md).
 4. **Ask for an advance.** Many insurers will advance money for living costs and contents, especially after a declared disaster. Ask, and get the answer in writing.
