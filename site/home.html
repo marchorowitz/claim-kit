@@ -99,6 +99,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 .door strong{font-family:var(--display);font-size:26px;line-height:1.1;letter-spacing:-.01em}
 .door span{font-size:15px;color:var(--muted)}
 .door .go{margin-top:auto;padding-top:10px;color:var(--accent);font-weight:600}
+.door .ic{width:28px;height:28px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.door.primary{border-color:var(--accent);border-width:2px}
+.door .go.btnlike{align-self:stretch;text-align:center;margin-top:auto;padding:14px 16px;background:var(--accent);color:var(--surface);border-radius:12px;font-size:17px}
+.door.primary:hover .go.btnlike{filter:brightness(1.08)}
 .phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
 .phase{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0;padding:0}
 .phase-head{padding:18px 18px 14px;border-bottom:1px solid var(--line)}
@@ -164,9 +168,9 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
   </div>
   <div id="resume" class="resume" hidden></div>
   <div class="doors">
-    <a class="door" href="first-week.html"><span class="k">Start here</span><strong>It just happened</strong><span>The first week, step by step. Nothing else.</span><span class="go">Your first week →</span></a>
-    <a class="door" href="mid-claim.html"><span class="k">Jump in</span><strong>I'm in the middle of a claim</strong><span>Find the line that sounds like you and go straight there.</span><span class="go">What to do next →</span></a>
-    <a class="door" href="before.html"><span class="k">Get ready</span><strong>Nothing's happened yet</strong><span>Check your coverage, keep it current, and choose the right carrier.</span><span class="go">Insurance checkup →</span></a>
+    <a class="door primary" href="first-week.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="4"/></svg><span class="k">Start here</span><strong>It just happened</strong><span>The first week, step by step. Nothing else.</span><span class="go btnlike">Start with your first week →</span></a>
+    <a class="door" href="mid-claim.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 15l3 3-3 3"/></svg><span class="k">Jump in</span><strong>I'm in the middle of a claim</strong><span>Find the line that sounds like you and go straight there.</span><span class="go">What to do next →</span></a>
+    <a class="door" href="before.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9.5 15l2 2 3.5-4"/></svg><span class="k">Get ready</span><strong>Nothing's happened yet</strong><span>Check your coverage, keep it current, and choose the right carrier.</span><span class="go">Insurance checkup →</span></a>
   </div>
   <p class="small">Built by an Eaton Fire survivor, still in his own claim. <a href="about.html">Why I made this</a>. <a href="read-in-your-language.html">Works in your language</a>: <a href="read-in-your-language.html#es" lang="es">Español</a> · <a href="read-in-your-language.html#zh" lang="zh">中文</a> · <a href="read-in-your-language.html#ko" lang="ko">한국어</a> · <a href="read-in-your-language.html#hy" lang="hy">Հայերեն</a> · <a href="read-in-your-language.html#tl" lang="tl">Tagalog</a> · <a href="read-in-your-language.html#vi" lang="vi">Tiếng Việt</a></p>
 </div>
