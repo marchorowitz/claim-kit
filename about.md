@@ -44,7 +44,7 @@ This is the most useful thing I've made.
 
 Claim Kit is getting an informal group of advisors: people who do this work for a living and tell me when I've got something wrong.
 
-<div style="display:flex;gap:16px;align-items:flex-start;margin:8px 0 16px"><img src="assets/davenport.jpg" width="400" height="400" loading="lazy" style="width:88px;height:88px;border-radius:50%;flex:none;object-fit:cover" alt="Michael S. Davenport"><p style="margin:0;min-width:0"><strong>Michael S. Davenport,</strong> Attorney at Law, Law Office of Michael Davenport, P.C. A trial attorney with 35 years in practice, including insurance claims on the policyholder's side.</p></div>
+<div style="display:flex;gap:16px;align-items:flex-start;margin:8px 0 16px"><img src="assets/davenport.jpg" width="400" height="400" loading="lazy" style="width:88px;height:88px;border-radius:50%;flex:none;object-fit:cover" alt="Michael S. Davenport"><p style="margin:0;min-width:0"><strong>Michael S. Davenport,</strong> Attorney at Law, Law Office of Michael Davenport, P.C. A trial attorney with 35 years in practice, including insurance claims on the policyholder's side. Admitted in California and North Carolina.</p></div>
 
 Advisors give feedback on the kit. They don't represent or advise the people who use it, and any mistakes here are mine.
 
