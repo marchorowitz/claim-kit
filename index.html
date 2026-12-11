@@ -117,6 +117,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 .time{font-family:var(--mono);font-size:13px;color:var(--muted)}
 .hero{display:flex;flex-direction:column;gap:28px;padding-block:64px 56px}
 .hero .top{display:flex;flex-direction:column;gap:18px;max-width:46em}
+.hl span{display:block}
+@media (min-width:900px){.hero .top .hl{max-width:none}.hl span{white-space:nowrap}}
 section{padding-block:56px}
 @media (max-width:700px){.hero{padding-block:28px 40px;gap:20px}.hero .top{gap:12px}.lead{font-size:18px}.door{padding:18px}.door strong{font-size:22px}section{padding-block:40px}}
 
@@ -162,7 +164,7 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
 <div class="wrap hero">
   <div class="top">
     <span class="eyebrow">Free · open source · for disaster survivors</span>
-    <h1>Your insurer has a claims team. <span style="display:block">Now you do too.</span></h1>
+    <h1 class="hl"><span>Your insurer has a claims team.</span> <span>Now you do too.</span></h1>
     <p class="lead">Free help for your home insurance claim. One step at a time, with your AI doing the paperwork.</p>
     <p class="small" style="font-size:16px;color:var(--ink);font-weight:600">Where are you right now?</p>
   </div>
