@@ -4,7 +4,9 @@ What actually worked, from survivors, advocates, public adjusters and legal aid 
 
 ## How to add an entry
 
-Email what worked to [hello@theclaimkit.com](mailto:hello@theclaimkit.com), in your own words. Leave out names, addresses and policy numbers. If you use GitHub, copy [the template](_template.md) and open a pull request. More in [Contributing](../CONTRIBUTING.md).
+Email what worked to [hello@theclaimkit.com](mailto:hello@theclaimkit.com), in your own words. Leave out names, addresses, your insurer's name, and policy and claim numbers.
+
+**You stay anonymous.** Entries are published only with your permission, edited to remove anything that could identify you or your claim, and never with your name or who sent them. If your claim or a lawsuit is still open, ask your attorney before you share details. If you use GitHub, copy [the template](_template.md) and open a pull request. More in [Contributing](../CONTRIBUTING.md).
 
 ## Entries
 

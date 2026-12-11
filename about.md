@@ -25,7 +25,7 @@ Disasters are getting more common, and insurance is getting harder to hold on to
 - **Free and open source.** Use it, change it, share it.
 - **Works with the AI you already have.** I've run my own claim on both ChatGPT and Claude. Gemini or an open model on your own computer work too.
 - **Not a law firm or a public adjuster.** It's guides, letters, trackers and instructions for your AI.
-- **Your data stays yours.** Nothing here asks for your data unless you choose to sign up for updates. The site counts visits with [GoatCounter](https://www.goatcounter.com/), which uses no cookies and collects nothing that identifies you.
+- **Your claim stays private, and you stay anonymous.** Claim Kit never sees your claim. Your files, your policy and your conversations stay in your own folder and your own AI, not on this site. There are no accounts and no logins. Nothing here asks for your data unless you choose to sign up for updates. The site counts visits with [GoatCounter](https://www.goatcounter.com/), which uses no cookies and collects nothing that identifies you. If you share what worked for the [playbook](playbook/), it's published only with your permission, with names, addresses, insurers and claim numbers removed, and never with who sent it. With a claim or lawsuit still open, that matters.
 - **Not my case.** My own claim is still open, so nothing here is about my insurer or my file. It's the method, with the personal details taken out.
 
 ## About me
