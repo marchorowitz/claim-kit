@@ -87,7 +87,7 @@ SECTION_FOR = {"guides": "guides/index.html", "templates": "tools.html",
 ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "before.md": "roadmap.html", "mid-claim.md": "roadmap.html",
             "tools.md": "tools.html", "who-do-i-need.md": "tools.html", "words.md": "tools.html",
             "set-up-your-ai.md": "set-up-your-ai.html", "SYSTEM_PROMPT.md": "set-up-your-ai.html",
-            "README.md": "set-up-your-ai.html", "about.md": "about.html"}
+            "README.md": "set-up-your-ai.html", "about.md": "about.html", "press.md": "about.html"}
 SKIP_DIRS = {".git", "site", "assets", "node_modules", "skill"}
 
 
@@ -343,6 +343,7 @@ def roadmap_html(prefix, compact=False):
 
 # Search titles: what Google and AI search show. The page's own H1 stays as written.
 SEO_TITLES = {
+    "press.md": "Press: Claim Kit, free AI help for disaster insurance claims",
     "words.md": "Insurance claim terms explained: adjuster, CIH, ACV, ALE, EUO",
     "first-week.md": "What to do right after a fire or disaster: insurance claim first steps",
     "before.md": "Before a disaster: a home insurance checkup",
@@ -451,7 +452,7 @@ PAGE = """<!doctype html>
 </main>
 <footer><div class="wrap">
   <span>Claim Kit · open source (<a href="{prefix}LICENSE.html">CC BY-SA 4.0</a>)</span>
-  <span><a href="https://docs.google.com/forms/d/e/1FAIpQLSeRukv-XNaCUmzDXPZAsbb9CWKe4EgpbKk9mJtFB0BznAeTNw/viewform" target="_blank" rel="noopener">Get updates</a> · <a href="{prefix}about.html">Maintained by Marc Horowitz</a> · Los Angeles</span>
+  <span><a href="https://docs.google.com/forms/d/e/1FAIpQLSeRukv-XNaCUmzDXPZAsbb9CWKe4EgpbKk9mJtFB0BznAeTNw/viewform" target="_blank" rel="noopener">Get updates</a> · <a href="{prefix}press.html">Press</a> · <a href="{prefix}about.html">Maintained by Marc Horowitz</a> · Los Angeles</span>
 </div></footer>
 <script>
 var KIT={kitline};

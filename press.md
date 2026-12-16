@@ -1,0 +1,70 @@
+# Press
+
+**Claim Kit is a free, open-source toolkit that helps people run their own home insurance claim after a disaster, using the AI they already have.** It was built by Marc Horowitz, an artist whose family has been displaced since the 2025 Eaton Fire in Altadena, California.
+
+Reach Marc at [hello@theclaimkit.com](mailto:hello@theclaimkit.com).
+
+## The short version
+
+- **What it is.** A step-by-step roadmap, 15 plain-English guides, 9 letter templates, an inventory workbook and trackers, written so an AI assistant can work through them with you.
+- **How it works.** You point ChatGPT, Claude, Gemini or an open model on your own computer at the kit. It reads your policy with you, keeps your file organized, tracks money and deadlines, and drafts letters. You send every letter yourself.
+- **What it covers.** Fire, smoke, flood and storm claims, from the first week to closing out, with state pages for California and Florida so far.
+- **What it costs.** Nothing. There are no accounts and no logins, and Claim Kit never sees anyone's claim.
+- **What it isn't.** A law firm or a public adjuster. It's self-help, and it tells people when it's time to call a licensed professional.
+- **When it launched.** December 2026.
+- **Who advises it.** Policyholder attorney Michael S. Davenport, admitted in California and North Carolina, advises the project.
+
+## Why now
+
+- **January 7, 2027 is two years since the Eaton and Palisades fires.** Many families are still displaced, including families whose homes are standing but contaminated by smoke, ash and lead.
+- **New California claim laws take effect January 1, 2027.** The Smoke Damage Recovery Act (AB 1795), its companion AB 1642 and the Disaster Recovery Reform Act (SB 876) change the rules for future wildfires and policies. They aren't retroactive, so they don't cover the 2025 fires. Claim Kit's [California page](guides/state-notes/california.md) explains what changes and what doesn't.
+- **Disasters are getting more common and insurance is getting harder to keep.** More households will have to run a claim, and most will do it without a lawyer or a public adjuster.
+
+## The story
+
+On the night of January 7, 2025, Marc stayed behind and fought to save the family's house in Altadena. It's still standing. The family of five hasn't lived in it since, and has moved four times.
+
+Running the insurance claim became a second job, about 40 hours a week. Marc started using AI to keep up with the photos, receipts, reports and deadlines, and over two years it turned into a working system. In December 2026 he took out everything personal and published the method as Claim Kit.
+
+The BBC [interviewed Marc](https://www.youtube.com/watch?v=Xh-nqaJswyg) shortly after the fire.
+
+## In Marc's words
+
+These are free to quote.
+
+"A claim is a second job. Nobody hands you a system. I had to invent one, alone, while also being a dad and trying to make a living."
+
+"I think the tools now exist for regular people to stand on level ground with a claims department. Claim Kit is my attempt to hand those tools to the next family, for free."
+
+## What Marc can and can't talk about
+
+**He can talk about** the night of the fire, two years of being displaced, what a claim asks of a family whose home is still standing, why he built Claim Kit, and how people use AI on a claim.
+
+**He can't talk about** his own insurer or his own case. His claim is still open, and nothing in Claim Kit is about it.
+
+## About Marc Horowitz
+
+Marc Horowitz is an artist in Los Angeles. He studied marketing at Indiana University's Kelley School of Business and holds an MFA from USC. For more than 20 years his work has brought ordinary people into big systems: he slipped his phone number into a Crate & Barrel catalog and spent a year having dinner with the strangers who called, and he co-created and starred in a $55 million Nissan campaign.
+
+His work is in the collections of the Getty and Fondation Louis Vuitton. It has been covered by The New York Times, The New Yorker, The Economist, CNN, TODAY, NPR, People, Fast Company and Adweek. He has been in OpenAI's Artist Program since 2024, and in 2026 he lectured on art after AI at the Getty Research Institute. [More about Marc](about.md).
+
+## Images
+
+These are free to use with stories about Claim Kit. Please credit "Courtesy of Marc Horowitz."
+
+<figure style="margin:0 0 20px"><img src="assets/marc-studio.jpg" width="1200" height="900" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block" alt="Marc Horowitz in his painting studio, holding a brush, with large paintings on the wall beside him."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">Marc Horowitz in his studio. <a href="assets/marc-studio.jpg">Open the full-size photo</a>.</figcaption></figure>
+
+<figure style="margin:0 0 20px"><img src="assets/press/claim-kit-home.png" width="2560" height="1600" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid var(--line)" alt="The Claim Kit homepage, with the headline: Your insurer has a claims team. Now you do too."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">The Claim Kit homepage. <a href="assets/press/claim-kit-home.png">Open the full-size image</a>.</figcaption></figure>
+
+<figure style="margin:0 0 20px"><img src="assets/press/claim-kit-roadmap.png" width="2560" height="1600" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid var(--line)" alt="The Claim Kit roadmap, showing a claim broken into steps with a time estimate on each."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">The roadmap: a claim broken into steps. <a href="assets/press/claim-kit-roadmap.png">Open the full-size image</a>.</figcaption></figure>
+
+## Links
+
+- The site: [theclaimkit.com](https://theclaimkit.com/)
+- The source: [github.com/marchorowitz/claim-kit](https://github.com/marchorowitz/claim-kit)
+- [About Claim Kit and its advisors](about.md)
+- [The full disclaimer](DISCLAIMER.md)
+
+## Contact
+
+Email [hello@theclaimkit.com](mailto:hello@theclaimkit.com) for interviews, questions or anything you need checked. Marc is in Los Angeles, on Pacific time.
