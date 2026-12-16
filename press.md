@@ -17,7 +17,7 @@ Reach Marc at [hello@theclaimkit.com](mailto:hello@theclaimkit.com).
 ## Why now
 
 - **January 7, 2027 is two years since the Eaton and Palisades fires.** Many families are still displaced, including families whose homes are standing but contaminated by smoke, ash and lead.
-- **New California claim laws take effect January 1, 2027.** The Smoke Damage Recovery Act (AB 1795), its companion AB 1642 and the Disaster Recovery Reform Act (SB 876) change the rules for future wildfires and policies. They aren't retroactive, so they don't cover the 2025 fires. Claim Kit's [California page](guides/state-notes/california.md) explains what changes and what doesn't.
+- **New California claim laws take effect January 1, 2027.** The Smoke Damage Recovery Act (AB 1795) and the Disaster Recovery Reform Act (SB 876) change the rules for future wildfires and policies, and a companion law (AB 1642) has the state set contamination standards by 2028 and 2029. They aren't retroactive, so they don't cover the 2025 fires. Claim Kit's [California page](guides/state-notes/california.md) explains what changes and what doesn't.
 - **Disasters are getting more common and insurance is getting harder to keep.** More households will have to run a claim, and most will do it without a lawyer or a public adjuster.
 
 ## The story
