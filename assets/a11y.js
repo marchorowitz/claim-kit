@@ -15,6 +15,18 @@
     });
     bar.insertBefore(mb, links); bar.classList.add('has-menu');
   }
+  // Phones: text size, contrast and listen fold behind one "Display options" button
+  var a11y = document.querySelector('.a11y'), aw = a11y && a11y.querySelector('.wrap');
+  if (aw) {
+    var ob = document.createElement('button');
+    ob.type = 'button'; ob.className = 'opts-btn'; ob.textContent = 'Display options';
+    ob.setAttribute('aria-expanded', 'false');
+    ob.addEventListener('click', function () {
+      var open = a11y.classList.toggle('open');
+      ob.setAttribute('aria-expanded', String(open)); ob.textContent = open ? 'Close options' : 'Display options';
+    });
+    aw.insertBefore(ob, aw.firstChild);
+  }
   var hc = document.getElementById('ck-contrast'); if (hc) hc.setAttribute('aria-label', 'High contrast');
   var lg = document.querySelector('.a11y a.btn'); if (lg) lg.setAttribute('aria-label', 'Language, Idioma');
   function load(k) { try { return localStorage.getItem('ck-' + k); } catch (e) { return null; } }

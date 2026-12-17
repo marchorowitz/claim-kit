@@ -18,11 +18,15 @@
 .speaking{outline:3px solid var(--accent);outline-offset:4px;border-radius:4px}
 
 /* Phones: reading options shrink to one row of icons; site links fold into a Menu button */
+.a11y .opts-btn{display:none}
 .menu-btn{display:none;font:inherit;font-size:15px;font-weight:600;color:var(--ink);background:transparent;border:1.5px solid var(--ink);border-radius:6px;min-height:40px;padding:6px 14px;cursor:pointer}
 @media (max-width:700px){
-  .a11y .wrap{flex-wrap:nowrap;justify-content:space-between;gap:6px;padding-block:5px}
-  .a11y .lbl{display:none}
-  .a11y #ck-contrast,.a11y #ck-listen,.a11y a.btn{font-size:0!important;gap:0;padding:6px;justify-content:center}
+  .a11y .wrap{flex-wrap:wrap;justify-content:space-between;gap:6px;padding-block:5px}
+  .a11y .opts-btn{display:inline-flex;order:1}
+  .a11y a.btn{order:2}
+  .a11y .grp,.a11y #ck-contrast,.a11y #ck-listen{display:none;order:3}
+  .a11y.open .grp{display:flex;flex-basis:100%;margin-top:4px}
+  .a11y.open #ck-contrast,.a11y.open #ck-listen{display:inline-flex}
   .a11y svg{width:18px;height:18px}
   .a11y{border-bottom:0;background:transparent}
   header .nav{padding-block:10px!important;flex-wrap:wrap}
