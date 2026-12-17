@@ -2,7 +2,25 @@
 
 **Claim Kit is a free, open-source toolkit that helps people run their own home insurance claim after a disaster, using the AI they already have.** It was built by Marc Horowitz, an artist whose family has been displaced since the 2025 Eaton Fire in Altadena, California.
 
-Reach Marc at [hello@theclaimkit.com](mailto:hello@theclaimkit.com).
+**Marc is in Los Angeles and available for interviews by phone, video or on camera.** Reach him at [hello@theclaimkit.com](mailto:hello@theclaimkit.com).
+
+## The story
+
+On the night of January 7, 2025, Marc stayed behind and fought to save the family's house in Altadena. It's still standing. The family of five hasn't lived in it since, and has moved four times.
+
+Running the insurance claim became a second job, about 40 hours a week. Marc started using AI to keep up with the photos, receipts, reports and deadlines, and over two years it turned into a working system. In December 2026 he took out everything personal and published the method as Claim Kit.
+
+**The BBC interviewed Marc shortly after the fire.**
+
+<div id="bbc" style="position:relative;aspect-ratio:16/9;max-width:100%;border-radius:12px;overflow:hidden;background:#1f2a37;margin:0 0 6px"><button type="button" onclick="var d=this.parentNode,f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/Xh-nqaJswyg?autoplay=1&rel=0';f.title='BBC World News interview with Marc Horowitz';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';d.innerHTML='';d.appendChild(f)" style="position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;color:#fff;font:600 18px/1.3 inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#fff" stroke-width="3"/><path d="M26 20l20 12-20 12z" fill="#fff"/></svg><span>Play the BBC World News interview</span></button></div>
+
+<p style="font-size:14px;color:var(--muted);margin-top:0">The video loads from YouTube when you press play. Or <a href="https://www.youtube.com/watch?v=Xh-nqaJswyg">watch it on YouTube</a>.</p>
+
+## Why now
+
+- **January 7, 2027 is two years since the Eaton and Palisades fires.** Many families are still displaced, including families whose homes are standing but contaminated by smoke, ash and lead.
+- **New California claim laws take effect January 1, 2027.** The Smoke Damage Recovery Act (AB 1795) and the Disaster Recovery Reform Act (SB 876) change the rules for future wildfires and policies, and a companion law (AB 1642) has the state set contamination standards by 2028 and 2029. They aren't retroactive, so they don't cover the 2025 fires. Claim Kit's [California page](guides/state-notes/california.md) explains what changes and what doesn't.
+- **Disasters are getting more common and insurance is getting harder to keep.** More households will have to run a claim, and most will do it without a lawyer or a public adjuster.
 
 ## The short version
 
@@ -13,20 +31,6 @@ Reach Marc at [hello@theclaimkit.com](mailto:hello@theclaimkit.com).
 - **What it isn't.** A law firm or a public adjuster. It's self-help, and it tells people when it's time to call a licensed professional.
 - **When it launched.** December 2026.
 - **Who advises it.** Policyholder attorney Michael S. Davenport, admitted in California and North Carolina. [More below](#who-advises-claim-kit).
-
-## Why now
-
-- **January 7, 2027 is two years since the Eaton and Palisades fires.** Many families are still displaced, including families whose homes are standing but contaminated by smoke, ash and lead.
-- **New California claim laws take effect January 1, 2027.** The Smoke Damage Recovery Act (AB 1795) and the Disaster Recovery Reform Act (SB 876) change the rules for future wildfires and policies, and a companion law (AB 1642) has the state set contamination standards by 2028 and 2029. They aren't retroactive, so they don't cover the 2025 fires. Claim Kit's [California page](guides/state-notes/california.md) explains what changes and what doesn't.
-- **Disasters are getting more common and insurance is getting harder to keep.** More households will have to run a claim, and most will do it without a lawyer or a public adjuster.
-
-## The story
-
-On the night of January 7, 2025, Marc stayed behind and fought to save the family's house in Altadena. It's still standing. The family of five hasn't lived in it since, and has moved four times.
-
-Running the insurance claim became a second job, about 40 hours a week. Marc started using AI to keep up with the photos, receipts, reports and deadlines, and over two years it turned into a working system. In December 2026 he took out everything personal and published the method as Claim Kit.
-
-The BBC [interviewed Marc](https://www.youtube.com/watch?v=Xh-nqaJswyg) shortly after the fire.
 
 ## In Marc's words
 
@@ -56,7 +60,7 @@ His work is in the collections of the Getty and Fondation Louis Vuitton. It has 
 
 ## Images
 
-These are free to use with stories about Claim Kit. Please credit "Courtesy of Marc Horowitz."
+These are free to use with stories about Claim Kit. Please credit "Courtesy of Marc Horowitz." More photos and location shoots are available on request.
 
 <figure style="margin:0 0 20px"><img src="assets/marc-studio.jpg" width="1200" height="900" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block" alt="Marc Horowitz in his painting studio, holding a brush, with large paintings on the wall beside him."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">Marc Horowitz in his studio. <a href="assets/marc-studio.jpg">Open the full-size photo</a>.</figcaption></figure>
 
