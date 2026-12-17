@@ -12,9 +12,9 @@ Running the insurance claim became a second job, about 40 hours a week. Marc sta
 
 **The BBC interviewed Marc shortly after the fire.**
 
-<div id="bbc" style="position:relative;aspect-ratio:16/9;max-width:100%;border-radius:12px;overflow:hidden;background:#1f2a37;margin:0 0 6px"><button type="button" onclick="var d=this.parentNode,f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/Xh-nqaJswyg?autoplay=1&rel=0';f.title='BBC World News interview with Marc Horowitz';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';d.innerHTML='';d.appendChild(f)" style="position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;color:#fff;font:600 18px/1.3 inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#fff" stroke-width="3"/><path d="M26 20l20 12-20 12z" fill="#fff"/></svg><span>Play the BBC World News interview</span></button></div>
+<div id="bbc" style="position:relative;aspect-ratio:16/9;max-width:100%;border-radius:12px;overflow:hidden;background:#1f2a37;margin:0 0 6px"><iframe src="https://www.youtube-nocookie.com/embed/Xh-nqaJswyg?rel=0" title="BBC World News interview with Marc Horowitz" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
 
-<p style="font-size:14px;color:var(--muted);margin-top:0">The video loads from YouTube when you press play. Or <a href="https://www.youtube.com/watch?v=Xh-nqaJswyg">watch it on YouTube</a>.</p>
+<p style="font-size:14px;color:var(--muted);margin-top:0">BBC World News, January 2025. <a href="https://www.youtube.com/watch?v=Xh-nqaJswyg">Watch it on YouTube</a>.</p>
 
 ## Why now
 
