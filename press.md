@@ -12,7 +12,7 @@ Reach Marc at [hello@theclaimkit.com](mailto:hello@theclaimkit.com).
 - **What it costs.** Nothing. There are no accounts and no logins, and Claim Kit never sees anyone's claim.
 - **What it isn't.** A law firm or a public adjuster. It's self-help, and it tells people when it's time to call a licensed professional.
 - **When it launched.** December 2026.
-- **Who advises it.** Policyholder attorney Michael S. Davenport, admitted in California and North Carolina, advises the project.
+- **Who advises it.** Policyholder attorney Michael S. Davenport, admitted in California and North Carolina. [More below](#who-advises-claim-kit).
 
 ## Why now
 
@@ -41,6 +41,12 @@ These are free to quote.
 **He can talk about** the night of the fire, two years of being displaced, what a claim asks of a family whose home is still standing, why he built Claim Kit, and how people use AI on a claim.
 
 **He can't talk about** his own insurer or his own case. His claim is still open, and nothing in Claim Kit is about it.
+
+## Who advises Claim Kit
+
+<div style="display:flex;gap:16px;align-items:flex-start;margin:8px 0 16px"><img src="assets/davenport.jpg" width="400" height="400" loading="lazy" style="width:88px;height:88px;border-radius:50%;flex:none;object-fit:cover" alt="Michael S. Davenport"><p style="margin:0;min-width:0"><strong>Michael S. Davenport</strong> is a trial attorney with 35 years in practice, including insurance claims on the policyholder's side. He's admitted in California and North Carolina, runs the Law Office of Michael Davenport, P.C., and advises Claim Kit.</p></div>
+
+He gives feedback on the kit. He doesn't represent or advise the people who use it. Reporters can reach him through [hello@theclaimkit.com](mailto:hello@theclaimkit.com).
 
 ## About Marc Horowitz
 
