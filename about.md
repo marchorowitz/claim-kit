@@ -6,6 +6,10 @@ I'm Marc Horowitz, an artist in Los Angeles. On January 7, 2025, the Eaton Fire 
 
 There are five of us. We've moved four times: a friend's place for a few days, another friend's for three weeks, then two rentals. We're looking at three more years, at least, before we can go home.
 
+<div style="position:relative;aspect-ratio:16/9;max-width:100%;border-radius:12px;overflow:hidden;background:#1f2a37;margin:0 0 6px"><iframe src="https://www.youtube-nocookie.com/embed/Xh-nqaJswyg?rel=0" title="BBC World News interview with Marc Horowitz" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
+
+<p style="font-size:14px;color:var(--muted);margin-top:0">BBC World News talked to me shortly after the fire.</p>
+
 ## What nobody tells you
 
 A claim is a second job. For almost two years it's taken me about 40 hours a week: photos, receipts, inventories, letters, phone calls, experts, deadlines. Nobody hands you a system. I had to invent one, alone, while also being a dad and trying to make a living.

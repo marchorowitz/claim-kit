@@ -138,6 +138,33 @@ section{padding-block:56px}
 .eyebrow,.door .k,.phase-head .n,.step .n,.time{letter-spacing:.03em;font-weight:600}
 .eyebrow{font-size:14px}
 @media (max-width:700px){.hero .top>.eyebrow{display:none}}
+/* Example mock-ups inside the "Your AI does the paperwork" band */
+.mock{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14px;line-height:1.45;margin-bottom:8px;min-width:0;display:flex;flex-direction:column;gap:8px;min-height:224px}
+@media (max-width:820px){.mock{min-height:0}}
+.band .mock p{color:var(--ink);margin:0;font-size:14px}
+.mock .tag{align-self:flex-start;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.mock table{width:100%;border-collapse:collapse;font-size:13px}
+.mock th{text-align:left;font-weight:600;color:var(--muted);font-size:12px;padding:4px 6px 6px 0;border-bottom:1px solid var(--line)}
+.mock td{padding:7px 6px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.mock tr:last-child td{border-bottom:0}
+.mock td.num,.mock th.num{text-align:right;padding-right:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mock .bub{border-radius:12px;padding:9px 11px;max-width:92%}
+.mock .bub.you{align-self:flex-end;background:var(--accent);color:var(--bg)}
+.mock .bub.ai{align-self:flex-start;background:var(--accent-soft)}
+.mock .who{display:block;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.8;margin-bottom:2px}
+.mock .letter{font-family:Georgia,"Times New Roman",serif;font-size:14px;line-height:1.5;border-left:3px solid var(--accent);padding-left:12px}
+.mock .blank{background:var(--warn-soft);color:var(--warn-ink);border-radius:4px;padding:0 4px;font-family:var(--body);font-size:13px}
+/* Phones: roadmap phases fold; tap a phase to open it */
+.phase-toggle{display:none}
+@media (max-width:700px){
+  .phases.fold .phase-head{position:relative;padding-right:56px;cursor:pointer}
+  .phases.fold .phase-toggle{display:flex;position:absolute;right:12px;top:14px;width:36px;height:36px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+  .phases.fold .phase:not(.open) ol{display:none}
+  .phases.fold .phase:not(.open) .phase-head{border-bottom:0}
+  .phases.fold .phase-count{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+}
+.phase-count{display:none}
+
 h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
 .phase,.door{border-radius:16px}.btn{border-radius:12px}.alert{border-radius:16px}
 @media (prefers-color-scheme: dark){.btn-primary{color:#10161C}}
@@ -179,7 +206,21 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
   <p class="small"><a href="read-in-your-language.html">Works in your language</a>: <a href="read-in-your-language.html#es" lang="es">Español</a> · <a href="read-in-your-language.html#zh" lang="zh">中文</a> · <a href="read-in-your-language.html#ko" lang="ko">한국어</a> · <a href="read-in-your-language.html#hy" lang="hy">Հայերեն</a> · <a href="read-in-your-language.html#tl" lang="tl">Tagalog</a> · <a href="read-in-your-language.html#vi" lang="vi">Tiếng Việt</a></p>
 </div>
 
-<section class="wrap" id="roadmap" style="padding-top:0">
+<div class="band" id="how"><section class="wrap">
+  <div class="stack">
+    <span class="eyebrow">Your AI does the paperwork</span>
+    <h2>You decide. It does the sorting, tracking and drafting.</h2>
+    <p>Works with any assistant: ChatGPT, Claude, Gemini or a model on your own computer. Setup takes two or three hours, once.</p>
+  </div>
+  <div class="grid3">
+    <div class="step"><div class="mock" role="figure" aria-label="Example: a contents inventory"><span class="tag">Example</span><table><thead><tr><th>Room</th><th>Item</th><th class="num">To replace</th></tr></thead><tbody><tr><td>Kitchen</td><td>Stand mixer, 3 yrs old</td><td class="num">$449</td></tr><tr><td>Nursery</td><td>Crib mattress, 1 yr old</td><td class="num">$289</td></tr><tr><td>Living room</td><td>Wool rug, 8 × 10</td><td class="num">$1,150</td></tr></tbody></table></div><span class="n">It gathers</span><h3>One claim folder</h3><p>Photos, receipts, emails and your policy, sorted by room, date and what the insurer will ask for.</p></div>
+    <div class="step"><div class="mock" role="figure" aria-label="Example: asking your AI about your policy"><span class="tag">Example</span><p class="bub you"><span class="who">You</span>The house didn't burn. Am I covered for smoke?</p><p class="bub ai"><span class="who">Your AI</span>Your policy lists smoke as a covered cause of loss on page 14. The insurer's last letter doesn't mention testing. Want me to draft a request?</p></div><span class="n">It explains</span><h3>Plain words</h3><p>Your policy and every insurer letter, with deadlines pulled out and warning signs flagged.</p></div>
+    <div class="step"><div class="mock" role="figure" aria-label="Example: a drafted letter"><span class="tag">Example</span><p class="letter">Re: Claim <span class="blank">your claim number</span><br>Please confirm in writing by <span class="blank">date</span> that you will pay for testing by an independent industrial hygienist before any cleaning begins.</p></div><span class="n">It drafts</span><h3>You send</h3><p>Calm, documented letters. Nothing goes out, gets signed or gets decided without you.</p></div>
+  </div>
+  <p style="margin-top:32px"><a class="btn btn-primary" href="set-up-your-ai.html">Set up your AI</a></p>
+</section></div>
+
+<section class="wrap" id="roadmap">
   <div class="stack" style="margin-bottom:28px">
     <span class="eyebrow">The roadmap</span>
     <h2>Four phases. One step at a time.</h2>
@@ -188,19 +229,6 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
   <div class="phases"><section class="phase"><div class="phase-head"><span class="n">Phase 1</span><h3>First 72 hours</h3><p>Get safe, get a claim number, and capture proof before anything moves.</p></div><ol><li><button type="button" class="tick" data-key="p1-t1" aria-pressed="false" aria-label="Mark done: Get safe and report the claim"></button><a href="guides/03-first-72-hours.html"><span>Get safe and report the claim</span><span class="time">1 hr</span></a></li><li><button type="button" class="tick" data-key="p1-t2" aria-pressed="false" aria-label="Mark done: Photograph the damage before anything is cleaned or moved"></button><a href="checklists/photo-shot-list.html"><span>Photograph the damage before anything is cleaned or moved</span><span class="time">Half a day</span></a></li><li><button type="button" class="tick" data-key="p1-t3" aria-pressed="false" aria-label="Mark done: Make your spending record itself: cards, emailed receipts"></button><a href="guides/07-money-and-budget.html#go-digital-in-the-first-week"><span>Make your spending record itself: cards, emailed receipts</span><span class="time">2–3 hrs, once</span></a></li><li><button type="button" class="tick" data-key="p1-t4" aria-pressed="false" aria-label="Mark done: Make one claim folder and set up your AI"></button><a href="set-up-your-ai.html"><span>Make one claim folder and set up your AI</span><span class="time">2–3 hrs</span></a></li><li><button type="button" class="tick" data-key="p1-t5" aria-pressed="false" aria-label="Mark done: Ask for your full policy in writing"></button><a href="templates/letters/01-request-certified-policy.html"><span>Ask for your full policy in writing</span><span class="time">15 min</span></a></li></ol></section><section class="phase"><div class="phase-head"><span class="n">Phase 2</span><h3>First month</h3><p>Get money flowing and find out what you're dealing with.</p></div><ol><li><button type="button" class="tick" data-key="p2-t1" aria-pressed="false" aria-label="Mark done: Learn what your policy pays for"></button><a href="guides/04-understand-your-policy.html"><span>Learn what your policy pays for</span><span class="time">2–3 hrs</span></a></li><li><button type="button" class="tick" data-key="p2-t2" aria-pressed="false" aria-label="Mark done: Get your living costs paid"></button><a href="guides/06-ale.html"><span>Get your living costs paid</span><span class="time">2 hrs, then monthly</span></a></li><li><button type="button" class="tick" data-key="p2-t3" aria-pressed="false" aria-label="Mark done: Grants, FEMA, loans, mortgage and tax relief"></button><a href="guides/money-help-and-relief.html"><span>Grants, FEMA, loans, mortgage and tax relief</span><span class="time">A full day, in pieces</span></a></li><li><button type="button" class="tick" data-key="p2-t4" aria-pressed="false" aria-label="Mark done: Find out who you need on your team"></button><a href="who-do-i-need.html"><span>Find out who you need on your team</span><span class="time">2 min, then weeks of calls</span></a></li><li><button type="button" class="tick" data-key="p2-t5" aria-pressed="false" aria-label="Mark done: Test before anyone cleans"></button><a href="guides/10-smoke-water-and-mold.html"><span>Test before anyone cleans</span><span class="time">30 min read</span></a></li></ol></section><section class="phase"><div class="phase-head"><span class="n">Phase 3</span><h3>Months 2–6</h3><p>The long middle: the inventory, the estimate, and keeping things in writing.</p></div><ol><li><button type="button" class="tick" data-key="p3-t1" aria-pressed="false" aria-label="Mark done: Build your contents inventory, one room at a time"></button><a href="guides/08-contents-inventory.html"><span>Build your contents inventory, one room at a time</span><span class="time">Months. A day or two per room</span></a></li><li><button type="button" class="tick" data-key="p3-t2" aria-pressed="false" aria-label="Mark done: Check the insurer&#x27;s repair estimate, line by line"></button><a href="guides/check-the-estimate.html"><span>Check the insurer&#x27;s repair estimate, line by line</span><span class="time">Half a day, then weeks of quotes</span></a></li><li><button type="button" class="tick" data-key="p3-t3" aria-pressed="false" aria-label="Mark done: Weekly check-in: deadlines, money, warning signs"></button><a href="guides/warning-signs.html"><span>Weekly check-in: deadlines, money, warning signs</span><span class="time">1 hr a week</span></a></li><li><button type="button" class="tick" data-key="p3-t4" aria-pressed="false" aria-label="Mark done: Weekly receipts, monthly money check"></button><a href="guides/07-money-and-budget.html"><span>Weekly receipts, monthly money check</span><span class="time">1–2 hrs a week</span></a></li><li><button type="button" class="tick" data-key="p3-t5" aria-pressed="false" aria-label="Mark done: Know when to bring in a pro"></button><a href="guides/11-when-to-get-help.html"><span>Know when to bring in a pro</span><span class="time">30 min read</span></a></li></ol></section><section class="phase"><div class="phase-head"><span class="n">Phase 4</span><h3>Rebuild or return</h3><p>Getting the work done right, and getting paid in full for it.</p></div><ol><li><button type="button" class="tick" data-key="p4-t1" aria-pressed="false" aria-label="Mark done: Get your own repair estimate"></button><a href="guides/build-your-team.html#contractor"><span>Get your own repair estimate</span><span class="time">3–6 weeks</span></a></li><li><button type="button" class="tick" data-key="p4-t2" aria-pressed="false" aria-label="Mark done: Ask for code upgrades"></button><a href="templates/letters/07-code-upgrade-request.html"><span>Ask for code upgrades</span><span class="time">1–2 hrs</span></a></li><li><button type="button" class="tick" data-key="p4-t3" aria-pressed="false" aria-label="Mark done: Collect the depreciation they held back"></button><a href="guides/04-understand-your-policy.html#depreciation"><span>Collect the depreciation they held back</span><span class="time">2 hrs, per batch</span></a></li><li><button type="button" class="tick" data-key="p4-t4" aria-pressed="false" aria-label="Mark done: Get your mortgage company to release the money"></button><a href="guides/money-help-and-relief.html#your-mortgage"><span>Get your mortgage company to release the money</span><span class="time">1 hr, then many follow-ups</span></a></li><li><button type="button" class="tick" data-key="p4-t5" aria-pressed="false" aria-label="Mark done: Pass clearance testing before you move back"></button><a href="guides/10-smoke-water-and-mold.html"><span>Pass clearance testing before you move back</span><span class="time">Weeks</span></a></li></ol></section></div>
 </section>
 
-<div class="band" id="how"><section class="wrap">
-  <div class="stack">
-    <span class="eyebrow">Your AI does the paperwork</span>
-    <h2>You decide. It does the sorting, tracking and drafting.</h2>
-    <p>Works with any assistant: ChatGPT, Claude, Gemini or a model on your own computer. Setup takes two or three hours, once.</p>
-  </div>
-  <div class="grid3">
-    <div class="step"><span class="n">It gathers</span><h3>One claim folder</h3><p>Photos, receipts, emails and your policy, sorted by room, date and what the insurer will ask for.</p></div>
-    <div class="step"><span class="n">It explains</span><h3>Plain words</h3><p>Your policy and every insurer letter, with deadlines pulled out and warning signs flagged.</p></div>
-    <div class="step"><span class="n">It drafts</span><h3>You send</h3><p>Calm, documented letters. Nothing goes out, gets signed or gets decided without you.</p></div>
-  </div>
-  <p style="margin-top:32px"><a class="btn btn-primary" href="set-up-your-ai.html">Set up your AI</a></p>
-</section></div>
 
 <section class="wrap split">
   <div class="alert" id="standing">
@@ -257,6 +285,14 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
   <span>Claim Kit · open source (CC BY-SA 4.0)</span>
   <span><a href="https://docs.google.com/forms/d/e/1FAIpQLSeRukv-XNaCUmzDXPZAsbb9CWKe4EgpbKk9mJtFB0BznAeTNw/viewform" target="_blank" rel="noopener" style="color:inherit">Get updates</a> · <a href="press.html" style="color:inherit">Press</a> · <a href="about.html" style="color:inherit">Maintained by Marc Horowitz</a> · Los Angeles</span>
 </div></footer>
+<script>
+(function(){var ps=document.querySelector('#roadmap .phases');if(!ps)return;ps.classList.add('fold');
+[].forEach.call(ps.querySelectorAll('.phase'),function(p,i){var hd=p.querySelector('.phase-head'),ol=p.querySelector('ol');if(!hd||!ol)return;
+var n=ol.children.length,c=document.createElement('span');c.className='phase-count';c.textContent=n+' steps';hd.appendChild(c);
+var b=document.createElement('button');b.type='button';b.className='phase-toggle';ol.id=ol.id||('phase-steps-'+(i+1));b.setAttribute('aria-controls',ol.id);
+function set(o){p.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',(o?'Hide':'Show')+' steps');b.textContent=o?'\u2212':'+';}
+set(i===0);hd.appendChild(b);hd.addEventListener('click',function(){set(!p.classList.contains('open'));});});})();
+</script>
 <script src="assets/a11y.js?v=579df9f6"></script>
 <script src="assets/progress.js?v=567f406a"></script>
 <script data-goatcounter="https://claimkit.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
