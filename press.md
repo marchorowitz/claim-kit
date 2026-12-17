@@ -8,7 +8,7 @@
 
 On the night of January 7, 2025, Marc stayed behind and fought to save the family's house in Altadena. It's still standing. The family of five hasn't lived in it since, and has moved four times.
 
-Running the insurance claim became a second job, about 40 hours a week. Marc started using AI to keep up with the photos, receipts, reports and deadlines, and over two years it turned into a working system. In December 2026 he took out everything personal and published the method as Claim Kit.
+Running the insurance claim became a second job, about 40 hours a week. He has logged almost 4,000 hours on the family's recovery since the fire. Marc started using AI to keep up with the photos, receipts, reports and deadlines, and over two years it turned into a working system. In December 2026 he took out everything personal and published the method as Claim Kit.
 
 **The BBC interviewed Marc shortly after the fire.**
 
