@@ -17,13 +17,15 @@ You don't have to understand insurance this week. You have to do a handful of th
 
 7. **Photograph and video the damage thoroughly, before anything is cleaned, moved or thrown out.** *Half a day.* Use the [photo shot list](checklists/photo-shot-list.md). This is the house and the damage. Photographing every belonging for the inventory is a separate, much longer job that comes later.
 8. **Make your spending record itself.** *2–3 hours, once.* Put everything on one or two cards, ask for emailed receipts, and photograph the cash ones. [How to set it up](guides/07-money-and-budget.md#go-digital-in-the-first-week).
-9. **Don't let anyone clean yet if there was smoke or ash,** including the company your insurer sends. Stopping damage is urgent. Cleaning isn't. Have the house tested by an independent professional first, because the wrong cleaning can spread contamination through the whole house. The same goes for your belongings: ask your adjuster in writing how they'll be tested, cleaned or replaced, and leave them where they are until you have an answer. See [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md).
+9. **Don't let anyone clean yet if there was smoke or ash,** including the company your insurer sends. Stopping damage is urgent. Cleaning isn't. Have the house tested by an independent professional first, because the wrong cleaning can spread contamination through the whole house. See [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md).
+
+10. **Go slowly on your belongings.** Contamination can be invisible, so "it looks fine" tells you nothing. Leave things where they are, and don't let anyone clean, pack or haul them away yet. Insurers often open with a low number for contents. Don't take it, and don't sign anything that calls it final. Once the house has been tested, go over the results with your hygienist and start a plan for what can be cleaned and what has to be replaced. This part is slow and takes a lot of back and forth. See [The contents inventory](guides/08-contents-inventory.md).
 
 ## Days 4 to 7
 
-10. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
-11. **Register with FEMA and look for grants** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/04-understand-your-policy.md#renters)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
-12. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
+11. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
+12. **Register with FEMA and look for grants** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/04-understand-your-policy.md#renters)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
+13. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
 
 ## Don't do these yet
 
