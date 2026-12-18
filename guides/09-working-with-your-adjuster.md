@@ -6,7 +6,7 @@ Your adjuster may be overworked, may be handling hundreds of claims, and may cha
 
 Never underestimate how much the personal relationship matters. Your adjuster is a person, not a part of the machine, and people can and will help you when they want to.
 
-- **Be personable, polite and upfront.** Constructive and helpful gets you further than angry. There's no need to be nasty, even when you're furious at the company.
+- **Be personable, polite and upfront.** Constructive and helpful gets you further than angry. Everybody has their own style and personality, but being nasty, defensive or combative is almost always counterproductive, even when you're furious at the company.
 - **Reach out directly.** If you have your adjuster's phone number or email, use it. That's fine, and it's normal.
 - **Speak up.** Adjusters carry huge caseloads. The files that get attention are the ones whose owners stay in touch. If you go quiet, you fall to the bottom of the pile.
 - **Be both.** Friendly in tone, firm on the facts, and everything confirmed in writing. A good relationship and a good record work together.
