@@ -79,7 +79,7 @@ This catches almost everyone off guard. If you have a mortgage, insurance checks
 - **Say what you're not asking for.** If you intend to repair, say so, and say you aren't asking them to apply the money to your loan balance.
 - **If it still stalls,** your state's banking regulator and the Consumer Financial Protection Bureau ([consumerfinance.gov/complaint](https://www.consumerfinance.gov/complaint/)) take complaints about mortgage companies. Talk to your attorney first if you have one.
 
-There's a letter for this: [Request a release plan from your mortgage company](../templates/letters/09-mortgage-release-plan.md).
+There are letters for this: [Ask your mortgage company to let you handle the claim](../templates/letters/10-mortgage-let-me-handle-claim.md), and if they keep control, [Request a release plan from your mortgage company](../templates/letters/09-mortgage-release-plan.md).
 
 ## Property taxes
 

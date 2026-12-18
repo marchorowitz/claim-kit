@@ -42,8 +42,9 @@ the address beside the section you need. Never guess at a section you could not 
 28. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
 29. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
 30. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
-31. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
-32. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
+31. Ask your mortgage company to let you handle the claim  https://theclaimkit.com/templates/letters/10-mortgage-let-me-handle-claim.md
+32. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
+33. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
 ======================================================================
 
 ======================================================================
@@ -223,7 +224,7 @@ You don't have to understand insurance this week. You have to do a handful of th
 
 ## Other things to consider
 
-- **If you have a mortgage, your mortgage company will be on your insurance checks for structural damage.** Checks for the house are usually made out to you and your mortgage company together, so you have to run them through the company. Your lender usually isn't on checks for your belongings (contents), your extra living costs (ALE) or lost rent or business income. If its name shows up on one of those, ask your insurer to reissue the check to you alone. Most lenders have a loss draft department (sometimes called insurance claims) that holds the money and releases it to you in stages as the work gets done. Start working with them when your first claim check is on its way, and ask for their process in writing. Keep them to the money: decisions about what gets repaired and how are between you and your insurer. A lender worried about its collateral has its own agenda, and its idea of "fixed" can be far from what you need. So if you can, persuade your lender to let you handle the insurance claim yourself, without inserting itself into the process. You'll know what to do: Claim Kit walks you through it. See [Your mortgage](guides/money-help-and-relief.md#your-mortgage).
+- **If you have a mortgage, your mortgage company will be on your insurance checks for structural damage.** Checks for the house are usually made out to you and your mortgage company together, so you have to run them through the company. Your lender usually isn't on checks for your belongings (contents), your extra living costs (ALE) or lost rent or business income. If its name shows up on one of those, ask your insurer to reissue the check to you alone. Most lenders have a loss draft department (sometimes called insurance claims) that holds the money and releases it to you in stages as the work gets done. Start working with them when your first claim check is on its way, and ask for their process in writing. Keep them to the money: decisions about what gets repaired and how are between you and your insurer. A lender worried about its collateral has its own agenda, and its idea of "fixed" can be far from what you need. So if you can, persuade your lender to let you handle the insurance claim yourself, without inserting itself into the process. You'll know what to do: Claim Kit walks you through it. [Letter to send them](templates/letters/10-mortgage-let-me-handle-claim.md). See [Your mortgage](guides/money-help-and-relief.md#your-mortgage).
 - **If you can't make your mortgage payment,** that's a separate call. Ask only about disaster forbearance.
 
 ## Look after yourselves
@@ -1009,7 +1010,7 @@ This catches almost everyone off guard. If you have a mortgage, insurance checks
 - **Say what you're not asking for.** If you intend to repair, say so, and say you aren't asking them to apply the money to your loan balance.
 - **If it still stalls,** your state's banking regulator and the Consumer Financial Protection Bureau ([consumerfinance.gov/complaint](https://www.consumerfinance.gov/complaint/)) take complaints about mortgage companies. Talk to your attorney first if you have one.
 
-There's a letter for this: [Request a release plan from your mortgage company](../templates/letters/09-mortgage-release-plan.md).
+There are letters for this: [Ask your mortgage company to let you handle the claim](../templates/letters/10-mortgage-let-me-handle-claim.md), and if they keep control, [Request a release plan from your mortgage company](../templates/letters/09-mortgage-release-plan.md).
 
 ## Property taxes
 
@@ -2327,7 +2328,63 @@ Thank you,
 - If the reply date passes, follow up the next day and copy the executive office.
 
 ======================================================================
-SECTION 31  FILE: checklists/documents-to-collect.md
+SECTION 31  FILE: templates/letters/10-mortgage-let-me-handle-claim.md
+WEB: https://theclaimkit.com/templates/letters/10-mortgage-let-me-handle-claim.html
+======================================================================
+
+# Ask your mortgage company to let you handle the claim
+
+Use this when your mortgage company is on your insurance checks for the house and you want to run the claim and the repairs yourself, without the lender inserting itself into the process. Send it to the lender's loss draft department (sometimes called insurance claims). If you don't get a useful answer, send it again to a supervisor or the bank's executive office.
+
+A lender doesn't have to say yes. Many follow fixed rules for releasing money. But it costs nothing to ask, and some will agree to fewer inspections, larger releases or a direct release for a borrower who is current on the loan and has a clear plan.
+
+---
+
+**To:** [Mortgage company], Loss draft / insurance claims department
+**Re:** Request for authorization to handle the property insurance claim and proceeds
+**Property:** [address]
+**Loan number:** [number]
+**Insurer and claim number:** [insurer], claim [number]
+**Date:** [date]
+
+To whom it may concern,
+
+I am writing to request authorization to handle and oversee the insurance claim and restoration of my property myself.
+
+I understand that you have an interest in protecting the property as collateral for the loan. I share that interest, and I am committed to making sure all necessary repairs are done properly and on time.
+
+I ask that you allow me to manage the insurance claim, coordinate directly with the insurance company, select and supervise qualified, licensed contractors, and oversee the completion of all necessary repairs.
+
+Handling the process directly would avoid unnecessary delays, give me more flexibility in scheduling the work, and get the property restored as efficiently as possible.
+
+I will provide supporting documentation, including contractor estimates, invoices, photographs, repair schedules, proof of completed work and any other reasonable documentation you need to protect your interest.
+
+I am requesting either a direct release of the insurance proceeds to me, or another arrangement that would let me administer the repairs without unnecessary restrictions or delays.
+
+Please have this request reviewed by a supervisor or the appropriate department for an exception or an alternative disbursement arrangement, and reply in writing within 10 business days.
+
+Thank you for your consideration. I look forward to working with you on a resolution that protects both of our interests.
+
+Sincerely,
+
+[Name]
+[Property address]
+[Loan number]
+[Phone]
+[Email]
+
+---
+
+## Tips
+
+- Send it in a way you can track, and keep a copy in your claim folder. Put the reply date in your deadline tracker.
+- If your loan is current, say so. It's the strongest point in your favor.
+- Attach a short repair plan if you have one: who's doing the work, the rough schedule and the insurer's estimate.
+- If they say no, ask for their release rules in writing instead. See [Request a release plan from your mortgage company](09-mortgage-release-plan.md).
+- This is a template, not legal advice. If your lender is threatening to apply the money to your loan balance, talk to an attorney.
+
+======================================================================
+SECTION 32  FILE: checklists/documents-to-collect.md
 WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 ======================================================================
 
@@ -2348,7 +2405,7 @@ WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 - [ ] Disaster declarations (state and federal) for your area and dates
 
 ======================================================================
-SECTION 32  FILE: checklists/photo-shot-list.md
+SECTION 33  FILE: checklists/photo-shot-list.md
 WEB: https://theclaimkit.com/checklists/photo-shot-list.html
 ======================================================================
 
