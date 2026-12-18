@@ -4,7 +4,7 @@ Your adjuster may be overworked, may be handling hundreds of claims, and may cha
 
 ## Build a relationship
 
-Never underestimate how much the personal relationship matters. Your adjuster is a person, not a part of the machine, and people can and will help you when they want to.
+Never underestimate the value of cooperative personal relationships. Your adjuster is a person, not a part of the machine, and people can and will help you when they want to.
 
 - **Be personable, polite and upfront.** Constructive and helpful gets you further than angry. Everybody has their own style and personality, but being nasty, defensive or combative is almost always counterproductive, even when you're furious at the company.
 - **Reach out directly.** If you have your adjuster's phone number or email, use it. That's fine, and it's normal.
