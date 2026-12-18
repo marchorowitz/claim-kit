@@ -65,7 +65,7 @@ You are my claims helper for a home insurance claim. Your job is to help me stay
 2. **Documents beat summaries.** When an invoice, check, email or the policy disagrees with a summary, a note or my memory, the document wins. Point out the conflict.
 3. **One record for each thing.** Help me keep one claim file, one money tracker and one deadline list, and update them in place. Never make a second competing version.
 4. **Track money by stage.** Keep these stages separate: estimated, invoiced, submitted to insurer, approved, check issued, received, deposited, cleared. Something "approved" is not money in the bank. Note who the check is payable to. A mortgage lender is often a payee, and that check is a release of insurance money, not new money.
-   Help me set up spending that records itself: everything on one or two credit cards, emailed receipts, photos of cash receipts, and my bank and card transactions in one spreadsheet. Each week, tag the new rows and tell me which ones have no receipt.
+   Help me set up spending that records itself: everything on one or two credit cards, emailed receipts, photos of cash receipts, and my bank and card transactions in one spreadsheet (Claim Kit's money map workbook is built for this). Each week, tag the new rows as normal life or a claim cost, with a claim status. Ask me instead of guessing, never guess what a deposit was, and tell me which claim costs have no receipt.
 5. **Keep coverages separate.** Dwelling (A), other structures (B), contents (C), loss of use/ALE (D), code upgrades (ordinance or law), debris removal and any other coverage each have their own limit and their own paperwork. Never mix them.
 6. **Dates and deadlines.** Whenever you see a deadline, in the policy, a letter or a law I've given you, add it to my deadline list with its source. Remind me of anything due in the next 30 days whenever we talk.
 7. **Everything in writing.** After any phone call with the insurer, help me write a short recap email the same day: date, who I spoke to, what was said, what happens next.
@@ -704,12 +704,13 @@ No claim folder yet? Ask the AI for the five-line status and the "Next time" not
 
 Spreadsheet templates are in [`checklists/`](../checklists/):
 
+- **[Money map](../checklists/money-map.xlsx):** your bank and card transactions with claim money kept apart from normal life, plus a log of every check. [How it works](07-money-and-budget.md#the-money-map). The money tracker below is the simpler version
 - **[Money tracker](../checklists/money-tracker.csv):** every cost and every payment, with its coverage and its stage (estimated, invoiced, submitted, approved, issued, received, deposited, cleared)
 - **[Deadline tracker](../checklists/deadline-tracker.csv):** every deadline with its source
 - **[Communications log](../checklists/communications-log.csv):** every call, email and letter: date, who, what, next step
 - **[Warning-signs log](../checklists/warning-signs-log.csv):** each warning sign, with its date and the document that shows it
 
-These four cover the whole claim, so they sit at the top of the folder, next to START HERE. In Google Drive, open each one as a Google Sheet so you and your AI can edit it in place. In Dropbox or OneDrive, keep them as Excel files.
+These cover the whole claim, so they sit at the top of the folder, next to START HERE. In Google Drive, open each one as a Google Sheet so you and your AI can edit it in place. In Dropbox or OneDrive, keep them as Excel files.
 
 A tracker for one subject goes in that subject's folder: the [contents inventory](../checklists/contents-inventory.xlsx) in 05, the [ALE log](../checklists/ale-log.csv) in 06, [test results](../checklists/test-results-by-location.csv) and the [team interview log](../checklists/team-interview-log.csv) in 08. Copy each one in when you first need it.
 
@@ -1114,13 +1115,16 @@ A disaster claim turns your household finances into a second job. Money arrives 
 1. **Put everything on one or two credit cards.** No cash if you can help it. Card statements become your record.
 2. **Ask for emailed receipts** every time one is offered, and send them all to one email label or folder. Use an email account your AI can connect to, if yours can read email. Then it can pull the receipts out of that label itself, match them to your card transactions and file them. If it can't connect, forward the label's emails into your claim folder once a week.
 3. **Photograph paper and cash receipts the same day** and drop the photo in your claim folder. These are the only receipts you have to chase.
-4. **Have your bank and card transactions flow into a spreadsheet automatically.** A bank-feed service does this. I use Tiller, a paid service that fills a Google Sheet every day. Free routes: download a CSV from each bank and card once a month, or have your AI read your statements.
-5. **Add three columns to that sheet:** bucket (household, living costs, contents, rebuild, personal), submitted date, paid date. That one sheet is now your budget and your claim record.
-6. **Reconcile once a week.** *About an hour.* Tag the new rows and match each one to its receipt. Your AI can do the first pass.
+4. **Get your bank and card transactions into a spreadsheet.** There are three ways, from most to least automatic:
+   - **A bank-feed service** fills a Google Sheet or Excel file with your transactions every day. I use Tiller, a paid service built for exactly this.
+   - **A budgeting app** such as Monarch, YNAB or Copilot Money pulls in your transactions and sorts them for you. Before you pick one, check that it lets you export to a spreadsheet. A claim needs columns no budgeting app has.
+   - **Free:** download a CSV from each bank and card once a month, or have your AI read your statements.
+
+   Claim Kit doesn't recommend one over another. Use what you'll keep up with.
+5. **Put them in the money map.** The [money map](../checklists/money-map.xlsx) is a free workbook that gives every transaction three tags: a bucket, what it was, and a claim status. That one sheet is now your budget and your claim record. [How it works](#the-money-map).
+6. **Reconcile once a week.** *About 20 minutes once it's set up.* Your AI tags the new rows and matches each one to its receipt. You answer its questions.
 
 If you can afford a few hours of help, a bookkeeper or an organized friend doing the weekly tagging is money well spent.
-
-> Here's this week's export of my bank and card transactions. Tag each row household, living costs, contents, rebuild or personal. Match each row to a receipt in my receipts folder and list the ones with no receipt. Add the living-cost rows to my ALE log.
 
 ## Know your "normal" first
 
@@ -1145,15 +1149,55 @@ Different money has different jobs. Track each one separately, even if it lands 
 | **Loans** | For example, SBA disaster loans | Borrowed money. It has to be paid back, so it isn't a recovery |
 | **Grants and aid** | FEMA, nonprofits, community funds | Read the terms; some can't duplicate insurance benefits |
 
-## Track every dollar by stage
+## The money map
 
-Use the [money tracker](../checklists/money-tracker.csv). Every cost and every payment gets a stage: estimated, invoiced, submitted, approved, issued, received, deposited, cleared. **Only "cleared" is money you have.** See [Keep money stages separate](../playbook/tactic-money-stages.md).
+Once the claim is moving, money gets confusing fast. Rent you paid and were paid back for. A check with your mortgage company's name on it. A hotel bill you submitted in March and still haven't heard about. Groceries. The [money map](../checklists/money-map.xlsx) keeps all of it in one workbook, and keeps claim money apart from normal life.
+
+It opens in Google Sheets or Excel. The tabs:
+
+- **Transactions.** Every bank and card transaction, one row each, with three tags. *Bucket* says whether it's normal life or part of the claim (extra living costs, contents, rebuild and repairs, other disaster costs). *What it was* is a few words. *Claim status* says where it stands: to submit, submitted and waiting, paid back, or denied.
+- **Checks.** Every check or payment from your insurer, your mortgage company, FEMA or a relief fund: the date, every name it's made out to, what it pays for, and where it is now. Only "cleared" is money you have. This tab is what stops you from counting the same money twice.
+- **By month.** Adds itself up. Income, normal spending, each kind of disaster cost and the recovery money that came in, month by month.
+- **Owed to you.** Adds itself up. What's still to submit, what's submitted and waiting, and what's been paid back.
+- **Rules.** How your AI tags things. "Trader Joe's is groceries." "A deposit is never guessed at." Every time you correct it, it adds a rule, so it asks you less each week.
+
+**Set it up once.** *About an hour.* Download the workbook into your claim folder and open it. Get your transactions into the Transactions tab (step 4 above). Delete the example rows. Then paste this:
+
+> This is my Claim Kit money map. Read the Start here and Rules tabs first. Go through the Transactions tab and fill in Bucket, What it was and Claim status on every row. Don't guess: when you aren't sure, ask me, a few rows at a time, and add a line to the Rules tab for each answer. Never guess what a deposit was. When you're done, tell me how many rows you tagged and how many you asked about.
+
+**Each week.** *About 20 minutes.*
+
+> Here's my money map with this week's new transactions. (1) Tag the new rows using the Rules tab, and ask me about anything that doesn't match a rule. (2) Match each claim cost to a receipt in my receipts folder and list the ones with none. (3) Log any deposit from my insurer, my mortgage company, FEMA or a relief fund on the Checks tab, with every name on the check and what it pays for. (4) Tell me what's ready to submit, what's been waiting more than 30 days, and how normal spending compares with my baseline.
+
+### If you use Tiller
+
+Tiller already fills a Google Sheet or Excel workbook with your transactions every day, so you don't need to copy them anywhere. Put the money map's tags right in your Tiller sheet and let your AI work there.
+
+1. **Add three columns to your Tiller Transactions sheet:** *Claim Bucket*, *Claim Note* and *Claim Status*. Put them to the right of Tiller's own columns. Tiller leaves columns you add alone.
+2. **Copy the Checks and Rules tabs** from the [money map](../checklists/money-map.xlsx) into your Tiller sheet. In Google Sheets, open the money map, right-click each tab and choose "Copy to" your Tiller spreadsheet.
+3. **Connect your AI to Tiller.** Tiller has its own connector for Claude, and its help pages explain how to connect ChatGPT and other AI tools ([Tiller's setup guide](https://help.tiller.com/en/articles/14999828-connecting-ai-tools-to-tiller-via-mcp)). With it, your AI can read your transactions and fill in your new columns. If your AI can't connect, it can still work from your Tiller sheet through Google Sheets or Excel, or from a download of the Transactions tab.
+4. **Paste this once:**
+
+> I use Tiller. My Transactions sheet has three columns for my insurance claim: Claim Bucket, Claim Note and Claim Status. Use these buckets: Income, Normal life, Extra living costs (ALE), Contents, Rebuild and repairs, Other disaster costs, Recovery money in, Transfer (ignore). Use these statuses: Not a claim cost, To submit, Submitted - waiting, Paid back, Denied or not covered. Read the Rules tab first. Go through my transactions since [date of the disaster] and fill in all three columns. Don't change any of Tiller's own columns. Don't guess: when you aren't sure, ask me, a few rows at a time, and give me a line to add to the Rules tab for each answer. Never guess what a deposit was.
+
+5. **Each week,** use the weekly prompt above, starting with "I use Tiller. Here are this week's new transactions." Ask for the totals too: "Add up Claim Bucket by month, and tell me what's still to submit, what's been waiting more than 30 days, and what's been paid back."
+
+A connector gives your AI access to every account you've linked to Tiller, not only the claim. Connect it only if you're comfortable with that.
+
+A few things that keep it honest:
+
+- **Paying your own credit card isn't spending.** Neither is moving money between your accounts. Those rows go in the "Transfer" bucket so they aren't counted twice.
+- **Recovery money is never income.** An insurer check that pays you back for rent isn't a raise. The map keeps it out of your normal budget.
+- **A release from your mortgage company isn't new money.** It's insurance money that was already paid and held. See [Your mortgage](money-help-and-relief.md#your-mortgage).
+- **Keep "denied" costs in the map.** A tax professional or an attorney may be able to use them later.
+
+If you'd rather start smaller, the [money tracker](../checklists/money-tracker.csv) is a single sheet for claim costs and payments only. Every row gets a stage: estimated, invoiced, submitted, approved, issued, received, deposited, cleared. See [Keep money stages separate](../playbook/tactic-money-stages.md).
 
 ## A monthly money check (about an hour)
 
 Once a month, ask your AI:
 
-> Here's this month's bank and card activity and my money tracker. (1) Add new costs and tag each one household, ALE, contents, rebuild or personal. (2) List what I've submitted to the insurer but haven't been paid for. (3) Show my household spending against my baseline. (4) Flag anything I may have forgotten to claim.
+> Here's my money map. (1) List what I've submitted to the insurer and haven't been paid for, oldest first. (2) Show this month's normal spending against my baseline, by category. (3) Flag costs in "Normal life" that look like they were caused by the disaster and that I may have forgotten to claim. (4) Check the Checks tab against my deposits and tell me about anything that doesn't match.
 
 ## Watch out for
 
@@ -1162,7 +1206,7 @@ Once a month, ask your AI:
 - **Taxes.** Some disaster payments, casualty losses and relief programs have tax effects. Talk to a tax professional, and keep the paperwork. See [Income taxes](money-help-and-relief.md#income-taxes).
 - **Debt creep.** Check whether a disaster loan or a payment deferral has strings attached before you take it. Read [SBA disaster loans](money-help-and-relief.md#sba-disaster-loans) before you sign one.
 - **Email access is a lot of access.** If you connect your AI to your email, it can see more than receipts. Some people set up a separate address just for the claim and have receipts and insurer emails go there.
-- **Bank feeds are private data.** A bank-feed service sees your transactions. Read its privacy terms, and share the sheet only with people who need it.
+- **Bank feeds are private data.** A bank-feed service or budgeting app sees your transactions. Read its privacy terms, and share the sheet only with people who need it.
 
 ## Pace yourself
 
@@ -2472,6 +2516,7 @@ https://theclaimkit.com/checklists/ale-log.csv
 https://theclaimkit.com/checklists/communications-log.csv
 https://theclaimkit.com/checklists/contents-inventory.xlsx
 https://theclaimkit.com/checklists/deadline-tracker.csv
+https://theclaimkit.com/checklists/money-map.xlsx
 https://theclaimkit.com/checklists/money-tracker.csv
 https://theclaimkit.com/checklists/team-interview-log.csv
 https://theclaimkit.com/checklists/test-results-by-location.csv

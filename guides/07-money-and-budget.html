@@ -40,18 +40,21 @@
 
 <h1 id="money-budgeting-through-a-claim">Money: budgeting through a claim</h1><p class="time-badge"><span>Time</span> 2–3 hours to set up, then about an hour a week</p>
 <p>A disaster claim turns your household finances into a second job. Money arrives in pieces, from different places, for different purposes, sometimes years apart. Some of it isn't yours to spend freely: it belongs to the rebuild, or it's held by your mortgage lender. The goal here is simple: always know what you have, what it's for, and what's still owed to you.</p>
-<details class="jump"><summary>On this page</summary><ul><li><a href="#go-digital-in-the-first-week">Go digital in the first week</a></li><li><a href="#know-your-normal-first">Know your "normal" first</a></li><li><a href="#keep-separate-buckets">Keep separate buckets</a></li><li><a href="#track-every-dollar-by-stage">Track every dollar by stage</a></li><li><a href="#a-monthly-money-check-about-an-hour">A monthly money check (about an hour)</a></li><li><a href="#watch-out-for">Watch out for</a></li><li><a href="#pace-yourself">Pace yourself</a></li></ul></details><h2 id="go-digital-in-the-first-week">Go digital in the first week</h2>
+<details class="jump"><summary>On this page</summary><ul><li><a href="#go-digital-in-the-first-week">Go digital in the first week</a></li><li><a href="#know-your-normal-first">Know your "normal" first</a></li><li><a href="#keep-separate-buckets">Keep separate buckets</a></li><li><a href="#the-money-map">The money map</a></li><li><a href="#a-monthly-money-check-about-an-hour">A monthly money check (about an hour)</a></li><li><a href="#watch-out-for">Watch out for</a></li><li><a href="#pace-yourself">Pace yourself</a></li></ul></details><h2 id="go-digital-in-the-first-week">Go digital in the first week</h2>
 <p>"Save every receipt" is how people end up with a shoebox. Set things up so most spending records itself. <em>Two to three hours, once.</em></p>
 <ol>
 <li><strong>Put everything on one or two credit cards.</strong> No cash if you can help it. Card statements become your record.</li>
 <li><strong>Ask for emailed receipts</strong> every time one is offered, and send them all to one email label or folder. Use an email account your AI can connect to, if yours can read email. Then it can pull the receipts out of that label itself, match them to your card transactions and file them. If it can't connect, forward the label's emails into your claim folder once a week.</li>
 <li><strong>Photograph paper and cash receipts the same day</strong> and drop the photo in your claim folder. These are the only receipts you have to chase.</li>
-<li><strong>Have your bank and card transactions flow into a spreadsheet automatically.</strong> A bank-feed service does this. I use Tiller, a paid service that fills a Google Sheet every day. Free routes: download a CSV from each bank and card once a month, or have your AI read your statements.</li>
-<li><strong>Add three columns to that sheet:</strong> bucket (household, living costs, contents, rebuild, personal), submitted date, paid date. That one sheet is now your budget and your claim record.</li>
-<li><strong>Reconcile once a week.</strong> <em>About an hour.</em> Tag the new rows and match each one to its receipt. Your AI can do the first pass.</li>
+<li><strong>Get your bank and card transactions into a spreadsheet.</strong> There are three ways, from most to least automatic:
+   - <strong>A bank-feed service</strong> fills a Google Sheet or Excel file with your transactions every day. I use Tiller, a paid service built for exactly this.
+   - <strong>A budgeting app</strong> such as Monarch, YNAB or Copilot Money pulls in your transactions and sorts them for you. Before you pick one, check that it lets you export to a spreadsheet. A claim needs columns no budgeting app has.
+   - <strong>Free:</strong> download a CSV from each bank and card once a month, or have your AI read your statements.</li>
 </ol>
+<p>Claim Kit doesn't recommend one over another. Use what you'll keep up with.
+5. <strong>Put them in the money map.</strong> The <a href="../checklists/money-map.xlsx">money map</a> is a free workbook that gives every transaction three tags: a bucket, what it was, and a claim status. That one sheet is now your budget and your claim record. <a href="#the-money-map">How it works</a>.
+6. <strong>Reconcile once a week.</strong> <em>About 20 minutes once it's set up.</em> Your AI tags the new rows and matches each one to its receipt. You answer its questions.</p>
 <p>If you can afford a few hours of help, a bookkeeper or an organized friend doing the weekly tagging is money well spent.</p>
-<blockquote><p>Here's this week's export of my bank and card transactions. Tag each row household, living costs, contents, rebuild or personal. Match each row to a receipt in my receipts folder and list the ones with no receipt. Add the living-cost rows to my ALE log.</p></blockquote>
 <h2 id="know-your-normal-first">Know your "normal" first</h2>
 <p>Pull <strong>12 months of bank and credit card statements from before the disaster.</strong> That's your baseline: normal rent or mortgage, groceries, utilities, commute. You need it to:</p>
 <ul>
@@ -115,11 +118,44 @@ Bucket"><strong>Grants and aid</strong></td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="track-every-dollar-by-stage">Track every dollar by stage</h2>
-<p>Use the <a href="../checklists/money-tracker.csv">money tracker</a>. Every cost and every payment gets a stage: estimated, invoiced, submitted, approved, issued, received, deposited, cleared. <strong>Only "cleared" is money you have.</strong> See <a href="../playbook/tactic-money-stages.html">Keep money stages separate</a>.</p>
+<h2 id="the-money-map">The money map</h2>
+<p>Once the claim is moving, money gets confusing fast. Rent you paid and were paid back for. A check with your mortgage company's name on it. A hotel bill you submitted in March and still haven't heard about. Groceries. The <a href="../checklists/money-map.xlsx">money map</a> keeps all of it in one workbook, and keeps claim money apart from normal life.</p>
+<p>It opens in Google Sheets or Excel. The tabs:</p>
+<ul>
+<li><strong>Transactions.</strong> Every bank and card transaction, one row each, with three tags. <em>Bucket</em> says whether it's normal life or part of the claim (extra living costs, contents, rebuild and repairs, other disaster costs). <em>What it was</em> is a few words. <em>Claim status</em> says where it stands: to submit, submitted and waiting, paid back, or denied.</li>
+<li><strong>Checks.</strong> Every check or payment from your insurer, your mortgage company, FEMA or a relief fund: the date, every name it's made out to, what it pays for, and where it is now. Only "cleared" is money you have. This tab is what stops you from counting the same money twice.</li>
+<li><strong>By month.</strong> Adds itself up. Income, normal spending, each kind of disaster cost and the recovery money that came in, month by month.</li>
+<li><strong>Owed to you.</strong> Adds itself up. What's still to submit, what's submitted and waiting, and what's been paid back.</li>
+<li><strong>Rules.</strong> How your AI tags things. "Trader Joe's is groceries." "A deposit is never guessed at." Every time you correct it, it adds a rule, so it asks you less each week.</li>
+</ul>
+<p><strong>Set it up once.</strong> <em>About an hour.</em> Download the workbook into your claim folder and open it. Get your transactions into the Transactions tab (step 4 above). Delete the example rows. Then paste this:</p>
+<blockquote><p>This is my Claim Kit money map. Read the Start here and Rules tabs first. Go through the Transactions tab and fill in Bucket, What it was and Claim status on every row. Don't guess: when you aren't sure, ask me, a few rows at a time, and add a line to the Rules tab for each answer. Never guess what a deposit was. When you're done, tell me how many rows you tagged and how many you asked about.</p></blockquote>
+<p><strong>Each week.</strong> <em>About 20 minutes.</em></p>
+<blockquote><p>Here's my money map with this week's new transactions. (1) Tag the new rows using the Rules tab, and ask me about anything that doesn't match a rule. (2) Match each claim cost to a receipt in my receipts folder and list the ones with none. (3) Log any deposit from my insurer, my mortgage company, FEMA or a relief fund on the Checks tab, with every name on the check and what it pays for. (4) Tell me what's ready to submit, what's been waiting more than 30 days, and how normal spending compares with my baseline.</p></blockquote>
+<h3 id="if-you-use-tiller">If you use Tiller</h3>
+<p>Tiller already fills a Google Sheet or Excel workbook with your transactions every day, so you don't need to copy them anywhere. Put the money map's tags right in your Tiller sheet and let your AI work there.</p>
+<ol>
+<li><strong>Add three columns to your Tiller Transactions sheet:</strong> <em>Claim Bucket</em>, <em>Claim Note</em> and <em>Claim Status</em>. Put them to the right of Tiller's own columns. Tiller leaves columns you add alone.</li>
+<li><strong>Copy the Checks and Rules tabs</strong> from the <a href="../checklists/money-map.xlsx">money map</a> into your Tiller sheet. In Google Sheets, open the money map, right-click each tab and choose "Copy to" your Tiller spreadsheet.</li>
+<li><strong>Connect your AI to Tiller.</strong> Tiller has its own connector for Claude, and its help pages explain how to connect ChatGPT and other AI tools (<a href="https://help.tiller.com/en/articles/14999828-connecting-ai-tools-to-tiller-via-mcp" target="_blank" rel="noopener">Tiller's setup guide</a>). With it, your AI can read your transactions and fill in your new columns. If your AI can't connect, it can still work from your Tiller sheet through Google Sheets or Excel, or from a download of the Transactions tab.</li>
+<li><strong>Paste this once:</strong></li>
+</ol>
+<blockquote><p>I use Tiller. My Transactions sheet has three columns for my insurance claim: Claim Bucket, Claim Note and Claim Status. Use these buckets: Income, Normal life, Extra living costs (ALE), Contents, Rebuild and repairs, Other disaster costs, Recovery money in, Transfer (ignore). Use these statuses: Not a claim cost, To submit, Submitted - waiting, Paid back, Denied or not covered. Read the Rules tab first. Go through my transactions since [date of the disaster] and fill in all three columns. Don't change any of Tiller's own columns. Don't guess: when you aren't sure, ask me, a few rows at a time, and give me a line to add to the Rules tab for each answer. Never guess what a deposit was.</p></blockquote>
+<ol start="5">
+<li><strong>Each week,</strong> use the weekly prompt above, starting with "I use Tiller. Here are this week's new transactions." Ask for the totals too: "Add up Claim Bucket by month, and tell me what's still to submit, what's been waiting more than 30 days, and what's been paid back."</li>
+</ol>
+<p>A connector gives your AI access to every account you've linked to Tiller, not only the claim. Connect it only if you're comfortable with that.</p>
+<p>A few things that keep it honest:</p>
+<ul>
+<li><strong>Paying your own credit card isn't spending.</strong> Neither is moving money between your accounts. Those rows go in the "Transfer" bucket so they aren't counted twice.</li>
+<li><strong>Recovery money is never income.</strong> An insurer check that pays you back for rent isn't a raise. The map keeps it out of your normal budget.</li>
+<li><strong>A release from your mortgage company isn't new money.</strong> It's insurance money that was already paid and held. See <a href="money-help-and-relief.html#your-mortgage">Your mortgage</a>.</li>
+<li><strong>Keep "denied" costs in the map.</strong> A tax professional or an attorney may be able to use them later.</li>
+</ul>
+<p>If you'd rather start smaller, the <a href="../checklists/money-tracker.csv">money tracker</a> is a single sheet for claim costs and payments only. Every row gets a stage: estimated, invoiced, submitted, approved, issued, received, deposited, cleared. See <a href="../playbook/tactic-money-stages.html">Keep money stages separate</a>.</p>
 <h2 id="a-monthly-money-check-about-an-hour">A monthly money check (about an hour)</h2>
 <p>Once a month, ask your AI:</p>
-<blockquote><p>Here's this month's bank and card activity and my money tracker. (1) Add new costs and tag each one household, ALE, contents, rebuild or personal. (2) List what I've submitted to the insurer but haven't been paid for. (3) Show my household spending against my baseline. (4) Flag anything I may have forgotten to claim.</p></blockquote>
+<blockquote><p>Here's my money map. (1) List what I've submitted to the insurer and haven't been paid for, oldest first. (2) Show this month's normal spending against my baseline, by category. (3) Flag costs in "Normal life" that look like they were caused by the disaster and that I may have forgotten to claim. (4) Check the Checks tab against my deposits and tell me about anything that doesn't match.</p></blockquote>
 <h2 id="watch-out-for">Watch out for</h2>
 <ul>
 <li><strong>Spending rebuild money on living costs.</strong> It's easy to do when cash is tight, and painful later. See <a href="#keep-separate-buckets">Keep separate buckets</a>.</li>
@@ -127,7 +163,7 @@ Bucket"><strong>Grants and aid</strong></td>
 <li><strong>Taxes.</strong> Some disaster payments, casualty losses and relief programs have tax effects. Talk to a tax professional, and keep the paperwork. See <a href="money-help-and-relief.html#income-taxes">Income taxes</a>.</li>
 <li><strong>Debt creep.</strong> Check whether a disaster loan or a payment deferral has strings attached before you take it. Read <a href="money-help-and-relief.html#sba-disaster-loans">SBA disaster loans</a> before you sign one.</li>
 <li><strong>Email access is a lot of access.</strong> If you connect your AI to your email, it can see more than receipts. Some people set up a separate address just for the claim and have receipts and insurer emails go there.</li>
-<li><strong>Bank feeds are private data.</strong> A bank-feed service sees your transactions. Read its privacy terms, and share the sheet only with people who need it.</li>
+<li><strong>Bank feeds are private data.</strong> A bank-feed service or budgeting app sees your transactions. Read its privacy terms, and share the sheet only with people who need it.</li>
 </ul>
 <h2 id="pace-yourself">Pace yourself</h2>
 <p>A claim is closer to a job than a chore. Expect it to take real hours every week, often spread across several days, for a long time. Mine has run close to 40 hours a week. The point of this kit is to make that number smaller for you.</p>

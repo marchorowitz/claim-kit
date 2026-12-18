@@ -588,7 +588,8 @@ def main():
         elif f.endswith(".csv"):
             items.append((f, f.replace("-", " ").replace(".csv", "").capitalize() + " (spreadsheet, .csv)"))
         elif f.endswith(".xlsx"):
-            items.insert(0, (f, f.replace("-", " ").replace(".xlsx", "").capitalize() + " workbook (Excel / Google Sheets, with cover page, depreciation and photos)"))
+            what = {"money-map.xlsx": "household and claim money in one place, with a log of every check"}.get(f, "with cover page, depreciation and photos")
+            items.insert(0, (f, f.replace("-", " ").replace(".xlsx", "").capitalize() + " workbook (Excel / Google Sheets, " + what + ")"))
     index_page("checklists", "Checklists and trackers",
                "Shot lists and document lists, plus spreadsheet templates. They download and open in Google Sheets, Excel or Numbers.", items)
     # homepage

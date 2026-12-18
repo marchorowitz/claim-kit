@@ -129,12 +129,13 @@ No claim folder yet? Ask the AI for the five-line status and the "Next time" not
 
 Spreadsheet templates are in [`checklists/`](../checklists/):
 
+- **[Money map](../checklists/money-map.xlsx):** your bank and card transactions with claim money kept apart from normal life, plus a log of every check. [How it works](07-money-and-budget.md#the-money-map). The money tracker below is the simpler version
 - **[Money tracker](../checklists/money-tracker.csv):** every cost and every payment, with its coverage and its stage (estimated, invoiced, submitted, approved, issued, received, deposited, cleared)
 - **[Deadline tracker](../checklists/deadline-tracker.csv):** every deadline with its source
 - **[Communications log](../checklists/communications-log.csv):** every call, email and letter: date, who, what, next step
 - **[Warning-signs log](../checklists/warning-signs-log.csv):** each warning sign, with its date and the document that shows it
 
-These four cover the whole claim, so they sit at the top of the folder, next to START HERE. In Google Drive, open each one as a Google Sheet so you and your AI can edit it in place. In Dropbox or OneDrive, keep them as Excel files.
+These cover the whole claim, so they sit at the top of the folder, next to START HERE. In Google Drive, open each one as a Google Sheet so you and your AI can edit it in place. In Dropbox or OneDrive, keep them as Excel files.
 
 A tracker for one subject goes in that subject's folder: the [contents inventory](../checklists/contents-inventory.xlsx) in 05, the [ALE log](../checklists/ale-log.csv) in 06, [test results](../checklists/test-results-by-location.csv) and the [team interview log](../checklists/team-interview-log.csv) in 08. Copy each one in when you first need it.
 
