@@ -187,25 +187,29 @@ You don't have to understand insurance this week. You have to do a handful of th
 ## Today
 
 1. **Get safe.** Nothing here matters more than you and your people.
-2. **Report the claim to every policy that might cover it, and write down each claim number.** Flood insurance is a separate policy with its own deadlines. *About an hour.* Ask what they'll pay for right now if you can't live at home, and ask for an advance.
-3. **If anything is wet, call a water mitigation company today.** Mold starts within days. See [Build your team](guides/build-your-team.md).
+2. **Find your policy.** *15 minutes.* Your declarations page ("dec page") is the short summary with your policy number, your limits and the claims phone number. Look in your email, or call your agent. Then ask for a certified copy of the full policy in writing. [Letter](templates/letters/01-request-certified-policy.md).
+3. **Report the claim to every policy that might cover it, and write down each claim number.** *About an hour.* If you have an agent, report through them. If you don't, call the claims number on your dec page. An insurer's website or app makes you pick from its own menus, and those choices can frame your claim before you've seen the damage. Either way, follow up in writing with what you reported. Flood insurance is a separate policy with its own deadlines. Ask what they'll pay for right now if you can't live at home, and ask for an advance.
+4. **Take quick photos and video as soon as it's safe.** *Ten minutes.* Wide shots of every room and the outside. Cleanup crews, debris removal and weather can change the scene before you're back. The thorough pass comes on days 2 and 3.
+5. **Stop the damage from getting worse, and keep every receipt.** Your policy makes this your job. If a tree came through the roof or a window is gone, get it tarped or boarded up. If anything is wet, call a water mitigation company today, because mold starts within days. Don't wait for permission to stop damage that's still happening, but tell your adjuster in writing what you're doing.
+   - **For anything bigger than emergency work, get approval in writing first.** Ask "Is this covered, and will you pay this company?" before you spend. Work you thought was obviously covered can turn out not to be, and then the bill is yours.
+   - **The insurer's approved vendors are easier to get paid for. They aren't always the best.** Interview whoever you use, and check that they're licensed and certified for the exact job you need. See [Build your team](guides/build-your-team.md).
+6. **Find out who you need.** *2 minutes.* [Take the questionnaire](who-do-i-need.md).
 
 ## Days 2 and 3
 
-4. **Photograph and video the damage before anything is cleaned, moved or thrown out.** *Half a day.* Use the [photo shot list](checklists/photo-shot-list.md). This is the house and the damage. Photographing every belonging for the inventory is a separate, much longer job that comes later.
-5. **Make your spending record itself.** *2–3 hours, once.* Put everything on one or two cards, ask for emailed receipts, and photograph the cash ones. [How to set it up](guides/07-money-and-budget.md#go-digital-in-the-first-week).
-6. **Don't let anyone clean yet if there was smoke or ash.** Test first. See [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md).
+7. **Photograph and video the damage thoroughly, before anything is cleaned, moved or thrown out.** *Half a day.* Use the [photo shot list](checklists/photo-shot-list.md). This is the house and the damage. Photographing every belonging for the inventory is a separate, much longer job that comes later.
+8. **Make your spending record itself.** *2–3 hours, once.* Put everything on one or two cards, ask for emailed receipts, and photograph the cash ones. [How to set it up](guides/07-money-and-budget.md#go-digital-in-the-first-week).
+9. **Don't let anyone clean yet if there was smoke or ash,** including the company your insurer sends. Stopping damage is urgent. Cleaning isn't. Have the house tested by an independent professional first, because the wrong cleaning can spread contamination through the whole house. The same goes for your belongings: ask your adjuster in writing how they'll be tested, cleaned or replaced, and leave them where they are until you have an answer. See [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md).
 
 ## Days 4 to 7
 
-7. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
-8. **Ask for your full policy in writing.** *15 minutes.* [Letter](templates/letters/01-request-certified-policy.md).
-9. **Register with FEMA, look for grants, and call your mortgage company** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/04-understand-your-policy.md#renters)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
-10. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
-11. **Find out who you need.** *2 minutes.* [Take the questionnaire](who-do-i-need.md).
+10. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
+11. **Register with FEMA and look for grants** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/04-understand-your-policy.md#renters)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
+12. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
 
 ## Don't do these yet
 
+- Don't call your mortgage company about the insurance money yet. Wait until your first claim check is on its way. Some loan agreements let the lender put insurance money toward your loan balance instead of repairs, so read that part of your loan papers first. If you can't make your payment, that's a separate call: ask only about disaster forbearance. See [Your mortgage](guides/money-help-and-relief.md#your-mortgage).
 - Don't sign anything from a contractor, a cleaning company or a public adjuster who knocked on your door.
 - Don't throw damaged things away until they're photographed and your adjuster has seen them or agreed in writing. Wet things that will grow mold can't wait: photograph them, keep a sample (like a cut piece of carpet) and let the adjuster know.
 - Don't stretch the truth, even a little. Say "about" or "I don't know yet" instead of guessing. A stretched fact can void your whole claim, and an honest, documented one is hard to argue with.
@@ -281,7 +285,7 @@ WEB: https://theclaimkit.com/before.html
 
 # Nothing's happened yet
 
-Good. This is the cheapest time to fix your insurance. Two things to do, and one to repeat every year.
+Good. This is the cheapest time to fix your insurance. A few things to do, and one to repeat every year.
 
 ## 1. Do the insurance checkup
 
@@ -306,9 +310,17 @@ Put a reminder on your calendar for the month before your renewal.
 
 [How to choose a carrier](guides/01-shopping-for-insurance.md)
 
-## And while you're at it
+## 4. Record what you own
 
-Take a slow video of every room, with the closets and drawers open. *About an hour.* Save it to the cloud. If anything ever happens, it's the most valuable hour you'll have spent.
+*An hour or two.* If anything ever happens, this is the most valuable time you'll have spent.
+
+- **Take a slow video of every room,** with the closets and drawers open. Say what you're looking at as you go.
+- **Photograph your valuables one by one.** A good rule is anything worth about $1,000 or more: jewelry, art, instruments, electronics, tools, bikes. Get the item, any serial number, and the receipt or appraisal if you have one.
+- **Keep a list.** An inventory app works, and so does a spreadsheet. Claim Kit has a free [inventory workbook](checklists/contents-inventory.xlsx) you can start now and use later if you ever need to file.
+- **Store all of it in the cloud,** somewhere you can open from any phone. A hard drive in the house burns or floods with the house.
+- **Redo the video once a year,** at renewal.
+
+## And while you're at it
 
 If you live where wildfires happen, install [Watch Duty](https://www.watchduty.org/), a free nonprofit app with real-time fire maps and evacuation alerts, and sign up for your county's emergency alerts. *Five minutes.*
 
@@ -489,13 +501,13 @@ You don't need to have it all figured out. You need to do a few things that are 
 ## Do these first
 
 1. **Get safe.** Nothing in this kit matters more than you and your people. Follow evacuation orders. For a wildfire, the free [Watch Duty](https://www.watchduty.org/) app shows fire maps, evacuation zones and when areas reopen.
-2. **Report the claim.** Call your insurer or use their app. Write down the claim number, the date, and the name of anyone you speak to. If you also have flood insurance, report to it separately: it's its own policy with its own deadlines ([flood policies](04-understand-your-policy.md#flood)).
-3. **Ask for ALE (Coverage D) right away** if you can't live at home. Ask what they'll pay for now (hotel, rent, meals over your normal costs) and how to submit receipts. See [ALE](06-ale.md).
-4. **Ask for an advance.** Many insurers will advance money for living costs and contents, especially after a declared disaster. Ask, and get the answer in writing.
-5. **Photograph and video everything before anything is cleaned, moved or thrown out.** Use the [photo shot list](../checklists/photo-shot-list.md). Narrate the video: room, date, what you're seeing.
-6. **Prevent further damage, and keep the receipts.** Tarps, boarding up and water extraction are usually part of the claim. Most policies require you to take reasonable steps.
-7. **Don't throw anything away** until the adjuster has seen it or agreed in writing that you can. Wet things that will grow mold can't wait: photograph them, keep a sample (like a cut piece of carpet) and tell the adjuster in writing.
-8. **Request a certified copy of your full policy** ([letter](../templates/letters/01-request-certified-policy.md)).
+2. **Find your policy, and ask for the full one.** Your declarations page ("dec page") has your policy number, your limits and the claims phone number. Look in your email, or call your agent. Then request a certified copy of your full policy ([letter](../templates/letters/01-request-certified-policy.md)).
+3. **Report the claim.** If you have an agent, report through them. If you don't, call the claims number on your declarations page. An insurer's website or app makes you pick from its own menus, and those choices can frame your claim before you've seen the damage. Write down the claim number, the date, and the name of anyone you speak to, and follow up in writing with what you reported. If you also have flood insurance, report to it separately: it's its own policy with its own deadlines ([flood policies](04-understand-your-policy.md#flood)).
+4. **Ask for ALE (Coverage D) right away** if you can't live at home. Ask what they'll pay for now (hotel, rent, meals over your normal costs) and how to submit receipts. See [ALE](06-ale.md).
+5. **Ask for an advance.** Many insurers will advance money for living costs and contents, especially after a declared disaster. Ask, and get the answer in writing.
+6. **Photograph and video everything before anything is cleaned, moved or thrown out.** Do a quick ten-minute pass as soon as it's safe, because cleanup crews, debris removal and weather can change the scene. Then do the full [photo shot list](../checklists/photo-shot-list.md). Narrate the video: room, date, what you're seeing.
+7. **Prevent further damage, and keep the receipts.** This is your job under most policies. Tarps, boarding up and water extraction are usually part of the claim. Tell your adjuster in writing what you're doing, and don't wait for permission to stop damage that's still happening. For anything bigger than emergency work, ask in writing whether it's covered before you spend. Work that seems obviously covered can turn out not to be.
+8. **Don't throw anything away** until the adjuster has seen it or agreed in writing that you can. Wet things that will grow mold can't wait: photograph them, keep a sample (like a cut piece of carpet) and tell the adjuster in writing.
 9. **Start one claim folder** and one notebook or notes file. See [Set up your claim file](05-organize-your-claim-file.md).
 10. **Keep every receipt** from now on, for everything, including what you buy to replace things. Those receipts get you [held-back depreciation](04-understand-your-policy.md#depreciation) later. Sort it later.
 
@@ -917,7 +929,7 @@ Rules change by disaster and by state. Use the official sites below, and ask you
 | What | Time | Why bother |
 | --- | --- | --- |
 | Register with FEMA | 1 hr | Opens the door to grants and other programs, even if you're insured |
-| Call your mortgage company | 1 hr, then many follow-ups | Pause payments safely, and learn how they'll release your insurance money |
+| Call your mortgage company, at the right time | 1 hr, then many follow-ups | Pause payments if you need to. Hold the insurance-money call until your first check is on its way |
 | Ask about property tax relief | 1 hr, plus a form | Lower taxes on a damaged home, sometimes a refund |
 | Talk to a tax professional | 1–2 hours | Disaster losses can cut your tax bill, and deadlines get extended |
 | Apply for grants | An hour or two each | Money you don't pay back |
@@ -936,6 +948,11 @@ If the president declares a major disaster for your area, register at [disastera
 ## Your mortgage
 
 Your mortgage company touches your recovery in two ways: your monthly payment, and your insurance money.
+
+Treat these as two separate calls, at two different times.
+
+- **If you can't make your payment,** call now and ask only about disaster forbearance.
+- **Hold the insurance-money call** until your first claim check is on its way. Some loan agreements let the lender put insurance money toward your loan balance instead of repairs, usually when it decides repair isn't "economically feasible." Read the insurance section of your mortgage or deed of trust first, and ask an attorney if it worries you.
 
 ### Pausing or lowering payments
 
@@ -970,7 +987,7 @@ This catches almost everyone off guard. If you have a mortgage, insurance checks
 
 **What works**
 
-- **Start before the first check arrives.** Ask for the full process, every form and the release schedule in writing.
+- **Start when the first check is on its way.** Ask for the full process, every form and the release schedule in writing.
 - **Ask for one named person** who owns your file.
 - **Ask for a release plan, not just the next payment:** an initial advance for documented upcoming costs, later releases tied to milestones, and deposits allowed before work begins.
 - **Ask what triggers the next release.** Many companies release a set first amount and hold the rest until an inspection. Ask what the inspection checks, who schedules it, how soon it can happen and whether it costs you, then book it as soon as the work allows.

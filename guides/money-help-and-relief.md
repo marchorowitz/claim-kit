@@ -9,7 +9,7 @@ Rules change by disaster and by state. Use the official sites below, and ask you
 | What | Time | Why bother |
 | --- | --- | --- |
 | Register with FEMA | 1 hr | Opens the door to grants and other programs, even if you're insured |
-| Call your mortgage company | 1 hr, then many follow-ups | Pause payments safely, and learn how they'll release your insurance money |
+| Call your mortgage company, at the right time | 1 hr, then many follow-ups | Pause payments if you need to. Hold the insurance-money call until your first check is on its way |
 | Ask about property tax relief | 1 hr, plus a form | Lower taxes on a damaged home, sometimes a refund |
 | Talk to a tax professional | 1–2 hours | Disaster losses can cut your tax bill, and deadlines get extended |
 | Apply for grants | An hour or two each | Money you don't pay back |
@@ -28,6 +28,11 @@ If the president declares a major disaster for your area, register at [disastera
 ## Your mortgage
 
 Your mortgage company touches your recovery in two ways: your monthly payment, and your insurance money.
+
+Treat these as two separate calls, at two different times.
+
+- **If you can't make your payment,** call now and ask only about disaster forbearance.
+- **Hold the insurance-money call** until your first claim check is on its way. Some loan agreements let the lender put insurance money toward your loan balance instead of repairs, usually when it decides repair isn't "economically feasible." Read the insurance section of your mortgage or deed of trust first, and ask an attorney if it worries you.
 
 ### Pausing or lowering payments
 
@@ -62,7 +67,7 @@ This catches almost everyone off guard. If you have a mortgage, insurance checks
 
 **What works**
 
-- **Start before the first check arrives.** Ask for the full process, every form and the release schedule in writing.
+- **Start when the first check is on its way.** Ask for the full process, every form and the release schedule in writing.
 - **Ask for one named person** who owns your file.
 - **Ask for a release plan, not just the next payment:** an initial advance for documented upcoming costs, later releases tied to milestones, and deposits allowed before work begins.
 - **Ask what triggers the next release.** Many companies release a set first amount and hold the rest until an inspection. Ask what the inspection checks, who schedules it, how soon it can happen and whether it costs you, then book it as soon as the work allows.

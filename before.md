@@ -1,6 +1,6 @@
 # Nothing's happened yet
 
-Good. This is the cheapest time to fix your insurance. Two things to do, and one to repeat every year.
+Good. This is the cheapest time to fix your insurance. A few things to do, and one to repeat every year.
 
 ## 1. Do the insurance checkup
 
@@ -25,8 +25,16 @@ Put a reminder on your calendar for the month before your renewal.
 
 [How to choose a carrier](guides/01-shopping-for-insurance.md)
 
-## And while you're at it
+## 4. Record what you own
 
-Take a slow video of every room, with the closets and drawers open. *About an hour.* Save it to the cloud. If anything ever happens, it's the most valuable hour you'll have spent.
+*An hour or two.* If anything ever happens, this is the most valuable time you'll have spent.
+
+- **Take a slow video of every room,** with the closets and drawers open. Say what you're looking at as you go.
+- **Photograph your valuables one by one.** A good rule is anything worth about $1,000 or more: jewelry, art, instruments, electronics, tools, bikes. Get the item, any serial number, and the receipt or appraisal if you have one.
+- **Keep a list.** An inventory app works, and so does a spreadsheet. Claim Kit has a free [inventory workbook](checklists/contents-inventory.xlsx) you can start now and use later if you ever need to file.
+- **Store all of it in the cloud,** somewhere you can open from any phone. A hard drive in the house burns or floods with the house.
+- **Redo the video once a year,** at renewal.
+
+## And while you're at it
 
 If you live where wildfires happen, install [Watch Duty](https://www.watchduty.org/), a free nonprofit app with real-time fire maps and evacuation alerts, and sign up for your county's emergency alerts. *Five minutes.*
