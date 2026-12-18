@@ -2,6 +2,8 @@
 
 You don't have to understand insurance this week. You have to do a handful of things that are hard to do later. Here they are, in order, with roughly how long each takes. Expect them to run over.
 
+Hit a word you don't know? [Words you'll hear](words.md) explains them in plain English.
+
 ## Today
 
 1. **Get safe.** Nothing here matters more than you and your people.

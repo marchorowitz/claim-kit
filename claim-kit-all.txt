@@ -185,6 +185,8 @@ WEB: https://theclaimkit.com/first-week.html
 
 You don't have to understand insurance this week. You have to do a handful of things that are hard to do later. Here they are, in order, with roughly how long each takes. Expect them to run over.
 
+Hit a word you don't know? [Words you'll hear](words.md) explains them in plain English.
+
 ## Today
 
 1. **Get safe.** Nothing here matters more than you and your people.
@@ -367,8 +369,10 @@ A claim comes with its own language, and nobody stops to explain it. Here's what
 - **Sublimit.** A smaller cap inside a coverage, such as for jewelry, art or business property.
 - **Deductible.** What you pay before the insurer pays. Hurricane, wind and earthquake deductibles are often a percentage of the dwelling limit.
 - **Exclusion.** Something the policy doesn't cover, such as flood, earth movement or wear and tear.
+- **Sudden and accidental.** The kind of damage insurance is built for: something that happened all at once, like a fire, a storm or a pipe that burst. Damage from a long-term problem, like a slow leak, rot or wear and tear, usually isn't covered. Write down and photograph what happened early, so it's clear your loss was sudden. [More](first-week.md).
 - **Extended replacement cost.** Extra coverage above the dwelling limit if rebuilding costs more. Usually only if you rebuild.
 - **Ordinance or law (code upgrade) coverage.** Pays the extra cost of bringing a rebuilt or repaired house up to current building code.
+- **FAIR Plan.** A state-run insurer of last resort for people who can't get coverage anywhere else, common in wildfire areas. It usually covers less than a regular homeowners policy, so many people add a second policy for the rest. Check which policy covers what.
 
 ## The money
 
@@ -376,15 +380,20 @@ A claim comes with its own language, and nobody stops to explain it. Here's what
 - **ACV (actual cash value).** Replacement cost minus depreciation.
 - **Depreciation.** What the insurer takes off for age and wear. With a replacement cost policy, it's often **held back** and paid later, once you replace or repair. That's **recoverable depreciation.** [How to get it back](guides/04-understand-your-policy.md#depreciation).
 - **ALE (additional living expenses), or loss of use.** The **extra** cost of living somewhere else while the home can't be lived in. [Living costs](guides/06-ale.md).
+- **Loss of rent or business income.** Pays for income you lose because the damage keeps you from renting the place out or running a business there. Separate from ALE.
 - **Scope.** The insurer's written list of what it agrees to repair, clean or replace.
 - **Estimate, and Xactimate.** The priced repair list. Xactimate is the software most insurers use to write it. [Check the estimate](guides/check-the-estimate.md).
 - **Supplement.** A request for more money for damage or costs found after the first estimate, often during repairs.
 - **Undisputed amount.** The part both sides agree on. You can ask for it to be paid now while you argue about the rest.
+- **Mortgagee.** Your mortgage lender, as it's named on your policy. The insurer usually puts the lender's name on checks for damage to the house, so the lender has to sign them too. It usually isn't on checks for your belongings, ALE or lost rent. [More](first-week.md#other-things-to-consider).
+- **Loss draft department.** The team at your mortgage lender that handles insurance checks for the house. It usually holds the money and pays it out in stages as the repairs get done. Ask for its process in writing. [More](guides/money-help-and-relief.md#your-mortgage).
+- **Disaster forbearance.** A pause or reduction in your mortgage payments after a disaster. The skipped payments still come due later, so ask how and when you'll repay them before you agree. [More](guides/money-help-and-relief.md#your-mortgage).
 
 ## The process
 
 - **Proof of loss.** A signed, sworn statement of what you're claiming. Some policies and flood insurance require one by a deadline.
 - **Recorded statement.** The insurer records you answering questions about the loss. You can ask for the questions in writing and for a copy.
+- **Contents inventory.** The room-by-room list of everything you owned that was damaged or lost, with what each item would cost to replace. Usually the biggest single job in a claim. [Inventory spreadsheet](checklists/contents-inventory.xlsx).
 - **Reservation of rights.** A letter saying the insurer is still looking and may deny some or all of the claim later. Not a denial, but a reason to call an attorney. [More](guides/warning-signs.md#reservation-of-rights).
 - **Examination under oath (EUO).** Formal sworn questioning by the insurer's attorney, with a court reporter. Get an attorney first. [More](guides/warning-signs.md#euo).
 - **Appraisal.** A process in most policies for settling a dispute over the **amount** of the loss, using two appraisers and an umpire. [More](guides/11-when-to-get-help.md#appraisal).
