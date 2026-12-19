@@ -92,6 +92,10 @@ Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-n
 | --- | --- | --- |
 | The work is done and I want to close this out | [Closing out your claim](#closing-out) | 15 min |
 
+## Don't see your situation? {#not-listed}
+
+Email me at [hello@theclaimkit.com](mailto:hello@theclaimkit.com) and tell me what you're facing. I can't advise on your claim, but I read everything and answer when I can. If something's missing from Claim Kit, I'll add it. Leave out names, addresses and policy numbers.
+
 ## Catch up in one sitting
 
 Once your AI is [set up](set-up-your-ai.md) and can see your folder, paste this:

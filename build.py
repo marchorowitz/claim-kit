@@ -453,8 +453,8 @@ PAGE = """<!doctype html>
 {pager}
 <footer class="page-end">
 <aside class="feedback" aria-label="Feedback">
-<strong>Did this page help?</strong>
-<p>One line is plenty. Leave out names, addresses and policy numbers.</p>
+<strong>Confused, or is your situation not covered?</strong>
+<p>Email me at <a href="mailto:hello@theclaimkit.com">hello@theclaimkit.com</a>. I can't advise on your claim, but I read everything and answer when I can. Leave out names, addresses and policy numbers.</p>
 <p><a class="fb" href="{feedback}">Tell us what was missing</a> <a href="{repo}/blob/main/{src}">or suggest an edit</a></p>
 </aside>
 <p class="meta"><strong>Disclaimer.</strong> Claim Kit is a free self-help tool, not legal advice. This is an early version, built from one family's claim and not yet reviewed by licensed experts. Check everything against your own policy. <a href="{prefix}DISCLAIMER.html">Full disclaimer</a>.</p>
