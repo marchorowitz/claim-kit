@@ -1,2 +1,6 @@
-Date,Description,Vendor or payer,Coverage (A/B/C/D/Code/Debris/Other/Personal),Amount,Stage (estimated/invoiced/submitted/approved/issued/received/deposited/cleared),Check number,Payable to,Proof (file link),Notes
-2025-02-01,EXAMPLE: February rent at temporary home,Landlord,D,3500,submitted,,,,Example row: delete me
+Date,Description,Vendor (money out) or source (money in: insurer/FEMA/SBA/grant/fundraiser/family),Coverage (A/B/C/D/Code/Debris/Other/Personal),Amount,Stage (estimated/invoiced/submitted/approved/issued/received/deposited/cleared),Check number,Payable to,Proof (file link),Notes
+2025-02-01,EXAMPLE: February rent at temporary home,Landlord,D,3500,submitted,,,,Money out. Example row: delete me
+2025-02-12,EXAMPLE: Advance on living expenses (Coverage D),Insurer,D,5000,cleared,100234,You,,Money in. Wording copied from the check stub
+2025-02-20,"EXAMPLE: FEMA rental assistance, two months",FEMA,Other,2400,deposited,EFT,You,,"Money in. Grant, not paid back. Insurer has not paid these months"
+2025-03-03,EXAMPLE: Community relief fund grant,Grant: name of the fund,Other,1000,cleared,,You,,Money in. Read the terms for what it can be used for
+2025-03-10,"EXAMPLE: Dwelling, first payment (Coverage A)",Insurer,A,60000,issued,100871,You and your mortgage company,,Money in. Held by the mortgage company until released

@@ -308,6 +308,7 @@ Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-n
 | --- | --- | --- |
 | Money is getting tight | [Money help and relief](guides/money-help-and-relief.md) | 20 min |
 | I can't tell what's been paid, or which check is for what | [The money map](guides/07-money-and-budget.md#the-money-map) | 15 min |
+| Money has come from more than one place: insurance, FEMA, a loan, a fundraiser | [Keep the sources straight](guides/money-help-and-relief.md#keep-the-sources-straight) | 5 min |
 | I'm thinking about a disaster loan | [SBA loans: read this before you sign](guides/money-help-and-relief.md#sba-disaster-loans) | 10 min |
 
 ## Paperwork and getting organized
@@ -1132,6 +1133,7 @@ Many counties will lower your property taxes while your home is damaged, and som
 - Losses from a federally declared disaster may be deductible, and you can sometimes claim them on the prior year's return to get money back sooner.
 - The IRS usually extends filing and payment deadlines for disaster areas. See [irs.gov](https://www.irs.gov) and search for your disaster.
 - **Insurance money that replaces what you lost is usually not taxable.** That includes payments for your belongings and your house, and living-cost payments that cover your extra costs. There are exceptions, for example if you're paid more than the property's tax basis and don't use it to replace or rebuild within the time allowed. Ask a tax professional before you file, and keep records of every payment and what it was for.
+- **Disaster relief payments are usually not taxable either.** That covers help from FEMA, a state or local fund, a charity or your employer that pays for disaster costs, and gifts from family and friends. The rules have limits, so give your tax professional the full list of what came in and from whom ([keep the sources straight](#keep-the-sources-straight)).
 
 ## A before-and-after appraisal {#before-and-after}
 
@@ -1194,7 +1196,31 @@ The rate is low and the terms are long, so it can look like the obvious move. **
 
 ## Keep the sources straight
 
-Log every dollar by where it came from: insurance, FEMA, loan, grant, donation. Programs check for double payment, and so will a tax professional. The [money tracker](../checklists/money-tracker.csv) has a column for it.
+Money will come from several places: your insurer, FEMA, a loan, grants, a fundraiser, family. One rule ties them together: **you can't be paid twice for the same loss.** FEMA, the SBA and most relief funds check. If two of them paid for the same thing, you can be asked to pay one back.
+
+**Where it catches people**
+
+- **FEMA and insurance.** FEMA can't pay for what insurance covers. If FEMA helps with rent or repairs and your insurer later pays for the same thing, FEMA can ask for its money back. Send FEMA your insurance settlement or denial letters as they arrive ([FEMA: if you have insurance](https://www.fema.gov/fact-sheet/am-i-eligible-fema-assistance-if-i-have-insurance)).
+- **Fundraisers and gifts.** A general "help our family recover" fundraiser usually doesn't change what FEMA gives you. One raised for a specific cost, such as "to fix our roof," can mean FEMA won't pay for that same cost. Keep the wording general ([FEMA on fundraisers](https://www.fema.gov/disaster/recover/rumor-response)).
+- **SBA loans.** Insurance money for the same damage may have to go toward the loan. See [SBA disaster loans](#sba-disaster-loans).
+- **Grants.** Read the terms. Some can't be used for things insurance has already paid for.
+- **A legal settlement or award** counts as a source too. Your attorney will ask what every other source has already paid.
+
+**Write down five things for every dollar that comes in**
+
+1. The date and the amount.
+2. Who paid it: your insurer, FEMA, the SBA, a named grant or fund, a fundraiser, family.
+3. What it's for, in the payer's own words. Copy it from the letter, the check stub or the award notice: "Coverage D, living expenses, January" or "FEMA rental assistance, two months."
+4. Whether it has to be paid back. A loan does. A grant usually doesn't.
+5. Where the letter or notice is in your claim folder.
+
+FEMA asks you to keep receipts for three years to show how you spent its money. Keep the letters with them.
+
+**Where to log it.** The Checks tab of the [money map](07-money-and-budget.md#the-money-map) has columns for who paid, every name on the check and what it pays for. Put "loan" or "grant" in the note. If you use the simpler [money tracker](../checklists/money-tracker.csv), the same details go in its source and description columns.
+
+Your tax professional will want this same list. What's taxable depends on who paid and what it was for ([income taxes](#income-taxes)).
+
+> Read my claim folder and my money map. List every payment I've received since the disaster: the date, the amount, who paid it, and what the letter or check stub says it was for. Flag any two payments that look like they cover the same cost, and anything FEMA, the SBA or a grant paid for that insurance has since paid for too. Don't guess what a payment was for. If the paperwork doesn't say, ask me.
 
 ## Prompt to paste
 

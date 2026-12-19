@@ -61,6 +61,7 @@ Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-n
 | --- | --- | --- |
 | Money is getting tight | [Money help and relief](guides/money-help-and-relief.md) | 20 min |
 | I can't tell what's been paid, or which check is for what | [The money map](guides/07-money-and-budget.md#the-money-map) | 15 min |
+| Money has come from more than one place: insurance, FEMA, a loan, a fundraiser | [Keep the sources straight](guides/money-help-and-relief.md#keep-the-sources-straight) | 5 min |
 | I'm thinking about a disaster loan | [SBA loans: read this before you sign](guides/money-help-and-relief.md#sba-disaster-loans) | 10 min |
 
 ## Paperwork and getting organized
