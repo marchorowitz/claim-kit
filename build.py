@@ -69,7 +69,8 @@ PHASES = [
         ("Renting? See who covers what", "10 min read", "guides/if-you-rent.html"),
         ("Get your living costs paid", "2 hrs, then monthly", "guides/06-ale.html"),
         ("Grants, FEMA, loans, mortgage and tax relief", "A full day, in pieces", "guides/money-help-and-relief.html"),
-        ("Find out who you need on your team", "2 min, then weeks of calls", "who-do-i-need.html"),
+        ("Find out who you need on your team", "2 min", "who-do-i-need.html"),
+        ("Build your team: who to hire and what to ask them", "15 min read, then weeks of calls", "guides/build-your-team.html"),
         ("Test before anyone cleans", "30 min read", "guides/10-smoke-water-and-mold.html"),
     ]),
     ("The long middle", "Month two onward, often for years: the inventory, the estimate, and keeping things in writing.", [

@@ -48,6 +48,7 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | The house is sitting empty | [While the house sits empty](guides/empty-house.md) | 15 min |
 | I'm deciding whether to rebuild, buy elsewhere or sell | [Rebuild, buy elsewhere or sell](guides/04-understand-your-policy.md#rebuild-or-buy) | 15 min |
 | I don't know who to hire, or who to trust | [Who do I need right now?](who-do-i-need.md) | 2 min |
+| I need to find and check a contractor, hygienist, public adjuster or attorney | [Build your team](guides/build-your-team.md) | 15 min |
 | I'm about to hire a contractor, or the work has started | [Rebuilding and repairs](guides/rebuild.md) | 30 min |
 | The contractor found more damage | [When they find more damage](guides/rebuild.md#supplement) | 5 min |
 | My mortgage company is holding my insurance money | [When the bank holds your insurance money](guides/money-help-and-relief.md#when-the-bank-holds-your-insurance-money) | 10 min |
