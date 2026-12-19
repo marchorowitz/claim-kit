@@ -1218,6 +1218,8 @@ FEMA asks you to keep receipts for three years to show how you spent its money. 
 
 **Where to log it.** The Checks tab of the [money map](07-money-and-budget.md#the-money-map) has columns for who paid, every name on the check and what it pays for. Put "loan" or "grant" in the note. If you use the simpler [money tracker](../checklists/money-tracker.csv), the same details go in its source and description columns.
 
+You don't have to type deposits in by hand. A bank-feed service such as Tiller, or a budgeting app that exports to a spreadsheet, brings them in for you, and your AI tags them. See [Go digital in the first week](07-money-and-budget.md#go-digital-in-the-first-week) and [If you use Tiller](07-money-and-budget.md#if-you-use-tiller).
+
 Your tax professional will want this same list. What's taxable depends on who paid and what it was for ([income taxes](#income-taxes)).
 
 > Read my claim folder and my money map. List every payment I've received since the disaster: the date, the amount, who paid it, and what the letter or check stub says it was for. Flag any two payments that look like they cover the same cost, and anything FEMA, the SBA or a grant paid for that insurance has since paid for too. Don't guess what a payment was for. If the paperwork doesn't say, ask me.
