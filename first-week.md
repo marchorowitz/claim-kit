@@ -30,7 +30,7 @@ Hit a word you don't know? [Words you'll hear](words.md) explains them in plain 
 ## Days 4 to 7
 
 12. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
-13. **Register with FEMA and look for grants** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/04-understand-your-policy.md#renters)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
+13. **Register with FEMA and look for grants** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/if-you-rent.md)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
 14. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
 
 ## Don't do these yet

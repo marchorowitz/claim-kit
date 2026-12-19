@@ -68,7 +68,7 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | I haven't kept track of who said what | [Rebuild your contact log](#contact-log) | 1 hr |
 | I've never seen my full policy | [Request it in writing](templates/letters/01-request-certified-policy.md) | 10 min |
 | I don't understand the words they're using | [Words you'll hear](words.md) | Look up as needed |
-| I rent | [If you rent](guides/04-understand-your-policy.md#renters) | 10 min |
+| I rent | [If you rent](guides/if-you-rent.md) | 10 min |
 
 ## Lawsuits and whoever caused it
 

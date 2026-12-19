@@ -168,7 +168,7 @@ Hit a word you don't know? [Words you'll hear](words.md) explains them in plain 
 ## Days 4 to 7
 
 12. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
-13. **Register with FEMA and look for grants** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/04-understand-your-policy.md#renters)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
+13. **Register with FEMA and look for grants** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/if-you-rent.md)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
 14. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
 
 ## Don't do these yet
@@ -208,29 +208,30 @@ This file holds only the instructions and the first-week list. When the user nee
 7. The first 72 hours  https://theclaimkit.com/guides/03-first-72-hours.md
 8. Set up your claim file  https://theclaimkit.com/guides/05-organize-your-claim-file.md
 9. Understand your policy  https://theclaimkit.com/guides/04-understand-your-policy.md
-10. ALE: getting your living costs paid  https://theclaimkit.com/guides/06-ale.md
-11. Money help and relief  https://theclaimkit.com/guides/money-help-and-relief.md
-12. Money: budgeting through a claim  https://theclaimkit.com/guides/07-money-and-budget.md
-13. Build your team  https://theclaimkit.com/guides/build-your-team.md
-14. Smoke, water, mold and toxins in a standing home  https://theclaimkit.com/guides/10-smoke-water-and-mold.md
-15. The contents inventory  https://theclaimkit.com/guides/08-contents-inventory.md
-16. Working with your adjuster  https://theclaimkit.com/guides/09-working-with-your-adjuster.md
-17. Check the insurer's repair estimate  https://theclaimkit.com/guides/check-the-estimate.md
-18. Warning signs  https://theclaimkit.com/guides/warning-signs.md
-19. While the house sits empty  https://theclaimkit.com/guides/empty-house.md
-20. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
-21. Rebuilding and repairs  https://theclaimkit.com/guides/rebuild.md
-22. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
-23. State notes: Florida  https://theclaimkit.com/guides/state-notes/florida.md
-24. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
-25. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
-26. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
-27. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
-28. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
-29. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
-30. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
-31. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
-32. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
-33. Ask your mortgage company to let you handle the claim  https://theclaimkit.com/templates/letters/10-mortgage-let-me-handle-claim.md
-34. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
-35. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
+10. If you rent  https://theclaimkit.com/guides/if-you-rent.md
+11. ALE: getting your living costs paid  https://theclaimkit.com/guides/06-ale.md
+12. Money help and relief  https://theclaimkit.com/guides/money-help-and-relief.md
+13. Money: budgeting through a claim  https://theclaimkit.com/guides/07-money-and-budget.md
+14. Build your team  https://theclaimkit.com/guides/build-your-team.md
+15. Smoke, water, mold and toxins in a standing home  https://theclaimkit.com/guides/10-smoke-water-and-mold.md
+16. The contents inventory  https://theclaimkit.com/guides/08-contents-inventory.md
+17. Working with your adjuster  https://theclaimkit.com/guides/09-working-with-your-adjuster.md
+18. Check the insurer's repair estimate  https://theclaimkit.com/guides/check-the-estimate.md
+19. Warning signs  https://theclaimkit.com/guides/warning-signs.md
+20. While the house sits empty  https://theclaimkit.com/guides/empty-house.md
+21. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
+22. Rebuilding and repairs  https://theclaimkit.com/guides/rebuild.md
+23. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
+24. State notes: Florida  https://theclaimkit.com/guides/state-notes/florida.md
+25. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
+26. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
+27. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
+28. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
+29. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
+30. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
+31. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
+32. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
+33. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
+34. Ask your mortgage company to let you handle the claim  https://theclaimkit.com/templates/letters/10-mortgage-let-me-handle-claim.md
+35. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
+36. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md

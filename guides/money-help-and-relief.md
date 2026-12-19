@@ -145,7 +145,7 @@ The rate is low and the terms are long, so it can look like the obvious move. **
 - **211:** call 211 or visit [211.org](https://www.211.org) for local housing, food and cash assistance.
 - **Disaster Unemployment Assistance:** if the disaster cost you work and you don't qualify for regular unemployment, ask your state unemployment office.
 - **Free disaster legal help:** after major disasters, legal aid groups and volunteer lawyers offer free help with insurance, FEMA appeals, landlords and documents. Search "disaster legal services" and your state.
-- **Renters:** your landlord's insurance covers the building, not your things. Your renters policy covers your belongings and living costs. Ask your landlord in writing about rent, your lease and your deposit if the home can't be lived in.
+- **Renters:** your landlord's insurance covers the building, not your things. Your renters policy covers your belongings and living costs. Ask your landlord in writing about rent, your lease and your deposit if the home can't be lived in. See [If you rent](if-you-rent.md).
 - **Utilities and subscriptions:** pause or reduce service at a home you can't live in. Keep the minimum the property needs, such as water for landscaping or internet for an alarm.
 - **Stress and grief:** the Disaster Distress Helpline is free, 24 hours a day: 1-800-985-5990.
 - **If someone caused the disaster,** such as a utility company, you may have a separate legal claim for what insurance doesn't cover. Talk to an attorney, and keep records of every cost.

@@ -21,6 +21,7 @@ GUIDES = [  # (file, short title, phase, how long it takes)
     ("03-first-72-hours", "The first 72 hours", "First 72 hours", "Most of three days"),
     ("05-organize-your-claim-file", "Set up your claim file", "First 72 hours", "2–3 hours to set up, then 30 minutes a week"),
     ("04-understand-your-policy", "Understand your policy", "First month", "2–3 hours with your AI"),
+    ("if-you-rent", "If you rent", "First month", "10 minutes to read"),
     ("06-ale", "Living costs (ALE)", "First month", "2 hours to set up, then 2–4 hours a month"),
     ("money-help-and-relief", "Money help and relief", "First month", "A full day in total, one call at a time"),
     ("07-money-and-budget", "Money and budgeting", "First month", "2–3 hours to set up, then about an hour a week"),
@@ -40,6 +41,7 @@ GUIDE_BLURBS = {
     "03-first-72-hours": "What to do now that's hard to do later.",
     "04-understand-your-policy": "What the policy pays for: the house, your things, living costs, code upgrades.",
     "05-organize-your-claim-file": "Pick one cloud folder your AI can reach, then set up the trackers.",
+    "if-you-rent": "Who covers what when you rent: your landlord, your renters policy, your lease.",
     "06-ale": "Getting rent, meals and mileage paid.",
     "money-help-and-relief": "FEMA, mortgage pause, property tax, SBA loans and local aid.",
     "07-money-and-budget": "Your baseline, separate buckets, and a monthly money check.",
@@ -64,6 +66,7 @@ PHASES = [
     ]),
     ("First month", "Get money flowing and find out what you're dealing with.", [
         ("Learn what your policy pays for", "2–3 hrs", "guides/04-understand-your-policy.html"),
+        ("Renting? See who covers what", "10 min read", "guides/if-you-rent.html"),
         ("Get your living costs paid", "2 hrs, then monthly", "guides/06-ale.html"),
         ("Grants, FEMA, loans, mortgage and tax relief", "A full day, in pieces", "guides/money-help-and-relief.html"),
         ("Find out who you need on your team", "2 min, then weeks of calls", "who-do-i-need.html"),
