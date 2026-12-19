@@ -474,6 +474,12 @@ if(firstQ && KIT){{
   firstQ.parentNode.insertBefore(n, firstQ);
 }}
 document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){{ a.target='_blank'; a.rel='noopener'; }});
+document.querySelectorAll('article a[href$=".xlsx"], article a[href$=".csv"]').forEach(function(a){{
+  a.setAttribute('download',''); a.title='Downloads a spreadsheet to your computer';
+  if(a.closest('.cards')) return;
+  var s=document.createElement('span'); s.className='file-tag'; s.textContent='spreadsheet download';
+  a.insertAdjacentElement('afterend',s);
+}});
 document.querySelectorAll('article a[href^="mailto:"]').forEach(function(a){{
   var addr=a.getAttribute('href').slice(7).split('?')[0];
   if(a.textContent.indexOf('@')<0) return;

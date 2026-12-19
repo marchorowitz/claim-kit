@@ -194,3 +194,5 @@ footer.page-end{border-bottom:0}
 
 .quiz-copy{width:100%;margin-top:10px;font:inherit;font-size:14px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
 .quiz-copy[hidden]{display:none}
+
+.file-tag{margin:0 2px 0 6px;font-size:12px;font-weight:600;line-height:1.2;padding:2px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted);white-space:nowrap}
