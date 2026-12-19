@@ -250,13 +250,16 @@ def split_quotes(m):
     return "\n".join("<blockquote>%s</blockquote>" % p for p in paras)
 
 
+INSTAGRAM = 'https://www.instagram.com/theclaimkit/'
+
+
 def nav_html(prefix, current):
     out = ['<nav aria-label="Main">']
     for href, label in NAV:
         cur = ' aria-current="page"' if href == current else ""
         out.append('<a href="%s%s"%s>%s</a>' % (prefix, href, cur, label))
     out.append('<a href="%sabout.html#contact">Contact</a>' % prefix)
-    out.append('<a href="%s">GitHub</a></nav>' % REPO)
+    out.append('<a href="%s" target="_blank" rel="noopener">Instagram</a></nav>' % INSTAGRAM)
     return "".join(out)
 
 
@@ -463,7 +466,7 @@ PAGE = """<!doctype html>
 </main>
 <footer><div class="wrap">
   <span>Claim Kit · open source (<a href="{prefix}LICENSE.html">CC BY-SA 4.0</a>)</span>
-  <span><a href="https://docs.google.com/forms/d/e/1FAIpQLSeRukv-XNaCUmzDXPZAsbb9CWKe4EgpbKk9mJtFB0BznAeTNw/viewform" target="_blank" rel="noopener">Get updates</a> · <a href="{prefix}press.html">Press</a> · <a href="https://www.instagram.com/theclaimkit/" target="_blank" rel="noopener">Instagram</a> · <a href="{prefix}about.html">Maintained by Marc Horowitz</a> · Los Angeles</span>
+  <span><a href="https://docs.google.com/forms/d/e/1FAIpQLSeRukv-XNaCUmzDXPZAsbb9CWKe4EgpbKk9mJtFB0BznAeTNw/viewform" target="_blank" rel="noopener">Get updates</a> · <a href="{prefix}press.html">Press</a> · <a href="{repo}">GitHub</a> · <a href="{prefix}about.html">Maintained by Marc Horowitz</a> · Los Angeles</span>
 </div></footer>
 <script>
 var KIT={kitline};
