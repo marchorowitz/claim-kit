@@ -189,3 +189,5 @@ footer.page-end{border-bottom:0}
 .page-end .feedback{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
 .page-end .feedback strong{font-size:19px}
 .page-end .feedback p{color:var(--ink)}
+.copy-email{margin:0 2px 0 8px;font:inherit;font-size:13px;font-weight:600;line-height:1.2;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer;vertical-align:middle}
+.copy-email:hover{border-color:var(--accent);color:var(--accent)}

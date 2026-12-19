@@ -469,6 +469,15 @@ if(firstQ && KIT){{
   n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\\'t set anything up. For the full setup, see <a href="{prefix}set-up-your-ai.html">Set up your AI</a>.';
   firstQ.parentNode.insertBefore(n, firstQ);
 }}
+document.querySelectorAll('article a[href^="mailto:"]').forEach(function(a){{
+  var addr=a.getAttribute('href').slice(7).split('?')[0];
+  if(a.textContent.indexOf('@')<0) return;
+  var b=document.createElement('button'); b.type='button'; b.className='copy-email'; b.textContent='Copy'; b.setAttribute('aria-label','Copy '+addr);
+  b.addEventListener('click',function(){{
+    navigator.clipboard.writeText(addr).then(function(){{b.textContent='Copied'; setTimeout(function(){{b.textContent='Copy'}},1600)}},function(){{b.textContent='Select the address and copy it'}});
+  }});
+  a.insertAdjacentElement('afterend',b);
+}});
 document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){{
   q.classList.add('prompt');
   var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Paste this into your AI'; q.prepend(l);
