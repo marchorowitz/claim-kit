@@ -26,11 +26,11 @@ GUIDES = [  # (file, short title, phase, how long it takes)
     ("07-money-and-budget", "Money and budgeting", "First month", "2–3 hours to set up, then about an hour a week"),
     ("build-your-team", "Build your team", "First month", "Several weeks of calls and interviews"),
     ("10-smoke-water-and-mold", "Smoke, water, mold and toxins", "First month", "30 minutes to read. Testing and cleanup take months"),
-    ("08-contents-inventory", "The contents inventory", "Months 2–6", "Months. Half a day to a day per room to photograph, and the same again to list"),
-    ("09-working-with-your-adjuster", "Working with your adjuster", "Months 2–6", "30 minutes to read. The back-and-forth runs for months"),
-    ("check-the-estimate", "Check the insurer's repair estimate", "Months 2–6", "Half a day with your AI. Your own quotes take weeks"),
-    ("warning-signs", "Warning signs", "Months 2–6", "20 minutes to read, then 15 minutes a week"),
-    ("11-when-to-get-help", "When to get help", "Months 2–6", "30 minutes to read"),
+    ("08-contents-inventory", "The contents inventory", "The long middle", "Months. Half a day to a day per room to photograph, and the same again to list"),
+    ("09-working-with-your-adjuster", "Working with your adjuster", "The long middle", "30 minutes to read. The back-and-forth runs for months"),
+    ("check-the-estimate", "Check the insurer's repair estimate", "The long middle", "Half a day with your AI. Your own quotes take weeks"),
+    ("warning-signs", "Warning signs", "The long middle", "20 minutes to read, then 15 minutes a week"),
+    ("11-when-to-get-help", "When to get help", "The long middle", "30 minutes to read"),
 ]
 GUIDE_BLURBS = {
     "01-shopping-for-insurance": "Hazard maps, your home's age, and comparing quotes on what matters.",
@@ -65,7 +65,7 @@ PHASES = [
         ("Find out who you need on your team", "2 min, then weeks of calls", "who-do-i-need.html"),
         ("Test before anyone cleans", "30 min read", "guides/10-smoke-water-and-mold.html"),
     ]),
-    ("Months 2–6", "The long middle: the inventory, the estimate, and keeping things in writing.", [
+    ("The long middle", "Month two onward, often for years: the inventory, the estimate, and keeping things in writing.", [
         ("Build your contents inventory, one room at a time", "Months. A day or two per room", "guides/08-contents-inventory.html"),
         ("Check the insurer's repair estimate, line by line", "Half a day, then weeks of quotes", "guides/check-the-estimate.html"),
         ("Weekly check-in: deadlines, money, warning signs", "1 hr a week", "guides/warning-signs.html"),

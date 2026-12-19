@@ -4,6 +4,8 @@
 
 **Marc is in Los Angeles and available for interviews by phone, video or on camera.** Reach him at [hello@theclaimkit.com](mailto:hello@theclaimkit.com).
 
+The name is Claim Kit. The web address is [theclaimkit.com](https://theclaimkit.com/).
+
 ## The story
 
 On the night of January 7, 2025, Marc stayed behind and fought to save the family's house in Altadena. It's still standing. The family of five hasn't lived in it since, and has moved four times.
@@ -66,9 +68,11 @@ These are free to use with stories about Claim Kit. Please credit "Courtesy of M
 
 <figure style="margin:0 0 20px"><img src="assets/ash-bottle-rack.jpg" width="1200" height="901" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block" alt="A baby bottle drying rack covered in fine ash, inside a home that survived the Eaton Fire."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">A baby bottle rack inside a home that survived the Eaton Fire. <a href="assets/ash-bottle-rack.jpg">Open the full-size photo</a>.</figcaption></figure>
 
-<figure style="margin:0 0 20px"><img src="assets/press/claim-kit-home.png" width="2560" height="1600" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid var(--line)" alt="The Claim Kit homepage, with the headline: Your insurer has a claims team. Now you do too."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">The Claim Kit homepage. <a href="assets/press/claim-kit-home.png">Open the full-size image</a>.</figcaption></figure>
+<figure style="margin:0 0 20px"><img src="assets/og.png" width="1200" height="630" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid var(--line)" alt="Claim Kit title card: Your insurer has a claims team. Now you do too. theclaimkit.com"><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">Title card with the web address, for on-screen and web graphics. <a href="assets/og.png">Open the full-size image</a>.</figcaption></figure>
 
-<figure style="margin:0 0 20px"><img src="assets/press/claim-kit-roadmap.png" width="2560" height="1600" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid var(--line)" alt="The Claim Kit roadmap, showing a claim broken into steps with a time estimate on each."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">The roadmap: a claim broken into steps. <a href="assets/press/claim-kit-roadmap.png">Open the full-size image</a>.</figcaption></figure>
+<figure style="margin:0 0 20px"><img src="assets/press/claim-kit-home.png" width="2560" height="1696" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid var(--line)" alt="The Claim Kit homepage, with the headline: Your insurer has a claims team. Now you do too."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">The Claim Kit homepage. <a href="assets/press/claim-kit-home.png">Open the full-size image</a>.</figcaption></figure>
+
+<figure style="margin:0 0 20px"><img src="assets/press/claim-kit-roadmap.png" width="2560" height="1696" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;border:1px solid var(--line)" alt="The Claim Kit roadmap, showing a claim broken into steps with a time estimate on each."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">The roadmap: a claim broken into steps. <a href="assets/press/claim-kit-roadmap.png">Open the full-size image</a>.</figcaption></figure>
 
 ## Links
 

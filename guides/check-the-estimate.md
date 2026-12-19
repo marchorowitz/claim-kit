@@ -43,6 +43,16 @@ When something is missing, partial or underpriced, ask your adjuster to explain 
 
 Use the [re-inspection letter](../templates/letters/05-scope-reinspection.md). You don't need to assume bad faith, and you don't need to assume they're right. Ask, get the answer in writing, and keep going.
 
+## When they send a new version {#versions}
+
+Insurers revise estimates, sometimes many times. Each new one can add what you asked for and quietly drop something else.
+
+- **Save every version** with its date in the file name. Never replace an old one.
+- **Compare each new version with the last one** before you reply. Don't assume only the lines you asked about changed.
+- **Keep one running line per version** on your START HERE page: the date, the total, and what changed.
+
+> Here are the insurer's estimates dated [date] and [date]. Compare them line by line. List what was added, what was removed, and what changed in quantity or price. Show the change in the total, in overhead and profit, in depreciation and in what they'll pay now. Then check the new one against my open requests: which were fixed and which weren't. If you can't read a line, say so. Don't guess.
+
 ## Measured drawings and 3D scans {#drawings}
 
 If the work is extensive, such as gutting rooms or rebuilding, get the house properly measured before anything is torn out:
