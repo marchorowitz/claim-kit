@@ -34,7 +34,7 @@ Water damage comes with many disasters, and with fires too: fire hoses, sprinkle
 ## What helps for any hidden damage
 
 1. **Document before cleaning.** Photograph every room, including inside cabinets, the attic, the crawlspace, HVAC registers and filters, and any wet or stained areas.
-2. **Get independent testing.** A certified industrial hygienist (CIH) can sample for soot, char and ash, lead and other metals, asbestos, VOCs and mold. Ask your insurer in writing whether it'll pay for independent testing, and for post-cleaning clearance testing ([letter](../templates/letters/08-testing-and-clearance-request.md)). Budget for it: United Policyholders puts a basic smoke test, with sampling, lab work and a report, at [about $2,000 to $4,000](https://uphelp.org/claim-guidance-publications/smoke-and-ash-damage-from-a-wildfire/). A thorough test of a whole house can run higher, up to about $9,000. Get the price in writing first, and keep the invoice to submit.
+2. **Get independent testing.** A certified industrial hygienist (CIH) can sample for soot, char and ash, lead and other metals, asbestos, VOCs and mold. Your own hygienist is best. If you go along with the insurer's, stay involved, and test again yourself if you think something was missed. Ask your insurer in writing to pay for independent testing, and for clearance testing after cleaning ([letter](../templates/letters/08-testing-and-clearance-request.md)). Don't wait on the answer: be ready to pay for it yourself and ask to be paid back. Budget for it: United Policyholders puts a basic smoke test, with sampling, lab work and a report, at [about $2,000 to $4,000](https://uphelp.org/claim-guidance-publications/smoke-and-ash-damage-from-a-wildfire/). A thorough test of a whole house can run higher, up to about $9,000. Get the price in writing first, and keep the invoice to submit.
 3. **Get a house-wide read, and don't skimp.** This first round is the snapshot that proves how far the contamination went. It's expensive, and it's the evidence everything else rests on. You don't need samples from every room. A good hygienist picks the places that tell the story, which is why finding a good one matters ([how](build-your-team.md#cih)). Ask about:
     - **Floors, not just countertops.** Dust settles on floors and stays there. Counters get wiped, so a clean counter can hide a dirty house.
     - **Where it came in:** windows, doors, vents and the attic.
@@ -49,6 +49,43 @@ Water damage comes with many disasters, and with fires too: fire hoses, sprinkle
 9. **Bring in experts when the gap is big.** If your insurer's scope says "clean" and your tests say "remove," that's when an independent expert, a public adjuster or an attorney earns their fee. See [When to get help](11-when-to-get-help.md).
 10. **Check for new state laws, and when they start.** Some states have added smoke-damage rules for testing and living costs. California's take effect January 1, 2027, for wildfires from then on, and don't reach earlier fires. See [your state's rules](state-notes/).
 11. **Health questions go to doctors.** If you have young children or are pregnant, ask your doctor about blood lead testing. Anyone with breathing problems after water damage should mention possible mold exposure.
+
+### Watch the testing and the work {#watch-the-work}
+
+- **Be there when the insurer's people test,** and have your hygienist there if you can.
+- **Ask for clear viewing windows in the containment walls,** so you can see the work without going in.
+- **Check in regularly during demolition and cleaning.** Be friendly and useful: answer questions, point things out, take notes and photos.
+- **Have your own hygienist do the clearance test** if you possibly can.
+
+It's a lot of work. Do what you can.
+
+### What to ask about testing for {#what-to-test}
+
+Your hygienist decides what fits your house. Use this as a list of questions, not a test order.
+
+| What happened | Ask about |
+| --- | --- |
+| A wildfire that burned buildings and cars, not just brush | Soot, char and ash. Lead, which has federal limits for dust in homes. Other metals. Asbestos, if older buildings burned nearby |
+| Water inside: a burst pipe, sprinklers, firefighting, an opening in the roof | Moisture readings in walls and floors. Mold, if anything stayed wet for more than a day or two |
+| A flood from outside | Moisture and mold, plus what floodwater carries: sewage, bacteria, fuel and chemicals |
+| Any repair that cuts into an older home | Asbestos and lead paint in the materials being disturbed, before the work starts |
+
+**Test the house, not every belonging.** See [If your home is still standing](08-contents-inventory.md#standing-home).
+
+## If your hygienist and the insurer's disagree {#two-reports}
+
+It happens a lot. Yours says remove and theirs says clean, or theirs finds nothing at all.
+
+- **Get their whole report in writing:** the raw lab data, a map of where every sample was taken, photos of the sampling, the methods, the chain-of-custody forms, and the standard they compared the results to.
+- **Have your hygienist explain in writing why their findings differ.** This is a scientific opinion, and it carries weight when it comes from a well-regarded CIH. Ask neighbors and survivor groups who they'd recommend.
+- **Use your AI to find the weak spots.** Results over the limit that the report still calls clean. Contamination blamed on "pre-existing conditions" when nobody tested before the disaster.
+- **Look for the usual reasons the two differ.** Samples taken after the surface was cleaned. Countertops tested and floors skipped. Too few samples. No samples from the attic, the ducts or inside walls. A different threshold. Results called "background" with nothing to compare them to.
+- **Ask for the two hygienists to walk the house together,** or at least talk. Sometimes that settles it.
+- **Send your adjuster both reports and your hygienist's written opinion,** and ask which policy language supports the insurer's scope.
+- **Nothing gets cleaned until it's settled.** Ask in writing for living costs to continue until it is.
+- **Still stuck?** See [They said no. Now what?](11-when-to-get-help.md#ladder)
+
+> Here are two testing reports for my house, one from my hygienist and one from the insurer's. Make a table comparing them: where each one sampled, when, the method, the lab, the threshold used and the results. List every place they disagree and the likely reason. Then list questions for each hygienist. Don't interpret health risk.
 
 ## Prompts to paste
 

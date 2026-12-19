@@ -217,18 +217,20 @@ This file holds only the instructions and the first-week list. When the user nee
 16. Working with your adjuster  https://theclaimkit.com/guides/09-working-with-your-adjuster.md
 17. Check the insurer's repair estimate  https://theclaimkit.com/guides/check-the-estimate.md
 18. Warning signs  https://theclaimkit.com/guides/warning-signs.md
-19. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
-20. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
-21. State notes: Florida  https://theclaimkit.com/guides/state-notes/florida.md
-22. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
-23. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
-24. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
-25. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
-26. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
-27. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
-28. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
-29. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
-30. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
-31. Ask your mortgage company to let you handle the claim  https://theclaimkit.com/templates/letters/10-mortgage-let-me-handle-claim.md
-32. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
-33. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
+19. While the house sits empty  https://theclaimkit.com/guides/empty-house.md
+20. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
+21. Rebuilding and repairs  https://theclaimkit.com/guides/rebuild.md
+22. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
+23. State notes: Florida  https://theclaimkit.com/guides/state-notes/florida.md
+24. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
+25. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
+26. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
+27. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
+28. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
+29. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
+30. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
+31. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
+32. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
+33. Ask your mortgage company to let you handle the claim  https://theclaimkit.com/templates/letters/10-mortgage-let-me-handle-claim.md
+34. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
+35. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md

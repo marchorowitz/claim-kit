@@ -20,7 +20,7 @@ Treat a group chat as semi-public. Don't post anything you wouldn't want your in
 
 1. **Know who each person works for.** The insurer's adjuster, the insurer's hygienist and the insurer's preferred cleaning company all work for the insurer. Be polite, cooperate, and get copies of everything they produce. For anything that matters, **get your own independent expert too.**
 2. **The company that cleans never tests its own work.** Clearance testing is done by an independent tester who has no stake in the answer.
-3. **Ask the insurer, in writing, to pay before you hire.** Independent testing and expert fees are often reimbursed, but not always, and it can take a fight. Ask first ([letter](../templates/letters/08-testing-and-clearance-request.md)), keep every invoice, and submit them.
+3. **Ask the insurer, in writing, to pay. Then be ready to pay it yourself.** Independent testing and expert fees are often reimbursed, but not always, and it can take a fight. Ask ([letter](../templates/letters/08-testing-and-clearance-request.md)), but don't hold up the work waiting for a yes. Keep every invoice and submit them.
 4. **Interview at least two or three for every role.** Use the questions below and write down the answers ([interview log](../checklists/team-interview-log.csv)). Your AI can turn your notes into a side-by-side comparison.
 
 ## Who's who, and when to call them
@@ -69,6 +69,8 @@ A listing in a directory isn't an endorsement. Always check the license yourself
 ## Questions by role
 
 ### Industrial hygienist (IH or CIH) {#cih}
+
+Your own hygienist is best. You can work with the one the insurer sends, but stay involved, and test again yourself if you think something was missed. Ask to be reimbursed either way. Some hygienists work remotely: they write the sampling plan, and a local testing company collects the samples and sends them to the lab. A site visit is better when you can get one.
 
 - Are you a certified industrial hygienist, or working under one who signs the report?
 - What will you test for, and why those things? What won't you test for?

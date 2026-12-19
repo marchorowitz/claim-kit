@@ -21,6 +21,21 @@ Claim Kit helps you do a lot yourself. Some situations need a professional. Know
 | **State department of insurance** | Takes complaints about how a claim is handled; free | Free |
 | **Nonprofits** | Free guidance and community support. [United Policyholders](https://uphelp.org) runs "Roadmap to Recovery" programs after disasters | Free |
 
+## They said no. Now what? {#ladder}
+
+Work up one step at a time. Each step builds the record for the next one. Your [deadline to sue](#deadline-to-sue) keeps running the whole time, so know that date before you start.
+
+1. **Get the no in writing,** with the policy language it rests on ([letter](../templates/letters/02-request-written-explanation.md)).
+2. **Answer it with evidence, and a date.** Photos, test results, your contractor's estimate, the building department's requirements. Ask for a re-inspection if the dispute is about the house ([letter](../templates/letters/05-scope-reinspection.md)).
+3. **Go up a level.** Ask for the supervisor or claims manager, and send a [one-page summary](09-working-with-your-adjuster.md#expect-your-adjuster-to-change) with your open requests and their dates.
+4. **File a complaint with your state's department of insurance.** It's free and done online, and the insurer has to answer the regulator. It may not settle the dollar amount, but it creates a record and often gets a stalled claim moving. Try hard to work it out with the insurer first. After a complaint, the insurer may handle your claim more formally and bring in its lawyers. See [your state's rules](state-notes/).
+5. **Ask about mediation, or appraisal** if the fight is only about the amount. See [Appraisal](#appraisal). If you and the insurer are far apart, talk to a public adjuster or an attorney before you choose either one.
+6. **Bring in a public adjuster or an attorney.** See [Build your team](build-your-team.md#public-adjuster).
+
+**Go straight to step 6** if you've had a starred [warning sign](warning-signs.md), your deadline to sue is within a few months, or you're being pushed to sign a release.
+
+> Using my communications log and the insurer's letters, write a complaint to my state's department of insurance. Facts and dates only: what happened, what I asked for and when, what the insurer answered or didn't, and what I'm asking for. One page, plus a list of attachments. No adjectives.
+
 ## The deadline to sue, and tolling agreements {#deadline-to-sue}
 
 Your policy sets a deadline for suing the insurer. Look for "suit against us" or "legal action against us." It can be as short as one year from the loss. Some states give you longer after a declared disaster, and some have shortened it in recent years. Check [your state's rules](state-notes/). Miss it and you can lose the right to sue, even if the claim is still open and everyone is being friendly.
@@ -32,6 +47,18 @@ Three things to know:
 - **It has to be in writing and signed.** An adjuster saying "don't worry about the deadline" on the phone protects nothing.
 
 **Talk to a policyholder attorney about this, months before the deadline.** They can tell you your real date, ask the insurer for a tolling agreement, and check its wording: which claims it covers, when it starts, and how it ends. If the insurer won't sign one, the attorney can file in time.
+
+## If someone caused the disaster {#who-caused-it}
+
+Sometimes a disaster has someone behind it: a utility, a company, a contractor. A claim against them is separate from your insurance claim, with its own lawyers, its own deadlines and its own timeline.
+
+- **It can cover what your insurance didn't.** That's the reason people pursue it.
+- **Choose the law firm slowly.** After a disaster, firms advertise hard and some of them are predatory. Ask neighbors and survivor groups who they trust, interview more than one, and check each attorney with your state bar.
+- **Ask about the fee** before you sign: the percentage, who pays the costs, who will actually handle your file, and whether you can leave.
+- **Have an attorney read any offer from the company at fault before you accept it.** Direct payment programs can come with deadlines, and accepting one can mean signing away the right to sue.
+- **Your claim file does double duty.** The same photos, test results, receipts and logs serve both claims. Keep them complete.
+- **Be careful what you put in writing.** Emails, texts and posts can end up as evidence in court.
+- **Keep what your lawyers tell you private,** including in group chats and on social media.
 
 ## Before you sign a release or cash a "final" check {#release}
 

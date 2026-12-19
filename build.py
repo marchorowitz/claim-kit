@@ -30,7 +30,9 @@ GUIDES = [  # (file, short title, phase, how long it takes)
     ("09-working-with-your-adjuster", "Working with your adjuster", "The long middle", "30 minutes to read. The back-and-forth runs for months"),
     ("check-the-estimate", "Check the insurer's repair estimate", "The long middle", "Half a day with your AI. Your own quotes take weeks"),
     ("warning-signs", "Warning signs", "The long middle", "20 minutes to read, then 15 minutes a week"),
+    ("empty-house", "While the house sits empty", "The long middle", "15 minutes to read, then a visit every week or two"),
     ("11-when-to-get-help", "When to get help", "The long middle", "30 minutes to read"),
+    ("rebuild", "Rebuilding and repairs", "Rebuild or return", "30 minutes to read. The work takes months or years"),
 ]
 GUIDE_BLURBS = {
     "01-shopping-for-insurance": "Hazard maps, your home's age, and comparing quotes on what matters.",
@@ -48,6 +50,8 @@ GUIDE_BLURBS = {
     "10-smoke-water-and-mold": "Hidden damage: testing, drying and clearance.",
     "warning-signs": "Spot a claim going off the rails, and what to do about it.",
     "11-when-to-get-help": "Public adjusters, attorneys, experts and free help.",
+    "empty-house": "Vacancy rules, security and upkeep while nobody lives there.",
+    "rebuild": "Permits, the contract, payments and what to do when more damage turns up.",
 }
 # The roadmap: (phase, one-line summary, [(task, time, link)])
 PHASES = [
@@ -70,10 +74,12 @@ PHASES = [
         ("Check the insurer's repair estimate, line by line", "Half a day, then weeks of quotes", "guides/check-the-estimate.html"),
         ("Weekly check-in: deadlines, money, warning signs", "1 hr a week", "guides/warning-signs.html"),
         ("Weekly receipts, monthly money check", "1–2 hrs a week", "guides/07-money-and-budget.html"),
+        ("Keep the empty house insured and secure", "15 min read, then regular visits", "guides/empty-house.html"),
         ("Know when to bring in a pro", "30 min read", "guides/11-when-to-get-help.html"),
     ]),
     ("Rebuild or return", "Getting the work done right, and getting paid in full for it.", [
         ("Get your own repair estimate", "3–6 weeks", "guides/build-your-team.html#contractor"),
+        ("Plan the work: permits, the contract, payments", "30 min read", "guides/rebuild.html"),
         ("Ask for code upgrades", "1–2 hrs", "templates/letters/07-code-upgrade-request.html"),
         ("Collect the depreciation they held back", "2 hrs, per batch", "guides/04-understand-your-policy.html#depreciation"),
         ("Get your mortgage company to release the money", "1 hr, then many follow-ups", "guides/money-help-and-relief.html#your-mortgage"),
@@ -245,6 +251,7 @@ def nav_html(prefix, current):
     for href, label in NAV:
         cur = ' aria-current="page"' if href == current else ""
         out.append('<a href="%s%s"%s>%s</a>' % (prefix, href, cur, label))
+    out.append('<a href="%sabout.html#contact">Contact</a>' % prefix)
     out.append('<a href="%s">GitHub</a></nav>' % REPO)
     return "".join(out)
 
@@ -464,7 +471,7 @@ if(firstQ && KIT){{
 }}
 document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){{
   q.classList.add('prompt');
-  var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
+  var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Paste this into your AI'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';
   b.addEventListener('click',function(){{
     var t=Array.from(q.querySelectorAll('p')).map(function(p){{return p.innerText}}).join('\\n\\n');

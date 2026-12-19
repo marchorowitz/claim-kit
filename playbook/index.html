@@ -32,7 +32,7 @@
 </div></div>
 <header><div class="wrap nav">
   <a class="brand" href="../index.html"><svg width="30" height="30" viewBox="0 0 76 76" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 32L38 10l27 22" stroke="currentColor" stroke-width="8"/><path d="M21 47h34" stroke="currentColor" stroke-width="8"/><path d="M21 63h34" stroke="var(--accent)" stroke-width="8"/></svg>claim kit</a>
-  <nav aria-label="Main"><a href="../index.html">Home</a><a href="../roadmap.html">Roadmap</a><a href="../guides/index.html">Guides</a><a href="../tools.html" aria-current="page">Tools</a><a href="../set-up-your-ai.html">Set up your AI</a><a href="../about.html">About</a><a href="https://github.com/marchorowitz/claim-kit" target="_blank" rel="noopener">GitHub</a></nav>
+  <nav aria-label="Main"><a href="../index.html">Home</a><a href="../roadmap.html">Roadmap</a><a href="../guides/index.html">Guides</a><a href="../tools.html" aria-current="page">Tools</a><a href="../set-up-your-ai.html">Set up your AI</a><a href="../about.html">About</a><a href="../about.html#contact">Contact</a><a href="https://github.com/marchorowitz/claim-kit" target="_blank" rel="noopener">GitHub</a></nav>
 </div></header>
 <main class="wrap layout solo" id="main">
 
@@ -101,7 +101,7 @@ if(firstQ && KIT){
 }
 document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){
   q.classList.add('prompt');
-  var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
+  var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Paste this into your AI'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';
   b.addEventListener('click',function(){
     var t=Array.from(q.querySelectorAll('p')).map(function(p){return p.innerText}).join('\n\n');

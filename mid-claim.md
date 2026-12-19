@@ -10,13 +10,20 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | I got a reservation of rights letter, or they want an examination under oath | [What they mean](guides/warning-signs.md#reservation-of-rights) | Today |
 | My living costs are being cut off or are about to run out | [Living costs (ALE)](guides/06-ale.md) | 30 min |
 | The insurer has gone quiet, or keeps saying no without reasons | [Warning signs](guides/warning-signs.md) | 15 min |
+| They've said no and I don't know what to try next | [They said no. Now what?](guides/11-when-to-get-help.md#ladder) | 10 min |
+| A company or a utility caused this | [If someone caused the disaster](guides/11-when-to-get-help.md#who-caused-it) | 5 min |
 | They say it's wear and tear, or that it was already there | [If they say it's wear and tear](guides/check-the-estimate.md#wear-and-tear) | 10 min |
 | My adjuster changed again | [Expect your adjuster to change](guides/09-working-with-your-adjuster.md#expect-your-adjuster-to-change) | 5 min |
 | They want to "just clean it," or nobody independent has tested | [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md) | 30 min |
+| My hygienist and the insurer's disagree | [If the two reports disagree](guides/10-smoke-water-and-mold.md#two-reports) | 10 min |
+| My belongings are still in a contaminated house | [If your home is still standing](guides/08-contents-inventory.md#standing-home) | 15 min |
 | Rebuilding will cost more than my coverage | [Your real limit, and what to do about a gap](guides/04-understand-your-policy.md#your-real-limit-may-be-bigger-than-the-number-on-page-one) | 20 min |
 | I'm deciding whether to rebuild, buy elsewhere or sell | [Rebuild, buy elsewhere or sell](guides/04-understand-your-policy.md#rebuild-or-buy) | 15 min |
 | I'm thinking about a disaster loan | [SBA loans: read this before you sign](guides/money-help-and-relief.md#sba-disaster-loans) | 10 min |
 | My mortgage company is holding my insurance money | [When the bank holds your insurance money](guides/money-help-and-relief.md#when-the-bank-holds-your-insurance-money) | 10 min |
+| The house is sitting empty | [While the house sits empty](guides/empty-house.md) | 15 min |
+| I'm about to hire a contractor, or the work has started | [Rebuilding and repairs](guides/rebuild.md) | 30 min |
+| The contractor found more damage | [When they find more damage](guides/rebuild.md#supplement) | 5 min |
 | Their estimate looks low, or you can't tell what's in it | [Check the insurer's repair estimate](guides/check-the-estimate.md) | Half a day |
 | They sent a new estimate and I can't tell what changed | [When they send a new version](guides/check-the-estimate.md#versions) | 10 min |
 | We agree it's covered, but not on the amount | [Appraisal](guides/11-when-to-get-help.md#appraisal) | 10 min |

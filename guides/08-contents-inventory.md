@@ -2,6 +2,8 @@
 
 For a total or near-total loss, insurers usually want a list of everything you owned: what it was, how old, what condition it was in, and what it costs to replace. For a whole house, that can be thousands of lines. It's the part that breaks people. AI makes it far less painful.
 
+**House still standing?** Read [If your home is still standing](#standing-home) first.
+
 **Start from the workbook: [contents-inventory.xlsx](../checklists/contents-inventory.xlsx).** It works in Google Sheets (upload it to Google Drive and open it), Excel and Numbers. It has a cover page, an inventory with a photo beside every item, totals by room, and the depreciation math built in. It's laid out the way professional adjusters' reports are, so it reads as serious from page one.
 
 ## How to build it
@@ -14,6 +16,44 @@ For a total or near-total loss, insurers usually want a list of everything you o
 6. **Let your AI place the photos.** See the next section. You shouldn't be inserting pictures one by one.
 7. **Ask whether you can use your own format.** Many insurers accept your own spreadsheet. Some states require them to.
 8. **Ask about an advance or a "no-itemization" payment** for contents, especially after a declared disaster. Some states require insurers to offer one. See [your state's rules](state-notes/).
+
+## If your home is still standing {#standing-home}
+
+When the house survives, your belongings are still inside it, and so is whatever the disaster left on them. This part of a claim is slow, and it goes back and forth. Stay in it. It's the only way you get paid for what you lost.
+
+**Keep everything until the contents part of your claim is settled**
+
+- **Don't throw things out,** even things you're sure are ruined. The insurer may want to look at an item or ask about it.
+- **Food and perishables are the exception.** Photograph them and list them before they go.
+- **After a flood, wet things grow mold fast.** Photograph and list them, keep a cut sample of carpet, flooring and fabric, and ask your adjuster in writing before you haul the rest out. If nobody can come quickly, move ruined things outside rather than throwing them away.
+
+**Expect your things to leave the house**
+
+- **They'll usually have to come out** for the cleanup or the repairs.
+- **Storage on your own property is best,** such as a rented storage container in the driveway. You can get to your things, and so can anyone who needs to see them. A container on the street may need a permit, so check with your city.
+- **Insurers usually pay for packing and storage.** Ask yours in writing to confirm it, and which coverage it's charged to.
+
+**Do the inventory as things are packed, not after**
+
+- **Once it's boxed, it's very hard to unpack it all and photograph it.** Photograph each item on its way into the box ([how to shoot it](#photos-let-your-ai-do-it-in-one-pass)).
+- **Number every box and label it by room,** if you can. Put the box number on the item's row in the inventory.
+- **If you do it yourself, wear proper protection.** You're probably the most reliable person for the job. See [Getting the photos when the house isn't safe](#getting-the-photos-when-the-house-isnt-safe).
+
+**If you use a pack-out company**
+
+- **A good one packs neatly and labels the boxes.** Many will also make an inventory.
+- **Their list is a start, not a finish.** They don't know your things. For an ordinary household it can be good enough to build on. For art, antiques, heirlooms or designer clothing, do those yourself or stand beside them while they do it.
+- **They usually won't price or age anything.** That part is yours. Put their list into the [workbook](../checklists/contents-inventory.xlsx) and work through it in chunks. It's a marathon, not a sprint.
+
+**Clean it or replace it?**
+
+- **Ask your own hygienist,** not the insurer's, whether your things can be cleaned. They'll go by the test results for the house.
+- **You'll generally need test results that show contamination** above the limits your hygienist uses. That's why the first round of testing on the house is worth doing well ([how](10-smoke-water-and-mold.md)).
+- **Soft and porous things are the hardest to clean:** mattresses, upholstery, bedding, rugs, clothing. In a contaminated house they often end up on the replace list. Food does too.
+- **It's case by case.** If you aren't comfortable with something coming back into your home after cleaning, put it on the inventory and say why.
+- **Don't test your belongings one by one unless you have to.** There's no clear place to stop. If your things were in the house and the house tested dirty, your hygienist can speak to the contents from those results.
+
+Valuable pieces that can be restored are their own case. See [Things that survived](#things-that-survived-art-rare-books-instruments-heirlooms).
 
 ## Rather use a dedicated tool? {#tools}
 

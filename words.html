@@ -32,7 +32,7 @@
 </div></div>
 <header><div class="wrap nav">
   <a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 76 76" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 32L38 10l27 22" stroke="currentColor" stroke-width="8"/><path d="M21 47h34" stroke="currentColor" stroke-width="8"/><path d="M21 63h34" stroke="var(--accent)" stroke-width="8"/></svg>claim kit</a>
-  <nav aria-label="Main"><a href="index.html">Home</a><a href="roadmap.html">Roadmap</a><a href="guides/index.html">Guides</a><a href="tools.html" aria-current="page">Tools</a><a href="set-up-your-ai.html">Set up your AI</a><a href="about.html">About</a><a href="https://github.com/marchorowitz/claim-kit" target="_blank" rel="noopener">GitHub</a></nav>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="roadmap.html">Roadmap</a><a href="guides/index.html">Guides</a><a href="tools.html" aria-current="page">Tools</a><a href="set-up-your-ai.html">Set up your AI</a><a href="about.html">About</a><a href="about.html#contact">Contact</a><a href="https://github.com/marchorowitz/claim-kit" target="_blank" rel="noopener">GitHub</a></nav>
 </div></header>
 <main class="wrap layout solo" id="main">
 
@@ -77,7 +77,7 @@
 <li><strong>Loss of rent or business income.</strong> Pays for income you lose because the damage keeps you from renting the place out or running a business there. Separate from ALE.</li>
 <li><strong>Scope.</strong> The insurer's written list of what it agrees to repair, clean or replace.</li>
 <li><strong>Estimate, and Xactimate.</strong> The priced repair list. Xactimate is the software most insurers use to write it. <a href="guides/check-the-estimate.html">Check the estimate</a>.</li>
-<li><strong>Supplement.</strong> A request for more money for damage or costs found after the first estimate, often during repairs.</li>
+<li><strong>Supplement.</strong> A request for more money for damage or costs found after the first estimate, often during repairs. <a href="guides/rebuild.html#supplement">More</a>.</li>
 <li><strong>Undisputed amount.</strong> The part both sides agree on. You can ask for it to be paid now while you argue about the rest.</li>
 <li><strong>Mortgagee.</strong> Your mortgage lender, as it's named on your policy. The insurer usually puts the lender's name on checks for damage to the house, so the lender has to sign them too. It usually isn't on checks for your belongings, ALE or lost rent. <a href="first-week.html#other-things-to-consider">More</a>.</li>
 <li><strong>Loss draft department.</strong> The team at your mortgage lender that handles insurance checks for the house. It usually holds the money and pays it out in stages as the repairs get done. Ask for its process in writing. <a href="guides/money-help-and-relief.html#your-mortgage">More</a>.</li>
@@ -134,7 +134,7 @@ if(firstQ && KIT){
 }
 document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){
   q.classList.add('prompt');
-  var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Prompt'; q.prepend(l);
+  var l=document.createElement('span'); l.className='prompt-label'; l.textContent='Paste this into your AI'; q.prepend(l);
   var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';
   b.addEventListener('click',function(){
     var t=Array.from(q.querySelectorAll('p')).map(function(p){return p.innerText}).join('\n\n');

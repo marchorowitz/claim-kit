@@ -24,7 +24,9 @@ If you are an AI assistant helping someone with a claim, read the instructions f
 - [Working with your adjuster](https://theclaimkit.com/guides/09-working-with-your-adjuster.md): Everything in writing, and calm answers to common moves.
 - [Check the insurer's repair estimate](https://theclaimkit.com/guides/check-the-estimate.md): Wrong measurements, missing walls and low prices: how to find them and push back.
 - [Warning signs](https://theclaimkit.com/guides/warning-signs.md): Spot a claim going off the rails, and what to do about it.
+- [While the house sits empty](https://theclaimkit.com/guides/empty-house.md): Vacancy rules, security and upkeep while nobody lives there.
 - [When to get help](https://theclaimkit.com/guides/11-when-to-get-help.md): Public adjusters, attorneys, experts and free help.
+- [Rebuilding and repairs](https://theclaimkit.com/guides/rebuild.md): Permits, the contract, payments and what to do when more damage turns up.
 
 ## More
 - [Letter templates](https://theclaimkit.com/templates/letters/index.html): Policy requests, ALE cover letter, re-inspection, call recap, testing and clearance, code upgrades, mortgage release.

@@ -30,21 +30,23 @@ the address beside the section you need. Never guess at a section you could not 
 16. Working with your adjuster  https://theclaimkit.com/guides/09-working-with-your-adjuster.md
 17. Check the insurer's repair estimate  https://theclaimkit.com/guides/check-the-estimate.md
 18. Warning signs  https://theclaimkit.com/guides/warning-signs.md
-19. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
-20. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
-21. State notes: Florida  https://theclaimkit.com/guides/state-notes/florida.md
-22. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
-23. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
-24. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
-25. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
-26. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
-27. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
-28. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
-29. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
-30. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
-31. Ask your mortgage company to let you handle the claim  https://theclaimkit.com/templates/letters/10-mortgage-let-me-handle-claim.md
-32. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
-33. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
+19. While the house sits empty  https://theclaimkit.com/guides/empty-house.md
+20. When to get help, and from whom  https://theclaimkit.com/guides/11-when-to-get-help.md
+21. Rebuilding and repairs  https://theclaimkit.com/guides/rebuild.md
+22. State notes: California  https://theclaimkit.com/guides/state-notes/california.md
+23. State notes: Florida  https://theclaimkit.com/guides/state-notes/florida.md
+24. Request a certified copy of your policy  https://theclaimkit.com/templates/letters/01-request-certified-policy.md
+25. Ask for a written explanation of a denial or partial payment  https://theclaimkit.com/templates/letters/02-request-written-explanation.md
+26. Ask for more time on the contents inventory  https://theclaimkit.com/templates/letters/03-contents-inventory-extension.md
+27. ALE submission cover letter  https://theclaimkit.com/templates/letters/04-ale-submission-cover.md
+28. Ask for a re-inspection or scope change  https://theclaimkit.com/templates/letters/05-scope-reinspection.md
+29. Same-day recap after a phone call  https://theclaimkit.com/templates/letters/06-call-recap.md
+30. Ask for code upgrade (ordinance or law) coverage  https://theclaimkit.com/templates/letters/07-code-upgrade-request.md
+31. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
+32. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
+33. Ask your mortgage company to let you handle the claim  https://theclaimkit.com/templates/letters/10-mortgage-let-me-handle-claim.md
+34. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
+35. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
 ======================================================================
 
 ======================================================================
@@ -254,13 +256,20 @@ You don't need to start over. Find the line that sounds like you and go there. I
 | I got a reservation of rights letter, or they want an examination under oath | [What they mean](guides/warning-signs.md#reservation-of-rights) | Today |
 | My living costs are being cut off or are about to run out | [Living costs (ALE)](guides/06-ale.md) | 30 min |
 | The insurer has gone quiet, or keeps saying no without reasons | [Warning signs](guides/warning-signs.md) | 15 min |
+| They've said no and I don't know what to try next | [They said no. Now what?](guides/11-when-to-get-help.md#ladder) | 10 min |
+| A company or a utility caused this | [If someone caused the disaster](guides/11-when-to-get-help.md#who-caused-it) | 5 min |
 | They say it's wear and tear, or that it was already there | [If they say it's wear and tear](guides/check-the-estimate.md#wear-and-tear) | 10 min |
 | My adjuster changed again | [Expect your adjuster to change](guides/09-working-with-your-adjuster.md#expect-your-adjuster-to-change) | 5 min |
 | They want to "just clean it," or nobody independent has tested | [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md) | 30 min |
+| My hygienist and the insurer's disagree | [If the two reports disagree](guides/10-smoke-water-and-mold.md#two-reports) | 10 min |
+| My belongings are still in a contaminated house | [If your home is still standing](guides/08-contents-inventory.md#standing-home) | 15 min |
 | Rebuilding will cost more than my coverage | [Your real limit, and what to do about a gap](guides/04-understand-your-policy.md#your-real-limit-may-be-bigger-than-the-number-on-page-one) | 20 min |
 | I'm deciding whether to rebuild, buy elsewhere or sell | [Rebuild, buy elsewhere or sell](guides/04-understand-your-policy.md#rebuild-or-buy) | 15 min |
 | I'm thinking about a disaster loan | [SBA loans: read this before you sign](guides/money-help-and-relief.md#sba-disaster-loans) | 10 min |
 | My mortgage company is holding my insurance money | [When the bank holds your insurance money](guides/money-help-and-relief.md#when-the-bank-holds-your-insurance-money) | 10 min |
+| The house is sitting empty | [While the house sits empty](guides/empty-house.md) | 15 min |
+| I'm about to hire a contractor, or the work has started | [Rebuilding and repairs](guides/rebuild.md) | 30 min |
+| The contractor found more damage | [When they find more damage](guides/rebuild.md#supplement) | 5 min |
 | Their estimate looks low, or you can't tell what's in it | [Check the insurer's repair estimate](guides/check-the-estimate.md) | Half a day |
 | They sent a new estimate and I can't tell what changed | [When they send a new version](guides/check-the-estimate.md#versions) | 10 min |
 | We agree it's covered, but not on the amount | [Appraisal](guides/11-when-to-get-help.md#appraisal) | 10 min |
@@ -411,7 +420,7 @@ A claim comes with its own language, and nobody stops to explain it. Here's what
 - **Loss of rent or business income.** Pays for income you lose because the damage keeps you from renting the place out or running a business there. Separate from ALE.
 - **Scope.** The insurer's written list of what it agrees to repair, clean or replace.
 - **Estimate, and Xactimate.** The priced repair list. Xactimate is the software most insurers use to write it. [Check the estimate](guides/check-the-estimate.md).
-- **Supplement.** A request for more money for damage or costs found after the first estimate, often during repairs.
+- **Supplement.** A request for more money for damage or costs found after the first estimate, often during repairs. [More](guides/rebuild.md#supplement).
 - **Undisputed amount.** The part both sides agree on. You can ask for it to be paid now while you argue about the rest.
 - **Mortgagee.** Your mortgage lender, as it's named on your policy. The insurer usually puts the lender's name on checks for damage to the house, so the lender has to sign them too. It usually isn't on checks for your belongings, ALE or lost rent. [More](first-week.md#other-things-to-consider).
 - **Loss draft department.** The team at your mortgage lender that handles insurance checks for the house. It usually holds the money and pays it out in stages as the repairs get done. Ask for its process in writing. [More](guides/money-help-and-relief.md#your-mortgage).
@@ -1275,7 +1284,7 @@ Treat a group chat as semi-public. Don't post anything you wouldn't want your in
 
 1. **Know who each person works for.** The insurer's adjuster, the insurer's hygienist and the insurer's preferred cleaning company all work for the insurer. Be polite, cooperate, and get copies of everything they produce. For anything that matters, **get your own independent expert too.**
 2. **The company that cleans never tests its own work.** Clearance testing is done by an independent tester who has no stake in the answer.
-3. **Ask the insurer, in writing, to pay before you hire.** Independent testing and expert fees are often reimbursed, but not always, and it can take a fight. Ask first ([letter](../templates/letters/08-testing-and-clearance-request.md)), keep every invoice, and submit them.
+3. **Ask the insurer, in writing, to pay. Then be ready to pay it yourself.** Independent testing and expert fees are often reimbursed, but not always, and it can take a fight. Ask ([letter](../templates/letters/08-testing-and-clearance-request.md)), but don't hold up the work waiting for a yes. Keep every invoice and submit them.
 4. **Interview at least two or three for every role.** Use the questions below and write down the answers ([interview log](../checklists/team-interview-log.csv)). Your AI can turn your notes into a side-by-side comparison.
 
 ## Who's who, and when to call them
@@ -1324,6 +1333,8 @@ A listing in a directory isn't an endorsement. Always check the license yourself
 ## Questions by role
 
 ### Industrial hygienist (IH or CIH) {#cih}
+
+Your own hygienist is best. You can work with the one the insurer sends, but stay involved, and test again yourself if you think something was missed. Ask to be reimbursed either way. Some hygienists work remotely: they write the sampling plan, and a local testing company collects the samples and sends them to the lab. A site visit is better when you can get one.
 
 - Are you a certified industrial hygienist, or working under one who signs the report?
 - What will you test for, and why those things? What won't you test for?
@@ -1458,7 +1469,7 @@ Water damage comes with many disasters, and with fires too: fire hoses, sprinkle
 ## What helps for any hidden damage
 
 1. **Document before cleaning.** Photograph every room, including inside cabinets, the attic, the crawlspace, HVAC registers and filters, and any wet or stained areas.
-2. **Get independent testing.** A certified industrial hygienist (CIH) can sample for soot, char and ash, lead and other metals, asbestos, VOCs and mold. Ask your insurer in writing whether it'll pay for independent testing, and for post-cleaning clearance testing ([letter](../templates/letters/08-testing-and-clearance-request.md)). Budget for it: United Policyholders puts a basic smoke test, with sampling, lab work and a report, at [about $2,000 to $4,000](https://uphelp.org/claim-guidance-publications/smoke-and-ash-damage-from-a-wildfire/). A thorough test of a whole house can run higher, up to about $9,000. Get the price in writing first, and keep the invoice to submit.
+2. **Get independent testing.** A certified industrial hygienist (CIH) can sample for soot, char and ash, lead and other metals, asbestos, VOCs and mold. Your own hygienist is best. If you go along with the insurer's, stay involved, and test again yourself if you think something was missed. Ask your insurer in writing to pay for independent testing, and for clearance testing after cleaning ([letter](../templates/letters/08-testing-and-clearance-request.md)). Don't wait on the answer: be ready to pay for it yourself and ask to be paid back. Budget for it: United Policyholders puts a basic smoke test, with sampling, lab work and a report, at [about $2,000 to $4,000](https://uphelp.org/claim-guidance-publications/smoke-and-ash-damage-from-a-wildfire/). A thorough test of a whole house can run higher, up to about $9,000. Get the price in writing first, and keep the invoice to submit.
 3. **Get a house-wide read, and don't skimp.** This first round is the snapshot that proves how far the contamination went. It's expensive, and it's the evidence everything else rests on. You don't need samples from every room. A good hygienist picks the places that tell the story, which is why finding a good one matters ([how](build-your-team.md#cih)). Ask about:
     - **Floors, not just countertops.** Dust settles on floors and stays there. Counters get wiped, so a clean counter can hide a dirty house.
     - **Where it came in:** windows, doors, vents and the attic.
@@ -1473,6 +1484,43 @@ Water damage comes with many disasters, and with fires too: fire hoses, sprinkle
 9. **Bring in experts when the gap is big.** If your insurer's scope says "clean" and your tests say "remove," that's when an independent expert, a public adjuster or an attorney earns their fee. See [When to get help](11-when-to-get-help.md).
 10. **Check for new state laws, and when they start.** Some states have added smoke-damage rules for testing and living costs. California's take effect January 1, 2027, for wildfires from then on, and don't reach earlier fires. See [your state's rules](state-notes/).
 11. **Health questions go to doctors.** If you have young children or are pregnant, ask your doctor about blood lead testing. Anyone with breathing problems after water damage should mention possible mold exposure.
+
+### Watch the testing and the work {#watch-the-work}
+
+- **Be there when the insurer's people test,** and have your hygienist there if you can.
+- **Ask for clear viewing windows in the containment walls,** so you can see the work without going in.
+- **Check in regularly during demolition and cleaning.** Be friendly and useful: answer questions, point things out, take notes and photos.
+- **Have your own hygienist do the clearance test** if you possibly can.
+
+It's a lot of work. Do what you can.
+
+### What to ask about testing for {#what-to-test}
+
+Your hygienist decides what fits your house. Use this as a list of questions, not a test order.
+
+| What happened | Ask about |
+| --- | --- |
+| A wildfire that burned buildings and cars, not just brush | Soot, char and ash. Lead, which has federal limits for dust in homes. Other metals. Asbestos, if older buildings burned nearby |
+| Water inside: a burst pipe, sprinklers, firefighting, an opening in the roof | Moisture readings in walls and floors. Mold, if anything stayed wet for more than a day or two |
+| A flood from outside | Moisture and mold, plus what floodwater carries: sewage, bacteria, fuel and chemicals |
+| Any repair that cuts into an older home | Asbestos and lead paint in the materials being disturbed, before the work starts |
+
+**Test the house, not every belonging.** See [If your home is still standing](08-contents-inventory.md#standing-home).
+
+## If your hygienist and the insurer's disagree {#two-reports}
+
+It happens a lot. Yours says remove and theirs says clean, or theirs finds nothing at all.
+
+- **Get their whole report in writing:** the raw lab data, a map of where every sample was taken, photos of the sampling, the methods, the chain-of-custody forms, and the standard they compared the results to.
+- **Have your hygienist explain in writing why their findings differ.** This is a scientific opinion, and it carries weight when it comes from a well-regarded CIH. Ask neighbors and survivor groups who they'd recommend.
+- **Use your AI to find the weak spots.** Results over the limit that the report still calls clean. Contamination blamed on "pre-existing conditions" when nobody tested before the disaster.
+- **Look for the usual reasons the two differ.** Samples taken after the surface was cleaned. Countertops tested and floors skipped. Too few samples. No samples from the attic, the ducts or inside walls. A different threshold. Results called "background" with nothing to compare them to.
+- **Ask for the two hygienists to walk the house together,** or at least talk. Sometimes that settles it.
+- **Send your adjuster both reports and your hygienist's written opinion,** and ask which policy language supports the insurer's scope.
+- **Nothing gets cleaned until it's settled.** Ask in writing for living costs to continue until it is.
+- **Still stuck?** See [They said no. Now what?](11-when-to-get-help.md#ladder)
+
+> Here are two testing reports for my house, one from my hygienist and one from the insurer's. Make a table comparing them: where each one sampled, when, the method, the lab, the threshold used and the results. List every place they disagree and the likely reason. Then list questions for each hygienist. Don't interpret health risk.
 
 ## Prompts to paste
 
@@ -1489,6 +1537,8 @@ WEB: https://theclaimkit.com/guides/08-contents-inventory.html
 
 For a total or near-total loss, insurers usually want a list of everything you owned: what it was, how old, what condition it was in, and what it costs to replace. For a whole house, that can be thousands of lines. It's the part that breaks people. AI makes it far less painful.
 
+**House still standing?** Read [If your home is still standing](#standing-home) first.
+
 **Start from the workbook: [contents-inventory.xlsx](../checklists/contents-inventory.xlsx).** It works in Google Sheets (upload it to Google Drive and open it), Excel and Numbers. It has a cover page, an inventory with a photo beside every item, totals by room, and the depreciation math built in. It's laid out the way professional adjusters' reports are, so it reads as serious from page one.
 
 ## How to build it
@@ -1501,6 +1551,44 @@ For a total or near-total loss, insurers usually want a list of everything you o
 6. **Let your AI place the photos.** See the next section. You shouldn't be inserting pictures one by one.
 7. **Ask whether you can use your own format.** Many insurers accept your own spreadsheet. Some states require them to.
 8. **Ask about an advance or a "no-itemization" payment** for contents, especially after a declared disaster. Some states require insurers to offer one. See [your state's rules](state-notes/).
+
+## If your home is still standing {#standing-home}
+
+When the house survives, your belongings are still inside it, and so is whatever the disaster left on them. This part of a claim is slow, and it goes back and forth. Stay in it. It's the only way you get paid for what you lost.
+
+**Keep everything until the contents part of your claim is settled**
+
+- **Don't throw things out,** even things you're sure are ruined. The insurer may want to look at an item or ask about it.
+- **Food and perishables are the exception.** Photograph them and list them before they go.
+- **After a flood, wet things grow mold fast.** Photograph and list them, keep a cut sample of carpet, flooring and fabric, and ask your adjuster in writing before you haul the rest out. If nobody can come quickly, move ruined things outside rather than throwing them away.
+
+**Expect your things to leave the house**
+
+- **They'll usually have to come out** for the cleanup or the repairs.
+- **Storage on your own property is best,** such as a rented storage container in the driveway. You can get to your things, and so can anyone who needs to see them. A container on the street may need a permit, so check with your city.
+- **Insurers usually pay for packing and storage.** Ask yours in writing to confirm it, and which coverage it's charged to.
+
+**Do the inventory as things are packed, not after**
+
+- **Once it's boxed, it's very hard to unpack it all and photograph it.** Photograph each item on its way into the box ([how to shoot it](#photos-let-your-ai-do-it-in-one-pass)).
+- **Number every box and label it by room,** if you can. Put the box number on the item's row in the inventory.
+- **If you do it yourself, wear proper protection.** You're probably the most reliable person for the job. See [Getting the photos when the house isn't safe](#getting-the-photos-when-the-house-isnt-safe).
+
+**If you use a pack-out company**
+
+- **A good one packs neatly and labels the boxes.** Many will also make an inventory.
+- **Their list is a start, not a finish.** They don't know your things. For an ordinary household it can be good enough to build on. For art, antiques, heirlooms or designer clothing, do those yourself or stand beside them while they do it.
+- **They usually won't price or age anything.** That part is yours. Put their list into the [workbook](../checklists/contents-inventory.xlsx) and work through it in chunks. It's a marathon, not a sprint.
+
+**Clean it or replace it?**
+
+- **Ask your own hygienist,** not the insurer's, whether your things can be cleaned. They'll go by the test results for the house.
+- **You'll generally need test results that show contamination** above the limits your hygienist uses. That's why the first round of testing on the house is worth doing well ([how](10-smoke-water-and-mold.md)).
+- **Soft and porous things are the hardest to clean:** mattresses, upholstery, bedding, rugs, clothing. In a contaminated house they often end up on the replace list. Food does too.
+- **It's case by case.** If you aren't comfortable with something coming back into your home after cleaning, put it on the inventory and say why.
+- **Don't test your belongings one by one unless you have to.** There's no clear place to stop. If your things were in the house and the house tested dirty, your hygienist can speak to the contents from those results.
+
+Valuable pieces that can be restored are their own case. See [Things that survived](#things-that-survived-art-rare-books-instruments-heirlooms).
 
 ## Rather use a dedicated tool? {#tools}
 
@@ -1948,7 +2036,61 @@ You can also file a free complaint with your state's department of insurance. It
 > Do my weekly check-in, and include any new warning signs since last week.
 
 ======================================================================
-SECTION 19  FILE: guides/11-when-to-get-help.md
+SECTION 19  FILE: guides/empty-house.md
+WEB: https://theclaimkit.com/guides/empty-house.html
+======================================================================
+
+# While the house sits empty
+
+A damaged house can sit empty for months or years. It's still yours to protect, and the insurance on it has rules about empty houses that most people never read.
+
+## Keep it insured
+
+- **Keep paying the premium.** A lapse on a damaged house is very hard to undo. If you have a mortgage, the lender will buy its own policy and bill you for it, and that one costs more and covers less.
+- **Find the vacancy clause.** Many policies cut back or drop some coverage, such as theft, vandalism, broken glass or frozen pipes, once a house has been vacant or unoccupied for a set time. It's often 30 or 60 days. Have your AI find and quote yours.
+- **Ask your agent in writing how it applies to you.** You're out because of a covered loss, and that can change the answer. Ask what you need to do to keep full coverage while the house is empty.
+- **Read every renewal notice.** If the insurer says it won't renew, call your agent or a broker that week. Some states stop insurers from dropping homes in a disaster area for a period. Check [your state's rules](state-notes/) and your state's department of insurance.
+- **New damage is a new event.** A break-in, a leak or a storm: photograph it, report it promptly, and ask in writing whether it belongs to your open claim or is a new one.
+
+> Read my policy. Find and quote everything about a vacant or unoccupied home, and every condition I have to meet to keep coverage while the house is empty: heat, water shut-off, inspections, security. List what I should ask my agent in writing.
+
+## Keep it secure
+
+- **Do this early.** Looters and thieves show up in the first days and weeks, when a neighborhood is empty.
+- **Lock it, and cover any openings.** This is part of your duty to prevent more damage. Keep the receipts and submit them.
+- **Put in an alarm, cameras or motion floodlights.** A temporary chain-link fence helps too. We settled on an alarm.
+- **Keep the internet on if you can,** on the cheapest plan, or use a satellite service. Cameras and alarms need it, and so will you and anyone working at the house.
+- **Don't let it look empty.** Pick up or forward the mail, stop deliveries, keep the yard up, and put a light on a timer.
+- **Ask neighbors to keep an eye out,** and give them your number.
+- **Private security is an option,** but it's expensive and often amounts to a couple of drive-bys in the daytime. If you want it, split the cost with neighbors.
+- **Ask your police or sheriff's department** whether they do checks on empty homes.
+- **Don't post that the house is empty.**
+
+## Keep it from getting worse
+
+- **Water.** If nobody's there, shut it off at the main unless the yard or a fire sprinkler system needs it. A leak in an empty house can run for weeks. At the least, close the valves behind the toilets and the appliances.
+- **Cold weather.** Keep the heat on or have the pipes drained. Policies often won't pay for frozen pipes otherwise.
+- **Power.** Keep enough for the alarm, cameras, a sump pump or dehumidifiers.
+- **Roof and openings.** Check tarps and boards after every storm.
+- **The yard.** Brush, dead trees and a green pool can bring a notice from the city or county.
+
+## Visit on a schedule, and keep a log
+
+Go every week or two, or send someone you trust. Take photos each time: the outside, each room from the doorway if it's safe, and the meters. Add one line to a log with the date and anything that changed. If the house is contaminated, stay outside or [protect yourself properly](08-contents-inventory.md#getting-the-photos-when-the-house-isnt-safe).
+
+The log shows you looked after the place, and it catches problems while they're small. If you never kept one, your phone's location history can show when you were there.
+
+## The bills that keep coming
+
+The mortgage, property tax, insurance, basic utilities and yard care don't stop.
+
+- **Ask about a property tax reduction** for the damage. See [Property taxes](money-help-and-relief.md#property-taxes).
+- **Ask your tax professional about an appraisal of the home's loss in value.** It can support the property tax request and your income taxes. See [A before-and-after appraisal](money-help-and-relief.md#before-and-after).
+- **Keep utilities at the damaged house to the minimum it needs.** See [Living costs](06-ale.md).
+- **Ask your adjuster in writing** whether the cost of securing and protecting the house is covered, and keep every receipt either way.
+
+======================================================================
+SECTION 20  FILE: guides/11-when-to-get-help.md
 WEB: https://theclaimkit.com/guides/11-when-to-get-help.html
 ======================================================================
 
@@ -1975,6 +2117,21 @@ Claim Kit helps you do a lot yourself. Some situations need a professional. Know
 | **State department of insurance** | Takes complaints about how a claim is handled; free | Free |
 | **Nonprofits** | Free guidance and community support. [United Policyholders](https://uphelp.org) runs "Roadmap to Recovery" programs after disasters | Free |
 
+## They said no. Now what? {#ladder}
+
+Work up one step at a time. Each step builds the record for the next one. Your [deadline to sue](#deadline-to-sue) keeps running the whole time, so know that date before you start.
+
+1. **Get the no in writing,** with the policy language it rests on ([letter](../templates/letters/02-request-written-explanation.md)).
+2. **Answer it with evidence, and a date.** Photos, test results, your contractor's estimate, the building department's requirements. Ask for a re-inspection if the dispute is about the house ([letter](../templates/letters/05-scope-reinspection.md)).
+3. **Go up a level.** Ask for the supervisor or claims manager, and send a [one-page summary](09-working-with-your-adjuster.md#expect-your-adjuster-to-change) with your open requests and their dates.
+4. **File a complaint with your state's department of insurance.** It's free and done online, and the insurer has to answer the regulator. It may not settle the dollar amount, but it creates a record and often gets a stalled claim moving. Try hard to work it out with the insurer first. After a complaint, the insurer may handle your claim more formally and bring in its lawyers. See [your state's rules](state-notes/).
+5. **Ask about mediation, or appraisal** if the fight is only about the amount. See [Appraisal](#appraisal). If you and the insurer are far apart, talk to a public adjuster or an attorney before you choose either one.
+6. **Bring in a public adjuster or an attorney.** See [Build your team](build-your-team.md#public-adjuster).
+
+**Go straight to step 6** if you've had a starred [warning sign](warning-signs.md), your deadline to sue is within a few months, or you're being pushed to sign a release.
+
+> Using my communications log and the insurer's letters, write a complaint to my state's department of insurance. Facts and dates only: what happened, what I asked for and when, what the insurer answered or didn't, and what I'm asking for. One page, plus a list of attachments. No adjectives.
+
 ## The deadline to sue, and tolling agreements {#deadline-to-sue}
 
 Your policy sets a deadline for suing the insurer. Look for "suit against us" or "legal action against us." It can be as short as one year from the loss. Some states give you longer after a declared disaster, and some have shortened it in recent years. Check [your state's rules](state-notes/). Miss it and you can lose the right to sue, even if the claim is still open and everyone is being friendly.
@@ -1986,6 +2143,18 @@ Three things to know:
 - **It has to be in writing and signed.** An adjuster saying "don't worry about the deadline" on the phone protects nothing.
 
 **Talk to a policyholder attorney about this, months before the deadline.** They can tell you your real date, ask the insurer for a tolling agreement, and check its wording: which claims it covers, when it starts, and how it ends. If the insurer won't sign one, the attorney can file in time.
+
+## If someone caused the disaster {#who-caused-it}
+
+Sometimes a disaster has someone behind it: a utility, a company, a contractor. A claim against them is separate from your insurance claim, with its own lawyers, its own deadlines and its own timeline.
+
+- **It can cover what your insurance didn't.** That's the reason people pursue it.
+- **Choose the law firm slowly.** After a disaster, firms advertise hard and some of them are predatory. Ask neighbors and survivor groups who they trust, interview more than one, and check each attorney with your state bar.
+- **Ask about the fee** before you sign: the percentage, who pays the costs, who will actually handle your file, and whether you can leave.
+- **Have an attorney read any offer from the company at fault before you accept it.** Direct payment programs can come with deadlines, and accepting one can mean signing away the right to sue.
+- **Your claim file does double duty.** The same photos, test results, receipts and logs serve both claims. Keep them complete.
+- **Be careful what you put in writing.** Emails, texts and posts can end up as evidence in court.
+- **Keep what your lawyers tell you private,** including in group chats and on social media.
 
 ## Before you sign a release or cash a "final" check {#release}
 
@@ -2053,7 +2222,122 @@ Every few weeks, skim the questions for your attorney and actually ask them.
 > Here's a summary of where my claim stands: [paste]. Based on Claim Kit's guide, what kind of professional help, if any, does this situation call for, and what should I ask them on a first call? Make me a one-page summary to bring to that call.
 
 ======================================================================
-SECTION 20  FILE: guides/state-notes/california.md
+SECTION 21  FILE: guides/rebuild.md
+WEB: https://theclaimkit.com/guides/rebuild.html
+======================================================================
+
+# Rebuilding and repairs
+
+Getting paid is one project. Getting the work done is another, with its own paperwork, its own experts and its own ways to lose money. This page is about the second one, whether you're repairing a standing home or rebuilding from the ground up.
+
+I'm not through this part of my own claim yet. What's here is the standard advice from contractor license boards and consumer agencies, plus what neighbors further along have told me. It will grow as more of us get through it.
+
+One thing to know going in: nobody pays you for the time this takes. You're still your own best advocate, and you'll make a lot of calls even with a good team.
+
+## Before any work starts
+
+1. **Settle the scope with your insurer as far as you can.** Work that isn't in an agreed estimate is work you may end up paying for. [Check the estimate](check-the-estimate.md) first.
+2. **Get the house measured and recorded** before anything is torn out: as-built drawings, and a 3D scan such as a Matterport if you can. See [drawings and scans](check-the-estimate.md#drawings).
+3. **Get the permit records for your house** from the city or county. They show what was permitted and when.
+4. **Test before demolition.** In an older home, have painted walls, trim and floors checked for lead (an XRF reading does this without damage) and have anything manufactured that's being torn out tested for asbestos: roofing, flooring, tile, and ductwork especially. Tearing into them untested can spread contamination further.
+5. **If the house is contaminated, you need a written remediation plan from a hygienist you trust** before repairs are scheduled, and a clearance test agreed in advance. Be careful with plans to seal contamination in place (encapsulation). It can be the right method in the right spot, but let your hygienist make that call. See [Smoke, water, mold and toxins](10-smoke-water-and-mold.md).
+6. **Know what you have to spend.** See [Where each coverage stands](../mid-claim.md#coverage-check).
+7. **Be sure rebuilding is the right path for you.** See [Rebuild, buy elsewhere or sell](04-understand-your-policy.md#rebuild-or-buy).
+
+## Who you'll need
+
+| Who | What they do |
+| --- | --- |
+| **Architect or designer** | Draws the plans the building department approves and the contractor builds from |
+| **Structural engineer** | Says what the structure needs, and stamps the drawings when that's required |
+| **General contractor** | Prices the job, hires the trades and runs the work. A good one manages the project, but you'll still be on the phone a lot |
+| **Permit expediter** | Knows the building department and moves your plans through it |
+| **Code consultant** | Tells you what today's code requires for your house, and what it doesn't |
+| **Independent building inspector** | A second set of eyes on the house or the work, when things get complicated |
+
+A small repair may only need a contractor. A rebuild can need all of them. These people handle permits, code and inspections every day, so lean on them.
+
+- **You build this team yourself.** It means interviews and calls, and it's a big part of why this stage is exhausting. See [Build your team](build-your-team.md).
+- **You don't have to use the builders your insurer recommends.** You can hire your own.
+- **Get written quotes before work begins** and send them to your adjuster. Prices after a disaster run higher than the insurer's estimate: materials, demand and inflation all push them up. Your quotes are how you show it.
+- **Tell everyone up front that this is an insurance job.** Surprises will slow things down and add paperwork for them. Make sure they're comfortable with that, and be as collaborative as your schedule allows.
+
+## Permits and code
+
+- **Ask the building department, in writing, what your project needs.** After a big disaster, many set up a rebuild desk with faster rules for putting back what was there. Ask what counts as "like for like," and what changes if you alter the size or the layout.
+- **Permits and required code work are usually part of the claim.** Check what your policy says about permits and code upgrades. If the building department requires upgrades, get that in writing and ask for it under your code upgrade coverage ([what triggers it](04-understand-your-policy.md#what-triggers-code-upgrades), [letter](../templates/letters/07-code-upgrade-request.md)).
+- **The contractor pulls the permits, not you.** A contractor who asks you to pull them as an "owner-builder" is handing you their legal responsibility for the job.
+- **Old work without permits usually comes to light.** A converted garage, an added bathroom, old wiring: plan check and inspections tend to find it. That doesn't mean you pay to fix all of it. If damaged walls have to be opened and old wiring such as knob-and-tube has to be replaced as a result, that can be part of the covered repair or the code upgrade. Getting old work permitted after the fact is most likely on you. This gets confusing fast. Talk to your architect, expediter or code consultant before you go to the building department, and consider an independent building inspector or engineer if it's complicated. If a lot of money is riding on it, bring in an attorney. Whatever the insurer or the building department asks you, answer truthfully.
+- **Keep your own upgrades separate.** If you're adding or improving things beyond what was there, have the contractor price them on separate lines and pay for them yourself. Your insurer isn't responsible for them, and mixing them into the claim reflects badly on you. If your upgrades trigger extra code work or permits, those are yours too.
+- **Keep every approval:** stamped plans, permits and inspection sign-offs go in your claim folder.
+
+## The contract
+
+Never start on a handshake. Before you sign:
+
+- **Check the license** with your state's contractor board, and ask for proof of liability insurance and workers' compensation.
+- **The scope matches your plans and the agreed estimate,** room by room.
+- **The price is fixed,** or every allowance is listed with a dollar amount.
+- **Payments follow finished work, not dates.** Keep the deposit small. Many states cap it, so check with your contractor board. Never let the payments get ahead of the work.
+- **A start date, a finish date,** and what happens if it runs late.
+- **Changes are in writing.** Every change order has a price and both signatures before the extra work is done.
+- **A lien waiver with every payment,** from the contractor and from the subcontractors and suppliers. Without them, an unpaid subcontractor can put a lien on your house even though you paid the contractor.
+- **The last payment waits** until the final inspection passes and the punch list is done.
+- **The warranty is in writing.** Ask about it before you sign, not after the work is done.
+- **Don't sign your insurance claim or benefits over to a contractor.** See [warning signs when you're hiring](build-your-team.md#warning-signs-when-youre-hiring).
+
+On a big job, an hour of an attorney's time on the contract is cheap.
+
+> Here's the contractor's proposed contract, the insurer's estimate and my plans. Tell me what's in the estimate or plans but missing from the contract, and the other way around. Check whether the payment schedule ever gets ahead of the work. Summarize what it says about change orders, delays, lien waivers, permits, warranty and ending the contract. Compare it with what my state's contractor board says a contract must include. List my questions for the contractor, and flag what I should take to an attorney.
+
+## Line up the money before you sign
+
+- **Put two schedules side by side:** when your mortgage company releases money, and when the contractor expects to be paid. Lenders usually release it in stages: a share up front, more after an inspection part-way through, and the rest when the work is nearly or fully done. The percentages vary, so get yours in writing. You'll have to show them your estimates and prove work is underway. If the lender pays after the work and the contractor wants paying before, you cover the gap, so make sure your contractor understands the schedule and you have the funds to bridge it. This part is slow and frustrating. If it stalls, ask for a supervisor or the lender's corporate office. See [When the bank holds your insurance money](money-help-and-relief.md#when-the-bank-holds-your-insurance-money).
+- **Depreciation comes later.** The insurer usually pays actual cash value first and the rest after you've spent it. See [getting it back](04-understand-your-policy.md#depreciation).
+- **Hold something back for surprises.** Hidden damage behind walls is normal. Ten to fifteen percent is a common rule of thumb. Ask your contractor what's typical for a job like yours.
+- **Track it in the Rebuild bucket** of your [money map](07-money-and-budget.md#the-money-map).
+
+> Using my coverage summary, the contractor's contract and payment schedule, and my mortgage company's release rules, build a month-by-month cash plan: what's due to the contractor, what will have been released by then, what I have to cover in between, and the gap between the total insurance money and the total cost.
+
+## When they find more damage {#supplement}
+
+Once walls and floors are open, more damage often shows up. Asking the insurer to pay for it is called a supplement. Agree ahead of time with your contractor, your designer and your adjuster how you'll handle surprises, so nobody is deciding on the spot.
+
+1. **Stop work in that spot** and photograph it before anything is covered up or thrown out.
+2. **Have the contractor write it up:** what it is, where, why it's from the loss, and the cost line by line.
+3. **Send it to your adjuster in writing the same day** and ask for an inspection by a date ([letter](../templates/letters/05-scope-reinspection.md)).
+4. **Don't close it up until the insurer has seen it,** or has had a fair chance to. If waiting will cause more damage, say so in writing, photograph everything, and keep going.
+5. **Write a change order** for the extra work.
+
+You can pay for the extra work and ask to be reimbursed afterward, but getting it back can be a fight. Do that only with good legal advice and money you can afford to have tied up. Be open with your insurer about what you're doing and why.
+
+## Insurance while the work is underway
+
+- **Tell your agent before work starts.** Ask in writing whether your policy covers the house during construction, including theft of materials, and whether it stays in force while the house is empty. See [While the house sits empty](empty-house.md).
+- **Ask the contractor for a certificate of insurance,** and whether they carry builder's risk coverage for the job.
+- **When the work is done, redo your [insurance checkup](02-insurance-checkup.md).** The house may now cost more to rebuild than your limit.
+
+## Keep your living costs lined up
+
+Living-cost coverage has limits. Most policies cap it by time, often one or two years and sometimes with an extension, or by dollars, or both. Repairs often outlast it.
+
+- **Find your cap early,** and plan the work around it. See [Living costs](06-ale.md).
+- **Send your adjuster the contractor's written schedule.** Update it when it slips, and say why.
+- **Ask for an extension well before it runs out,** in writing. See [If your living costs are about to run out](06-ale.md#if-your-living-costs-are-about-to-run-out).
+- **Ask what else it can pay for.** Some people use it for a trailer, a tiny home or a temporary unit on their own lot.
+- **Don't let a deadline push you back into a house that isn't safe.** If that's where it's heading, talk to an attorney or a public adjuster before you decide anything.
+
+## Finishing
+
+1. **The final inspection passes,** and for a rebuild you have the certificate of occupancy.
+2. **Clearance testing passes,** if there was contamination. Have your own hygienist do it if you can, and never the cleanup crew.
+3. **Walk the punch list** with the contractor, in writing, and get it finished before the last payment.
+4. **Collect the final lien waivers.**
+5. **File the warranties, manuals, final plans and permits** in your claim folder.
+6. **Then [close out the claim](../mid-claim.md#closing-out),** carefully. It's a serious step, and you can't undo it.
+
+======================================================================
+SECTION 22  FILE: guides/state-notes/california.md
 WEB: https://theclaimkit.com/guides/state-notes/california.html
 ======================================================================
 
@@ -2091,7 +2375,7 @@ Some of these apply to **every claim**. Others apply only after a **declared sta
 - [United Policyholders](https://uphelp.org), a San Francisco-based nonprofit, runs free Roadmap to Recovery workshops after disasters
 
 ======================================================================
-SECTION 21  FILE: guides/state-notes/florida.md
+SECTION 23  FILE: guides/state-notes/florida.md
 WEB: https://theclaimkit.com/guides/state-notes/florida.html
 ======================================================================
 
@@ -2154,7 +2438,7 @@ Ask about it before you invoke [appraisal](../11-when-to-get-help.md#appraisal).
 *Checked December 2026 against the Florida Statutes and the Department of Financial Services.*
 
 ======================================================================
-SECTION 22  FILE: templates/letters/01-request-certified-policy.md
+SECTION 24  FILE: templates/letters/01-request-certified-policy.md
 WEB: https://theclaimkit.com/templates/letters/01-request-certified-policy.html
 ======================================================================
 
@@ -2176,7 +2460,7 @@ Thank you,
 [PHONE]
 
 ======================================================================
-SECTION 23  FILE: templates/letters/02-request-written-explanation.md
+SECTION 25  FILE: templates/letters/02-request-written-explanation.md
 WEB: https://theclaimkit.com/templates/letters/02-request-written-explanation.html
 ======================================================================
 
@@ -2207,7 +2491,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 24  FILE: templates/letters/03-contents-inventory-extension.md
+SECTION 26  FILE: templates/letters/03-contents-inventory-extension.md
 WEB: https://theclaimkit.com/templates/letters/03-contents-inventory-extension.html
 ======================================================================
 
@@ -2230,7 +2514,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 25  FILE: templates/letters/04-ale-submission-cover.md
+SECTION 27  FILE: templates/letters/04-ale-submission-cover.md
 WEB: https://theclaimkit.com/templates/letters/04-ale-submission-cover.html
 ======================================================================
 
@@ -2259,7 +2543,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 26  FILE: templates/letters/05-scope-reinspection.md
+SECTION 28  FILE: templates/letters/05-scope-reinspection.md
 WEB: https://theclaimkit.com/templates/letters/05-scope-reinspection.html
 ======================================================================
 
@@ -2288,7 +2572,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 27  FILE: templates/letters/06-call-recap.md
+SECTION 29  FILE: templates/letters/06-call-recap.md
 WEB: https://theclaimkit.com/templates/letters/06-call-recap.html
 ======================================================================
 
@@ -2315,7 +2599,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 28  FILE: templates/letters/07-code-upgrade-request.md
+SECTION 30  FILE: templates/letters/07-code-upgrade-request.md
 WEB: https://theclaimkit.com/templates/letters/07-code-upgrade-request.html
 ======================================================================
 
@@ -2339,7 +2623,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 29  FILE: templates/letters/08-testing-and-clearance-request.md
+SECTION 31  FILE: templates/letters/08-testing-and-clearance-request.md
 WEB: https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.html
 ======================================================================
 
@@ -2363,7 +2647,7 @@ Thank you,
 [YOUR NAME]
 
 ======================================================================
-SECTION 30  FILE: templates/letters/09-mortgage-release-plan.md
+SECTION 32  FILE: templates/letters/09-mortgage-release-plan.md
 WEB: https://theclaimkit.com/templates/letters/09-mortgage-release-plan.html
 ======================================================================
 
@@ -2428,7 +2712,7 @@ Thank you,
 - If the reply date passes, follow up the next day and copy the executive office.
 
 ======================================================================
-SECTION 31  FILE: templates/letters/10-mortgage-let-me-handle-claim.md
+SECTION 33  FILE: templates/letters/10-mortgage-let-me-handle-claim.md
 WEB: https://theclaimkit.com/templates/letters/10-mortgage-let-me-handle-claim.html
 ======================================================================
 
@@ -2484,7 +2768,7 @@ Sincerely,
 - This is a template, not legal advice. If your lender is threatening to apply the money to your loan balance, talk to an attorney.
 
 ======================================================================
-SECTION 32  FILE: checklists/documents-to-collect.md
+SECTION 34  FILE: checklists/documents-to-collect.md
 WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 ======================================================================
 
@@ -2505,7 +2789,7 @@ WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 - [ ] Disaster declarations (state and federal) for your area and dates
 
 ======================================================================
-SECTION 33  FILE: checklists/photo-shot-list.md
+SECTION 35  FILE: checklists/photo-shot-list.md
 WEB: https://theclaimkit.com/checklists/photo-shot-list.html
 ======================================================================
 

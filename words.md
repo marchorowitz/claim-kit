@@ -39,7 +39,7 @@ A claim comes with its own language, and nobody stops to explain it. Here's what
 - **Loss of rent or business income.** Pays for income you lose because the damage keeps you from renting the place out or running a business there. Separate from ALE.
 - **Scope.** The insurer's written list of what it agrees to repair, clean or replace.
 - **Estimate, and Xactimate.** The priced repair list. Xactimate is the software most insurers use to write it. [Check the estimate](guides/check-the-estimate.md).
-- **Supplement.** A request for more money for damage or costs found after the first estimate, often during repairs.
+- **Supplement.** A request for more money for damage or costs found after the first estimate, often during repairs. [More](guides/rebuild.md#supplement).
 - **Undisputed amount.** The part both sides agree on. You can ask for it to be paid now while you argue about the rest.
 - **Mortgagee.** Your mortgage lender, as it's named on your policy. The insurer usually puts the lender's name on checks for damage to the house, so the lender has to sign them too. It usually isn't on checks for your belongings, ALE or lost rent. [More](first-week.md#other-things-to-consider).
 - **Loss draft department.** The team at your mortgage lender that handles insurance checks for the house. It usually holds the money and pays it out in stages as the repairs get done. Ask for its process in writing. [More](guides/money-help-and-relief.md#your-mortgage).
