@@ -115,6 +115,7 @@ if(firstQ && KIT){
   n.innerHTML='<strong>New here?</strong> Use the Copy button. It adds a line telling your AI where to read Claim Kit, so this works even if you haven\'t set anything up. For the full setup, see <a href="../../set-up-your-ai.html">Set up your AI</a>.';
   firstQ.parentNode.insertBefore(n, firstQ);
 }
+document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){ a.target='_blank'; a.rel='noopener'; });
 document.querySelectorAll('article a[href^="mailto:"]').forEach(function(a){
   var addr=a.getAttribute('href').slice(7).split('?')[0];
   if(a.textContent.indexOf('@')<0) return;
