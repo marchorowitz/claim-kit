@@ -6,9 +6,9 @@ You don't need to start over. Find the line that sounds like you and go there. I
 
 | If this is you | Go here | To read |
 | --- | --- | --- |
-| I've been asked to sign a release, or got a check marked "full and final" | [Before you sign or cash it](guides/11-when-to-get-help.md#release) | Today |
-| My deadline to sue is close, or I think I missed a deadline | [The deadline to sue](guides/11-when-to-get-help.md#deadline-to-sue) | Today |
-| I got a reservation of rights letter, or they want an examination under oath | [What they mean](guides/warning-signs.md#reservation-of-rights) | Today |
+| I've been asked to sign a release, or got a check marked "full and final" | [Before you sign or cash it](guides/11-when-to-get-help.md#release) | 5 min |
+| My deadline to sue is close, or I think I missed a deadline | [The deadline to sue](guides/11-when-to-get-help.md#deadline-to-sue) | 5 min |
+| I got a reservation of rights letter, or they want an examination under oath | [What they mean](guides/warning-signs.md#reservation-of-rights) | 5 min |
 | My living costs are being cut off or are about to run out | [Living costs (ALE)](guides/06-ale.md) | 30 min |
 
 ## They've gone quiet, or said no
