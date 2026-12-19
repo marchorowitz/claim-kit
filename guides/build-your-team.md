@@ -1,6 +1,6 @@
 # Build your team
 
-Nobody tells you this part: after a disaster you become a project manager, hiring specialists you've never heard of, in a market full of people who showed up last week. Finding people you can trust is slow. Plan on **several weeks** of calls and interviews, and don't let anyone rush you into signing on the spot.
+Nobody tells you this part: after a disaster you become a project manager, hiring specialists you've never heard of, in a market full of people who showed up last week. Finding people you can trust is slow. You build the team in stages, not all at once. Plan on **several weeks** of calls and interviews for each stage, and don't let anyone rush you into signing on the spot.
 
 Not sure who you need? Take the [2-minute questionnaire](../who-do-i-need.md). New words? See [Words you'll hear](../words.md). It gives you your list, in order.
 
@@ -25,18 +25,31 @@ Treat a group chat as semi-public. Don't post anything you wouldn't want your in
 
 ## Who's who, and when to call them
 
+Start with the first group. Come back for the others when you get there.
+
+### First: right away, and in the first weeks {#first}
+
 | Who | Call them when | What they do | Who pays, usually |
 | --- | --- | --- | --- |
 | **Water mitigation company** | Today, if anything is wet | Gets water out and dries the structure before mold starts | Insurer, as emergency work. Keep receipts |
 | **Independent industrial hygienist (IH or CIH)** | Before any cleaning, if there was smoke, ash, water or an older home | Tests what's actually in the house, writes the cleanup plan, and later tests whether cleanup worked | You first, then ask the insurer to reimburse |
 | **Remediation or cleaning company** | After testing, once there's a written plan | Removes or cleans contaminated materials | Insurer |
+| **Your doctor** | If there's smoke, ash or mold and you have kids, are pregnant, or have health conditions | Advice and testing, such as blood lead tests for children | Health insurance |
+| **Your mortgage company's loss department** | As soon as the first insurance check is on its way | Holds dwelling checks and releases them in stages | No fee, but it's slow. Ask for their process in writing |
+
+### Next: when the estimate arrives, or things stall {#next}
+
+| Who | Call them when | What they do | Who pays, usually |
+| --- | --- | --- | --- |
 | **Contractor (for an independent estimate)** | When the insurer's repair estimate arrives, or sooner | Prices the real job, including code upgrades | Often free or a small fee, credited if you hire them |
 | **Structural engineer** | After wind, flood, earthquake or fire that reached the structure | Says what's structurally damaged and what must be replaced | You first, then ask the insurer |
 | **Public adjuster** | Large or complicated loss, a low offer, or you're overwhelmed | A licensed adjuster who works for you: measures, estimates, negotiates | A percentage of what they recover. Many states cap it |
 | **Policyholder attorney** | Denials, long silence, a deadline to sue coming up, or pressure to sign a release | Legal advice and leverage | Hourly, contingency or a mix. Many give a free first call |
-| **Your mortgage company's loss department** | As soon as the first insurance check is on its way | Holds dwelling checks and releases them in stages | No fee, but it's slow. Ask for their process in writing |
 | **Tax professional** | Within the first few months | Casualty loss, disaster relief deadlines, what's taxable | Hourly |
-| **Your doctor** | If there's smoke, ash or mold and you have kids, are pregnant, or have health conditions | Advice and testing, such as blood lead tests for children | Health insurance |
+
+### Later: when you rebuild {#later}
+
+The architect, general contractor, permit expediter and the rest of the building team come later, once you know what the insurer will pay for. They're listed in [Who you'll need](rebuild.md#who-youll-need) on the rebuilding page. You don't need them yet.
 
 ## Where to find people
 
