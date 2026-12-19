@@ -54,7 +54,7 @@ Advisors give feedback on the kit. They don't represent or advise the people who
 
 ## Contact
 
-Email me at [hello@theclaimkit.com](mailto:hello@theclaimkit.com). I can't advise on individual claims, but I read everything.
+Email me at [hello@theclaimkit.com](mailto:hello@theclaimkit.com). I can't advise on individual claims, but I read everything. For updates, follow Claim Kit on Instagram at [@theclaimkit](https://www.instagram.com/theclaimkit/).
 
 **Press?** The [press page](press.md) has the basics, photos and how to reach me.
 

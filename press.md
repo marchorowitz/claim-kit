@@ -82,6 +82,7 @@ These are free to use with stories about Claim Kit. Please credit "Courtesy of M
 
 - The site: [theclaimkit.com](https://theclaimkit.com/)
 - The source: [github.com/marchorowitz/claim-kit](https://github.com/marchorowitz/claim-kit)
+- Instagram: [@theclaimkit](https://www.instagram.com/theclaimkit/)
 - [About Claim Kit and its advisors](about.md)
 - [The full disclaimer](DISCLAIMER.md)
 
