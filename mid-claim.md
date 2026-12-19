@@ -1,46 +1,93 @@
 # I'm in the middle of a claim
 
-You don't need to start over. Find the line that sounds like you and go there. If several fit, start with the highest one. The times are how long each page takes to read. Doing the work takes longer.
+You don't need to start over. Find the line that sounds like you and go there. If something under "Urgent" fits, start with that. The times are how long each page takes to read. Doing the work takes longer.
+
+## Urgent: deal with these today
 
 | If this is you | Go here | To read |
 | --- | --- | --- |
 | I've been asked to sign a release, or got a check marked "full and final" | [Before you sign or cash it](guides/11-when-to-get-help.md#release) | Today |
 | My deadline to sue is close, or I think I missed a deadline | [The deadline to sue](guides/11-when-to-get-help.md#deadline-to-sue) | Today |
-| I'm in a lawsuit, or waiting to see if a new law applies to me | [Set up a watch](guides/11-when-to-get-help.md#watch) | 10 min |
 | I got a reservation of rights letter, or they want an examination under oath | [What they mean](guides/warning-signs.md#reservation-of-rights) | Today |
 | My living costs are being cut off or are about to run out | [Living costs (ALE)](guides/06-ale.md) | 30 min |
+
+## They've gone quiet, or said no
+
+| If this is you | Go here | To read |
+| --- | --- | --- |
 | The insurer has gone quiet, or keeps saying no without reasons | [Warning signs](guides/warning-signs.md) | 15 min |
 | They've said no and I don't know what to try next | [They said no. Now what?](guides/11-when-to-get-help.md#ladder) | 10 min |
-| A company or a utility caused this | [If someone caused the disaster](guides/11-when-to-get-help.md#who-caused-it) | 5 min |
 | They say it's wear and tear, or that it was already there | [If they say it's wear and tear](guides/check-the-estimate.md#wear-and-tear) | 10 min |
 | My adjuster changed again | [Expect your adjuster to change](guides/09-working-with-your-adjuster.md#expect-your-adjuster-to-change) | 5 min |
+| We agree it's covered, but not on the amount | [Appraisal](guides/11-when-to-get-help.md#appraisal) | 10 min |
+
+## The estimate, and what they've paid
+
+| If this is you | Go here | To read |
+| --- | --- | --- |
+| Their estimate looks low, or I can't tell what's in it | [Check the insurer's repair estimate](guides/check-the-estimate.md) | Half a day |
+| They sent a new estimate and I can't tell what changed | [When they send a new version](guides/check-the-estimate.md#versions) | 10 min |
+| They paid, but held back depreciation | [Getting held-back depreciation back](guides/04-understand-your-policy.md#depreciation) | 10 min |
+| The building department says I have to upgrade | [What triggers code upgrades](guides/04-understand-your-policy.md#what-triggers-code-upgrades) | 10 min |
+| I don't know how much of each coverage is left | [Where each coverage stands](#coverage-check) | 10 min |
+| Rebuilding will cost more than my coverage | [Your real limit, and what to do about a gap](guides/04-understand-your-policy.md#your-real-limit-may-be-bigger-than-the-number-on-page-one) | 20 min |
+
+## Testing, cleanup and your belongings
+
+| If this is you | Go here | To read |
+| --- | --- | --- |
 | They want to "just clean it," or nobody independent has tested | [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md) | 30 min |
 | My hygienist and the insurer's disagree | [If the two reports disagree](guides/10-smoke-water-and-mold.md#two-reports) | 10 min |
 | My belongings are still in a contaminated house | [If your home is still standing](guides/08-contents-inventory.md#standing-home) | 15 min |
-| Rebuilding will cost more than my coverage | [Your real limit, and what to do about a gap](guides/04-understand-your-policy.md#your-real-limit-may-be-bigger-than-the-number-on-page-one) | 20 min |
-| I'm deciding whether to rebuild, buy elsewhere or sell | [Rebuild, buy elsewhere or sell](guides/04-understand-your-policy.md#rebuild-or-buy) | 15 min |
-| I'm thinking about a disaster loan | [SBA loans: read this before you sign](guides/money-help-and-relief.md#sba-disaster-loans) | 10 min |
-| My mortgage company is holding my insurance money | [When the bank holds your insurance money](guides/money-help-and-relief.md#when-the-bank-holds-your-insurance-money) | 10 min |
+| The inventory is crushing me | [The contents inventory](guides/08-contents-inventory.md) | 15 min |
+
+## The house: empty, repairs and rebuilding
+
+| If this is you | Go here | To read |
+| --- | --- | --- |
 | The house is sitting empty | [While the house sits empty](guides/empty-house.md) | 15 min |
+| I'm deciding whether to rebuild, buy elsewhere or sell | [Rebuild, buy elsewhere or sell](guides/04-understand-your-policy.md#rebuild-or-buy) | 15 min |
+| I don't know who to hire, or who to trust | [Who do I need right now?](who-do-i-need.md) | 2 min |
 | I'm about to hire a contractor, or the work has started | [Rebuilding and repairs](guides/rebuild.md) | 30 min |
 | The contractor found more damage | [When they find more damage](guides/rebuild.md#supplement) | 5 min |
-| Their estimate looks low, or you can't tell what's in it | [Check the insurer's repair estimate](guides/check-the-estimate.md) | Half a day |
-| They sent a new estimate and I can't tell what changed | [When they send a new version](guides/check-the-estimate.md#versions) | 10 min |
-| We agree it's covered, but not on the amount | [Appraisal](guides/11-when-to-get-help.md#appraisal) | 10 min |
-| The building department says I have to upgrade | [What triggers code upgrades](guides/04-understand-your-policy.md#what-triggers-code-upgrades) | 10 min |
-| They paid, but held back depreciation | [Getting held-back depreciation back](guides/04-understand-your-policy.md#depreciation) | 10 min |
-| I don't know who to hire, or who to trust | [Who do I need right now?](who-do-i-need.md) | 2 min |
-| The inventory is crushing me | [The contents inventory](guides/08-contents-inventory.md) | 15 min |
-| I'm worn out, or it's affecting my health or family | [Pace yourself, and get support](guides/07-money-and-budget.md#pace-yourself) | 5 min |
+| My mortgage company is holding my insurance money | [When the bank holds your insurance money](guides/money-help-and-relief.md#when-the-bank-holds-your-insurance-money) | 10 min |
+
+## Money
+
+| If this is you | Go here | To read |
+| --- | --- | --- |
 | Money is getting tight | [Money help and relief](guides/money-help-and-relief.md) | 20 min |
 | I can't tell what's been paid, or which check is for what | [The money map](guides/07-money-and-budget.md#the-money-map) | 15 min |
-| I don't know how much of each coverage is left | [Where each coverage stands](#coverage-check) | 10 min |
-| I haven't kept track of who said what | [Rebuild your contact log](#contact-log) | 1 hr |
-| The work is done and I want to close this out | [Closing out your claim](#closing-out) | 15 min |
-| I don't understand the words they're using | [Words you'll hear](words.md) | Look up as needed |
-| I've never seen my full policy | [Request it in writing](templates/letters/01-request-certified-policy.md) | 10 min |
-| I rent | [If you rent](guides/04-understand-your-policy.md#renters) | 10 min |
+| I'm thinking about a disaster loan | [SBA loans: read this before you sign](guides/money-help-and-relief.md#sba-disaster-loans) | 10 min |
+
+## Paperwork and getting organized
+
+| If this is you | Go here | To read |
+| --- | --- | --- |
 | My papers are everywhere | [Set up your claim file](guides/05-organize-your-claim-file.md) | 15 min |
+| I haven't kept track of who said what | [Rebuild your contact log](#contact-log) | 1 hr |
+| I've never seen my full policy | [Request it in writing](templates/letters/01-request-certified-policy.md) | 10 min |
+| I don't understand the words they're using | [Words you'll hear](words.md) | Look up as needed |
+| I rent | [If you rent](guides/04-understand-your-policy.md#renters) | 10 min |
+
+## Lawsuits and whoever caused it
+
+| If this is you | Go here | To read |
+| --- | --- | --- |
+| A company or a utility caused this | [If someone caused the disaster](guides/11-when-to-get-help.md#who-caused-it) | 5 min |
+| I'm in a lawsuit, or waiting to see if a new law applies to me | [Set up a watch](guides/11-when-to-get-help.md#watch) | 10 min |
+
+## You
+
+| If this is you | Go here | To read |
+| --- | --- | --- |
+| I'm worn out, or it's affecting my health or family | [Pace yourself, and get support](guides/07-money-and-budget.md#pace-yourself) | 5 min |
+
+## Finishing
+
+| If this is you | Go here | To read |
+| --- | --- | --- |
+| The work is done and I want to close this out | [Closing out your claim](#closing-out) | 15 min |
 
 ## Catch up in one sitting
 
