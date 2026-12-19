@@ -6,6 +6,10 @@
 
 The name is Claim Kit. The web address is [theclaimkit.com](https://theclaimkit.com/).
 
+## As seen on
+
+- **ABC7 Eyewitness News** (KABC, Los Angeles). The 11 p.m. news, December 18, 2026.
+
 ## The story
 
 On the night of January 7, 2025, Marc stayed behind and fought to save the family's house in Altadena. It's still standing. The family of five hasn't lived in it since, and has moved four times.
