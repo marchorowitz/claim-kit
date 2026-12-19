@@ -19,7 +19,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=6431da49">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="assets/site.css?v=65f5385a">
+<link rel="stylesheet" href="assets/site.css?v=875cde27">
 <link rel="stylesheet" href="assets/a11y.css?v=81d8d4fa">
 </head>
 <body>
@@ -46,6 +46,9 @@
 <ul>
 <li><strong>ABC7 Eyewitness News</strong> (KABC, Los Angeles). "Website helps survivors through claims process," reported by Leanne Suter on the 11 p.m. news, December 18, 2026.</li>
 </ul>
+<div class="video-embed" data-yt="eLqoaA-fd7g"><button type="button" class="video-play" aria-label="Play the ABC7 story (opens a YouTube player)"><img src="assets/press/abc7-video.jpg" alt="Marc Horowitz interviewed by ABC7 Eyewitness News, with the on-screen text: Your insurer has a claims team. Now you do too." width="1280" height="720" loading="lazy"><span class="video-play-icon" aria-hidden="true"></span></button></div>
+
+<p>Footage belongs to ABC7, shared with permission. <a href="https://youtu.be/eLqoaA-fd7g" target="_blank" rel="noopener">Watch on YouTube</a>.</p>
 <h2 id="the-story">The story</h2>
 <p>On the night of January 7, 2025, Marc stayed behind and fought to save the family's house in Altadena. It's still standing. The family of five hasn't lived in it since, and has moved four times.</p>
 <p>Running the insurance claim became a second job, about 40 hours a week. He has logged almost 4,000 hours on the family's recovery since the fire. Marc started using AI to keep up with the photos, receipts, reports and deadlines, and over two years it turned into a working system. In December 2026 he took out everything personal and published the method as Claim Kit.</p>
@@ -130,6 +133,15 @@ if(firstQ && KIT){
   firstQ.parentNode.insertBefore(n, firstQ);
 }
 document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){ a.target='_blank'; a.rel='noopener'; });
+document.querySelectorAll('.video-embed[data-yt]').forEach(function(w){
+  var b=w.querySelector('.video-play'); if(!b) return;
+  b.addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+w.getAttribute('data-yt')+'?autoplay=1&rel=0';
+    f.title='ABC7 Eyewitness News story on Claim Kit'; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
+    w.innerHTML=''; w.appendChild(f);
+  });
+});
 document.querySelectorAll('article a[href$=".xlsx"], article a[href$=".csv"]').forEach(function(a){
   a.setAttribute('download',''); a.title='Downloads a spreadsheet to your computer';
   if(a.closest('.cards')) return;

@@ -477,6 +477,15 @@ if(firstQ && KIT){{
   firstQ.parentNode.insertBefore(n, firstQ);
 }}
 document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){{ a.target='_blank'; a.rel='noopener'; }});
+document.querySelectorAll('.video-embed[data-yt]').forEach(function(w){{
+  var b=w.querySelector('.video-play'); if(!b) return;
+  b.addEventListener('click',function(){{
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+w.getAttribute('data-yt')+'?autoplay=1&rel=0';
+    f.title='ABC7 Eyewitness News story on Claim Kit'; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
+    w.innerHTML=''; w.appendChild(f);
+  }});
+}});
 document.querySelectorAll('article a[href$=".xlsx"], article a[href$=".csv"]').forEach(function(a){{
   a.setAttribute('download',''); a.title='Downloads a spreadsheet to your computer';
   if(a.closest('.cards')) return;

@@ -10,6 +10,10 @@ The name is Claim Kit. The web address is [theclaimkit.com](https://theclaimkit.
 
 - **ABC7 Eyewitness News** (KABC, Los Angeles). "Website helps survivors through claims process," reported by Leanne Suter on the 11 p.m. news, December 18, 2026.
 
+<div class="video-embed" data-yt="eLqoaA-fd7g"><button type="button" class="video-play" aria-label="Play the ABC7 story (opens a YouTube player)"><img src="assets/press/abc7-video.jpg" alt="Marc Horowitz interviewed by ABC7 Eyewitness News, with the on-screen text: Your insurer has a claims team. Now you do too." width="1280" height="720" loading="lazy"><span class="video-play-icon" aria-hidden="true"></span></button></div>
+
+Footage belongs to ABC7, shared with permission. [Watch on YouTube](https://youtu.be/eLqoaA-fd7g).
+
 ## The story
 
 On the night of January 7, 2025, Marc stayed behind and fought to save the family's house in Altadena. It's still standing. The family of five hasn't lived in it since, and has moved four times.
