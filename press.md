@@ -8,7 +8,7 @@ The name is Claim Kit. The web address is [theclaimkit.com](https://theclaimkit.
 
 ## As seen on
 
-- **ABC7 Eyewitness News** (KABC, Los Angeles). The 11 p.m. news, December 18, 2026.
+- **ABC7 Eyewitness News** (KABC, Los Angeles). "Website helps survivors through claims process," reported by Leanne Suter on the 11 p.m. news, December 18, 2026.
 
 ## The story
 
