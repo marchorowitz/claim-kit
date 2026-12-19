@@ -2,6 +2,8 @@
 
 You don't need to start over. Find the line that sounds like you and go there. If something under "Urgent" fits, start with that. The times are how long each page takes to read. Doing the work takes longer.
 
+Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-need.md). It tells you who to call, in order.
+
 ## Urgent: deal with these today
 
 | If this is you | Go here | To read |
