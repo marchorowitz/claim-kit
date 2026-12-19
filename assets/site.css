@@ -111,6 +111,7 @@ footer a{color:var(--muted)}
 .result p{margin:4px 0 0;font-size:15px}
 .picker select{width:100%;max-width:420px;padding:10px 12px;border:1.5px solid var(--ink);background:var(--surface);color:var(--ink)}
 .picker label{display:block;font-weight:600;margin-bottom:8px}
+#state-out{margin-top:20px}
 .note{background:var(--warn-soft);color:var(--ink);border-radius:8px;padding:14px 16px;margin:0 0 16px}
 a.do-next{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:6px;background:var(--accent);color:#fff;font-weight:600;text-decoration:none}
 @media (prefers-color-scheme: dark){a.do-next{color:#0B1110}}
