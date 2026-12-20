@@ -47,3 +47,6 @@
 .ck-search-results a{font-weight:600;display:block}
 .ck-search-results span{display:block;font-size:14px;color:var(--muted)}
 .five{font-size:17px;margin:4px 0 0}
+
+.fires{font-size:16px;margin:0 0 20px;padding:12px 14px;border:1px solid var(--line,#d9d4c7);border-left:4px solid var(--accent,#2f5d8a);border-radius:10px;background:var(--card,#fbfaf6);line-height:1.6}
+.fires strong{display:block}
