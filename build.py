@@ -541,6 +541,35 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){{window.print()}}); T.appendChild(p);
   T.appendChild(ta);
 }})();
+document.querySelectorAll('.print-btn').forEach(function(b){{b.addEventListener('click',function(){{window.print()}})}});
+document.querySelectorAll('article .say').forEach(function(q){{
+  var b=document.createElement('button'); b.type='button'; b.className='say-copy'; b.textContent='Copy what to say';
+  b.addEventListener('click',function(){{
+    var t=Array.from(q.querySelectorAll('p')).map(function(p){{return p.innerText}}).join('\\n\\n');
+    navigator.clipboard.writeText(t).then(function(){{b.textContent='Copied'; setTimeout(function(){{b.textContent='Copy what to say'}},1600)}},function(){{b.textContent='Select the text and copy it'}});
+  }});
+  q.append(b);
+}});
+if(/first-week\\.html$/.test(location.pathname)){{(function(){{
+  var made=[];
+  document.querySelectorAll('article ol > li').forEach(function(li){{
+    var box=(li.firstElementChild&&li.firstElementChild.tagName==='P'&&li.firstElementChild.querySelector('strong'))?li.firstElementChild:li;
+    var s=box.querySelector(':scope > strong'); if(!s) return;
+    var rest=[], n=s.nextSibling;
+    while(n&&((n.nodeType===3&&!n.textContent.trim())||(n.nodeType===1&&n.tagName==='EM'))) n=n.nextSibling;
+    while(n){{rest.push(n); n=n.nextSibling;}}
+    if(box!==li){{var m=box.nextSibling; while(m){{rest.push(m); m=m.nextSibling;}}}}
+    var len=rest.reduce(function(a,x){{return a+(x.textContent||'').trim().length}},0);
+    if(len<90) return;
+    var d=document.createElement('details'); d.className='fw-more'; var sm=document.createElement('summary'); sm.textContent='How, and why it matters'; d.appendChild(sm);
+    var inner=document.createElement('div'); rest.forEach(function(x){{inner.appendChild(x)}}); d.appendChild(inner); li.appendChild(d); made.push(d);
+  }});
+  if(!made.length) return;
+  var b=document.createElement('button'); b.type='button'; b.className='fw-all'; b.textContent='Show all the detail'; b.setAttribute('aria-pressed','false');
+  b.addEventListener('click',function(){{var open=b.getAttribute('aria-pressed')!=='true'; made.forEach(function(d){{d.open=open}}); b.setAttribute('aria-pressed',open?'true':'false'); b.textContent=open?'Hide the detail':'Show all the detail';}});
+  var h=document.querySelector('article h2'); if(h) h.parentNode.insertBefore(b,h);
+  if(location.hash){{var t=document.getElementById(location.hash.slice(1)); if(t){{var dd=t.closest('details'); if(dd) dd.open=true;}}}}
+}})();}}
 var all=document.getElementById('copy-all');
 if(all){{all.addEventListener('click',function(){{
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;
@@ -646,6 +675,65 @@ def first_heading(path):
     return os.path.basename(path)
 
 
+SEARCH_EXTRA = {
+    "guides/warning-signs.html": "adjuster won't call me back not responding no answer ignoring emails silent stalling delay insurer isn't responding",
+    "guides/06-ale.html#if-your-living-costs-are-about-to-run-out": "rent coverage is ending hotel cut off temporary housing running out stop paying for housing ALE ending",
+    "templates/letters/03-contents-inventory-extension.html": "I need more time extension inventory deadline",
+    "templates/letters/11-ale-extension-request.html": "rent coverage ending extension living costs letter",
+    "guides/07-money-and-budget.html#the-money-map": "I don't know what they have paid which check is for what track payments",
+    "guides/07-money-and-budget.html#go-digital-in-the-first-week": "lost my receipts no receipts missing receipts",
+    "guides/10-smoke-water-and-mold.html": "house smells like smoke they cleaned my house already cleaned before testing nobody tested insurance won't pay for testing is it safe",
+    "guides/10-smoke-water-and-mold.html#two-reports": "my hygienist disagrees with theirs two reports testing disagree",
+    "guides/check-the-estimate.html": "my contractor's estimate is higher than the insurer's lowball",
+    "guides/04-understand-your-policy.html#your-real-limit-may-be-bigger-than-the-number-on-page-one": "I can't afford to rebuild not enough coverage underinsured",
+    "guides/07-money-and-budget.html#pace-yourself": "I'm exhausted tired burned out 18 months can't keep going",
+    "guides/warning-signs.html#euo": "EUO examination under oath",
+    "guides/warning-signs.html#reservation-of-rights": "ROR reservation of rights letter",
+    "guides/money-help-and-relief.html#when-the-bank-holds-your-insurance-money": "my bank has my check lender holding money mortgage company won't release endorse",
+    "guides/09-working-with-your-adjuster.html#expect-your-adjuster-to-change": "new adjuster adjuster keeps changing reassigned",
+    "today.html": "it just happened today emergency five minutes what do I do first",
+}
+
+
+def build_search_index(built):
+    """A small local index: the mid-claim situations, every section heading, and the letters."""
+    import json, html as _h
+    strip = lambda s: _h.unescape(re.sub("<[^>]+>", "", s)).strip()
+    idx, seen = [], set()
+    mc = open(os.path.join(ROOT, "mid-claim.html"), encoding="utf-8").read()
+    for row in re.findall(r"<tr>(.*?)</tr>", mc, flags=re.S):
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S)
+        if len(cells) < 2:
+            continue
+        m = re.search(r'<a href="([^"]+)">(.*?)</a>', cells[1], flags=re.S)
+        if not m or m.group(1).startswith("http"):
+            continue
+        u = m.group(1) if not m.group(1).startswith("#") else "mid-claim.html" + m.group(1)
+        idx.append({"t": strip(cells[0]), "u": u, "p": strip(m.group(2)), "k": SEARCH_EXTRA.get(u, ""), "s": 1})
+        seen.add(u)
+    skip = ("prompt to paste", "prompts to paste", "tips", "more", "on this page")
+    for out in sorted(set(built)):
+        rel = out.replace(os.sep, "/")
+        if rel.startswith(("playbook/", "prompts/")) or rel in ("404.html", "LICENSE.html", "DISCLAIMER.html", "CONTRIBUTING.html", "SYSTEM_PROMPT.html", "mid-claim.html"):
+            continue
+        page = open(os.path.join(ROOT, out), encoding="utf-8").read()
+        art = page.split("<article", 1)[-1]
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", art, flags=re.S)
+        title = strip(h1.group(1)) if h1 else rel
+        if rel not in seen:
+            idx.append({"t": title, "u": rel, "p": "Letter" if rel.startswith("templates/letters/") else "", "k": SEARCH_EXTRA.get(rel, "")})
+        for hid, htxt in re.findall(r'<h[23] id="([^"]+)"[^>]*>(.*?)</h[23]>', art, flags=re.S):
+            t = strip(htxt)
+            u = rel + "#" + hid
+            if t.lower() in skip or u in seen:
+                continue
+            idx.append({"t": t, "u": u, "p": title, "k": SEARCH_EXTRA.get(u, "")})
+    known = {e["u"] for e in idx}
+    for u, k in SEARCH_EXTRA.items():
+        assert u in known, "search keyword points at a missing section: " + u
+    json.dump(idx, open(os.path.join(ROOT, "assets", "search-index.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+
+
 def main():
     built = []
     for d, dirs, files in os.walk(ROOT):
@@ -712,6 +800,7 @@ def main():
     open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8").write("User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n" % SITE)
     build_skill()
     build_bundle()
+    build_search_index(built)
     print("built %d pages + listings + index.html" % len(built))
 
 

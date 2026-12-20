@@ -2,6 +2,9 @@
 
 You don't need to start over. Find the line that sounds like you and go there. If something under "Urgent" fits, start with that. The times are how long each page takes to read. Doing the work takes longer.
 
+<div class="ck-search" data-prefix=""></div>
+<script src="assets/search.js" defer></script>
+
 Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-need.md). It tells you who to call, in order.
 
 ## Urgent: deal with these today

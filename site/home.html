@@ -203,6 +203,8 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
     <a class="door primary" href="first-week.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="4"/></svg><span class="k">Start here</span><strong>It just happened</strong><span>The first week, step by step. Nothing else.</span><span class="go btnlike">Start with your first week →</span></a>
     <a class="door" href="mid-claim.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 15l3 3-3 3"/></svg><span class="k">Jump in</span><strong>I'm in the middle of a claim</strong><span>Find the line that sounds like you and go straight there.</span><span class="go">What to do next →</span></a>
   </div>
+  <p class="five"><strong>Only have five minutes?</strong> <a href="today.html">Help me get through today</a>.</p>
+  <div class="ck-search" data-prefix="" data-label="Or tell us what's happening with your claim"></div>
   <p class="small">Renting? <a href="guides/if-you-rent.html">See what changes if you rent</a>.</p>
   <p class="small">New to insurance words? <a href="words.html">Words you'll hear</a> explains them in plain English.</p>
   <p class="small"><a href="read-in-your-language.html">Works in your language</a>: <a href="read-in-your-language.html#es" lang="es">Español</a> · <a href="read-in-your-language.html#zh" lang="zh">中文</a> · <a href="read-in-your-language.html#ko" lang="ko">한국어</a> · <a href="read-in-your-language.html#hy" lang="hy">Հայերեն</a> · <a href="read-in-your-language.html#tl" lang="tl">Tagalog</a> · <a href="read-in-your-language.html#vi" lang="vi">Tiếng Việt</a></p>
@@ -296,6 +298,7 @@ var b=document.createElement('button');b.type='button';b.className='phase-toggle
 function set(o){p.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',(o?'Hide':'Show')+' steps');b.textContent=o?'\u2212':'+';}
 set(i===0);hd.appendChild(b);hd.addEventListener('click',function(){set(!p.classList.contains('open'));});});})();
 </script>
+<script src="assets/search.js" defer></script>
 <script src="assets/a11y.js"></script>
 <script src="assets/progress.js"></script>
 <script data-goatcounter="https://claimkit.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

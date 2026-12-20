@@ -19,8 +19,8 @@
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=6431da49">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=76fbeab8">
-<link rel="stylesheet" href="../assets/a11y.css?v=81d8d4fa">
+<link rel="stylesheet" href="../assets/site.css?v=4b3f2c78">
+<link rel="stylesheet" href="../assets/a11y.css?v=33c38075">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -147,6 +147,35 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
   T.appendChild(ta);
 })();
+document.querySelectorAll('.print-btn').forEach(function(b){b.addEventListener('click',function(){window.print()})});
+document.querySelectorAll('article .say').forEach(function(q){
+  var b=document.createElement('button'); b.type='button'; b.className='say-copy'; b.textContent='Copy what to say';
+  b.addEventListener('click',function(){
+    var t=Array.from(q.querySelectorAll('p')).map(function(p){return p.innerText}).join('\n\n');
+    navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent='Copy what to say'},1600)},function(){b.textContent='Select the text and copy it'});
+  });
+  q.append(b);
+});
+if(/first-week\.html$/.test(location.pathname)){(function(){
+  var made=[];
+  document.querySelectorAll('article ol > li').forEach(function(li){
+    var box=(li.firstElementChild&&li.firstElementChild.tagName==='P'&&li.firstElementChild.querySelector('strong'))?li.firstElementChild:li;
+    var s=box.querySelector(':scope > strong'); if(!s) return;
+    var rest=[], n=s.nextSibling;
+    while(n&&((n.nodeType===3&&!n.textContent.trim())||(n.nodeType===1&&n.tagName==='EM'))) n=n.nextSibling;
+    while(n){rest.push(n); n=n.nextSibling;}
+    if(box!==li){var m=box.nextSibling; while(m){rest.push(m); m=m.nextSibling;}}
+    var len=rest.reduce(function(a,x){return a+(x.textContent||'').trim().length},0);
+    if(len<90) return;
+    var d=document.createElement('details'); d.className='fw-more'; var sm=document.createElement('summary'); sm.textContent='How, and why it matters'; d.appendChild(sm);
+    var inner=document.createElement('div'); rest.forEach(function(x){inner.appendChild(x)}); d.appendChild(inner); li.appendChild(d); made.push(d);
+  });
+  if(!made.length) return;
+  var b=document.createElement('button'); b.type='button'; b.className='fw-all'; b.textContent='Show all the detail'; b.setAttribute('aria-pressed','false');
+  b.addEventListener('click',function(){var open=b.getAttribute('aria-pressed')!=='true'; made.forEach(function(d){d.open=open}); b.setAttribute('aria-pressed',open?'true':'false'); b.textContent=open?'Hide the detail':'Show all the detail';});
+  var h=document.querySelector('article h2'); if(h) h.parentNode.insertBefore(b,h);
+  if(location.hash){var t=document.getElementById(location.hash.slice(1)); if(t){var dd=t.closest('details'); if(dd) dd.open=true;}}
+})();}
 var all=document.getElementById('copy-all');
 if(all){all.addEventListener('click',function(){
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;

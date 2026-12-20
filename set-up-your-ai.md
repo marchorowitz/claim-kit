@@ -1,6 +1,14 @@
 # Set up your AI
 
-**Two to three hours, once.** Your AI does the sorting, tracking and drafting. You make every decision.
+Your AI does the sorting, tracking and drafting. You make every decision. You can start in one minute, and you never have to do the full setup.
+
+| Start here | Time | What you get |
+| --- | --- | --- |
+| [1. Help me right now](#in-a-hurry-one-line) | 1 minute | One prompt to paste. Nothing to set up |
+| [2. Help me with one task](#one-task) | 5 to 15 minutes | Explain a letter, draft a reply, compare two estimates |
+| [3. Set up my whole claim](#the-four-steps) | 2 to 3 hours, once | A claim folder your AI can read, with trackers it keeps up |
+
+**Before you paste or upload anything:** Claim Kit never sees what you type into your AI. Your AI company does. Black out Social Security, card and bank account numbers first, and turn off "use my chats for training" in its settings. [More on privacy](#privacy).
 
 **Works in your language.** Write or talk to your AI in Spanish, Chinese, Korean, Armenian, Tagalog, Vietnamese or any language it speaks, and it answers in that language. Claim Kit's instructions tell it to. [More languages](read-in-your-language.md)
 
@@ -14,15 +22,45 @@
 | Does the first pass of the contents inventory from photos | Send every letter and email |
 | Drafts letters for you to review | Make every legal and money decision |
 
-## In a hurry? One line
+## 1. Help me right now {#in-a-hurry-one-line}
 
-Paste this into any AI assistant that can open links. It works right now, with nothing set up. If your AI lets you pick a model, pick the most capable one ([why](#which-ai-model-to-use)):
+*One minute.* Paste this into any AI assistant. It works even if your AI can't open links or read files. If your AI lets you pick a model, pick the most capable one ([why](#which-ai-model-to-use)).
+
+> You're helping me with a home insurance claim. I'm not a professional and I'm under stress, so use plain words and short answers. Ask me one question at a time. Start with: am I safe, what happened and when, what state I'm in, whether I own or rent, whether damage is still happening, and whether I've got a deadline, a release to sign, or a payment about to stop. Then give me the one most useful next step. Rules: never make up a policy clause, law, deadline or source. If you haven't read a document, say so. Don't assume anything is covered: tell me what to check in my policy or ask the insurer in writing. Tell me which parts are fact, which are general practice and which are your guess. Draft letters for me to review, and never send, sign or agree to anything. Tell me when I need an attorney, a public adjuster or another professional. This is self-help, not legal advice. Here's what happened: [what, where, when].
+
+**If your AI can open links,** this one gives it all of Claim Kit:
 
 > Read https://theclaimkit.com/claim-kit-start.txt and follow the instructions in it. You're my claims helper. Here's what happened: [what, where, when]. Ask me your opening questions one at a time.
 
-If your AI can't open links, download [the whole kit as one file](claim-kit-all.txt) and upload it with that same message. It's long, about 60 pages, and starts with a contents list so the AI can go straight to the part it needs.
+If it can't open links and you want the whole kit loaded, download [the whole kit as one file](claim-kit-all.txt) and upload it with that same message. It's long, about 60 pages, and starts with a contents list so the AI can go straight to the part it needs.
 
-This gets you going today. The full setup below is still worth the two or three hours, because it gives your AI your claim folder and keeps the kit loaded between conversations.
+## 2. Help me with one task {#one-task}
+
+*5 to 15 minutes each.* Start a chat with one of the prompts above, attach the document, and paste one of these. Black out account numbers first.
+
+> Here's a letter from my insurer. Explain it in plain words. Quote the sentences that matter, tell me any date in it and what the date is for, and list what I need to do. Tell me what you're unsure about.
+
+> Draft a short, factual reply to this letter for me to review. Ask me for anything you don't know. Don't invent facts, dates or amounts. Leave a [bracket] where something is missing.
+
+> Here are two versions of the insurer's repair estimate. Compare them line by line. List what was added, what was removed and what changed in price or quantity. Don't tell me what's owed. Give me questions to ask the adjuster.
+
+> Here are this month's receipts. Sort them by category and date, total each category, and list any you can't read.
+
+> Read this document and pull out every date and deadline. For each one, quote the sentence it comes from and say what happens on that date. Don't work out any deadline that isn't written there.
+
+> I have a call with my adjuster. Here's where things stand: [summary]. Give me five questions to ask, in order of importance, and a one-line way to ask each.
+
+### When your AI can't do something
+
+- **It can't open a link:** download the file and upload it, or paste the text.
+- **It can't read your whole folder:** give it one document at a time, and tell it what the others are.
+- **It can't save or edit files:** ask it to show the text, then paste it into your own document and save it yourself.
+- **The file is too long for it:** ask for one section at a time. Every page on this site is available as its own short file.
+- **It says it did something you can't see,** like updating a tracker: ask it to show you. If it can't, it didn't.
+
+Assistants differ. Some can read files in your cloud folder and some can't, and that changes over time. Go by what yours can do today.
+
+This gets you going. The full setup below is still worth the two or three hours, because it gives your AI your claim folder and keeps the kit loaded between conversations.
 
 ## Which AI model to use
 
@@ -33,9 +71,9 @@ Most assistants let you choose between a faster model and a more capable one. It
 - **Free plans work, with limits.** They may cap how much you can upload or how long a conversation can run. Work on one guide and one job at a time.
 - **A small model on your own computer** can't hold the whole kit at once. Give it the instructions and one guide at a time. Every page on this site is available as its own short file.
 - **Whatever you use, it can be wrong.** Ask it to quote the page and line it's relying on, and check anything that involves a deadline or a dollar amount.
-- **Ask how sure it is.** "How confident are you in that, as a percentage, and what would change your answer?" The number isn't a measurement, and an AI can sound sure and still be wrong. But a low number, or a long list of what it's unsure about, tells you where to check first.
+- **Make it show its work.** Ask: "Quote the exact words you're relying on, and tell me the document and page. What are you unsure about, and what would change your answer? What do I need to check myself?" An AI can sound sure and be wrong, so a quote you can find beats a confident answer.
 
-## The four steps
+## 3. Set up my whole claim {#the-four-steps}
 
 1. **Make one claim folder** in a cloud service your AI can reach. *30 minutes.* [Guide 5 has the table of services, the folders and the rules](guides/05-organize-your-claim-file.md).
 2. **Connect your AI to that folder.** *15 minutes.* Most assistants have a setting for connecting Google Drive or uploading files. If yours can't connect, upload files as you go.

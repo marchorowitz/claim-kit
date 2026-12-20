@@ -2,6 +2,8 @@
 
 You don't have to understand insurance this week. You have to do a handful of things that are hard to do later. Here they are, in order, with roughly how long each takes. Expect them to run over.
 
+**Only have five minutes?** [Help me get through today](today.md).
+
 Hit a word you don't know? [Words you'll hear](words.md) explains them in plain English.
 
 ## Today
