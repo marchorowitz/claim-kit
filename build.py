@@ -394,9 +394,19 @@ SEO_TITLES = {
     "guides/money-help-and-relief.md": "Disaster money help: FEMA, SBA loans, mortgage and tax relief",
     "guides/state-notes/california.md": "California home insurance claim rules after a wildfire",
     "guides/state-notes/florida.md": "Florida home insurance claim rules after a hurricane",
-    "templates/letters/README.md": "Home insurance claim letter templates",
     "research/README.md": "Research: wildfire smoke and lead in standing homes",
-    "templates/letters/08-testing-and-clearance-request.md": "Letter: ask your insurer for independent smoke testing",
+    "templates/letters/README.md": "Free insurance claim letter templates and samples",
+    "templates/letters/01-request-certified-policy.md": "Sample letter: request a certified copy of your insurance policy",
+    "templates/letters/02-request-written-explanation.md": "Sample letter: ask your insurer to explain a claim denial",
+    "templates/letters/03-contents-inventory-extension.md": "Sample letter: ask for more time on a contents inventory",
+    "templates/letters/04-ale-submission-cover.md": "Sample cover letter for additional living expenses (ALE)",
+    "templates/letters/05-scope-reinspection.md": "Sample letter: ask your insurer for a re-inspection",
+    "templates/letters/06-call-recap.md": "Sample email: recap a phone call with your insurance adjuster",
+    "templates/letters/07-code-upgrade-request.md": "Sample letter: ask for code upgrade (ordinance or law) coverage",
+    "templates/letters/08-testing-and-clearance-request.md": "Sample letter: ask your insurer to pay for smoke damage testing",
+    "templates/letters/09-mortgage-release-plan.md": "Sample letter to mortgage company to release insurance funds",
+    "templates/letters/10-mortgage-let-me-handle-claim.md": "Sample letter: ask your mortgage company to let you run the claim",
+    "templates/letters/11-ale-extension-request.md": "Sample letter: ask to extend additional living expenses (ALE)",
 }
 
 
