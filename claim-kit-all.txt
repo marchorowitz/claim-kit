@@ -272,6 +272,8 @@ You don't need to start over. Find the line that sounds like you and go there. I
 <div class="ck-search" data-prefix=""></div>
 <script src="assets/search.js" defer></script>
 
+**Eaton or Palisades Fire?** Start at the [Eaton](eaton.md) or [Palisades](palisades.md) page, or run the [two-year claim checkup](two-year-checkup.md).
+
 Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-need.md). It tells you who to call, in order.
 
 ## Urgent: deal with these today
@@ -2484,6 +2486,8 @@ WEB: https://theclaimkit.com/guides/state-notes/california.html
 > **Verify before you rely on these.** California changed several disaster-claim rules in 2025 after the Los Angeles fires, and rules keep changing. Check the [California Department of Insurance](https://www.insurance.ca.gov) or a professional for the current version. Contributors: please add the statute and the date you checked it.
 
 ## Eaton or Palisades claim: January 7, 2027 {#january-7-2027}
+
+Everything for these two fires is gathered on the [Eaton Fire](../../eaton.md) and [Palisades Fire](../../palisades.md) pages.
 
 *Checked December 19, 2026. This section hasn't been reviewed by an attorney yet.*
 

@@ -4,6 +4,8 @@
 
 ## Eaton or Palisades claim: January 7, 2027 {#january-7-2027}
 
+Everything for these two fires is gathered on the [Eaton Fire](../../eaton.md) and [Palisades Fire](../../palisades.md) pages.
+
 *Checked December 19, 2026. This section hasn't been reviewed by an attorney yet.*
 
 **January 7, 2027 is not the same deadline to sue for everyone. Don't assume it's your date, and don't assume you have extra time either.**

@@ -5,6 +5,8 @@ You don't need to start over. Find the line that sounds like you and go there. I
 <div class="ck-search" data-prefix=""></div>
 <script src="assets/search.js" defer></script>
 
+**Eaton or Palisades Fire?** Start at the [Eaton](eaton.md) or [Palisades](palisades.md) page, or run the [two-year claim checkup](two-year-checkup.md).
+
 Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-need.md). It tells you who to call, in order.
 
 ## Urgent: deal with these today

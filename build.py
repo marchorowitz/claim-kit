@@ -94,7 +94,7 @@ NAV = [("index.html", "Home"), ("roadmap.html", "Roadmap"), ("guides/index.html"
        ("tools.html", "Tools"), ("set-up-your-ai.html", "Set up your AI"), ("about.html", "About")]
 SECTION_FOR = {"guides": "guides/index.html", "templates": "tools.html",
                "checklists": "tools.html", "prompts": "tools.html", "playbook": "tools.html"}
-ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "before.md": "roadmap.html", "mid-claim.md": "roadmap.html", "standing-home.md": "roadmap.html",
+ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "before.md": "roadmap.html", "mid-claim.md": "roadmap.html", "standing-home.md": "roadmap.html", "two-year-checkup.md": "roadmap.html",
             "tools.md": "tools.html", "who-do-i-need.md": "tools.html", "words.md": "tools.html",
             "set-up-your-ai.md": "set-up-your-ai.html", "SYSTEM_PROMPT.md": "set-up-your-ai.html",
             "README.md": "set-up-your-ai.html", "about.md": "about.html", "press.md": "about.html"}
@@ -377,6 +377,7 @@ SEO_TITLES = {
     "before.md": "Before a disaster: a home insurance checkup",
     "mid-claim.md": "Help in the middle of a home insurance claim",
     "standing-home.md": "House survived a fire? Smoke damage claim help",
+    "two-year-checkup.md": "Two-year insurance claim checkup for disaster survivors",
     "roadmap.md": "Home insurance claim roadmap after a disaster",
     "SYSTEM_PROMPT.md": "Instructions for your AI on a home insurance claim",
     "guides/03-first-72-hours.md": "First 72 hours after a fire or disaster: claim checklist",
@@ -717,6 +718,8 @@ SEARCH_EXTRA = {
     "guides/warning-signs.html#reservation-of-rights": "ROR reservation of rights letter",
     "guides/money-help-and-relief.html#when-the-bank-holds-your-insurance-money": "my bank has my check lender holding money mortgage company won't release endorse",
     "guides/09-working-with-your-adjuster.html#expect-your-adjuster-to-change": "new adjuster adjuster keeps changing reassigned",
+    "two-year-checkup.html": "two year anniversary two-year deadline january 7 checkup what did I miss still dealing long claim",
+    "guides/06-ale.html": "still displaced can't go home yet where do we live",
     "today.html": "it just happened today emergency five minutes what do I do first",
     "standing-home.html": "my house survived didn't burn still standing smoke damage ash soot lead contaminated house is it safe to move back partial loss",
 }
@@ -749,6 +752,9 @@ def build_search_index(built):
         title = strip(h1.group(1)) if h1 else rel
         if rel not in seen:
             idx.append({"t": title, "u": rel, "p": "Letter" if rel.startswith("templates/letters/") else "", "k": SEARCH_EXTRA.get(rel, "")})
+        if rel[:-5] in FIRES:  # one entry per disaster page, so its sections don't crowd out everyone else's searches
+            idx[-1]["n"] = FIRES[rel[:-5]]["PIN"].split()
+            continue
         for hid, htxt in re.findall(r'<h[23] id="([^"]+)"[^>]*>(.*?)</h[23]>', art, flags=re.S):
             t = strip(htxt)
             u = rel + "#" + hid
@@ -761,7 +767,66 @@ def build_search_index(built):
     json.dump(idx, open(os.path.join(ROOT, "assets", "search-index.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
 
+# Disaster pages: one shared template (site/fire-page.md) plus the local facts below.
+# To add a disaster: add an entry here, add its search words to SEARCH_EXTRA, and link it from site/home.html.
+FIRE_CHECKED = "December 20, 2026"
+FIRES = {
+    "eaton": {
+        "NAME": "Eaton Fire",
+        "INTRO": "You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. I'm an Eaton Fire survivor in the same spot.",
+        "PERMITS": """- **Altadena and other unincorporated areas: Los Angeles County.** [Altadena One-Stop Permit Center](https://recovery.lacounty.gov/rebuilding/one-stop-permit-centers/), 464 W Woodbury Rd, Suite 210, Altadena. (626) 424-6743. The County's [rebuilding pages](https://recovery.lacounty.gov/rebuilding/) cover fees, pre-approved plans and the permit steps.
+- **Pasadena: the City of Pasadena.** [Pasadena Permit Center](https://www.cityofpasadena.net/planning/permit-center/), City Hall, 100 N Garfield Ave. (626) 744-4200.
+- **Sierra Madre: the City of Sierra Madre.** City Hall, 232 W Sierra Madre Blvd. Start at [sierramadreca.gov](https://www.sierramadreca.gov/).
+- **Repairs to a standing home** need permits too, depending on the work. Ask your office before demolition starts.""",
+        "HELP": """- [Eaton Fire Residents United](https://www.efru.la): resident-run testing data, maps and a guide to testing a standing home.
+- [Every Fire Survivor's Network](https://www.efsurvivors.net): survivor-run advocacy, a newsletter and free webinars on insurance rights and deadlines.
+- [Standing Homes](https://standinghomes.la): a campaign site for standing-home survivors of both fires, with steps and a help list.
+- [United Policyholders](https://uphelp.org): free claim help, workshops and a library of guides.
+- [California Department of Insurance wildfire resources](https://www.insurance.ca.gov/01-consumers/140-catastrophes/WildfireResources.cfm): claim tips and how to file a complaint. Hotline 1-800-927-4357.
+- [LA County Recovers](https://recovery.lacounty.gov/): the County's hub for Eaton Fire programs and updates.
+- [The research](research/): what scientists and residents found in Eaton Fire homes.""",
+        "TITLE": "Eaton Fire insurance claim help and recovery resources",
+        "DESC": "Still dealing with the Eaton Fire? Insurance deadlines, standing homes, living costs, stalled claims, permits in Altadena and Pasadena, and local help.",
+        "PIN": "eaton altadena",
+        "SEARCH": "eaton fire eaton canyon altadena pasadena sierra madre los angeles fires la fires january 2025 2025 wildfires fire survivor",
+    },
+    "palisades": {
+        "NAME": "Palisades Fire",
+        "INTRO": "You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. Claim Kit was built by an Eaton Fire survivor, and the insurance problems are the same on both sides of the county.",
+        "PERMITS": """- **Pacific Palisades: the City of Los Angeles.** [One-Stop Rebuilding Center](https://recovery.lacity.gov/rebuilding), 1828 Sawtelle Blvd, West Los Angeles, and the Palisades Inspections and Permitting Support Center, 16925 Marquez Ave. The City's [rebuilding page](https://recovery.lacity.gov/rebuilding) covers expedited review and getting your original plans.
+- **Malibu: the City of Malibu.** [Malibu Rebuild Center](https://maliburebuilds.org/contact-us/), 23805 Stuart Ranch Rd, Suite 240. 310-456-2489, ext. 400.
+- **Unincorporated areas such as Sunset Mesa and Topanga: Los Angeles County.** [Calabasas One-Stop Permit Center](https://recovery.lacounty.gov/rebuilding/one-stop-permit-centers/), 27001 Agoura Rd, Suite 250, Calabasas. (818) 880-4150.
+- **Repairs to a standing home** need permits too, depending on the work. Ask your office before demolition starts.""",
+        "HELP": """- [Standing Homes](https://standinghomes.la): a campaign site for standing-home survivors of both fires, with steps and a help list.
+- [Every Fire Survivor's Network](https://www.efsurvivors.net): survivor-run advocacy, a newsletter and free webinars on insurance rights and deadlines.
+- [Pacific Palisades Community Council](https://pacpalicc.org): community advocacy and recovery updates.
+- [United Policyholders](https://uphelp.org): free claim help, workshops and a library of guides.
+- [California Department of Insurance wildfire resources](https://www.insurance.ca.gov/01-consumers/140-catastrophes/WildfireResources.cfm): claim tips and how to file a complaint. Hotline 1-800-927-4357.
+- [City of Los Angeles recovery site](https://recovery.lacity.gov/) and [LA County Recovers](https://recovery.lacounty.gov/): official programs and updates.
+- [The research](research/): what scientists and residents found in homes that survived an urban fire. Most of it is from the Eaton Fire.""",
+        "TITLE": "Palisades Fire insurance claim help and recovery resources",
+        "DESC": "Still dealing with the Palisades Fire? Insurance deadlines, standing homes, living costs, stalled claims, permits in the Palisades and Malibu, and local help.",
+        "PIN": "palisades palisade malibu topanga",
+        "SEARCH": "palisades fire pacific palisades malibu topanga sunset mesa los angeles fires la fires january 2025 2025 wildfires fire survivor",
+    },
+}
+
+
+def write_fire_pages():
+    tpl = open(os.path.join(ROOT, "site", "fire-page.md"), encoding="utf-8").read()
+    for slug, f in FIRES.items():
+        out = tpl.replace("%%CHECKED%%", FIRE_CHECKED)
+        for k in ("NAME", "INTRO", "PERMITS", "HELP"):
+            out = out.replace("%%" + k + "%%", f[k])
+        open(os.path.join(ROOT, slug + ".md"), "w", encoding="utf-8").write(out)
+        SEO_TITLES[slug + ".md"] = f["TITLE"]
+        SEO_DESCS[slug + ".md"] = f["DESC"]
+        SEARCH_EXTRA[slug + ".html"] = f["SEARCH"]
+        ROOT_NAV[slug + ".md"] = "roadmap.html"
+
+
 def main():
+    write_fire_pages()
     built = []
     for d, dirs, files in os.walk(ROOT):
         dirs[:] = [x for x in dirs if x not in SKIP_DIRS]

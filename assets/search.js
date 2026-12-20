@@ -2,7 +2,7 @@
 (function(){
   var boxes=document.querySelectorAll('.ck-search'); if(!boxes.length) return;
   var STOP={};'a an the my our your i we you me is are was were am be been it its this that of to in on at for with and or but if so do does did have has had not no they them their he she his her what how when where why which who can could should would will just get got about from into out up as by than then there here very really too also still more any some all'.split(' ').forEach(function(w){STOP[w]=1;});
-  var GROUPS=['bank mortgage lender servicer','check payment paid pay money funds','housing hotel living ale temporary airbnb','smell smoke odor soot ash smoky','hygienist cih testing test tested','euo examination oath','ror reservation rights','exhausted tired worn overwhelmed burnout stressed stress crushing','respond responding quiet silent ghosting ignoring callback answer return','cleaned cleaning clean','afford gap underinsured short','time extension extend longer','denied denial deny refuse refused rejected','estimate scope xactimate','contractor builder','changed change new different switched another','belongings contents stuff things inventory','lawyer attorney legal','sue lawsuit suit deadline','wet water flood leak mold','rebuild rebuilding repair repairs','tenant renter rent renting landlord'];
+  var GROUPS=['bank mortgage lender servicer','check payment paid pay money funds','housing hotel living ale temporary airbnb','smell smoke odor soot ash smoky','hygienist cih testing test tested','euo examination oath','ror reservation rights','exhausted tired worn overwhelmed burnout stressed stress crushing','respond responding quiet silent ghosting ignoring callback answer return','cleaned cleaning clean','afford gap underinsured short','time extension extend longer','denied denial deny refuse refused rejected','estimate scope xactimate','contractor builder','changed change new different switched another','belongings contents stuff things inventory','lawyer attorney legal','sue lawsuit suit deadline','wet water flood leak mold','rebuild rebuilding repair repairs','tenant renter rent renting landlord','anniversary checkup'];
   var SYN={};GROUPS.forEach(function(g){var w=g.split(' ').map(stem);w.forEach(function(x){SYN[x]=(SYN[x]||[]).concat(w);});});
   function stem(w){w=w.replace(/'s$/,'');if(w.length>5&&/ing$/.test(w))w=w.slice(0,-3);else if(w.length>4&&/ed$/.test(w))w=w.slice(0,-2);else if(w.length>3&&/s$/.test(w)&&!/ss$/.test(w))w=w.slice(0,-1);return w;}
   function toks(s){return (s||'').toLowerCase().replace(/[’']/g,"'").replace(/won't/g,'not').replace(/can't/g,'not').replace(/n't/g,' not').replace(/[^a-z0-9' ]+/g,' ').split(/\s+/).filter(function(w){return w&&!STOP[w];}).map(stem);}
@@ -32,6 +32,8 @@
     res.sort(function(a,b){return b[0]-a[0];});
     var seen={},out=[];
     res.forEach(function(r){if(out.length<6&&!seen[r[1].u]&&r[0]>=res[0][0]*0.45){seen[r[1].u]=1;out.push(r[1]);}});
+    /* a disaster's own page always comes first when the search names it */
+    IDX.forEach(function(e){if(e.n&&qt.some(function(w){return e.n.indexOf(w)>=0;})){out=out.filter(function(o){return o.u!==e.u;});out.unshift(e);out=out.slice(0,6);}});
     return out;
   }
   boxes.forEach(function(box,n){
