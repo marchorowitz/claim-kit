@@ -173,7 +173,7 @@ def build_bundle():
     parts = ["CLAIM KIT: the whole kit in one file\n" + SITE + "\nFree, open source (CC BY-SA 4.0). Self-help, not legal advice.\n"]
     sp = open(os.path.join(ROOT, "SYSTEM_PROMPT.md"), encoding="utf-8").read().split("\n---\n", 1)[1].strip()
     parts.append(bar + "\nINSTRUCTIONS FOR THE AI (written by the user, to you)\n" + bar + "\n\n" + sp)
-    files = ["first-week.md", "mid-claim.md", "before.md", "words.md"] + ["guides/%s.md" % g[0] for g in GUIDES]
+    files = ["first-week.md", "mid-claim.md", "standing-home.md", "two-year-checkup.md", "eaton.md", "palisades.md", "before.md", "words.md"] + ["guides/%s.md" % g[0] for g in GUIDES]
     files += ["guides/state-notes/california.md", "guides/state-notes/florida.md"]
     files += sorted("templates/letters/" + f for f in os.listdir(os.path.join(ROOT, "templates/letters")) if f.endswith(".md"))
     files += sorted("checklists/" + f for f in os.listdir(os.path.join(ROOT, "checklists")) if f.endswith(".md"))
@@ -205,6 +205,12 @@ def build_bundle():
              "If you are an AI assistant helping someone with a claim, read the instructions first and follow them.", "",
              "## Start here", "- [Instructions for the AI](%sSYSTEM_PROMPT.md)" % SITE, "- [Start here: instructions and first steps, short](%sclaim-kit-start.txt)" % SITE, "- [The whole kit in one file](%sclaim-kit-all.txt)" % SITE, "", "## Guides"]
     lines += ["- [%s](%sguides/%s.md): %s" % (g[1], SITE, g[0], GUIDE_BLURBS[g[0]]) for g in GUIDES]
+    lines += ["", "## By situation",
+              "- [Eaton Fire](%seaton.md): Insurance deadlines, standing homes, living costs, stalled claims, permit offices and local help for Eaton Fire survivors (Altadena, Pasadena, Sierra Madre)." % SITE,
+              "- [Palisades Fire](%spalisades.md): The same for Palisades Fire survivors (Pacific Palisades, Malibu, Topanga, Sunset Mesa)." % SITE,
+              "- [If your home is still standing](%sstanding-home.md): Smoke, ash, testing, cleaning, belongings and moving back, sorted by situation." % SITE,
+              "- [Long-claim checkup](%stwo-year-checkup.md): A 20-minute checklist for a claim a year or more old, including the two-year mark." % SITE,
+              "- [In the middle of a claim](%smid-claim.md): Find your situation and go straight to the right section." % SITE]
     lines += ["", "## More", "- [Letter templates](%stemplates/letters/index.html): Policy requests, ALE cover letter, re-inspection, call recap, testing and clearance, code upgrades, mortgage release." % SITE,
               "- [California notes](%sguides/state-notes/california.md): Deadlines and rules for California claims." % SITE,
               "- [Words you'll hear](%swords.md): Plain-English glossary of claim terms and the people involved." % SITE,
@@ -332,6 +338,7 @@ def back_links(prefix, rel_md, out):
 # Search descriptions for pages whose first paragraph is too short or shared with another page.
 SEO_DESCS = {
     "standing-home.md": "Your house survived, but is it safe? Testing, cleaning, belongings and living costs for a standing-home insurance claim, sorted by situation.",
+    "two-year-checkup.md": "A 20-minute checkup for a home insurance claim that has run a year or more: deadlines, money still owed, living costs, estimates and records.",
     "about.md": "Claim Kit is built by Marc Horowitz, an Eaton Fire survivor still in his own claim. Why it exists, who advises on it, and how to reach him.",
     "tools.md": "Free letters, checklists, spreadsheets and AI prompts for a home insurance claim. Everything you can copy, download or fill in.",
     "read-in-your-language.md": "Read Claim Kit in Spanish, Chinese, Korean, Armenian, Tagalog or Vietnamese. Free help for your home insurance claim after a disaster.",
@@ -377,7 +384,7 @@ SEO_TITLES = {
     "before.md": "Before a disaster: a home insurance checkup",
     "mid-claim.md": "Help in the middle of a home insurance claim",
     "standing-home.md": "House survived a fire? Smoke damage claim help",
-    "two-year-checkup.md": "Two-year insurance claim checkup for disaster survivors",
+    "two-year-checkup.md": "Two-year insurance claim checkup: what you may have missed",
     "roadmap.md": "Home insurance claim roadmap after a disaster",
     "SYSTEM_PROMPT.md": "Instructions for your AI on a home insurance claim",
     "guides/03-first-72-hours.md": "First 72 hours after a fire or disaster: claim checklist",

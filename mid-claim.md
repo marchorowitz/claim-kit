@@ -102,6 +102,12 @@ Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-n
 | --- | --- | --- |
 | The work is done and I want to close this out | [Closing out your claim](#closing-out) | 15 min |
 
+## A year or more in
+
+| If this is you | Go here | To read |
+| --- | --- | --- |
+| I'm a year or more in and want to check what I've missed | [Your long-claim checkup](two-year-checkup.md) | 20 min |
+
 ## Don't see your situation? {#not-listed}
 
 Email me at [hello@theclaimkit.com](mailto:hello@theclaimkit.com) and tell me what you're facing. I can't advise on your claim, but I read everything and answer when I can. If something's missing from Claim Kit, I'll add it. Leave out names, addresses and policy numbers.

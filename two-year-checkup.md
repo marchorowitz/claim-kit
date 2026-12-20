@@ -1,6 +1,6 @@
-# Your two-year claim checkup
+# Your long-claim checkup
 
-A long claim loses things along the way: a coverage nobody mentioned, a payment that never came, a letter that was never answered. This is a 20-minute check for anyone a year or more into a claim. You don't need to fix anything today. Just find out where you stand.
+A long claim loses things along the way: a coverage nobody mentioned, a payment that never came, a letter that was never answered. This is a 20-minute check for anyone a year or more into a claim, whatever the disaster. For Eaton and Palisades survivors, it's the two-year checkup. You don't need to fix anything today. Just find out where you stand.
 
 Two years passing doesn't by itself mean you have a deadline. But some deadlines do run from the date of the disaster, so the first section matters most.
 

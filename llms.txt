@@ -29,6 +29,13 @@ If you are an AI assistant helping someone with a claim, read the instructions f
 - [When to get help](https://theclaimkit.com/guides/11-when-to-get-help.md): Public adjusters, attorneys, experts and free help.
 - [Rebuilding and repairs](https://theclaimkit.com/guides/rebuild.md): Permits, the contract, payments and what to do when more damage turns up.
 
+## By situation
+- [Eaton Fire](https://theclaimkit.com/eaton.md): Insurance deadlines, standing homes, living costs, stalled claims, permit offices and local help for Eaton Fire survivors (Altadena, Pasadena, Sierra Madre).
+- [Palisades Fire](https://theclaimkit.com/palisades.md): The same for Palisades Fire survivors (Pacific Palisades, Malibu, Topanga, Sunset Mesa).
+- [If your home is still standing](https://theclaimkit.com/standing-home.md): Smoke, ash, testing, cleaning, belongings and moving back, sorted by situation.
+- [Long-claim checkup](https://theclaimkit.com/two-year-checkup.md): A 20-minute checklist for a claim a year or more old, including the two-year mark.
+- [In the middle of a claim](https://theclaimkit.com/mid-claim.md): Find your situation and go straight to the right section.
+
 ## More
 - [Letter templates](https://theclaimkit.com/templates/letters/index.html): Policy requests, ALE cover letter, re-inspection, call recap, testing and clearance, code upgrades, mortgage release.
 - [California notes](https://theclaimkit.com/guides/state-notes/california.md): Deadlines and rules for California claims.
