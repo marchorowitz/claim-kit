@@ -329,6 +329,20 @@ def back_links(prefix, rel_md, out):
     return '<nav class="pager" aria-label="Where next">%s</nav>' % "".join(parts)
 
 
+# Search descriptions for pages whose first paragraph is too short or shared with another page.
+SEO_DESCS = {
+    "standing-home.md": "Your house survived, but is it safe? Testing, cleaning, belongings and living costs for a standing-home insurance claim, sorted by situation.",
+    "about.md": "Claim Kit is built by Marc Horowitz, an Eaton Fire survivor still in his own claim. Why it exists, who advises on it, and how to reach him.",
+    "tools.md": "Free letters, checklists, spreadsheets and AI prompts for a home insurance claim. Everything you can copy, download or fill in.",
+    "read-in-your-language.md": "Read Claim Kit in Spanish, Chinese, Korean, Armenian, Tagalog or Vietnamese. Free help for your home insurance claim after a disaster.",
+}
+
+
+def brand_title(t):
+    """Add the site name only when the whole title still fits in a search result."""
+    return t if ("Claim Kit" in t or len(t) + 12 > 65) else t + " · Claim Kit"
+
+
 def describe(body, title):
     """First real paragraph of the page, as plain text, for search results and link previews."""
     for m in re.finditer(r"<p>(.*?)</p>", body, flags=re.S):
@@ -359,29 +373,30 @@ def roadmap_html(prefix, compact=False):
 SEO_TITLES = {
     "press.md": "Press: Claim Kit, free AI help for disaster insurance claims",
     "words.md": "Insurance claim terms explained: adjuster, CIH, ACV, ALE, EUO",
-    "first-week.md": "What to do right after a fire or disaster: insurance claim first steps",
+    "first-week.md": "What to do right after a fire or disaster: first claim steps",
     "before.md": "Before a disaster: a home insurance checkup",
     "mid-claim.md": "Help in the middle of a home insurance claim",
-    "standing-home.md": "House survived a fire or disaster? Smoke damage claim help for standing homes",
+    "standing-home.md": "House survived a fire? Smoke damage claim help",
     "roadmap.md": "Home insurance claim roadmap after a disaster",
-    "SYSTEM_PROMPT.md": "Instructions for your AI (ChatGPT, Claude, Gemini) on an insurance claim",
-    "guides/03-first-72-hours.md": "The first 72 hours after a fire or disaster: insurance claim checklist",
+    "SYSTEM_PROMPT.md": "Instructions for your AI on a home insurance claim",
+    "guides/03-first-72-hours.md": "First 72 hours after a fire or disaster: claim checklist",
     "guides/04-understand-your-policy.md": "Understand your home insurance policy after a disaster",
     "guides/05-organize-your-claim-file.md": "How to organize your home insurance claim file",
     "guides/06-ale.md": "ALE: getting additional living expenses paid after a disaster",
     "guides/07-money-and-budget.md": "Budgeting through a home insurance claim",
-    "guides/08-contents-inventory.md": "How to do a contents inventory for a home insurance claim, with AI",
+    "guides/08-contents-inventory.md": "How to do a home insurance contents inventory, with AI",
     "guides/09-working-with-your-adjuster.md": "Working with your insurance adjuster after a disaster",
-    "guides/10-smoke-water-and-mold.md": "Smoke damage, lead, water and mold after a wildfire: testing and your claim",
-    "guides/11-when-to-get-help.md": "Public adjuster or attorney? When to get help with a home insurance claim",
-    "guides/build-your-team.md": "Build your claim team: contractors, public adjusters, attorneys, experts",
+    "guides/10-smoke-water-and-mold.md": "Smoke damage, lead and mold after a wildfire: testing and claims",
+    "guides/11-when-to-get-help.md": "Public adjuster or attorney? When to get insurance claim help",
+    "guides/build-your-team.md": "Build your claim team: contractors, adjusters, attorneys",
     "guides/check-the-estimate.md": "How to check your insurer's repair estimate (Xactimate)",
     "guides/warning-signs.md": "Warning signs your home insurance claim is going wrong",
-    "guides/money-help-and-relief.md": "Disaster money help: FEMA, SBA loans, mortgage and property tax relief",
+    "guides/money-help-and-relief.md": "Disaster money help: FEMA, SBA loans, mortgage and tax relief",
     "guides/state-notes/california.md": "California home insurance claim rules after a wildfire",
-    "guides/state-notes/florida.md": "Florida home insurance claim deadlines and rules after a hurricane",
+    "guides/state-notes/florida.md": "Florida home insurance claim rules after a hurricane",
     "templates/letters/README.md": "Home insurance claim letter templates",
-    "research/README.md": "Research: wildfire smoke, lead and contamination in standing homes",
+    "research/README.md": "Research: wildfire smoke and lead in standing homes",
+    "templates/letters/08-testing-and-clearance-request.md": "Letter: ask your insurer for independent smoke testing",
 }
 
 
@@ -418,12 +433,12 @@ PAGE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{stitle} · Claim Kit</title>
+<title>{stitle}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Claim Kit">
-<meta property="og:title" content="{stitle} · Claim Kit">
+<meta property="og:title" content="{stitle}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{site}assets/og.png">
@@ -639,9 +654,9 @@ def render(rel_md):
     extra = "" if (is_guide and not is_state and pager(prefix, slug)) else back_links(prefix, rel_md, out)
     canon = SITE + ("" if out == "index.html" else out.replace(os.sep, "/"))
     page = PAGE.format(
-        desc=describe(body, title), canon=canon, site=SITE,
-        stitle=html.escape(SEO_TITLES.get(rel_md.replace(os.sep, "/"), title)),
-        ld=ld_json(rel_md, SEO_TITLES.get(rel_md.replace(os.sep, "/"), title), html.unescape(describe(body, title)), canon),
+        desc=html.escape(SEO_DESCS[rel_md.replace(os.sep, "/")], quote=True) if rel_md.replace(os.sep, "/") in SEO_DESCS else describe(body, title), canon=canon, site=SITE,
+        stitle=html.escape(brand_title(SEO_TITLES.get(rel_md.replace(os.sep, "/"), title))),
+        ld=ld_json(rel_md, SEO_TITLES.get(rel_md.replace(os.sep, "/"), title), html.unescape(SEO_DESCS.get(rel_md.replace(os.sep, "/")) or describe(body, title)), canon),
         title=html.escape(title), prefix=prefix, nav=nav_html(prefix, current_nav),
         side=sidebar(prefix, slug if is_guide else None) if is_guide else "",
         copyall='<button type="button" class="copy-all" id="copy-all">Copy the instructions</button>' if rel_md == "SYSTEM_PROMPT.md" else "",
