@@ -10,7 +10,7 @@
   function load(prefix){
     if(IDX) return Promise.resolve(IDX);
     if(!loading) loading=fetch(prefix+'assets/search-index.json').then(function(r){return r.json();}).then(function(d){
-      d.forEach(function(e){var m={};toks(e.t).forEach(function(w){m[w]=Math.max(m[w]||0,3);});toks(e.k).forEach(function(w){m[w]=Math.max(m[w]||0,3);});toks(e.p).forEach(function(w){m[w]=Math.max(m[w]||0,1);});e.m=m;});
+      d.forEach(function(e){var m={};toks(e.t).forEach(function(w){m[w]=Math.max(m[w]||0,4);});toks(e.k).forEach(function(w){m[w]=Math.max(m[w]||0,3);});toks(e.p).forEach(function(w){m[w]=Math.max(m[w]||0,1);});e.m=m;});
       IDX=d;return d;});
     return loading;
   }
