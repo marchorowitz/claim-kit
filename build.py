@@ -94,7 +94,7 @@ NAV = [("index.html", "Home"), ("roadmap.html", "Roadmap"), ("guides/index.html"
        ("tools.html", "Tools"), ("set-up-your-ai.html", "Set up your AI"), ("about.html", "About")]
 SECTION_FOR = {"guides": "guides/index.html", "templates": "tools.html",
                "checklists": "tools.html", "prompts": "tools.html", "playbook": "tools.html"}
-ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "before.md": "roadmap.html", "mid-claim.md": "roadmap.html",
+ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "before.md": "roadmap.html", "mid-claim.md": "roadmap.html", "standing-home.md": "roadmap.html",
             "tools.md": "tools.html", "who-do-i-need.md": "tools.html", "words.md": "tools.html",
             "set-up-your-ai.md": "set-up-your-ai.html", "SYSTEM_PROMPT.md": "set-up-your-ai.html",
             "README.md": "set-up-your-ai.html", "about.md": "about.html", "press.md": "about.html"}
@@ -362,6 +362,7 @@ SEO_TITLES = {
     "first-week.md": "What to do right after a fire or disaster: insurance claim first steps",
     "before.md": "Before a disaster: a home insurance checkup",
     "mid-claim.md": "Help in the middle of a home insurance claim",
+    "standing-home.md": "House survived a fire or disaster? Smoke damage claim help for standing homes",
     "roadmap.md": "Home insurance claim roadmap after a disaster",
     "SYSTEM_PROMPT.md": "Instructions for your AI (ChatGPT, Claude, Gemini) on an insurance claim",
     "guides/03-first-72-hours.md": "The first 72 hours after a fire or disaster: insurance claim checklist",
@@ -692,6 +693,7 @@ SEARCH_EXTRA = {
     "guides/money-help-and-relief.html#when-the-bank-holds-your-insurance-money": "my bank has my check lender holding money mortgage company won't release endorse",
     "guides/09-working-with-your-adjuster.html#expect-your-adjuster-to-change": "new adjuster adjuster keeps changing reassigned",
     "today.html": "it just happened today emergency five minutes what do I do first",
+    "standing-home.html": "my house survived didn't burn still standing smoke damage ash soot lead contaminated house is it safe to move back partial loss",
 }
 
 

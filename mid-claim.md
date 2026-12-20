@@ -41,6 +41,8 @@ Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-n
 
 ## Testing, cleanup and your belongings
 
+**House still standing?** [Everything for a standing home is on one page](standing-home.md).
+
 | If this is you | Go here | To read |
 | --- | --- | --- |
 | They want to "just clean it," or nobody independent has tested | [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md) | 30 min |

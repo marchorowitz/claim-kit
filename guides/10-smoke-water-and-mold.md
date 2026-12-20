@@ -4,6 +4,8 @@ A house that's still standing after a disaster isn't necessarily a house that's 
 
 These claims are often **harder** than total losses. The damage is hidden, the insurer's first scope often says "clean and dry," and the argument is about how much is really damaged.
 
+**Looking for one thing?** [Everything for a standing home](../standing-home.md) lists it by situation.
+
 ## Smoke, ash and toxins
 
 When neighborhoods burn, it's not just trees. Cars, plastics, batteries, paint and older homes full of lead paint and asbestos burn too. Smoke and ash carry that residue into houses that never caught fire: attics, wall cavities, ducts, insulation, carpets, mattresses and clothes. You often can't see it or smell it.

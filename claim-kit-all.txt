@@ -308,6 +308,8 @@ Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-n
 
 ## Testing, cleanup and your belongings
 
+**House still standing?** [Everything for a standing home is on one page](standing-home.md).
+
 | If this is you | Go here | To read |
 | --- | --- | --- |
 | They want to "just clean it," or nobody independent has tested | [Smoke, water, mold and toxins](guides/10-smoke-water-and-mold.md) | 30 min |
@@ -525,7 +527,7 @@ A claim comes with its own language, and nobody stops to explain it. Here's what
 
 ## The house
 
-- **Standing home.** A house that survived a disaster but may be contaminated.
+- **Standing home.** A house that survived a disaster but may be contaminated. [If your home is still standing](standing-home.md).
 - **Mitigation.** Stopping further damage right away.
 - **Remediation.** Cleaning up or removing contamination.
 - **Soot, char and ash.** The particles fire leaves behind. Urban fires also spread metals like lead from burned buildings and cars. [Smoke and toxins](guides/10-smoke-water-and-mold.md).
@@ -1570,6 +1572,8 @@ WEB: https://theclaimkit.com/guides/10-smoke-water-and-mold.html
 A house that's still standing after a disaster isn't necessarily a house that's OK. The damage that matters most is often the damage you can't see: smoke and toxic residue after a wildfire, and water and mold after a flood, a storm, a burst pipe, or the firefighters' hoses and sprinklers that saved the house.
 
 These claims are often **harder** than total losses. The damage is hidden, the insurer's first scope often says "clean and dry," and the argument is about how much is really damaged.
+
+**Looking for one thing?** [Everything for a standing home](../standing-home.md) lists it by situation.
 
 ## Smoke, ash and toxins
 

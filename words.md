@@ -63,7 +63,7 @@ A claim comes with its own language, and nobody stops to explain it. Here's what
 
 ## The house
 
-- **Standing home.** A house that survived a disaster but may be contaminated.
+- **Standing home.** A house that survived a disaster but may be contaminated. [If your home is still standing](standing-home.md).
 - **Mitigation.** Stopping further damage right away.
 - **Remediation.** Cleaning up or removing contamination.
 - **Soot, char and ash.** The particles fire leaves behind. Urban fires also spread metals like lead from burned buildings and cars. [Smoke and toxins](guides/10-smoke-water-and-mold.md).
