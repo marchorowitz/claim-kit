@@ -46,8 +46,9 @@ the address beside the section you need. Never guess at a section you could not 
 32. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
 33. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
 34. Ask your mortgage company to let you handle the claim  https://theclaimkit.com/templates/letters/10-mortgage-let-me-handle-claim.md
-35. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
-36. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
+35. Ask for your living costs (ALE) to continue  https://theclaimkit.com/templates/letters/11-ale-extension-request.md
+36. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
+37. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
 ======================================================================
 
 ======================================================================
@@ -136,7 +137,7 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - **My real dwelling limit.** Read every endorsement, including state-specific ones, and tell me the most the policy can pay for this loss: extended replacement cost, any increase for a declared catastrophe, inflation guard, code upgrades and debris removal. Show the math and quote each clause. Tell me to get it confirmed in writing.
 - Limits I may be close to, and coverages I haven't claimed yet (debris removal, code upgrades, trees and landscaping, other structures, food spoilage, extended replacement cost)
 - ALE costs I'm paying that I haven't submitted
-- A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it, including whether to ask the insurer for a written tolling agreement. Never tell me the deadline is paused or extended unless I have that in writing.
+- A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it. In some states the clock can pause while the insurer is still deciding the claim, but never work out my date yourself and never tell me I have extra time. Tell me to ask the insurer in writing what date it's using and how it calculated it, and to have an attorney confirm it. Never work out a deadline from the date of the disaster alone.
 - **The insurer's repair estimate.** When I share it, go room by room: check their measurements against mine, which surfaces are included and which are missing or partial (check square feet against the room's size), "clean" or "seal" where my testing report says remove, materials that don't match what I had, and prices below my contractor's quotes. Give me a table with the biggest gaps first and questions for the adjuster. Say so if you can't read a line
 - Signs I may need a public adjuster, an attorney or an appraisal: big gaps between estimates, repeated delays, refusals to explain, or pressure to settle quickly
 
@@ -216,7 +217,7 @@ Hit a word you don't know? [Words you'll hear](words.md) explains them in plain 
 ## Days 4 to 7
 
 12. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
-13. **Register with FEMA and look for grants** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/if-you-rent.md)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
+13. **Check whether you can get FEMA help, and look for grants** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/if-you-rent.md)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
 14. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
 
 ## Don't do these yet
@@ -257,8 +258,10 @@ Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-n
 | --- | --- | --- |
 | I've been asked to sign a release, or got a check marked "full and final" | [Before you sign or cash it](guides/11-when-to-get-help.md#release) | 5 min |
 | My deadline to sue is close, or I think I missed a deadline | [The deadline to sue](guides/11-when-to-get-help.md#deadline-to-sue) | 5 min |
-| I got a reservation of rights letter, or they want an examination under oath | [What they mean](guides/warning-signs.md#reservation-of-rights) | 5 min |
-| My living costs are being cut off or are about to run out | [Living costs (ALE)](guides/06-ale.md) | 30 min |
+| I was told January 7, 2027 is my deadline to sue (Eaton or Palisades) | [California: it isn't the same date for everyone](guides/state-notes/california.md#january-7-2027) | 5 min |
+| I got a reservation of rights letter | [What it means](guides/warning-signs.md#reservation-of-rights) | 5 min |
+| They want an examination under oath | [What to do first](guides/warning-signs.md#euo) | 5 min |
+| My living costs are being cut off or are about to run out | [If your living costs are about to run out](guides/06-ale.md#if-your-living-costs-are-about-to-run-out), and [the letter](templates/letters/11-ale-extension-request.md) | 5 min |
 
 ## They've gone quiet, or said no
 
@@ -941,7 +944,7 @@ Renting changes who covers what. It has its own page now: [If you rent](if-you-r
 Flood insurance is a separate policy, usually from the National Flood Insurance Program (NFIP). Its rules are stricter than a homeowners policy, and they catch people out.
 
 - **A signed proof of loss is usually due within 60 days of the flood.** FEMA sometimes extends this after a big disaster. Ask your flood adjuster for your date in writing and put it on your deadline list today.
-- **It doesn't pay living costs.** Temporary housing isn't covered. Register with [FEMA](money-help-and-relief.md#fema) for that.
+- **It doesn't pay living costs.** Temporary housing isn't covered. Check whether your area qualifies for [FEMA help](money-help-and-relief.md#fema) with that.
 - **Belongings are paid at actual cash value,** with depreciation taken off and not paid back, and only if you bought contents coverage.
 - **Basements get very little.** Read what the policy lists for areas below ground.
 - **If wind and water both did damage,** expect your homeowners insurer and your flood insurer to each point at the other. Photograph and list what each one did, separately.
@@ -974,13 +977,14 @@ WEB: https://theclaimkit.com/guides/if-you-rent.html
 
 The first days are the same for everyone: get safe, report the claim, photograph everything. After that, renting changes who covers what.
 
+- **Tell your landlord or property manager in writing right away.** Repairs to the building, including drying it out, are theirs to arrange and pay for. Ask who is authorizing the work, and don't sign for building work yourself.
 - **Your landlord's insurance covers the building, not you.** It pays to repair the walls, floors and fixtures. It doesn't pay for your belongings or for your costs of living somewhere else.
-- **Your renters policy covers you,** if you have one. It usually has three parts: your belongings (often paid at actual cash value unless you bought replacement cost), **loss of use** (the extra cost of living elsewhere while the place can't be lived in) and liability. The rest of Claim Kit applies to those parts as written: the [inventory](08-contents-inventory.md) and [living costs](06-ale.md) guides work the same way for renters.
+- **Your renters policy covers you,** if you have one, for the causes it covers. It usually has three parts: your belongings (often paid at actual cash value unless you bought replacement cost), **loss of use** (the extra cost of living elsewhere while the place can't be lived in) and liability. The rest of Claim Kit applies to those parts as written: the [inventory](08-contents-inventory.md) and [living costs](06-ale.md) guides work the same way for renters.
 - **Living costs are the increase.** If you stop paying rent on the damaged place, the insurer will count that. Tell them in writing what you're paying now and what you paid before.
 - **Your lease matters now.** Whether rent stops, whether either of you can end the lease, when you get your deposit back and when you can get your things out depend on your lease and your state's law. Ask your landlord in writing about rent, the repair timeline and access. A local tenants' rights group or legal aid office can tell you your state's rules.
 - **Ask what was tested before you move back.** The landlord controls testing and cleaning of the unit. Ask in writing what was tested, by whom, and for the results.
-- **No renters insurance?** Register with [FEMA](money-help-and-relief.md#fema) anyway. Disaster aid can help renters with belongings and housing.
-- **Flood is usually excluded** from renters policies. The flood program sells contents-only coverage for renters, so check whether you have it. See [If you have a flood policy](04-understand-your-policy.md#flood).
+- **No renters insurance?** Check whether your area qualifies for [FEMA help](money-help-and-relief.md#fema). Where it's available, disaster aid can help renters with belongings and housing.
+- **Flood from outside is usually excluded** from renters policies. The flood program sells contents-only coverage for renters, so check whether you have it. Flood insurance doesn't pay living costs, so don't count on being paid back for a hotel after a flood until someone confirms it in writing. See [If you have a flood policy](04-understand-your-policy.md#flood).
 
 ======================================================================
 SECTION 11  FILE: guides/06-ale.md
@@ -1030,6 +1034,7 @@ This part is a grind: small receipts, every month, for a long time. Even with a 
 2. **Ask for an extension in writing, before it ends,** and say why the delay isn't yours: permits, contractor shortages, a disputed scope, waiting on the insurer.
 3. **Show the home still isn't livable:** test results, a contractor's schedule, the building department's status.
    > **Example, to your adjuster:** "Claim [number]. Our living-cost coverage is set to end on [date]. Our home still isn't livable because [reason, e.g. remediation hasn't been agreed, clearance testing hasn't passed, repairs haven't started]. None of these delays is ours: [one line each, with dates]. Please confirm in writing by [date] that living costs will continue until the home is restored and cleared to live in, and quote the policy language you rely on if not. Attached: [test results, contractor schedule, permit status]."
+   The same request as a letter you can copy: [Ask for your living costs to continue](../templates/letters/11-ale-extension-request.md).
 4. **If they cut it off anyway,** that's a [warning sign](warning-signs.md). Object in writing the same day and get advice.
 
 ## Prompt to paste
@@ -1051,7 +1056,7 @@ Rules change by disaster and by state. Use the official sites below, and ask you
 
 | What | Time | Why bother |
 | --- | --- | --- |
-| Register with FEMA | 1 hr | Opens the door to grants and other programs, even if you're insured |
+| Check whether your area qualifies for FEMA help, and apply if it does | 1 hr | Opens the door to grants and other programs, even if you're insured |
 | Call your mortgage company, at the right time | 1 hr, then many follow-ups | Pause payments if you need to. Hold the insurance-money call until your first check is on its way |
 | Ask about property tax relief | 1 hr, plus a form | Lower taxes on a damaged home, sometimes a refund |
 | Talk to a tax professional | 1–2 hours | Disaster losses can cut your tax bill, and deadlines get extended |
@@ -1061,9 +1066,9 @@ Rules change by disaster and by state. Use the official sites below, and ask you
 
 ## FEMA
 
-If the president declares a major disaster for your area, register at [disasterassistance.gov](https://www.disasterassistance.gov) or 1-800-621-3362.
+FEMA help for individuals isn't available after every disaster. It depends on a federal disaster declaration that includes Individual Assistance for your county. Check your address at [disasterassistance.gov](https://www.disasterassistance.gov) or call 1-800-621-3362. If your area qualifies:
 
-- **Register even if you have insurance.** FEMA can't pay for what insurance covers, but it can help with what insurance doesn't, and other programs ask for your FEMA number.
+- **Apply even if you have insurance.** FEMA can't pay for what insurance covers, but it can help with what insurance doesn't, and other programs ask for your FEMA number.
 - **There's a deadline,** often about 60 days after the declaration. Check yours.
 - **A "no" is often a request for more paperwork.** Read the letter, send what's missing, and appeal by the deadline in the letter.
 - Keep your FEMA registration number in your claim file.
@@ -2244,8 +2249,10 @@ Your policy sets a deadline for suing the insurer. Look for "suit against us" or
 Three things to know:
 
 - **An open claim doesn't stop the clock on its own.** In some states, California among them, the clock can pause while the insurer is still deciding. The rules for when it stops and restarts are technical, so don't count the days yourself.
-- **A tolling agreement pauses it on paper.** It's a short written agreement, signed by you and the insurer, that pauses or extends the deadline while you keep working the claim. Insurers often agree, because the other choice is being sued now.
+- **A tolling agreement pauses it on paper.** It's a short written agreement, signed by you and the insurer, that pauses or extends the deadline while you keep working the claim. Insurers often agree, because the other choice is being sued now. It's one way to protect the date, not the only one, and you shouldn't be made to sign one as a condition of being paid. Have an attorney read it first.
 - **It has to be in writing and signed.** An adjuster saying "don't worry about the deadline" on the phone protects nothing.
+
+**Eaton or Palisades fire?** January 7, 2027 isn't the same deadline for everyone. See [California: January 7, 2027](state-notes/california.md#january-7-2027).
 
 **Talk to a policyholder attorney about this, months before the deadline.** They can tell you your real date, ask the insurer for a tolling agreement, and check its wording: which claims it covers, when it starts, and how it ends. If the insurer won't sign one, the attorney can file in time.
 
@@ -2450,6 +2457,28 @@ WEB: https://theclaimkit.com/guides/state-notes/california.html
 
 > **Verify before you rely on these.** California changed several disaster-claim rules in 2025 after the Los Angeles fires, and rules keep changing. Check the [California Department of Insurance](https://www.insurance.ca.gov) or a professional for the current version. Contributors: please add the statute and the date you checked it.
 
+## Eaton or Palisades claim: January 7, 2027 {#january-7-2027}
+
+*Checked December 19, 2026. This section hasn't been reviewed by an attorney yet.*
+
+**January 7, 2027 is not the same deadline to sue for everyone. Don't assume it's your date, and don't assume you have extra time either.**
+
+On December 4, 2026, the California Department of Insurance told insurers ([Bulletin 2026-14](https://www.insurance.ca.gov/0250-insurers/0300-insurers/0200-bulletins/bulletin-notices-commiss-opinion/upload/Bulletin-2026-14-24-Month-Statute-of-Limitations-under-CA-Insurance-Code-Sect-2071.pdf); [consumer alert](https://www.insurance.ca.gov/0400-news/0102-alerts/2026/Misleading-Los-Angeles-Wildfire-Survivor.cfm)):
+
+- The 24 months to sue your insurer pauses while your claim is being investigated, until it's denied. For many people that puts the date well past January 7, 2027. Your date depends on your own claim's history.
+- An insurer must give you at least 60 days' written notice before your deadline, with a date worked out for your claim. If it sent you the wrong date, it should send a corrected one.
+- You don't have to sign a tolling agreement, or any other agreement with an end date, to keep your claim moving or to be paid.
+- You can ask your insurer in writing to extend your deadline to January 7, 2028. The Department has asked insurers to say yes, in writing.
+
+What to do now:
+
+1. Ask your insurer, in writing, what date it's using as your deadline to sue and how it worked that date out.
+2. Ask in writing for the extension to January 7, 2028, and keep the answer.
+3. Gather your policy, your claim notice, the insurer's letters, and any written denial or extension. Have a California policyholder attorney confirm your date. Do this now, not in the last week.
+4. If you're told you must sign something by January 7 to keep getting paid, don't sign it before you've had advice. You can also call the Department's consumer hotline: 1-800-927-4357.
+
+This is about suing your **insurer**. A claim against whoever caused the fire has its own deadline. Ask the attorney handling that.
+
 ## Rules worth knowing about
 
 Some of these apply to **every claim**. Others apply only after a **declared state of emergency**, such as a big wildfire. A single house fire usually isn't one. Each rule below says which.
@@ -2465,7 +2494,7 @@ Some of these apply to **every claim**. Others apply only after a **declared sta
     - when **your contractor's written estimate is higher than theirs,** pay the difference, or adjust your contractor's estimate and send you the adjusted copy, or, if you ask, name a contractor who will do the work for their price and still restore the home to how it was (§2695.9);
     - quote the section number in your letter. A missed deadline goes in your [warning-signs log](../warning-signs.md), and repeated ones are worth a complaint (below).
 - **Time to collect full replacement cost: declared emergencies.** After a declared state of emergency, the time is longer than in an ordinary claim (Insurance Code §2051.5). Check the current length before assuming any deadline.
-- **Deadline to sue your insurer: every claim.** The standard policy gives you 12 months from the loss, or 24 months when the loss is tied to a declared state of emergency (Insurance Code §2071). The clock can pause while the insurer is still deciding your claim, and those rules are technical. Have an attorney confirm your date, and ask about a [tolling agreement](../11-when-to-get-help.md#deadline-to-sue) well before it.
+- **Deadline to sue your insurer: every claim.** The standard policy gives you 12 months from the loss, or 24 months when the loss is tied to a declared state of emergency (Insurance Code §2071). The clock can pause while the insurer is still deciding your claim, and those rules are technical. Have an attorney confirm your date well before it. For Eaton and Palisades claims, see [January 7, 2027](#january-7-2027) above.
 - **Living costs (ALE): declared emergencies.** After a declared state of emergency, ALE has a minimum duration, plus extensions when delays are outside your control (Insurance Code §2060). Ask for any extension in writing, before your ALE runs out. In an ordinary claim, your policy's wording decides how long ALE lasts; many say "the shortest time required to repair or replace," which can't end while the repair estimate is still in dispute. Ask in writing, before the cutoff, and say why the repair hasn't started.
 - **Contents: declared disasters.** After a declared disaster, insurers must offer an advance payment on contents without a full itemized inventory in many total-loss cases, and must accept an inventory in a reasonable format rather than only their own form. The percentages and caps were changed in 2025. Check the current numbers.
 - **Complaints: every claim.** The California Department of Insurance takes complaints about claim handling, free: 1-800-927-4357, [insurance.ca.gov](https://www.insurance.ca.gov).
@@ -2549,6 +2578,8 @@ WEB: https://theclaimkit.com/templates/letters/01-request-certified-policy.html
 
 # Request a certified copy of your policy
 
+Use this as soon as you've reported the claim. You need the whole policy, not the summary page, to know what you're owed.
+
 **Subject:** Claim [CLAIM NUMBER]: request for certified copy of policy
 
 Dear [ADJUSTER NAME],
@@ -2570,6 +2601,8 @@ WEB: https://theclaimkit.com/templates/letters/02-request-written-explanation.ht
 ======================================================================
 
 # Ask for a written explanation of a denial or partial payment
+
+Use this when the insurer denies something, pays less than you asked, or leaves items out, and hasn't told you in writing which policy language it's relying on.
 
 **Subject:** Claim [CLAIM NUMBER]: request for written explanation of [denied / reduced] items
 
@@ -2602,17 +2635,19 @@ WEB: https://theclaimkit.com/templates/letters/03-contents-inventory-extension.h
 
 # Ask for more time on the contents inventory
 
+Use this when the insurer has given you a deadline for your contents inventory and you can't finish an accurate list in time. Send it before the deadline.
+
 **Subject:** Claim [CLAIM NUMBER]: request for extension on contents inventory
 
 Dear [ADJUSTER NAME],
 
-I am working on the contents inventory for our [home / rooms affected]. So far I have documented [NUMBER] items across [NUMBER] rooms. A progress copy is attached.
+I am working on the contents inventory for our [home / rooms affected]. So far I have documented [NUMBER] items across [NUMBER] rooms. [A progress copy is attached. Delete this sentence if you aren't attaching one.]
 
 Because [we lost nearly everything / we are displaced / receipts and records were destroyed / other reason], I need more time to complete the list accurately. I'm asking for an extension to [DATE].
 
 Please also confirm:
 
-1. that you will accept the inventory in the attached spreadsheet format, and
+1. that you will accept the inventory in a spreadsheet format, and
 2. whether an advance payment on contents is available while the inventory is completed.
 
 Thank you,
@@ -2624,6 +2659,8 @@ WEB: https://theclaimkit.com/templates/letters/04-ale-submission-cover.html
 ======================================================================
 
 # ALE submission cover letter
+
+Use this each time you send living-cost receipts. Fill in only the rows you're claiming and delete the rest.
 
 **Subject:** Claim [CLAIM NUMBER]: ALE submission for [MONTH / PERIOD]
 
@@ -2654,6 +2691,8 @@ WEB: https://theclaimkit.com/templates/letters/05-scope-reinspection.html
 
 # Ask for a re-inspection or scope change
 
+Use this when the insurer's scope or estimate leaves out damage you can show. List only items you have evidence for.
+
 **Subject:** Claim [CLAIM NUMBER]: request to revise scope and re-inspect
 
 Dear [ADJUSTER NAME],
@@ -2683,6 +2722,8 @@ WEB: https://theclaimkit.com/templates/letters/06-call-recap.html
 
 # Same-day recap after a phone call
 
+Use this the same day as any phone call about your claim. It turns what was said into a written record.
+
 **Subject:** Claim [CLAIM NUMBER]: recap of our call today, [DATE]
 
 Hi [NAME],
@@ -2710,6 +2751,8 @@ WEB: https://theclaimkit.com/templates/letters/07-code-upgrade-request.html
 
 # Ask for code upgrade (ordinance or law) coverage
 
+Use this when the building department or your contractor has told you the repair must meet current code and those costs aren't in the insurer's estimate. Check that your policy has ordinance or law coverage first.
+
 **Subject:** Claim [CLAIM NUMBER]: code upgrade costs under ordinance or law coverage
 
 Dear [ADJUSTER NAME],
@@ -2734,17 +2777,25 @@ WEB: https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.
 
 # Ask for independent testing and clearance testing (standing homes)
 
+Use this when your home is standing after a fire and you want testing before cleaning, and clearance testing after. Pick the opening that matches what you know, and delete the other.
+
 **Subject:** Claim [CLAIM NUMBER]: independent testing and post-cleaning clearance
 
 Dear [ADJUSTER NAME],
 
-Our home at [ADDRESS] is about [DISTANCE] from the [FIRE NAME] burn area. Smoke and ash entered the home. Because urban wildfire smoke can carry lead, asbestos and other toxic residue that isn't visible, we're asking that:
+Our home at [ADDRESS] is about [DISTANCE] from the [FIRE NAME] burn area.
+
+[IF YOU SAW IT: Smoke and ash entered the home. We observed [what you saw or smelled, where, and when].]
+
+[IF YOU SUSPECT IT: We observed [facts, e.g. ash on the property, a smoke smell, windows open during the fire]. We don't yet know whether smoke or ash entered the home, and we're asking for testing to find out what, if any, work is needed.]
+
+Because urban wildfire smoke can carry lead, asbestos and other toxic residue that isn't visible, we're asking that:
 
 1. an independent certified industrial hygienist test the home for [soot / char / ash, lead and other metals, asbestos, VOCs], with the cost covered under the policy;
 2. the cleaning protocol and the clearance criteria be agreed in writing before work starts; and
 3. post-cleaning clearance testing be done and covered, with any failed areas re-cleaned or removed and retested.
 
-We also ask that Additional Living Expense continue until clearance testing passes.
+[IF YOU ARE LIVING ELSEWHERE: We also ask that Additional Living Expense continue until clearance testing passes.]
 
 Please confirm in writing by [DATE], or explain, citing the policy language, any part you won't cover.
 
@@ -2771,7 +2822,7 @@ Use this when your mortgage company is holding insurance money for repairs and y
 
 Hello,
 
-Our home at [address] was damaged in [the disaster] on [date]. Our mortgage is current, and we are continuing to pay the mortgage, property taxes and insurance. [The home is not livable. / We are living in the home during repairs.]
+Our home at [address] was damaged in [the disaster] on [date]. [ONLY IF TRUE: Our mortgage is current, and we are continuing to pay the mortgage, property taxes and insurance.] [The home is not livable. / We are living in the home during repairs.]
 
 You are holding insurance proceeds for the repair of our home. So far:
 
@@ -2795,7 +2846,7 @@ We have had [repeated calls / several requests for documents] without a clear sc
 
 Please keep processing any funds that are available now while we set up this plan.
 
-We intend to repair the home. We are not asking you to apply these funds to our loan balance. Our insurance claim is still open, and the amounts paid so far do not establish the final cost of repairs.
+[ONLY IF TRUE: We intend to repair the home.] We are not asking you to apply these funds to our loan balance. Our insurance claim is still open, and the amounts paid so far do not establish the final cost of repairs.
 
 Please reply within 10 business days with the representative's contact details and the next steps. If anything is missing from our file, tell me and I will send it right away.
 
@@ -2811,6 +2862,7 @@ Thank you,
 
 ## Tips
 
+- Check every line in [ONLY IF TRUE] brackets. Delete the ones that aren't true for you. If you're behind on the loan or haven't decided whether to repair, talk to an attorney or a housing counselor before you send this.
 - Keep it calm and specific. The person reading it didn't cause the delay and can fix it.
 - Attach proof of every cost you list.
 - Send it in a way you can track, and put the reply date in your deadline tracker.
@@ -2867,13 +2919,46 @@ Sincerely,
 ## Tips
 
 - Send it in a way you can track, and keep a copy in your claim folder. Put the reply date in your deadline tracker.
-- If your loan is current, say so. It's the strongest point in your favor.
+- If your loan is current, add a line saying so. It's the strongest point in your favor.
 - Attach a short repair plan if you have one: who's doing the work, the rough schedule and the insurer's estimate.
 - If they say no, ask for their release rules in writing instead. See [Request a release plan from your mortgage company](09-mortgage-release-plan.md).
 - This is a template, not legal advice. If your lender is threatening to apply the money to your loan balance, talk to an attorney.
 
 ======================================================================
-SECTION 35  FILE: checklists/documents-to-collect.md
+SECTION 35  FILE: templates/letters/11-ale-extension-request.md
+WEB: https://theclaimkit.com/templates/letters/11-ale-extension-request.html
+======================================================================
+
+# Ask for your living costs (ALE) to continue
+
+Use this when your insurer has told you your living-cost coverage is ending, or the end date is getting close, and the home still isn't livable. Send it before the cutoff date. See [If your living costs are about to run out](../../guides/06-ale.md#if-your-living-costs-are-about-to-run-out).
+
+**Subject:** Claim [CLAIM NUMBER]: request to continue living costs past [DATE]
+
+Dear [ADJUSTER NAME],
+
+Our living-cost coverage is set to end on [DATE] [according to your letter dated [DATE] / according to the policy].
+
+Our home at [ADDRESS] still isn't livable because [REASON, e.g. remediation hasn't been agreed / clearance testing hasn't passed / repairs haven't started / permits are pending].
+
+These delays were outside our control:
+
+1. [DELAY, with dates]
+2. [DELAY, with dates]
+
+Please confirm in writing by [DATE] that living costs will continue until the home is restored and cleared to live in. If you won't continue them, please send:
+
+- the policy language you're relying on (section and page), and
+- how you calculated the end date, including the time limit or dollar limit you applied and what has been paid against it so far.
+
+[Attached: test results / contractor's schedule / permit status. Delete anything you aren't attaching.]
+
+Thank you,
+[YOUR NAME]
+[PHONE]
+
+======================================================================
+SECTION 36  FILE: checklists/documents-to-collect.md
 WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 ======================================================================
 
@@ -2894,7 +2979,7 @@ WEB: https://theclaimkit.com/checklists/documents-to-collect.html
 - [ ] Disaster declarations (state and federal) for your area and dates
 
 ======================================================================
-SECTION 36  FILE: checklists/photo-shot-list.md
+SECTION 37  FILE: checklists/photo-shot-list.md
 WEB: https://theclaimkit.com/checklists/photo-shot-list.html
 ======================================================================
 

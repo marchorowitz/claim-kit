@@ -10,8 +10,10 @@ Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-n
 | --- | --- | --- |
 | I've been asked to sign a release, or got a check marked "full and final" | [Before you sign or cash it](guides/11-when-to-get-help.md#release) | 5 min |
 | My deadline to sue is close, or I think I missed a deadline | [The deadline to sue](guides/11-when-to-get-help.md#deadline-to-sue) | 5 min |
-| I got a reservation of rights letter, or they want an examination under oath | [What they mean](guides/warning-signs.md#reservation-of-rights) | 5 min |
-| My living costs are being cut off or are about to run out | [Living costs (ALE)](guides/06-ale.md) | 30 min |
+| I was told January 7, 2027 is my deadline to sue (Eaton or Palisades) | [California: it isn't the same date for everyone](guides/state-notes/california.md#january-7-2027) | 5 min |
+| I got a reservation of rights letter | [What it means](guides/warning-signs.md#reservation-of-rights) | 5 min |
+| They want an examination under oath | [What to do first](guides/warning-signs.md#euo) | 5 min |
+| My living costs are being cut off or are about to run out | [If your living costs are about to run out](guides/06-ale.md#if-your-living-costs-are-about-to-run-out), and [the letter](templates/letters/11-ale-extension-request.md) | 5 min |
 
 ## They've gone quiet, or said no
 

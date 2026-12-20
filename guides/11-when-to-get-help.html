@@ -19,7 +19,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=6431da49">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=875cde27">
+<link rel="stylesheet" href="../assets/site.css?v=76fbeab8">
 <link rel="stylesheet" href="../assets/a11y.css?v=81d8d4fa">
 </head>
 <body>
@@ -113,9 +113,10 @@ Who"><strong>Nonprofits</strong></td>
 <p>Three things to know:</p>
 <ul>
 <li><strong>An open claim doesn't stop the clock on its own.</strong> In some states, California among them, the clock can pause while the insurer is still deciding. The rules for when it stops and restarts are technical, so don't count the days yourself.</li>
-<li><strong>A tolling agreement pauses it on paper.</strong> It's a short written agreement, signed by you and the insurer, that pauses or extends the deadline while you keep working the claim. Insurers often agree, because the other choice is being sued now.</li>
+<li><strong>A tolling agreement pauses it on paper.</strong> It's a short written agreement, signed by you and the insurer, that pauses or extends the deadline while you keep working the claim. Insurers often agree, because the other choice is being sued now. It's one way to protect the date, not the only one, and you shouldn't be made to sign one as a condition of being paid. Have an attorney read it first.</li>
 <li><strong>It has to be in writing and signed.</strong> An adjuster saying "don't worry about the deadline" on the phone protects nothing.</li>
 </ul>
+<p><strong>Eaton or Palisades fire?</strong> January 7, 2027 isn't the same deadline for everyone. See <a href="state-notes/california.html#january-7-2027">California: January 7, 2027</a>.</p>
 <p><strong>Talk to a policyholder attorney about this, months before the deadline.</strong> They can tell you your real date, ask the insurer for a tolling agreement, and check its wording: which claims it covers, when it starts, and how it ends. If the insurer won't sign one, the attorney can file in time.</p>
 <h2 id="who-caused-it">If someone caused the disaster</h2>
 <p>Sometimes a disaster has someone behind it: a utility, a company, a contractor. A claim against them is separate from your insurance claim, with its own lawyers, its own deadlines and its own timeline.</p>
@@ -236,6 +237,35 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   });
   q.append(b);
 });
+(function(){
+  var L=document.getElementById('letter'), T=document.getElementById('letter-tools'); if(!L||!T) return;
+  function text(){
+    var out=[];
+    Array.from(L.children).forEach(function(n){
+      if(n.tagName==='OL') out.push(Array.from(n.children).map(function(li,i){return (i+1)+'. '+li.innerText.trim()}).join('\n'));
+      else if(n.tagName==='UL') out.push(Array.from(n.children).map(function(li){return '- '+li.innerText.trim()}).join('\n'));
+      else if(n.querySelector&&n.querySelector('table')) out.push(Array.from(n.querySelectorAll('tbody tr')).map(function(r){return Array.from(r.cells).map(function(c){return c.innerText.trim()}).join(': ')}).join('\n'));
+      else out.push(n.innerText.trim());
+    });
+    return out.join('\n\n');
+  }
+  var ta=document.createElement('textarea'); ta.readOnly=true; ta.rows=12; ta.hidden=true; ta.className='quiz-copy'; ta.setAttribute('aria-label','The letter, to copy');
+  function btn(label,get){
+    var b=document.createElement('button'); b.type='button'; b.className='copy-all'; b.textContent=label;
+    b.addEventListener('click',function(){
+      var t=get();
+      function fb(){ta.value=t; ta.hidden=false; ta.focus(); ta.select(); b.textContent='Select the text below and copy it';}
+      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent=label},2000)},fb); else fb();
+    });
+    T.appendChild(b); return b;
+  }
+  btn('Copy the letter',text);
+  btn('Copy it with a prompt for my AI',function(){
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
+  });
+  var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
+  T.appendChild(ta);
+})();
 var all=document.getElementById('copy-all');
 if(all){all.addEventListener('click',function(){
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;

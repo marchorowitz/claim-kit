@@ -1,5 +1,7 @@
 # Ask for a written explanation of a denial or partial payment
 
+Use this when the insurer denies something, pays less than you asked, or leaves items out, and hasn't told you in writing which policy language it's relying on.
+
 **Subject:** Claim [CLAIM NUMBER]: request for written explanation of [denied / reduced] items
 
 Dear [ADJUSTER NAME],

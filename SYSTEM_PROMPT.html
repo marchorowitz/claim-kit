@@ -19,7 +19,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=6431da49">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="assets/site.css?v=875cde27">
+<link rel="stylesheet" href="assets/site.css?v=76fbeab8">
 <link rel="stylesheet" href="assets/a11y.css?v=81d8d4fa">
 </head>
 <body>
@@ -117,7 +117,7 @@
 <li><strong>My real dwelling limit.</strong> Read every endorsement, including state-specific ones, and tell me the most the policy can pay for this loss: extended replacement cost, any increase for a declared catastrophe, inflation guard, code upgrades and debris removal. Show the math and quote each clause. Tell me to get it confirmed in writing.</li>
 <li>Limits I may be close to, and coverages I haven't claimed yet (debris removal, code upgrades, trees and landscaping, other structures, food spoilage, extended replacement cost)</li>
 <li>ALE costs I'm paying that I haven't submitted</li>
-<li>A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it, including whether to ask the insurer for a written tolling agreement. Never tell me the deadline is paused or extended unless I have that in writing.</li>
+<li>A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it. In some states the clock can pause while the insurer is still deciding the claim, but never work out my date yourself and never tell me I have extra time. Tell me to ask the insurer in writing what date it's using and how it calculated it, and to have an attorney confirm it. Never work out a deadline from the date of the disaster alone.</li>
 <li><strong>The insurer's repair estimate.</strong> When I share it, go room by room: check their measurements against mine, which surfaces are included and which are missing or partial (check square feet against the room's size), "clean" or "seal" where my testing report says remove, materials that don't match what I had, and prices below my contractor's quotes. Give me a table with the biggest gaps first and questions for the adjuster. Say so if you can't read a line</li>
 <li>Signs I may need a public adjuster, an attorney or an appraisal: big gaps between estimates, repeated delays, refusals to explain, or pressure to settle quickly</li>
 </ul>
@@ -216,6 +216,35 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   });
   q.append(b);
 });
+(function(){
+  var L=document.getElementById('letter'), T=document.getElementById('letter-tools'); if(!L||!T) return;
+  function text(){
+    var out=[];
+    Array.from(L.children).forEach(function(n){
+      if(n.tagName==='OL') out.push(Array.from(n.children).map(function(li,i){return (i+1)+'. '+li.innerText.trim()}).join('\n'));
+      else if(n.tagName==='UL') out.push(Array.from(n.children).map(function(li){return '- '+li.innerText.trim()}).join('\n'));
+      else if(n.querySelector&&n.querySelector('table')) out.push(Array.from(n.querySelectorAll('tbody tr')).map(function(r){return Array.from(r.cells).map(function(c){return c.innerText.trim()}).join(': ')}).join('\n'));
+      else out.push(n.innerText.trim());
+    });
+    return out.join('\n\n');
+  }
+  var ta=document.createElement('textarea'); ta.readOnly=true; ta.rows=12; ta.hidden=true; ta.className='quiz-copy'; ta.setAttribute('aria-label','The letter, to copy');
+  function btn(label,get){
+    var b=document.createElement('button'); b.type='button'; b.className='copy-all'; b.textContent=label;
+    b.addEventListener('click',function(){
+      var t=get();
+      function fb(){ta.value=t; ta.hidden=false; ta.focus(); ta.select(); b.textContent='Select the text below and copy it';}
+      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent=label},2000)},fb); else fb();
+    });
+    T.appendChild(b); return b;
+  }
+  btn('Copy the letter',text);
+  btn('Copy it with a prompt for my AI',function(){
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
+  });
+  var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
+  T.appendChild(ta);
+})();
 var all=document.getElementById('copy-all');
 if(all){all.addEventListener('click',function(){
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;

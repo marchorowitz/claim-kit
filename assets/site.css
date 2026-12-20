@@ -204,3 +204,22 @@ footer.page-end{border-bottom:0}
 .video-play-icon{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(0,0,0,.65)}
 .video-play-icon::after{content:"";position:absolute;left:30px;top:22px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #fff}
 .video-play:hover .video-play-icon,.video-play:focus-visible .video-play-icon{background:#c00}
+
+.quiz .quiz-reset{background:transparent;color:var(--ink);border:1px solid var(--line);margin-left:10px}
+.result ol[hidden]{display:none}
+.result li p strong{font-weight:600}
+.result .copy-all{margin:0 0 8px}
+
+.letter{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:8px 0 12px}
+.letter>:first-child{margin-top:0}.letter>:last-child{margin-bottom:0}
+.letter-tools{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px}
+.letter-tools .copy-all{margin:0;min-height:44px}
+.letter-tools .letter-print{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.letter-tools .quiz-copy{flex-basis:100%}
+.letter-check{font-size:15px;color:var(--muted)}
+@media print{
+  .a11y-bar,header,nav,footer,.side,.pager,.feedback,.letter-tools,.letter-check,.crumbs,.meta,.toc,.skip{display:none!important}
+  body{background:#fff;color:#000}
+  .letter{border:0;padding:0;background:#fff}
+  article{max-width:none}
+}

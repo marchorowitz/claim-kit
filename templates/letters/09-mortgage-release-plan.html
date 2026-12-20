@@ -19,7 +19,7 @@
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg?v=6431da49">
 <link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-<link rel="stylesheet" href="../../assets/site.css?v=875cde27">
+<link rel="stylesheet" href="../../assets/site.css?v=76fbeab8">
 <link rel="stylesheet" href="../../assets/a11y.css?v=81d8d4fa">
 </head>
 <body>
@@ -39,16 +39,14 @@
 <article>
 
 <h1 id="request-a-release-plan-from-your-mortgage-company">Request a release plan from your mortgage company</h1>
-<p>Use this when your mortgage company is holding insurance money for repairs and you need a clear, staged plan for releasing it. Send it to the insurance claims department first. If you don't get a plan, send it to the bank's executive or corporate customer office.</p>
-<hr />
-<p><strong>To:</strong> [Mortgage company], [Insurance claims department / Executive office]
-<strong>Re:</strong> Request for a named contact and a staged release plan
-<strong>Property:</strong> [address]
-<strong>Loan number:</strong> [number]
-<strong>Insurance claim tracking number with you:</strong> [number, if any]
+<p>Use this when your mortgage company is holding insurance money for repairs and you need a clear, staged plan for releasing it. Send it to the insurance claims department first. If you don't get a plan, send it to the bank's executive or corporate customer office.</p><div class="letter-tools" id="letter-tools"></div><div class="letter" id="letter"><p><strong>To:</strong> [Mortgage company], [Insurance claims department / Executive office]<br />
+<strong>Re:</strong> Request for a named contact and a staged release plan<br />
+<strong>Property:</strong> [address]<br />
+<strong>Loan number:</strong> [number]<br />
+<strong>Insurance claim tracking number with you:</strong> [number, if any]<br />
 <strong>Date:</strong> [date]</p>
 <p>Hello,</p>
-<p>Our home at [address] was damaged in [the disaster] on [date]. Our mortgage is current, and we are continuing to pay the mortgage, property taxes and insurance. [The home is not livable. / We are living in the home during repairs.]</p>
+<p>Our home at [address] was damaged in [the disaster] on [date]. [ONLY IF TRUE: Our mortgage is current, and we are continuing to pay the mortgage, property taxes and insurance.] [The home is not livable. / We are living in the home during repairs.]</p>
 <p>You are holding insurance proceeds for the repair of our home. So far:</p>
 <ul>
 <li>$[amount] was released to us on [date].</li>
@@ -68,16 +66,15 @@
 <li>Is interest earned on the funds you are holding, and how and when is it paid to us?</li>
 </ul>
 <p>Please keep processing any funds that are available now while we set up this plan.</p>
-<p>We intend to repair the home. We are not asking you to apply these funds to our loan balance. Our insurance claim is still open, and the amounts paid so far do not establish the final cost of repairs.</p>
+<p>[ONLY IF TRUE: We intend to repair the home.] We are not asking you to apply these funds to our loan balance. Our insurance claim is still open, and the amounts paid so far do not establish the final cost of repairs.</p>
 <p>Please reply within 10 business days with the representative's contact details and the next steps. If anything is missing from our file, tell me and I will send it right away.</p>
 <p>Thank you,</p>
-<p>[Name]
-[Phone]
+<p>[Name]<br />
+[Phone]<br />
 [Email]</p>
-<p><strong>Attached:</strong> [insurer's estimate; contractor's contract and license; invoices and quotes for upcoming costs; proof of payments already made]</p>
-<hr />
-<h2 id="tips">Tips</h2>
+<p><strong>Attached:</strong> [insurer's estimate; contractor's contract and license; invoices and quotes for upcoming costs; proof of payments already made]</p></div><p class="letter-check"><strong>Before you send:</strong> replace every [bracket], delete anything that isn't true for you, and check that each attachment you mention is attached. Nothing is sent from this page. Send it yourself, in a way you can track, and put the reply date in your deadline tracker.</p><h2 id="tips">Tips</h2>
 <ul>
+<li>Check every line in [ONLY IF TRUE] brackets. Delete the ones that aren't true for you. If you're behind on the loan or haven't decided whether to repair, talk to an attorney or a housing counselor before you send this.</li>
 <li>Keep it calm and specific. The person reading it didn't cause the delay and can fix it.</li>
 <li>Attach proof of every cost you list.</li>
 <li>Send it in a way you can track, and put the reply date in your deadline tracker.</li>
@@ -142,6 +139,35 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   });
   q.append(b);
 });
+(function(){
+  var L=document.getElementById('letter'), T=document.getElementById('letter-tools'); if(!L||!T) return;
+  function text(){
+    var out=[];
+    Array.from(L.children).forEach(function(n){
+      if(n.tagName==='OL') out.push(Array.from(n.children).map(function(li,i){return (i+1)+'. '+li.innerText.trim()}).join('\n'));
+      else if(n.tagName==='UL') out.push(Array.from(n.children).map(function(li){return '- '+li.innerText.trim()}).join('\n'));
+      else if(n.querySelector&&n.querySelector('table')) out.push(Array.from(n.querySelectorAll('tbody tr')).map(function(r){return Array.from(r.cells).map(function(c){return c.innerText.trim()}).join(': ')}).join('\n'));
+      else out.push(n.innerText.trim());
+    });
+    return out.join('\n\n');
+  }
+  var ta=document.createElement('textarea'); ta.readOnly=true; ta.rows=12; ta.hidden=true; ta.className='quiz-copy'; ta.setAttribute('aria-label','The letter, to copy');
+  function btn(label,get){
+    var b=document.createElement('button'); b.type='button'; b.className='copy-all'; b.textContent=label;
+    b.addEventListener('click',function(){
+      var t=get();
+      function fb(){ta.value=t; ta.hidden=false; ta.focus(); ta.select(); b.textContent='Select the text below and copy it';}
+      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent=label},2000)},fb); else fb();
+    });
+    T.appendChild(b); return b;
+  }
+  btn('Copy the letter',text);
+  btn('Copy it with a prompt for my AI',function(){
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
+  });
+  var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
+  T.appendChild(ta);
+})();
 var all=document.getElementById('copy-all');
 if(all){all.addEventListener('click',function(){
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;

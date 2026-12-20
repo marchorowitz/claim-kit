@@ -19,7 +19,7 @@
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg?v=6431da49">
 <link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-<link rel="stylesheet" href="../../assets/site.css?v=875cde27">
+<link rel="stylesheet" href="../../assets/site.css?v=76fbeab8">
 <link rel="stylesheet" href="../../assets/a11y.css?v=81d8d4fa">
 </head>
 <body>
@@ -40,13 +40,11 @@
 
 <h1 id="ask-your-mortgage-company-to-let-you-handle-the-claim">Ask your mortgage company to let you handle the claim</h1>
 <p>Use this when your mortgage company is on your insurance checks for the house and you want to run the claim and the repairs yourself, without the lender inserting itself into the process. Send it to the lender's loss draft department (sometimes called insurance claims). If you don't get a useful answer, send it again to a supervisor or the bank's executive office.</p>
-<p>A lender doesn't have to say yes. Many follow fixed rules for releasing money. But it costs nothing to ask, and some will agree to fewer inspections, larger releases or a direct release for a borrower who is current on the loan and has a clear plan.</p>
-<hr />
-<p><strong>To:</strong> [Mortgage company], Loss draft / insurance claims department
-<strong>Re:</strong> Request for authorization to handle the property insurance claim and proceeds
-<strong>Property:</strong> [address]
-<strong>Loan number:</strong> [number]
-<strong>Insurer and claim number:</strong> [insurer], claim [number]
+<p>A lender doesn't have to say yes. Many follow fixed rules for releasing money. But it costs nothing to ask, and some will agree to fewer inspections, larger releases or a direct release for a borrower who is current on the loan and has a clear plan.</p><div class="letter-tools" id="letter-tools"></div><div class="letter" id="letter"><p><strong>To:</strong> [Mortgage company], Loss draft / insurance claims department<br />
+<strong>Re:</strong> Request for authorization to handle the property insurance claim and proceeds<br />
+<strong>Property:</strong> [address]<br />
+<strong>Loan number:</strong> [number]<br />
+<strong>Insurer and claim number:</strong> [insurer], claim [number]<br />
 <strong>Date:</strong> [date]</p>
 <p>To whom it may concern,</p>
 <p>I am writing to request authorization to handle and oversee the insurance claim and restoration of my property myself.</p>
@@ -58,16 +56,14 @@
 <p>Please have this request reviewed by a supervisor or the appropriate department for an exception or an alternative disbursement arrangement, and reply in writing within 10 business days.</p>
 <p>Thank you for your consideration. I look forward to working with you on a resolution that protects both of our interests.</p>
 <p>Sincerely,</p>
-<p>[Name]
-[Property address]
-[Loan number]
-[Phone]
-[Email]</p>
-<hr />
-<h2 id="tips">Tips</h2>
+<p>[Name]<br />
+[Property address]<br />
+[Loan number]<br />
+[Phone]<br />
+[Email]</p></div><p class="letter-check"><strong>Before you send:</strong> replace every [bracket], delete anything that isn't true for you, and check that each attachment you mention is attached. Nothing is sent from this page. Send it yourself, in a way you can track, and put the reply date in your deadline tracker.</p><h2 id="tips">Tips</h2>
 <ul>
 <li>Send it in a way you can track, and keep a copy in your claim folder. Put the reply date in your deadline tracker.</li>
-<li>If your loan is current, say so. It's the strongest point in your favor.</li>
+<li>If your loan is current, add a line saying so. It's the strongest point in your favor.</li>
 <li>Attach a short repair plan if you have one: who's doing the work, the rough schedule and the insurer's estimate.</li>
 <li>If they say no, ask for their release rules in writing instead. See <a href="09-mortgage-release-plan.html">Request a release plan from your mortgage company</a>.</li>
 <li>This is a template, not legal advice. If your lender is threatening to apply the money to your loan balance, talk to an attorney.</li>
@@ -131,6 +127,35 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   });
   q.append(b);
 });
+(function(){
+  var L=document.getElementById('letter'), T=document.getElementById('letter-tools'); if(!L||!T) return;
+  function text(){
+    var out=[];
+    Array.from(L.children).forEach(function(n){
+      if(n.tagName==='OL') out.push(Array.from(n.children).map(function(li,i){return (i+1)+'. '+li.innerText.trim()}).join('\n'));
+      else if(n.tagName==='UL') out.push(Array.from(n.children).map(function(li){return '- '+li.innerText.trim()}).join('\n'));
+      else if(n.querySelector&&n.querySelector('table')) out.push(Array.from(n.querySelectorAll('tbody tr')).map(function(r){return Array.from(r.cells).map(function(c){return c.innerText.trim()}).join(': ')}).join('\n'));
+      else out.push(n.innerText.trim());
+    });
+    return out.join('\n\n');
+  }
+  var ta=document.createElement('textarea'); ta.readOnly=true; ta.rows=12; ta.hidden=true; ta.className='quiz-copy'; ta.setAttribute('aria-label','The letter, to copy');
+  function btn(label,get){
+    var b=document.createElement('button'); b.type='button'; b.className='copy-all'; b.textContent=label;
+    b.addEventListener('click',function(){
+      var t=get();
+      function fb(){ta.value=t; ta.hidden=false; ta.focus(); ta.select(); b.textContent='Select the text below and copy it';}
+      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent=label},2000)},fb); else fb();
+    });
+    T.appendChild(b); return b;
+  }
+  btn('Copy the letter',text);
+  btn('Copy it with a prompt for my AI',function(){
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
+  });
+  var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
+  T.appendChild(ta);
+})();
 var all=document.getElementById('copy-all');
 if(all){all.addEventListener('click',function(){
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;

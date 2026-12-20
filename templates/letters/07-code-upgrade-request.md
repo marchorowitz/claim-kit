@@ -1,5 +1,7 @@
 # Ask for code upgrade (ordinance or law) coverage
 
+Use this when the building department or your contractor has told you the repair must meet current code and those costs aren't in the insurer's estimate. Check that your policy has ordinance or law coverage first.
+
 **Subject:** Claim [CLAIM NUMBER]: code upgrade costs under ordinance or law coverage
 
 Dear [ADJUSTER NAME],

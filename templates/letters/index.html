@@ -19,7 +19,7 @@
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg?v=6431da49">
 <link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-<link rel="stylesheet" href="../../assets/site.css?v=875cde27">
+<link rel="stylesheet" href="../../assets/site.css?v=76fbeab8">
 <link rel="stylesheet" href="../../assets/a11y.css?v=81d8d4fa">
 </head>
 <body>
@@ -40,7 +40,7 @@
 
 <h1 id="letter-templates">Letter templates</h1>
 <p>Fill-in-the-blank letters for common situations. Paste one into your AI with your details and ask it to fill in the rest from your claim file.</p>
-<ul class="cards"><li><a href="01-request-certified-policy.html">Request a certified copy of your policy</a></li><li><a href="02-request-written-explanation.html">Ask for a written explanation of a denial or partial payment</a></li><li><a href="03-contents-inventory-extension.html">Ask for more time on the contents inventory</a></li><li><a href="04-ale-submission-cover.html">ALE submission cover letter</a></li><li><a href="05-scope-reinspection.html">Ask for a re-inspection or scope change</a></li><li><a href="06-call-recap.html">Same-day recap after a phone call</a></li><li><a href="07-code-upgrade-request.html">Ask for code upgrade (ordinance or law) coverage</a></li><li><a href="08-testing-and-clearance-request.html">Ask for independent testing and clearance testing (standing homes)</a></li><li><a href="09-mortgage-release-plan.html">Request a release plan from your mortgage company</a></li><li><a href="10-mortgage-let-me-handle-claim.html">Ask your mortgage company to let you handle the claim</a></li></ul>
+<ul class="cards"><li><a href="01-request-certified-policy.html">Request a certified copy of your policy</a></li><li><a href="02-request-written-explanation.html">Ask for a written explanation of a denial or partial payment</a></li><li><a href="03-contents-inventory-extension.html">Ask for more time on the contents inventory</a></li><li><a href="04-ale-submission-cover.html">ALE submission cover letter</a></li><li><a href="05-scope-reinspection.html">Ask for a re-inspection or scope change</a></li><li><a href="06-call-recap.html">Same-day recap after a phone call</a></li><li><a href="07-code-upgrade-request.html">Ask for code upgrade (ordinance or law) coverage</a></li><li><a href="08-testing-and-clearance-request.html">Ask for independent testing and clearance testing (standing homes)</a></li><li><a href="09-mortgage-release-plan.html">Request a release plan from your mortgage company</a></li><li><a href="10-mortgage-let-me-handle-claim.html">Ask your mortgage company to let you handle the claim</a></li><li><a href="11-ale-extension-request.html">Ask for your living costs (ALE) to continue</a></li></ul>
 <nav class="pager" aria-label="Where next"><a class="prev" href="../../tools.html">Back: All tools</a><a class="next" href="../../roadmap.html"><span>Where am I?</span><strong>The roadmap</strong></a></nav>
 <footer class="page-end">
 <aside class="feedback" aria-label="Feedback">
@@ -100,6 +100,35 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   });
   q.append(b);
 });
+(function(){
+  var L=document.getElementById('letter'), T=document.getElementById('letter-tools'); if(!L||!T) return;
+  function text(){
+    var out=[];
+    Array.from(L.children).forEach(function(n){
+      if(n.tagName==='OL') out.push(Array.from(n.children).map(function(li,i){return (i+1)+'. '+li.innerText.trim()}).join('\n'));
+      else if(n.tagName==='UL') out.push(Array.from(n.children).map(function(li){return '- '+li.innerText.trim()}).join('\n'));
+      else if(n.querySelector&&n.querySelector('table')) out.push(Array.from(n.querySelectorAll('tbody tr')).map(function(r){return Array.from(r.cells).map(function(c){return c.innerText.trim()}).join(': ')}).join('\n'));
+      else out.push(n.innerText.trim());
+    });
+    return out.join('\n\n');
+  }
+  var ta=document.createElement('textarea'); ta.readOnly=true; ta.rows=12; ta.hidden=true; ta.className='quiz-copy'; ta.setAttribute('aria-label','The letter, to copy');
+  function btn(label,get){
+    var b=document.createElement('button'); b.type='button'; b.className='copy-all'; b.textContent=label;
+    b.addEventListener('click',function(){
+      var t=get();
+      function fb(){ta.value=t; ta.hidden=false; ta.focus(); ta.select(); b.textContent='Select the text below and copy it';}
+      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent=label},2000)},fb); else fb();
+    });
+    T.appendChild(b); return b;
+  }
+  btn('Copy the letter',text);
+  btn('Copy it with a prompt for my AI',function(){
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
+  });
+  var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
+  T.appendChild(ta);
+})();
 var all=document.getElementById('copy-all');
 if(all){all.addEventListener('click',function(){
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;

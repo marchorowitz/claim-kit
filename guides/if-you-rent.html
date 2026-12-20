@@ -19,7 +19,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=6431da49">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=875cde27">
+<link rel="stylesheet" href="../assets/site.css?v=76fbeab8">
 <link rel="stylesheet" href="../assets/a11y.css?v=81d8d4fa">
 </head>
 <body>
@@ -41,13 +41,14 @@
 <h1 id="if-you-rent">If you rent</h1><p class="time-badge"><span>Time</span> 10 minutes to read</p>
 <p>The first days are the same for everyone: get safe, report the claim, photograph everything. After that, renting changes who covers what.</p>
 <ul>
+<li><strong>Tell your landlord or property manager in writing right away.</strong> Repairs to the building, including drying it out, are theirs to arrange and pay for. Ask who is authorizing the work, and don't sign for building work yourself.</li>
 <li><strong>Your landlord's insurance covers the building, not you.</strong> It pays to repair the walls, floors and fixtures. It doesn't pay for your belongings or for your costs of living somewhere else.</li>
-<li><strong>Your renters policy covers you,</strong> if you have one. It usually has three parts: your belongings (often paid at actual cash value unless you bought replacement cost), <strong>loss of use</strong> (the extra cost of living elsewhere while the place can't be lived in) and liability. The rest of Claim Kit applies to those parts as written: the <a href="08-contents-inventory.html">inventory</a> and <a href="06-ale.html">living costs</a> guides work the same way for renters.</li>
+<li><strong>Your renters policy covers you,</strong> if you have one, for the causes it covers. It usually has three parts: your belongings (often paid at actual cash value unless you bought replacement cost), <strong>loss of use</strong> (the extra cost of living elsewhere while the place can't be lived in) and liability. The rest of Claim Kit applies to those parts as written: the <a href="08-contents-inventory.html">inventory</a> and <a href="06-ale.html">living costs</a> guides work the same way for renters.</li>
 <li><strong>Living costs are the increase.</strong> If you stop paying rent on the damaged place, the insurer will count that. Tell them in writing what you're paying now and what you paid before.</li>
 <li><strong>Your lease matters now.</strong> Whether rent stops, whether either of you can end the lease, when you get your deposit back and when you can get your things out depend on your lease and your state's law. Ask your landlord in writing about rent, the repair timeline and access. A local tenants' rights group or legal aid office can tell you your state's rules.</li>
 <li><strong>Ask what was tested before you move back.</strong> The landlord controls testing and cleaning of the unit. Ask in writing what was tested, by whom, and for the results.</li>
-<li><strong>No renters insurance?</strong> Register with <a href="money-help-and-relief.html#fema">FEMA</a> anyway. Disaster aid can help renters with belongings and housing.</li>
-<li><strong>Flood is usually excluded</strong> from renters policies. The flood program sells contents-only coverage for renters, so check whether you have it. See <a href="04-understand-your-policy.html#flood">If you have a flood policy</a>.</li>
+<li><strong>No renters insurance?</strong> Check whether your area qualifies for <a href="money-help-and-relief.html#fema">FEMA help</a>. Where it's available, disaster aid can help renters with belongings and housing.</li>
+<li><strong>Flood from outside is usually excluded</strong> from renters policies. The flood program sells contents-only coverage for renters, so check whether you have it. Flood insurance doesn't pay living costs, so don't count on being paid back for a hotel after a flood until someone confirms it in writing. See <a href="04-understand-your-policy.html#flood">If you have a flood policy</a>.</li>
 </ul>
 <nav class="pager" aria-label="Next step"><p class="cheer">Nobody trained you for this. You're learning it anyway.</p><a class="next" href="../guides/06-ale.html"><span>Do this next</span><strong>Living costs (ALE)</strong><em>2 hours to set up, then 2–4 hours a month</em></a><a class="prev" href="../guides/04-understand-your-policy.html">Back: Understand your policy</a></nav>
 <footer class="page-end">
@@ -108,6 +109,35 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   });
   q.append(b);
 });
+(function(){
+  var L=document.getElementById('letter'), T=document.getElementById('letter-tools'); if(!L||!T) return;
+  function text(){
+    var out=[];
+    Array.from(L.children).forEach(function(n){
+      if(n.tagName==='OL') out.push(Array.from(n.children).map(function(li,i){return (i+1)+'. '+li.innerText.trim()}).join('\n'));
+      else if(n.tagName==='UL') out.push(Array.from(n.children).map(function(li){return '- '+li.innerText.trim()}).join('\n'));
+      else if(n.querySelector&&n.querySelector('table')) out.push(Array.from(n.querySelectorAll('tbody tr')).map(function(r){return Array.from(r.cells).map(function(c){return c.innerText.trim()}).join(': ')}).join('\n'));
+      else out.push(n.innerText.trim());
+    });
+    return out.join('\n\n');
+  }
+  var ta=document.createElement('textarea'); ta.readOnly=true; ta.rows=12; ta.hidden=true; ta.className='quiz-copy'; ta.setAttribute('aria-label','The letter, to copy');
+  function btn(label,get){
+    var b=document.createElement('button'); b.type='button'; b.className='copy-all'; b.textContent=label;
+    b.addEventListener('click',function(){
+      var t=get();
+      function fb(){ta.value=t; ta.hidden=false; ta.focus(); ta.select(); b.textContent='Select the text below and copy it';}
+      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent=label},2000)},fb); else fb();
+    });
+    T.appendChild(b); return b;
+  }
+  btn('Copy the letter',text);
+  btn('Copy it with a prompt for my AI',function(){
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
+  });
+  var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
+  T.appendChild(ta);
+})();
 var all=document.getElementById('copy-all');
 if(all){all.addEventListener('click',function(){
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;

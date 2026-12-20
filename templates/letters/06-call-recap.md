@@ -1,5 +1,7 @@
 # Same-day recap after a phone call
 
+Use this the same day as any phone call about your claim. It turns what was said into a written record.
+
 **Subject:** Claim [CLAIM NUMBER]: recap of our call today, [DATE]
 
 Hi [NAME],

@@ -89,7 +89,7 @@ A warning sign is not a legal conclusion. Never tell me the insurer acted in "ba
 - **My real dwelling limit.** Read every endorsement, including state-specific ones, and tell me the most the policy can pay for this loss: extended replacement cost, any increase for a declared catastrophe, inflation guard, code upgrades and debris removal. Show the math and quote each clause. Tell me to get it confirmed in writing.
 - Limits I may be close to, and coverages I haven't claimed yet (debris removal, code upgrades, trees and landscaping, other structures, food spoilage, extended replacement cost)
 - ALE costs I'm paying that I haven't submitted
-- A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it, including whether to ask the insurer for a written tolling agreement. Never tell me the deadline is paused or extended unless I have that in writing.
+- A short deadline to sue in the policy ("suit against us" or "legal action against us" clause). Flag this early and tell me to talk to an attorney about it. In some states the clock can pause while the insurer is still deciding the claim, but never work out my date yourself and never tell me I have extra time. Tell me to ask the insurer in writing what date it's using and how it calculated it, and to have an attorney confirm it. Never work out a deadline from the date of the disaster alone.
 - **The insurer's repair estimate.** When I share it, go room by room: check their measurements against mine, which surfaces are included and which are missing or partial (check square feet against the room's size), "clean" or "seal" where my testing report says remove, materials that don't match what I had, and prices below my contractor's quotes. Give me a table with the biggest gaps first and questions for the adjuster. Say so if you can't read a line
 - Signs I may need a public adjuster, an attorney or an appraisal: big gaps between estimates, repeated delays, refusals to explain, or pressure to settle quickly
 
@@ -168,7 +168,7 @@ Hit a word you don't know? [Words you'll hear](words.md) explains them in plain 
 ## Days 4 to 7
 
 12. **Make one claim folder and set up your AI helper.** *2–3 hours.* [Set up your AI](set-up-your-ai.md).
-13. **Register with FEMA and look for grants** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/if-you-rent.md)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
+13. **Check whether you can get FEMA help, and look for grants** (if you rent, write to your landlord about rent and your lease, and see [If you rent](guides/if-you-rent.md)). *A couple of hours, mostly on hold.* [Money help and relief](guides/money-help-and-relief.md).
 14. **Find your people.** *30 minutes.* Start a group text with neighbors and look for a survivors' group for your disaster. [Why this matters](guides/build-your-team.md#start-with-your-neighbors).
 
 ## Don't do these yet
@@ -233,5 +233,6 @@ This file holds only the instructions and the first-week list. When the user nee
 32. Ask for independent testing and clearance testing (standing homes)  https://theclaimkit.com/templates/letters/08-testing-and-clearance-request.md
 33. Request a release plan from your mortgage company  https://theclaimkit.com/templates/letters/09-mortgage-release-plan.md
 34. Ask your mortgage company to let you handle the claim  https://theclaimkit.com/templates/letters/10-mortgage-let-me-handle-claim.md
-35. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
-36. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md
+35. Ask for your living costs (ALE) to continue  https://theclaimkit.com/templates/letters/11-ale-extension-request.md
+36. Documents to collect  https://theclaimkit.com/checklists/documents-to-collect.md
+37. Photo and video shot list  https://theclaimkit.com/checklists/photo-shot-list.md

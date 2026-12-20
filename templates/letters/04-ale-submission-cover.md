@@ -1,5 +1,7 @@
 # ALE submission cover letter
 
+Use this each time you send living-cost receipts. Fill in only the rows you're claiming and delete the rest.
+
 **Subject:** Claim [CLAIM NUMBER]: ALE submission for [MONTH / PERIOD]
 
 Dear [ADJUSTER NAME],

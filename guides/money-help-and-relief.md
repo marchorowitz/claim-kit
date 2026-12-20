@@ -8,7 +8,7 @@ Rules change by disaster and by state. Use the official sites below, and ask you
 
 | What | Time | Why bother |
 | --- | --- | --- |
-| Register with FEMA | 1 hr | Opens the door to grants and other programs, even if you're insured |
+| Check whether your area qualifies for FEMA help, and apply if it does | 1 hr | Opens the door to grants and other programs, even if you're insured |
 | Call your mortgage company, at the right time | 1 hr, then many follow-ups | Pause payments if you need to. Hold the insurance-money call until your first check is on its way |
 | Ask about property tax relief | 1 hr, plus a form | Lower taxes on a damaged home, sometimes a refund |
 | Talk to a tax professional | 1–2 hours | Disaster losses can cut your tax bill, and deadlines get extended |
@@ -18,9 +18,9 @@ Rules change by disaster and by state. Use the official sites below, and ask you
 
 ## FEMA
 
-If the president declares a major disaster for your area, register at [disasterassistance.gov](https://www.disasterassistance.gov) or 1-800-621-3362.
+FEMA help for individuals isn't available after every disaster. It depends on a federal disaster declaration that includes Individual Assistance for your county. Check your address at [disasterassistance.gov](https://www.disasterassistance.gov) or call 1-800-621-3362. If your area qualifies:
 
-- **Register even if you have insurance.** FEMA can't pay for what insurance covers, but it can help with what insurance doesn't, and other programs ask for your FEMA number.
+- **Apply even if you have insurance.** FEMA can't pay for what insurance covers, but it can help with what insurance doesn't, and other programs ask for your FEMA number.
 - **There's a deadline,** often about 60 days after the declaration. Check yours.
 - **A "no" is often a request for more paperwork.** Read the letter, send what's missing, and appeal by the deadline in the letter.
 - Keep your FEMA registration number in your claim file.

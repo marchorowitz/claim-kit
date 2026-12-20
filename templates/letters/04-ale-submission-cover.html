@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ALE submission cover letter · Claim Kit</title>
-<meta name="description" content="ALE submission cover letter. Free help for your home insurance claim after a disaster.">
+<meta name="description" content="Use this each time you send living-cost receipts. Fill in only the rows you&#x27;re claiming and delete the rest.">
 <link rel="canonical" href="https://theclaimkit.com/templates/letters/04-ale-submission-cover.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Claim Kit">
 <meta property="og:title" content="ALE submission cover letter · Claim Kit">
-<meta property="og:description" content="ALE submission cover letter. Free help for your home insurance claim after a disaster.">
+<meta property="og:description" content="Use this each time you send living-cost receipts. Fill in only the rows you&#x27;re claiming and delete the rest.">
 <meta property="og:url" content="https://theclaimkit.com/templates/letters/04-ale-submission-cover.html">
 <meta property="og:image" content="https://theclaimkit.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "ALE submission cover letter", "description": "ALE submission cover letter. Free help for your home insurance claim after a disaster.", "url": "https://theclaimkit.com/templates/letters/04-ale-submission-cover.html", "inLanguage": "en", "isAccessibleForFree": true, "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Marc Horowitz", "url": "https://theclaimkit.com/about.html"}, "publisher": {"@type": "Organization", "name": "Claim Kit", "url": "https://theclaimkit.com/", "logo": "https://theclaimkit.com/assets/og.png"}, "isPartOf": {"@type": "WebSite", "name": "Claim Kit", "url": "https://theclaimkit.com/"}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "ALE submission cover letter", "description": "Use this each time you send living-cost receipts. Fill in only the rows you're claiming and delete the rest.", "url": "https://theclaimkit.com/templates/letters/04-ale-submission-cover.html", "inLanguage": "en", "isAccessibleForFree": true, "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Marc Horowitz", "url": "https://theclaimkit.com/about.html"}, "publisher": {"@type": "Organization", "name": "Claim Kit", "url": "https://theclaimkit.com/", "logo": "https://theclaimkit.com/assets/og.png"}, "isPartOf": {"@type": "WebSite", "name": "Claim Kit", "url": "https://theclaimkit.com/"}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg?v=6431da49">
 <link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-<link rel="stylesheet" href="../../assets/site.css?v=875cde27">
+<link rel="stylesheet" href="../../assets/site.css?v=76fbeab8">
 <link rel="stylesheet" href="../../assets/a11y.css?v=81d8d4fa">
 </head>
 <body>
@@ -39,7 +39,7 @@
 <article>
 
 <h1 id="ale-submission-cover-letter">ALE submission cover letter</h1>
-<p><strong>Subject:</strong> Claim [CLAIM NUMBER]: ALE submission for [MONTH / PERIOD]</p>
+<p>Use this each time you send living-cost receipts. Fill in only the rows you're claiming and delete the rest.</p><div class="letter-tools" id="letter-tools"></div><div class="letter" id="letter"><p><strong>Subject:</strong> Claim [CLAIM NUMBER]: ALE submission for [MONTH / PERIOD]</p>
 <p>Dear [ADJUSTER NAME],</p>
 <p>Attached are our Additional Living Expense receipts for [PERIOD], in date order, with a summary table.</p>
 <div class="table"><table>
@@ -90,8 +90,8 @@ Category"><strong>Total</strong></td>
 </table></div>
 <p>Please let me know in writing by [DATE] if any item will not be paid, with the policy provision you're relying on.</p>
 <p>Our home is still not habitable because [REASON, e.g. remediation not complete / clearance testing not passed / repairs not started]. Please confirm that ALE continues until it is.</p>
-<p>Thank you,
-[YOUR NAME]</p>
+<p>Thank you,<br />
+[YOUR NAME]</p></div><p class="letter-check"><strong>Before you send:</strong> replace every [bracket], delete anything that isn't true for you, and check that each attachment you mention is attached. Nothing is sent from this page. Send it yourself, in a way you can track, and put the reply date in your deadline tracker.</p>
 <nav class="pager" aria-label="Where next"><a class="prev" href="../../templates/letters/index.html">Back: All letters</a><a class="next" href="../../roadmap.html"><span>Where am I?</span><strong>The roadmap</strong></a></nav>
 <footer class="page-end">
 <aside class="feedback" aria-label="Feedback">
@@ -151,6 +151,35 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   });
   q.append(b);
 });
+(function(){
+  var L=document.getElementById('letter'), T=document.getElementById('letter-tools'); if(!L||!T) return;
+  function text(){
+    var out=[];
+    Array.from(L.children).forEach(function(n){
+      if(n.tagName==='OL') out.push(Array.from(n.children).map(function(li,i){return (i+1)+'. '+li.innerText.trim()}).join('\n'));
+      else if(n.tagName==='UL') out.push(Array.from(n.children).map(function(li){return '- '+li.innerText.trim()}).join('\n'));
+      else if(n.querySelector&&n.querySelector('table')) out.push(Array.from(n.querySelectorAll('tbody tr')).map(function(r){return Array.from(r.cells).map(function(c){return c.innerText.trim()}).join(': ')}).join('\n'));
+      else out.push(n.innerText.trim());
+    });
+    return out.join('\n\n');
+  }
+  var ta=document.createElement('textarea'); ta.readOnly=true; ta.rows=12; ta.hidden=true; ta.className='quiz-copy'; ta.setAttribute('aria-label','The letter, to copy');
+  function btn(label,get){
+    var b=document.createElement('button'); b.type='button'; b.className='copy-all'; b.textContent=label;
+    b.addEventListener('click',function(){
+      var t=get();
+      function fb(){ta.value=t; ta.hidden=false; ta.focus(); ta.select(); b.textContent='Select the text below and copy it';}
+      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent=label},2000)},fb); else fb();
+    });
+    T.appendChild(b); return b;
+  }
+  btn('Copy the letter',text);
+  btn('Copy it with a prompt for my AI',function(){
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
+  });
+  var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
+  T.appendChild(ta);
+})();
 var all=document.getElementById('copy-all');
 if(all){all.addEventListener('click',function(){
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;

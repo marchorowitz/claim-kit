@@ -13,7 +13,7 @@ Use this when your mortgage company is holding insurance money for repairs and y
 
 Hello,
 
-Our home at [address] was damaged in [the disaster] on [date]. Our mortgage is current, and we are continuing to pay the mortgage, property taxes and insurance. [The home is not livable. / We are living in the home during repairs.]
+Our home at [address] was damaged in [the disaster] on [date]. [ONLY IF TRUE: Our mortgage is current, and we are continuing to pay the mortgage, property taxes and insurance.] [The home is not livable. / We are living in the home during repairs.]
 
 You are holding insurance proceeds for the repair of our home. So far:
 
@@ -37,7 +37,7 @@ We have had [repeated calls / several requests for documents] without a clear sc
 
 Please keep processing any funds that are available now while we set up this plan.
 
-We intend to repair the home. We are not asking you to apply these funds to our loan balance. Our insurance claim is still open, and the amounts paid so far do not establish the final cost of repairs.
+[ONLY IF TRUE: We intend to repair the home.] We are not asking you to apply these funds to our loan balance. Our insurance claim is still open, and the amounts paid so far do not establish the final cost of repairs.
 
 Please reply within 10 business days with the representative's contact details and the next steps. If anything is missing from our file, tell me and I will send it right away.
 
@@ -53,6 +53,7 @@ Thank you,
 
 ## Tips
 
+- Check every line in [ONLY IF TRUE] brackets. Delete the ones that aren't true for you. If you're behind on the loan or haven't decided whether to repair, talk to an attorney or a housing counselor before you send this.
 - Keep it calm and specific. The person reading it didn't cause the delay and can fix it.
 - Attach proof of every cost you list.
 - Send it in a way you can track, and put the reply date in your deadline tracker.

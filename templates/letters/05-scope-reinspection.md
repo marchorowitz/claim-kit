@@ -1,5 +1,7 @@
 # Ask for a re-inspection or scope change
 
+Use this when the insurer's scope or estimate leaves out damage you can show. List only items you have evidence for.
+
 **Subject:** Claim [CLAIM NUMBER]: request to revise scope and re-inspect
 
 Dear [ADJUSTER NAME],

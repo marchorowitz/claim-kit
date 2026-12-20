@@ -121,7 +121,7 @@ Renting changes who covers what. It has its own page now: [If you rent](if-you-r
 Flood insurance is a separate policy, usually from the National Flood Insurance Program (NFIP). Its rules are stricter than a homeowners policy, and they catch people out.
 
 - **A signed proof of loss is usually due within 60 days of the flood.** FEMA sometimes extends this after a big disaster. Ask your flood adjuster for your date in writing and put it on your deadline list today.
-- **It doesn't pay living costs.** Temporary housing isn't covered. Register with [FEMA](money-help-and-relief.md#fema) for that.
+- **It doesn't pay living costs.** Temporary housing isn't covered. Check whether your area qualifies for [FEMA help](money-help-and-relief.md#fema) with that.
 - **Belongings are paid at actual cash value,** with depreciation taken off and not paid back, and only if you bought contents coverage.
 - **Basements get very little.** Read what the policy lists for areas below ground.
 - **If wind and water both did damage,** expect your homeowners insurer and your flood insurer to each point at the other. Photograph and list what each one did, separately.

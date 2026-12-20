@@ -1,5 +1,7 @@
 # Request a certified copy of your policy
 
+Use this as soon as you've reported the claim. You need the whole policy, not the summary page, to know what you're owed.
+
 **Subject:** Claim [CLAIM NUMBER]: request for certified copy of policy
 
 Dear [ADJUSTER NAME],

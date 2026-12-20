@@ -512,6 +512,35 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   }});
   q.append(b);
 }});
+(function(){{
+  var L=document.getElementById('letter'), T=document.getElementById('letter-tools'); if(!L||!T) return;
+  function text(){{
+    var out=[];
+    Array.from(L.children).forEach(function(n){{
+      if(n.tagName==='OL') out.push(Array.from(n.children).map(function(li,i){{return (i+1)+'. '+li.innerText.trim()}}).join('\\n'));
+      else if(n.tagName==='UL') out.push(Array.from(n.children).map(function(li){{return '- '+li.innerText.trim()}}).join('\\n'));
+      else if(n.querySelector&&n.querySelector('table')) out.push(Array.from(n.querySelectorAll('tbody tr')).map(function(r){{return Array.from(r.cells).map(function(c){{return c.innerText.trim()}}).join(': ')}}).join('\\n'));
+      else out.push(n.innerText.trim());
+    }});
+    return out.join('\\n\\n');
+  }}
+  var ta=document.createElement('textarea'); ta.readOnly=true; ta.rows=12; ta.hidden=true; ta.className='quiz-copy'; ta.setAttribute('aria-label','The letter, to copy');
+  function btn(label,get){{
+    var b=document.createElement('button'); b.type='button'; b.className='copy-all'; b.textContent=label;
+    b.addEventListener('click',function(){{
+      var t=get();
+      function fb(){{ta.value=t; ta.hidden=false; ta.focus(); ta.select(); b.textContent='Select the text below and copy it';}}
+      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){{b.textContent='Copied'; setTimeout(function(){{b.textContent=label}},2000)}},fb); else fb();
+    }});
+    T.appendChild(b); return b;
+  }}
+  btn('Copy the letter',text);
+  btn('Copy it with a prompt for my AI',function(){{
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\\n\\n"+text();
+  }});
+  var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){{window.print()}}); T.appendChild(p);
+  T.appendChild(ta);
+}})();
 var all=document.getElementById('copy-all');
 if(all){{all.addEventListener('click',function(){{
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;
@@ -527,10 +556,33 @@ if(all){{all.addEventListener('click',function(){{
 """
 
 
+def letter_parts(text):
+    """Split a letter template into (intro, the letter itself, tips)."""
+    lines = text.split("\n")
+    start = next((i for i, l in enumerate(lines) if l.startswith("**Subject:**") or l.startswith("**To:**")), None)
+    if start is None:
+        return None
+    end = next((i for i in range(start, len(lines)) if lines[i].strip() == "---"), len(lines))
+    pre = lines[:start]
+    while pre and pre[-1].strip() in ("", "---"):
+        pre.pop()
+    return "\n".join(pre) + "\n", "\n".join(lines[start:end]).strip() + "\n", "\n".join(lines[end + 1:])
+
+
 def render(rel_md):
     src_dir = os.path.dirname(rel_md)
     text = open(os.path.join(ROOT, rel_md), encoding="utf-8").read()
-    body = markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists", "attr_list", "toc"])
+    EXT = ["tables", "fenced_code", "sane_lists", "attr_list", "toc"]
+    letter = letter_parts(text) if rel_md.replace(os.sep, "/").startswith("templates/letters/") else None
+    if letter:
+        pre, mid, post = letter
+        body = (markdown.markdown(pre, extensions=EXT)
+                + '<div class="letter-tools" id="letter-tools"></div>'
+                + '<div class="letter" id="letter">' + markdown.markdown(mid, extensions=EXT + ["nl2br"]) + '</div>'
+                + '<p class="letter-check"><strong>Before you send:</strong> replace every [bracket], delete anything that isn\'t true for you, and check that each attachment you mention is attached. Nothing is sent from this page. Send it yourself, in a way you can track, and put the reply date in your deadline tracker.</p>'
+                + markdown.markdown(post, extensions=EXT))
+    else:
+        body = markdown.markdown(text, extensions=EXT)
     body = re.sub(r"<table>", '<div class="table"><table>', body).replace("</table>", "</table></div>")
     body = re.sub(r"<blockquote>\s*(.*?)\s*</blockquote>", split_quotes, body, flags=re.S)
     body = rewrite_links(body, src_dir)

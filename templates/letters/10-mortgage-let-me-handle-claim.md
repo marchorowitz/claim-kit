@@ -44,7 +44,7 @@ Sincerely,
 ## Tips
 
 - Send it in a way you can track, and keep a copy in your claim folder. Put the reply date in your deadline tracker.
-- If your loan is current, say so. It's the strongest point in your favor.
+- If your loan is current, add a line saying so. It's the strongest point in your favor.
 - Attach a short repair plan if you have one: who's doing the work, the rough schedule and the insurer's estimate.
 - If they say no, ask for their release rules in writing instead. See [Request a release plan from your mortgage company](09-mortgage-release-plan.md).
 - This is a template, not legal advice. If your lender is threatening to apply the money to your loan balance, talk to an attorney.
