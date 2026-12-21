@@ -1,5 +1,7 @@
 # Still dealing with the Eaton Fire?
 
+**Facing a deadline, a release to sign, or water in the house?** [Go straight to what's urgent](#whats-urgent-right-now).
+
 You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. I'm an Eaton Fire survivor. I built Claim Kit to help other families find their next step.
 
 You don't have to start over. Find the part you're dealing with today.

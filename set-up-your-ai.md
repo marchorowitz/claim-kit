@@ -76,7 +76,7 @@ Most assistants let you choose between a faster model and a more capable one. It
 ## 3. Set up my whole claim {#the-four-steps}
 
 1. **Make one claim folder** in a cloud service your AI can reach. *30 minutes.* [Guide 5 has the table of services, the folders and the rules](guides/05-organize-your-claim-file.md).
-2. **Connect your AI to that folder.** *15 minutes.* Most assistants have a setting for connecting Google Drive or uploading files. If yours can't connect, upload files as you go.
+2. **Connect your AI to that folder.** *15 minutes.* Most assistants have a setting for connecting Google Drive or uploading files. If yours can't connect, upload files as you go. Whatever it can read, your AI company processes, so connect the claim folder only and [check the privacy settings first](#privacy).
 3. **Load Claim Kit.** *10 minutes.* Pick your assistant below.
 4. **Run the first session.** *1–2 hours.* Paste this:
 

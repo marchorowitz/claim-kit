@@ -72,7 +72,7 @@ A **check marked "full and final"** can be a trap too. In many states, depositin
 - **Write to the insurer:** say you accept the money only as a partial payment of the undisputed amount, list what's still owed (with amounts and sources), and ask them to reissue the check without the "final" wording or confirm in writing that it's partial.
 - **Ask what the release gives up,** in writing, and for the policy language behind calling this payment final.
 
-Being tired is a real reason to want it over. It's also exactly what a final offer counts on. One hour with an attorney first is cheap.
+Being tired is a real reason to want it over. Have an attorney read it before you sign.
 
 ## If a deadline has already passed {#missed-deadline}
 

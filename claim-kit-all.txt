@@ -591,6 +591,8 @@ WEB: https://theclaimkit.com/eaton.html
 
 # Still dealing with the Eaton Fire?
 
+**Facing a deadline, a release to sign, or water in the house?** [Go straight to what's urgent](#whats-urgent-right-now).
+
 You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. I'm an Eaton Fire survivor. I built Claim Kit to help other families find their next step.
 
 You don't have to start over. Find the part you're dealing with today.
@@ -701,6 +703,8 @@ WEB: https://theclaimkit.com/palisades.html
 ======================================================================
 
 # Still dealing with the Palisades Fire?
+
+**Facing a deadline, a release to sign, or water in the house?** [Go straight to what's urgent](#whats-urgent-right-now).
 
 You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. Claim Kit was built by an Eaton Fire survivor. Many families face similar questions, though local resources, policies and claim histories vary.
 
@@ -1981,7 +1985,7 @@ When neighborhoods burn, it's not just trees. Cars, plastics, batteries, paint a
 After the January 2025 Eaton Fire in Altadena, California:
 
 - Caltech researchers measured the smoke itself. Compared with ordinary wildfire smoke, the Eaton Fire plume carried more than **50 times** as much lead, plus more arsenic, chlorine and bromine. At the peak of the fire, an estimated **nearly 7 million people** were exposed to 24-hour lead levels about **80 times** typical values (peer-reviewed: Baliaka et al., "Fire at the boundary: airborne toxic metals from the 2025 Los Angeles urban firestorm," *Science Advances*, Oct 2026, [doi:10.1126/sciadv.aei4455](https://doi.org/10.1126/sciadv.aei4455); [Caltech summary](https://www.caltech.edu/about/news/chemical-data-collected-from-the-eaton-fire-plume-help-characterize-urban-fires)).
-- A Caltech team led by Francois Tissot wiped dust from outdoor and indoor surfaces at 52 homes in February 2025. Lead was highest near the burn area and followed the smoke plume. For homes in or along the plume, most outdoor surfaces were above the EPA lead limit before cleaning, **even more than seven miles from the fire**. Indoors, lead was highest near windows and doors ([Caltech Science Exchange](https://scienceexchange.caltech.edu/topics/sustainability/ask-expert-sustainability/ask-expert-fires/francois-tissot-lead-water-soil-ash-eaton-fire/lead-dust-ash-water-eaton-fire-francois-tissot); initial findings, not peer-reviewed).
+- A Caltech team led by Francois Tissot wiped dust from outdoor and indoor surfaces at 52 homes in February 2025. Lead was highest near the burn area and followed the smoke plume. For homes in or along the plume, most outdoor surfaces were above the EPA's lead-dust limits for indoor windowsills and floors, which the team used as its comparison, before cleaning, **even more than seven miles from the fire**. Indoors, lead was highest near windows and doors ([Caltech Science Exchange](https://scienceexchange.caltech.edu/topics/sustainability/ask-expert-sustainability/ask-expert-fires/francois-tissot-lead-water-soil-ash-eaton-fire/lead-dust-ash-water-eaton-fire-francois-tissot); initial findings, not peer-reviewed).
 - Results from 50 standing homes compiled by the resident group Eaton Fire Residents United found lead above EPA screening levels on the floors of **63% of homes after they had been cleaned**, and asbestos in about a third of the cleaned homes checked for it ([LAist, Nov 2025](https://laist.com/news/housing-homelessness/altadena-eaton-fire-homes-post-remediation-testing-lead-asbestos)).
 
 "Looks clean" and "smells fine" are not the same as "is safe," especially with kids in the house. More in [the research folder](../research/).
@@ -2138,7 +2142,7 @@ Some free tools do the first pass of the inventory for you. [Bevel](https://www.
 Before you choose one:
 
 - **Know who runs it.** Bevel is a venture-funded company, not a nonprofit. Read its privacy policy and ask what happens to your photos and data before you upload.
-- **Your photos go to its servers.** With the method below, everything stays in your own claim folder.
+- **Your photos go to its servers.** With the method below, your files are stored in your own claim folder. Your AI company still processes whatever you show it, so [check its privacy settings first](../set-up-your-ai.md#privacy).
 - **The checks still apply.** Whatever builds the list, check every price, the small stuff, RCV and depreciation before you send it.
 - **You can mix.** Let a tool do the first pass, then put its spreadsheet in your claim folder and finish it with your AI and the workbook.
 
@@ -2709,7 +2713,7 @@ A **check marked "full and final"** can be a trap too. In many states, depositin
 - **Write to the insurer:** say you accept the money only as a partial payment of the undisputed amount, list what's still owed (with amounts and sources), and ask them to reissue the check without the "final" wording or confirm in writing that it's partial.
 - **Ask what the release gives up,** in writing, and for the policy language behind calling this payment final.
 
-Being tired is a real reason to want it over. It's also exactly what a final offer counts on. One hour with an attorney first is cheap.
+Being tired is a real reason to want it over. Have an attorney read it before you sign.
 
 ## If a deadline has already passed {#missed-deadline}
 
@@ -2829,7 +2833,7 @@ Never start on a handshake. Before you sign:
 - **The warranty is in writing.** Ask about it before you sign, not after the work is done.
 - **Don't sign your insurance claim or benefits over to a contractor.** See [warning signs when you're hiring](build-your-team.md#warning-signs-when-youre-hiring).
 
-On a big job, an hour of an attorney's time on the contract is cheap.
+On a big job, an hour of an attorney's time on the contract is worth it.
 
 > Here's the contractor's proposed contract, the insurer's estimate and my plans. Tell me what's in the estimate or plans but missing from the contract, and the other way around. Check whether the payment schedule ever gets ahead of the work. Summarize what it says about change orders, delays, lien waivers, permits, warranty and ending the contract. Compare it with what my state's contractor board says a contract must include. List my questions for the contractor, and flag what I should take to an attorney.
 
@@ -2899,7 +2903,7 @@ Everything for these two fires is gathered on the [Eaton Fire](../../eaton.md) a
 On December 4, 2026, the California Department of Insurance told insurers ([Bulletin 2026-14](https://www.insurance.ca.gov/0250-insurers/0300-insurers/0200-bulletins/bulletin-notices-commiss-opinion/upload/Bulletin-2026-14-24-Month-Statute-of-Limitations-under-CA-Insurance-Code-Sect-2071.pdf); [consumer alert](https://www.insurance.ca.gov/0400-news/0102-alerts/2026/Misleading-Los-Angeles-Wildfire-Survivor.cfm)):
 
 - The 24 months to sue your insurer pauses while your claim is being investigated, until it's denied. For many people that puts the date well past January 7, 2027. Your date depends on your own claim's history.
-- Insurers are generally required to give at least 60 days' written notice before the deadline, with a date worked out for your claim. Don't wait for it. The rule has exceptions, and a notice can be late or wrong.
+- Insurers are generally required to give at least 60 days' written notice before the deadline, with a date worked out for your claim. Don't wait for it. The rule doesn't apply once an attorney represents you on the claim (10 CCR §2695.7(f)), and a notice can be late or wrong.
 - You don't have to sign a tolling agreement, or any other agreement with an end date, to keep your claim moving or to be paid.
 - If you ask for a 12-month extension, to January 7, 2028, the Department has asked insurers to grant it in writing. That only helps if it gives you more time than you already have. For some people the real deadline is already later than that.
 
@@ -2918,7 +2922,7 @@ Some of these apply to **every claim**. Others apply only after a **declared sta
 
 - **Wildfire smoke damage (new in 2027): wildfires only.** The Smoke Damage Recovery Act (AB 1795) and its companion AB 1642 were signed in September 2026 and take effect January 1, 2027. For homes that survive inside a wildfire impact zone, they create a presumption that smoke damage came from the wildfire, address the insurer's responsibility for necessary testing, set an inspection timeline, and tie the end of living-cost payments to the home being restored and cleared to live in. **They aren't retroactive.** They cover wildfires from 2027 on, not the 2025 Eaton and Palisades fires or earlier ones. If your fire was before 2027, the rest of this page still applies. Read the [Department of Insurance](https://www.insurance.ca.gov) guidance. *Checked December 2026.*
 
-- **Disaster claims and living costs (starts 2028): future policies and disasters.** The Disaster Recovery Reform Act (SB 876) was signed in September 2026, and its provisions become operative January 1, 2028. From then, an insurer can't issue or renew a home policy without offering extended replacement cost coverage of at least 50% above the dwelling limit, and, where living-cost coverage has a dollar limit, extra living-cost coverage of at least 50% above it. An offer isn't coverage: you have to accept it and pay for it. The law also adds rules for claims tied to a declared emergency: a named point of contact within 30 days, a written status report within 15 days when a new one is assigned, code-upgrade coverage measured by the codes in effect when you rebuild, and higher penalties for unfair claim handling. It doesn't change a 2025 claim. **At your renewal,** ask your agent in writing what extended replacement cost and living-cost options you're being offered, and get the answer before you sign. *Checked December 20, 2026 against the [chaptered bill text](https://legiscan.com/CA/text/SB876/2025).*
+- **Disaster claims and living costs (starts 2028): future policies and disasters.** The Disaster Recovery Reform Act (SB 876) was signed in September 2026, and its provisions become operative January 1, 2028. From then, for a home that's eligible for replacement cost coverage, an insurer can't issue or renew a policy without offering extended replacement cost coverage of at least 50% above the dwelling limit, and, where living-cost coverage has a dollar limit, extra living-cost coverage of at least 50% above it. An offer isn't coverage: you have to accept it and pay for it. The law also adds rules for claims tied to a declared emergency: a named point of contact within 30 days, a written status report within 15 days when a new one is assigned, code-upgrade coverage measured by the codes in effect when you rebuild, and higher penalties for unfair claim handling. It doesn't change a 2025 claim. **At your renewal,** ask your agent in writing what extended replacement cost and living-cost options you're being offered, and get the answer before you sign. *Checked December 20, 2026 against the [chaptered bill text](https://legiscan.com/CA/text/SB876/2025).*
 
 - **Fair claims practices: every claim** (California Code of Regulations, Title 10, §2695 and following). The insurer must:
     - acknowledge your claim, and answer your letters and emails, within **15 calendar days** (§2695.5);
@@ -2970,7 +2974,7 @@ These apply to every residential claim (§627.70131):
 - **7 days** to send you its adjuster's detailed estimate once it's written. Ask for it if it doesn't come.
 - **60 days** from notice of the claim to pay or deny it, in whole or in part, with a written explanation. Late payments earn interest from the day the insurer got notice.
 
-Quote the section number in your letter. A missed deadline goes in your [warning-signs log](../warning-signs.md).
+Each deadline has exceptions, such as delays outside the insurer's control, and the 7-day acknowledgment rule mostly doesn't apply once an attorney represents you. Quote the section number in your letter. A missed deadline goes in your [warning-signs log](../warning-signs.md).
 
 ## Getting paid replacement cost
 

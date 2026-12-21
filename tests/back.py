@@ -46,6 +46,43 @@ with sync_playwright() as p:
     pg.click('article a[href*="09-mortgage-release-plan"]'); pg.wait_for_load_state(); pg.wait_for_timeout(150)
     pg.click('.ck-back.top a'); pg.wait_for_timeout(500); y1=pg.evaluate("scrollY")
     check(f"back returns to your place on the page ({y0} -> {y1})", name(pg)=="eaton.html" and y0>500 and abs(y1-y0)<200)
+    # 4b. the reviewer's two cases: jump around inside the page first, then press Back
+    pg.goto(B+"index.html"); pg.wait_for_timeout(150)
+    pg.click('.fires-btns a[href="eaton.html"]'); pg.wait_for_load_state(); pg.wait_for_timeout(200)
+    pg.evaluate("document.querySelector('details.jump').open=true"); pg.click('details.jump a[href="#whats-urgent-right-now"]'); pg.wait_for_timeout(200)
+    pg.click('.ck-back.top a'); pg.wait_for_timeout(500); check("Home -> Eaton -> On this page -> Back lands on home", name(pg) in ("index","index.html",""))
+    pg.click('.fires-btns a[href="eaton.html"]'); pg.wait_for_load_state(); pg.wait_for_timeout(200)
+    pg.click('article a[href="guides/10-smoke-water-and-mold.html#two-reports"]'); pg.wait_for_load_state(); pg.wait_for_timeout(200)
+    pg.evaluate("document.querySelector('details.jump').open=true"); pg.click('details.jump a[href="#water-and-mold"]'); pg.wait_for_timeout(200)
+    pg.evaluate("document.querySelector('details.jump').open=true"); pg.click('details.jump a[href="#smoke-ash-and-toxins"]'); pg.wait_for_timeout(200)
+    check("after two in-page jumps the link still names Eaton", pg.locator('.ck-back.top a').inner_text()=="← Back to the Eaton Fire page")
+    pg.click('.ck-back.top a'); pg.wait_for_timeout(500); check("Eaton -> guide -> two jumps -> Back lands on Eaton", name(pg)=="eaton.html")
+    # jump, browser Back (undo the jump), then the link: still one step to the page before
+    pg.click('article a[href="guides/10-smoke-water-and-mold.html#two-reports"]'); pg.wait_for_load_state(); pg.wait_for_timeout(200)
+    pg.evaluate("document.querySelector('details.jump').open=true"); pg.click('details.jump a[href="#water-and-mold"]'); pg.wait_for_timeout(200)
+    pg.go_back(); pg.wait_for_timeout(300)
+    pg.click('.ck-back.top a'); pg.wait_for_timeout(500); check("jump, browser Back, then the link lands on Eaton", name(pg)=="eaton.html")
+    # keyboard
+    pg.click('article a[href="standing-home.html"]'); pg.wait_for_load_state(); pg.wait_for_timeout(200)
+    pg.focus('.ck-back.top a'); pg.keyboard.press('Enter'); pg.wait_for_timeout(500); check("keyboard Enter on the back link works", name(pg)=="eaton.html")
+    # fresh tab: nothing behind it, so the link is a normal link
+    with pg.context.expect_page() as np_:
+        pg.evaluate("window.open('standing-home.html','_blank')")
+    n2=np_.value; n2.wait_for_load_state(); n2.wait_for_timeout(300)
+    if n2.locator('.ck-back.top a').count():
+        n2.click('.ck-back.top a'); n2.wait_for_timeout(500); check("fresh tab: back link still reaches Eaton", name(n2)=="eaton.html")
+    else: check("fresh tab: no back link shown (nothing to go back to)", True)
+    n2.close()
+    # 4c. search comes back when you return to the page
+    pg.goto(B+"index.html"); pg.wait_for_timeout(300)
+    pg.fill('.ck-search input','my bank has my check'); pg.wait_for_timeout(500)
+    pg.click('.ck-search-results a'); pg.wait_for_load_state(); pg.wait_for_timeout(300)
+    pg.click('.ck-back.top a'); pg.wait_for_timeout(700)
+    check("search text and results are back after returning", pg.input_value('.ck-search input')=='my bank has my check' and pg.locator('.ck-search-results a').count()>0)
+    check("the search is not in the address bar", 'bank' not in pg.url)
+    # Enter moves focus to the first result only after results exist; no automatic navigation
+    pg.fill('.ck-search input',''); pg.fill('.ck-search input','they denied my claim'); pg.keyboard.press('Enter'); pg.wait_for_timeout(500)
+    check("Enter focuses the first result and stays on the page", name(pg) in ("index","index.html","") and pg.evaluate("document.activeElement&&document.activeElement.closest('.ck-search-results')!==null"))
     # 5. arriving cold shows no back link; following the series keeps "Do this next"
     p2=b.new_page(); p2.goto(B+"guides/06-ale.html"); p2.wait_for_timeout(150)
     check("cold landing has no back link", p2.locator('.ck-back').count()==0)

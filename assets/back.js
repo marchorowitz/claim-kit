@@ -9,6 +9,19 @@
   /* Remember this page's name, in this tab only, so the next page can say where "back" goes. */
   var names={}; try{names=JSON.parse(sessionStorage.getItem('ck-names')||'{}');}catch(e){}
   names[here]=title; try{sessionStorage.setItem('ck-names',JSON.stringify(names));}catch(e){}
+  /* Count the jumps made inside this page ("On this page" links), so Back can step over them to the page before. */
+  var depth=0;
+  function mark(){
+    try{
+      var st=history.state;
+      if(st&&typeof st.ckD==='number'){ depth=st.ckD; }
+      else{ var o={}; if(st&&typeof st==='object'){for(var k in st)o[k]=st[k];} o.ckD=depth; history.replaceState(o,''); }
+    }catch(e){}
+  }
+  mark();
+  window.addEventListener('hashchange',function(){
+    try{ var st=history.state; if(st&&typeof st.ckD==='number'){depth=st.ckD;} else {depth+=1; mark();} }catch(e){}
+  });
   if(home) return;
   /* The page you came from is whatever the browser says sent you here. */
   var from=null; try{var r=new URL(document.referrer); if(r.origin===location.origin) from=clean(r.pathname);}catch(e){}
@@ -22,7 +35,7 @@
     var a=document.createElement('a'); a.href=from; a.textContent='← Back to '+(label.length>48?label.slice(0,46)+'…':label);
     a.addEventListener('click',function(ev){
       /* Use the browser's own history when it has that page right behind this one: you land where you were on the page, not at the top. */
-      if(history.length>1&&!ev.metaKey&&!ev.ctrlKey&&!ev.shiftKey&&!ev.altKey){ev.preventDefault();history.back();}
+      if(history.length>depth+1&&!ev.metaKey&&!ev.ctrlKey&&!ev.shiftKey&&!ev.altKey){ev.preventDefault();history.go(-(depth+1));}
     });
     p.appendChild(a); return p;
   }

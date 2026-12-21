@@ -58,7 +58,7 @@ Never start on a handshake. Before you sign:
 - **The warranty is in writing.** Ask about it before you sign, not after the work is done.
 - **Don't sign your insurance claim or benefits over to a contractor.** See [warning signs when you're hiring](build-your-team.md#warning-signs-when-youre-hiring).
 
-On a big job, an hour of an attorney's time on the contract is cheap.
+On a big job, an hour of an attorney's time on the contract is worth it.
 
 > Here's the contractor's proposed contract, the insurer's estimate and my plans. Tell me what's in the estimate or plans but missing from the contract, and the other way around. Check whether the payment schedule ever gets ahead of the work. Summarize what it says about change orders, delays, lien waivers, permits, warranty and ending the contract. Compare it with what my state's contractor board says a contract must include. List my questions for the contractor, and flag what I should take to an attorney.
 

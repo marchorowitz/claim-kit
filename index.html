@@ -61,7 +61,7 @@ header{border-bottom:1px solid var(--line)}
 .row .t{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .row p{font-size:14px;color:var(--muted)}
 .next{padding:16px 20px;font-size:14px;background:var(--accent-soft)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;padding-block:8px 64px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:24px;padding-block:8px 64px}
 .stat{border-top:2px solid var(--accent);padding-top:16px;display:flex;flex-direction:column;gap:8px}
 .stat b{font-family:var(--display);font-size:clamp(40px,5vw,56px);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .stat p{font-size:15px;color:var(--muted)}
@@ -70,8 +70,8 @@ header{border-bottom:1px solid var(--line)}
 .band .eyebrow{color:var(--band-accent)}
 .band p{color:var(--band-muted)}
 .stack{display:flex;flex-direction:column;gap:14px;max-width:44em}
-.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:28px}.help div{border-top:2px solid var(--accent);padding-top:16px;display:flex;flex-direction:column;gap:6px}.help h3{font-size:18px;margin:0}.help p{font-size:15px;color:var(--muted);margin:0}.help a{font-size:14px}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:40px}
+.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:24px;margin-top:28px}.help div{border-top:2px solid var(--accent);padding-top:16px;display:flex;flex-direction:column;gap:6px}.help h3{font-size:18px;margin:0}.help p{font-size:15px;color:var(--muted);margin:0}.help a{font-size:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:24px;margin-top:40px}
 .step{border-top:2px solid var(--band-accent);padding-top:20px;display:flex;flex-direction:column;gap:10px}
 .step .n{font-family:var(--mono);font-size:14px;color:var(--band-accent)}
 .split{display:flex;flex-wrap:wrap;gap:48px}
@@ -92,7 +92,7 @@ footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:28px;font-size:14px;color:var(--muted)}
 @media (prefers-reduced-motion: reduce){*{scroll-behavior:auto}}
 
-.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
 .door{display:flex;flex-direction:column;gap:8px;padding:24px;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);min-width:0}
 .door:hover{border-color:var(--accent)}
 .door .k{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
@@ -103,7 +103,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 .door.primary{border-color:var(--accent);border-width:2px}
 .door .go.btnlike{align-self:stretch;text-align:center;margin-top:auto;padding:14px 16px;background:var(--accent);color:var(--surface);border-radius:12px;font-size:17px}
 .door.primary:hover .go.btnlike{filter:brightness(1.08)}
-.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px}
 .phase{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0;padding:0}
 .phase-head{padding:18px 18px 14px;border-bottom:1px solid var(--line)}
 .phase-head .n{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
@@ -172,7 +172,7 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=6431da49">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="assets/a11y.css?v=2406acbf">
+<link rel="stylesheet" href="assets/a11y.css?v=a3c74c2f">
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "Claim Kit", "alternateName": ["The Claim Kit", "theclaimkit.com"], "url": "https://theclaimkit.com/", "inLanguage": "en"}, {"@context": "https://schema.org", "@type": "Organization", "name": "Claim Kit", "url": "https://theclaimkit.com/", "logo": "https://theclaimkit.com/assets/og-2.png", "email": "hello@theclaimkit.com", "sameAs": ["https://www.instagram.com/theclaimkit/", "https://github.com/marchorowitz/claim-kit"], "description": "Free, open-source toolkit that turns the AI you already use into a helper for your home insurance claim after a fire, flood or storm.", "founder": {"@type": "Person", "name": "Marc Horowitz", "url": "https://theclaimkit.com/about.html"}, "sameAs": ["https://github.com/marchorowitz/claim-kit"]}, {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Claim Kit", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (works with ChatGPT, Claude, Gemini or an open model)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by-sa/4.0/", "url": "https://theclaimkit.com/", "downloadUrl": "https://github.com/marchorowitz/claim-kit", "description": "Guides, letter templates, trackers and AI instructions for running a home insurance claim after a disaster: organizing photos and receipts, reading the policy, ALE, contents inventory, checking the repair estimate, smoke and lead testing."}]</script>
 </head>
 <body data-home="1">
@@ -194,18 +194,18 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
     <span class="eyebrow">Free · open source · for disaster survivors</span>
     <h1 class="hl"><span>Your insurer has a claims team.</span> <span>Now you do too.</span></h1>
     <p class="lead hl2"><span>Free help for your home insurance claim.</span> <span>One step at a time, with your AI doing the paperwork.</span></p>
+    <p class="five"><strong>Need help today?</strong> <a href="today.html">Get through today in five minutes</a>.</p>
     <p class="small" style="display:flex;align-items:center;gap:12px;margin:0 0 22px"><img src="assets/marc-face.jpg" width="96" height="96" alt="Marc Horowitz" style="width:44px;height:44px;border-radius:50%;flex:none;object-fit:cover"><span style="min-width:0">Built by Marc Horowitz, an Eaton Fire survivor. <a href="about.html">Why I made this</a>.</span></p>
     <div class="fires"><strong>Still dealing with the January 2025 Los Angeles fires?</strong><div class="fires-btns"><a href="eaton.html">Eaton Fire →</a><a href="palisades.html">Palisades Fire →</a></div><a class="fires-more" href="two-year-checkup.html">Run the two-year claim checkup</a></div>
+    <div class="ck-search" data-prefix="" data-label="Tell us what's happening with your claim"></div>
     <p class="small" style="font-size:16px;color:var(--ink);font-weight:600">Where are you right now?</p>
   </div>
   <div id="resume" class="resume" hidden></div>
   <div class="doors">
-    <a class="door" href="before.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9.5 15l2 2 3.5-4"/></svg><span class="k">Get ready</span><strong>Nothing's happened yet</strong><span>Check your coverage, keep it current, and choose the right carrier.</span><span class="go">Insurance checkup →</span></a>
     <a class="door primary" href="first-week.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="4"/></svg><span class="k">Start here</span><strong>It just happened</strong><span>The first week, step by step. Nothing else.</span><span class="go btnlike">Start with your first week →</span></a>
     <a class="door" href="mid-claim.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 15l3 3-3 3"/></svg><span class="k">Jump in</span><strong>I'm in the middle of a claim</strong><span>Find the line that sounds like you and go straight there.</span><span class="go">What to do next →</span></a>
+    <a class="door" href="before.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9.5 15l2 2 3.5-4"/></svg><span class="k">Get ready</span><strong>Nothing's happened yet</strong><span>Check your coverage, keep it current, and choose the right carrier.</span><span class="go">Insurance checkup →</span></a>
   </div>
-  <p class="five"><strong>Only have five minutes?</strong> <a href="today.html">Help me get through today</a>.</p>
-  <div class="ck-search" data-prefix="" data-label="Or tell us what's happening with your claim"></div>
   <p class="small">Renting? <a href="guides/if-you-rent.html">See what changes if you rent</a>.</p>
   <p class="small">New to insurance words? <a href="words.html">Words you'll hear</a> explains them in plain English.</p>
   <p class="small"><a href="read-in-your-language.html">Works in your language</a>: <a href="read-in-your-language.html#es" lang="es">Español</a> · <a href="read-in-your-language.html#zh" lang="zh">中文</a> · <a href="read-in-your-language.html#ko" lang="ko">한국어</a> · <a href="read-in-your-language.html#hy" lang="hy">Հայերեն</a> · <a href="read-in-your-language.html#tl" lang="tl">Tagalog</a> · <a href="read-in-your-language.html#vi" lang="vi">Tiếng Việt</a></p>
@@ -215,7 +215,7 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
   <div class="stack">
     <span class="eyebrow">Your AI does the paperwork</span>
     <h2>You decide. It does the sorting, tracking and drafting.</h2>
-    <p>Works with any assistant: ChatGPT, Claude, Gemini or a model on your own computer. Setup takes two or three hours, once.</p>
+    <p>Works with any assistant: ChatGPT, Claude, Gemini or a model on your own computer. Start in one minute. Full setup is optional.</p>
   </div>
   <div class="grid3">
     <div class="step"><div class="mock" role="figure" aria-label="Example: a contents inventory"><span class="tag">Example</span><table><thead><tr><th>Room</th><th>Item</th><th class="num">To replace</th></tr></thead><tbody><tr><td>Kitchen</td><td>Stand mixer, 3 yrs old</td><td class="num">$449</td></tr><tr><td>Nursery</td><td>Crib mattress, 1 yr old</td><td class="num">$289</td></tr><tr><td>Living room</td><td>Wool rug, 8 × 10</td><td class="num">$1,150</td></tr></tbody></table></div><span class="n">It gathers</span><h3>One claim folder</h3><p>Photos, receipts, emails and your policy, sorted by room, date and what the insurer will ask for.</p></div>
@@ -274,7 +274,7 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em}
     <h2 id="why-now">More disasters. Insurers backing away. Families left to fight.</h2>
   </div>
   <div class="stats">
-    <div class="stat"><b>69%</b><p>of LA fire survivors who answered, a year later, said they didn't have enough insurance to rebuild (243 of 354).</p><a href="https://uphelp.org/wp-content/uploads/2026/03/UP-Survey-2025-LA-Wildfires-12-MO-Summary-Results-Export.pdf" target="_blank" rel="noopener">United Policyholders survey, 2026</a></div>
+    <div class="stat"><b>69%</b><p>of LA fire survivors who lost their whole home and answered, a year later, said they didn't have enough insurance to rebuild (243 of 354).</p><a href="https://uphelp.org/wp-content/uploads/2026/03/UP-2025-LA-Wildfires-12-Month-Survey-Results-Final.pdf" target="_blank" rel="noopener">United Policyholders year-one survey report, 2026</a></div>
     <div class="stat"><b>68%</b><p>who answered the same survey's question on claim problems reported delayed payments (235 of 345).</p><a href="https://uphelp.org/wp-content/uploads/2026/03/UP-Survey-2025-LA-Wildfires-12-MO-Summary-Results-Export.pdf" target="_blank" rel="noopener">United Policyholders survey, 2026</a></div>
     <div class="stat"><b>23</b><p>billion-dollar weather disasters hit the US in 2025.</p><a href="https://www.climatecentral.org/report/us-billion-dollar-weather-and-climate-disasters-2025" target="_blank" rel="noopener">Climate Central, 2026</a></div>
     <div class="stat"><b>50</b><p>states in a US Senate review of 249 million policies. Non-renewals are rising fastest where climate risk is highest.</p><a href="https://www.budget.senate.gov/chairman/newsroom/press/new-data-reveal-climate-change-driven-insurance-crisis-is-spreading" target="_blank" rel="noopener">US Senate Budget Committee</a></div>
@@ -302,7 +302,7 @@ set(i===0);hd.appendChild(b);hd.addEventListener('click',function(){set(!p.class
 <script src="assets/search.js?v=58f67cc7" defer></script>
 <script src="assets/a11y.js?v=579df9f6"></script>
 <script src="assets/progress.js?v=567f406a"></script>
-<script src="assets/back.js?v=fee44f35"></script>
+<script src="assets/back.js?v=a4cd2f50"></script>
 <script data-goatcounter="https://claimkit.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

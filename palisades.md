@@ -1,5 +1,7 @@
 # Still dealing with the Palisades Fire?
 
+**Facing a deadline, a release to sign, or water in the house?** [Go straight to what's urgent](#whats-urgent-right-now).
+
 You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. Claim Kit was built by an Eaton Fire survivor. Many families face similar questions, though local resources, policies and claim histories vary.
 
 You don't have to start over. Find the part you're dealing with today.

@@ -151,7 +151,7 @@ def feedback_url(title, rel_md):
         return "%s%s%s=%s" % (FEEDBACK_FORM, "&amp;" if "?" in FEEDBACK_FORM else "?", FEEDBACK_FIELD, quote(title))
     body = ("Page: %s\n\nWhat was missing, wrong or confusing?\n\n\n"
             "What kind of loss is this about? (fire, smoke, flood, wind, other)\n\n\n"
-            "State:\n\n\nPlease leave out names, addresses and policy numbers." % rel_md.replace(os.sep, "/"))
+            "State:\n\n\nThis page is public. Please leave out names, addresses, policy and claim numbers." % rel_md.replace(os.sep, "/"))
     return "%s/issues/new?title=%s&body=%s&labels=feedback" % (REPO, quote("Feedback: " + title), quote(body))
 
 
@@ -498,6 +498,7 @@ PAGE = """<!doctype html>
 <strong>Confused, or is your situation not covered?</strong>
 <p>Email me at <a href="mailto:hello@theclaimkit.com">hello@theclaimkit.com</a>. I can't advise on your claim, but I read everything and answer when I can. Leave out names, addresses and policy numbers.</p>
 <p><a class="fb" href="{feedback}">Tell us what was missing</a> <a href="{repo}/blob/main/{src}">or suggest an edit</a></p>
+<p class="fb-note">The form doesn't ask for your name. "Suggest an edit" opens GitHub, where what you write is public and shows your username. Either way, leave out names, addresses and claim details.</p>
 </aside>
 <p class="meta"><strong>Disclaimer.</strong> Claim Kit is a free self-help tool, not legal advice. This is an early version, built from one family's claim and not yet reviewed by licensed experts. Check everything against your own policy. <a href="{prefix}DISCLAIMER.html">Full disclaimer</a>.</p>
 </footer>

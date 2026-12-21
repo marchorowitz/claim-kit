@@ -1,5 +1,7 @@
 # Still dealing with the %%NAME%%?
 
+**Facing a deadline, a release to sign, or water in the house?** [Go straight to what's urgent](#whats-urgent-right-now).
+
 %%INTRO%%
 
 You don't have to start over. Find the part you're dealing with today.

@@ -78,3 +78,18 @@
 
 .ck-back.section{margin:28px 0 8px;font-size:17px;font-weight:600}
 .ck-back-note{display:block;font-weight:400;font-size:16px;color:var(--muted);margin:0 0 10px}
+
+/* Large text on narrow phones: grids and long strings reflow instead of pushing the page sideways */
+.phases{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+.cards{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
+.doors{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+article a,article code,.ck-search-results a{overflow-wrap:anywhere}
+article p,article li,article td,article th,article blockquote{overflow-wrap:break-word}
+.file-tag{white-space:normal}
+article pre{max-width:100%;overflow-x:auto}
+article table{max-width:100%}
+.step,.steps>*{min-width:0}
+.mock{overflow-x:auto}
+.mock td,.mock th{overflow-wrap:anywhere}
+
+.feedback .fb-note{font-size:14px;color:var(--muted,#5b6470);margin:8px 0 0;max-width:60ch}

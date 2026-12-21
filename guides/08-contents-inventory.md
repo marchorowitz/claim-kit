@@ -62,7 +62,7 @@ Some free tools do the first pass of the inventory for you. [Bevel](https://www.
 Before you choose one:
 
 - **Know who runs it.** Bevel is a venture-funded company, not a nonprofit. Read its privacy policy and ask what happens to your photos and data before you upload.
-- **Your photos go to its servers.** With the method below, everything stays in your own claim folder.
+- **Your photos go to its servers.** With the method below, your files are stored in your own claim folder. Your AI company still processes whatever you show it, so [check its privacy settings first](../set-up-your-ai.md#privacy).
 - **The checks still apply.** Whatever builds the list, check every price, the small stuff, RCV and depreciation before you send it.
 - **You can mix.** Let a tool do the first pass, then put its spreadsheet in your claim folder and finish it with your AI and the workbook.
 

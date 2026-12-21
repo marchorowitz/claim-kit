@@ -22,7 +22,7 @@ These apply to every residential claim (§627.70131):
 - **7 days** to send you its adjuster's detailed estimate once it's written. Ask for it if it doesn't come.
 - **60 days** from notice of the claim to pay or deny it, in whole or in part, with a written explanation. Late payments earn interest from the day the insurer got notice.
 
-Quote the section number in your letter. A missed deadline goes in your [warning-signs log](../warning-signs.md).
+Each deadline has exceptions, such as delays outside the insurer's control, and the 7-day acknowledgment rule mostly doesn't apply once an attorney represents you. Quote the section number in your letter. A missed deadline goes in your [warning-signs log](../warning-signs.md).
 
 ## Getting paid replacement cost
 

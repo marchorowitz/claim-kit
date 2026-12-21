@@ -23,3 +23,5 @@ Claim Kit gets better every time someone shares what worked. Survivors, public a
 The easiest way: email it to [hello@theclaimkit.com](mailto:hello@theclaimkit.com). Plain text is fine, and I'll format it.
 
 If you use GitHub, open a pull request, or open an issue and paste your entry in.
+
+**Know what's public before you send.** A GitHub issue or pull request is public. Anyone can read what you write, and it shows your GitHub username. Email is private to Claim Kit, but it shows your email address to the person who reads it. Either way, leave out names, addresses, policy and claim numbers, and anything about an open claim or lawsuit you wouldn't want the other side to read.
