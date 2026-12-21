@@ -75,3 +75,6 @@
 .ck-back.main a:hover,.ck-back.main a:focus-visible{background:var(--accent);color:var(--bg)}
 .pager.quiet a.next{background:none;border:1px solid var(--line);color:var(--ink)}
 .pager.quiet a.next strong,.pager.quiet a.next span,.pager.quiet a.next em{color:var(--ink)}
+
+.ck-back.section{margin:28px 0 8px;font-size:17px;font-weight:600}
+.ck-back-note{display:block;font-weight:400;font-size:16px;color:var(--muted);margin:0 0 10px}

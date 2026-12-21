@@ -27,6 +27,19 @@
     p.appendChild(a); return p;
   }
   art.insertBefore(link('top'),art.firstChild);
+  /* Sent to one section of a long page? Mark where that section ends, with the way back right there. */
+  try{
+    var id=decodeURIComponent(location.hash.slice(1)), tgt=id?document.getElementById(id):null;
+    if(tgt&&art.contains(tgt)&&/^H[23]$/.test(tgt.tagName)){
+      var lvl=+tgt.tagName[1], n=tgt.nextElementSibling, stop=null;
+      while(n){ if(/^H[1-6]$/.test(n.tagName)&&+n.tagName[1]<=lvl){stop=n;break;} if(n.classList&&(n.classList.contains('pager')||n.classList.contains('page-end')||n.classList.contains('ck-back'))){stop=null;break;} n=n.nextElementSibling; }
+      if(stop){
+        var at=(stop.previousElementSibling&&stop.previousElementSibling.tagName==='HR')?stop.previousElementSibling:stop;
+        var mark=link('section main'); var note=document.createElement('span'); note.className='ck-back-note'; note.textContent='That\u2019s the end of this section. The rest of this page covers other things.';
+        mark.insertBefore(note,mark.firstChild); at.parentNode.insertBefore(mark,at);
+      }
+    }
+  }catch(e){}
   var pager=art.querySelector('.pager'), end=art.querySelector('footer.page-end');
   var bottom=link('bottom'+(fromHub?' main':''));
   if(pager) pager.parentNode.insertBefore(bottom,pager); else if(end) art.insertBefore(bottom,end); else art.appendChild(bottom);
