@@ -281,7 +281,7 @@ CHEERS = [
 
 
 def sidebar(prefix, current_guide):
-    out, group = ['<aside class="side" aria-label="Guides"><p class="side-title">All the guides, in order</p>'], None
+    out, group = ['<aside class="side" aria-label="Guides"><details class="side-fold" open><summary class="side-title">All the guides, in order</summary>'], None
     for slug, title, g, _ in GUIDES:
         if g != group:
             if group:
@@ -291,7 +291,8 @@ def sidebar(prefix, current_guide):
         cur = ' aria-current="page"' if slug == current_guide else ""
         out.append('<li><a href="%sguides/%s.html"%s>%s</a></li>' % (prefix, slug, cur, html.escape(title)))
     out.append('</ol><h2>Your state</h2><ol><li><a href="%sguides/state-notes/index.html"%s>'
-               'State rules</a></li></ol></aside>'
+               'State rules</a></li></ol></details>'
+               '<script>(function(){var d=document.querySelector(".side-fold");if(d&&window.matchMedia&&matchMedia("(max-width:820px)").matches)d.removeAttribute("open");})();</script></aside>'
                % (prefix, ' aria-current="page"' if current_guide in ("california", "florida", "README") else ""))
     return "".join(out)
 
