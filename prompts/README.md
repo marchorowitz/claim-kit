@@ -19,7 +19,7 @@ Copy and paste these into your AI once it's [set up](../set-up-your-ai.md). Repl
 > Explain this letter in plain English: what they agreed to, what they denied, and whether each denial cites policy language. Then draft a calm reply.
 
 ## Draft a letter
-> Using Claim Kit's [template name], draft a letter to my adjuster about [ ]. Use my policy language and attach-list from my claim file. Keep it polite, factual and specific.
+> Using Claim Kit's [template name], draft a letter to my adjuster about [ ]. Use my policy language and attach-list from my claim file. Keep it polite, factual and specific. Before you draft, give me a short private note listing each amount and date you plan to use, where it came from and how current it is. Tell official notices, letters I sent, unsent drafts and your own calculations apart. Leave anything you can't confirm today in [brackets]. A notice that money was released doesn't mean I received it. Don't say something is attached unless I'm attaching it now.
 
 ## Weekly check-in
 > It's my weekly check-in. Do these in order. File everything in the Inbox, or list where each file goes if you can't move them. Post the new papers to the trackers. Collect every "Next time" note from the START HERE log. Check that the links on START HERE open and that the trackers agree with each other. Then tell me: deadlines in the next 30 days, money submitted but not yet paid, letters waiting for a reply for more than 15 days, and the one thing I should do this week.

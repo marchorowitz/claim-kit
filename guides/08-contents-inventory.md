@@ -87,7 +87,7 @@ A home with smoke, ash, soot, mold or disturbed building materials can make you 
 
 **First, ask whether you should go in at all.** Ask your industrial hygienist, or the remediation company if you don't have one yet: is it safe to enter, for how long, and with what protection?
 
-**If you're cleared to go in, protect yourself properly.**
+**If you're cleared to go in, protect yourself properly.** Protective gear lowers your exposure. It doesn't make a building safe to enter, and the right gear depends on what's in the house. Ask your hygienist what to wear. The list below is a common starting point, not a substitute for that advice.
 
 - **A reusable half- or full-face respirator** that fits your face (for example 3M's 6000 series), with **combination P100 and multi-gas cartridges** (for example 3M 60926). The P100 part stops fine particles like ash and soot; the multi-gas part handles the vapors and acid gases from burned plastics and household materials. An N95, a dust mask or a cloth mask isn't enough inside a smoke- or ash-damaged house.
 - **Check the seal every time** you put it on. Facial hair breaks the seal. Gas cartridges wear out even sitting in a bag, so replace them as the maker says. If you have a heart or lung condition, ask your doctor first.
@@ -131,7 +131,7 @@ One number is one item is one row. Letters are extra photos of that same item. `
 
 Upload the photos to your claim folder, one subfolder per room, separate from your house-damage photos. Then:
 
-> My inventory photos are in my claim folder under [folder name], one folder per room, in the order I took them. Do all of this in one pass. (1) Rename every photo. Wide shots of a whole wall or shelf become [ROOM]-W01, W02 and so on. Each item gets a number, like KIT-014. A close-up of a label, model plate or serial number, or a second angle, taken right after an item belongs to that item and gets a letter: KIT-014a, KIT-014b. Keep a list of old names and new names. (2) Fill in my contents-inventory workbook with one row per item number. Never make a row for a wide shot or a lettered photo. (3) Put a thumbnail of the item's main photo in the Photo column, no wider than 150 pixels. (4) Beside it, put the photo ID and a link to the full-size photo, and list any lettered photos for that item. (5) Read labels and model plates and use them for the brand and model. (6) Compare each room's rows against its wide shots and tell me about anything visible in a wide shot that has no row. (7) If you can't tell whether two photos are the same item, don't guess: list them for me to decide. Keep every formula in the workbook.
+> My inventory photos are in my claim folder under [folder name], one folder per room, in the order I took them. Do all of this in one pass. Work on copies and leave my original photos untouched. (1) Rename every copy. Wide shots of a whole wall or shelf become [ROOM]-W01, W02 and so on. Each item gets a number, like KIT-014. A close-up of a label, model plate or serial number, or a second angle, taken right after an item belongs to that item and gets a letter: KIT-014a, KIT-014b. Keep a list of old names and new names. (2) Fill in my contents-inventory workbook with one row per item number. Never make a row for a wide shot or a lettered photo. (3) Put a thumbnail of the item's main photo in the Photo column, no wider than 150 pixels. (4) Beside it, put the photo ID and a link to the full-size photo, and list any lettered photos for that item. (5) Read labels and model plates and use them for the brand and model. (6) Compare each room's rows against its wide shots and tell me about anything visible in a wide shot that has no row. (7) If you can't tell whether two photos are the same item, don't guess: list them for me to decide. Keep every formula in the workbook.
 
 **What you check**
 
@@ -176,7 +176,7 @@ Three numbers for every item:
 **Example:** a stand mixer that costs $449 new today, with 9.75% sales tax, is $492.78 RCV. At 6 years old in above-average condition, with small appliances depreciating 12% a year, the workbook takes 54% off: $266.10. ACV is $226.68.
 
 - **The depreciation rates are negotiable.** Insurers use their own tables, and the rates in the workbook are only examples. Ask your insurer for the table it uses, type its rates into the Depreciation tab, and push back where an item clearly held its value.
-- **Some things shouldn't be depreciated at all.** Depreciation is for things that wear out. Things that hold or gain value with age don't belong in it. Mark these "No depreciation":
+- **Some things may not belong in ordinary depreciation.** Depreciation is for things that wear out. Things that hold or gain value with age can be exceptions. It isn't automatic: it depends on your policy's valuation wording and on what you can show. For each of these, gather the evidence, ask your adjuster in writing how the policy values it, and get an appraiser's opinion where the amount matters. Mark it "No depreciation" only when you can back it up:
     - **Antiques.** The usual definition is 100 years or older. It's the one US Customs uses.
     - **Vintage pieces.** Roughly 20 to 99 years old and sought after: furniture, clothing, lighting, audio gear.
     - **Proven collectibles.** Things with an established market: trading cards (Pokémon, baseball), coins, stamps, comics, records, first editions and other sought-after books.
@@ -193,18 +193,18 @@ Three numbers for every item:
 Items that came through a fire or flood still belong on the inventory if smoke, soot, ash, water or mold reached them.
 
 - **Read your policy before you choose a route.** Cleaning and replacement can be covered very differently. Many policies cap what they'll pay to replace art or collectibles at a low sublimit unless the pieces were scheduled separately, while the cost to clean and restore those same pieces may come out of your general contents coverage. Ask your AI to quote both, and ask your adjuster in writing which applies.
-- **Compare the two.** Art replacement is often capped at a fraction of what professional cleaning costs, so cleaning can be the stronger route. Get a written estimate from a specialist: an art or paper conservator, a book conservator, a textile or instrument restorer.
+- **Compare the two in writing.** Which route is better depends on your policy and the piece. Get a written estimate and an assessment from a specialist: an art or paper conservator, a book conservator, a textile or instrument restorer.
 - **Loss in value is a separate question.** An original artwork can't be bought again, and after a fire it may have to be sold as fire-exposed. Whether your policy pays for that loss depends on its wording. If it doesn't, or the sublimit runs out, that loss doesn't disappear: it can be claimed from whoever caused the disaster, if someone did. An appraiser documents it.
 - **If it can't be safely cleaned, it's a replacement.** For rare books and editions, that means the price of a comparable copy in comparable condition from a dealer, not the cover price.
 - **Don't clean valuable pieces yourself,** and don't let a general cleaning crew do it. The wrong method can destroy the value and the evidence.
-- **Mark these "No depreciation"** in the workbook. See [the list above](#rcv-depreciation-and-acv).
+- **Depreciation may not apply** to these. See [the list above](#rcv-depreciation-and-acv) for what to gather first.
 - **If you make art for a living,** your own work may fall under a business policy, or a low business-property sublimit in this one.
 
 ## The workbook's math, and how not to break it
 
 - **Enter your sales tax rate once, on the Cover tab.** Look up the rate for your city or county. Every row uses it.
 - **The formulas are already in 300 rows.** Type over the three example rows. Don't delete rows or clear the grey cells, because that's where the formulas live.
-- **Need more rows?** Copy a blank row and paste it below, or ask your AI to extend the sheet.
+- **Need more rows?** Work on a copy, never your only file. Insert the new rows in the middle of the list, between two item rows, then copy a clean row's formulas into them. Rows added below the Total row aren't counted. Afterwards, check that the totals and the item count went up.
 - **Yellow is yours, grey is calculated.**
 
 ## Sending it
@@ -250,4 +250,4 @@ You're rebuilding the list from memory and records. Work through these in order,
 
 - **Sublimits** on jewelry, watches, art, collectibles, firearms, cash and business property
 - **Depreciation tables:** ask for the insurer's in writing, and check each category it uses
-- **Contents limit:** don't stop at the limit ([why](#how-long-this-really-takes)). Stop only once you've been paid the full limit in writing. Even then, keep the full inventory if you're also claiming the loss elsewhere, for example in a lawsuit against whoever caused the disaster. Ask your attorney.
+- **Contents limit:** the limit isn't a target or a finish line ([why](#how-long-this-really-takes)). List what was actually lost or damaged, and let the records set the total. A complete inventory can come in under the limit. Keep the full inventory after you're paid, especially if you're also claiming the loss elsewhere, for example against whoever caused the disaster. Ask your attorney.

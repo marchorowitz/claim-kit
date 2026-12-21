@@ -575,7 +575,7 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   }}
   btn('Copy the letter',text);
   btn('Copy it with a prompt for my AI',function(){{
-    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\\n\\n"+text();
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Before the letter, give me a short private note: for each amount and date, where it came from and how current it is. Tell official notices, letters I sent, unsent drafts and your own calculations apart. A notice that money was released doesn't mean I received it. Don't say I still live somewhere, plan something or have been paid unless I confirm it today. Don't say something is attached unless I'm attaching it now. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\\n\\n"+text();
   }});
   var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){{window.print()}}); T.appendChild(p);
   T.appendChild(ta);
@@ -739,6 +739,22 @@ SEARCH_EXTRA = {
 }
 
 
+# Urgent phrases. When what someone types matches one of these, the listed pages come first, in order.
+SEARCH_INTENTS = [
+    (r"anyone.{0,20}(hurt|danger)|not safe|unsafe", ["today.html#1-are-you-somewhere-safe"], True),
+    (r"evacuat", ["today.html", "first-week.html"]),
+    (r"(house|home|place).{0,25}(survived|still standing|didn't burn|did not burn|made it)|survived the fire|standing home", ["standing-home.html"], True),
+    (r"nowhere to (sleep|stay|go|live)|(place|somewhere|where).{0,14}(sleep|stay)|\\bshelter\\b|\\btonight\\b|homeless", ["today.html", "guides/06-ale.html"]),
+    (r"water.{0,25}(coming|pouring|getting|leaking|dripping|running) in|(roof|pipe|ceiling).{0,20}leak|leak.{0,20}(roof|pipe|ceiling)|still (wet|leaking)|burst pipe|actively", ["today.html#2-is-damage-still-happening", "guides/10-smoke-water-and-mold.html#water-and-mold"]),
+    (r"flood", ["guides/10-smoke-water-and-mold.html#water-and-mold", "guides/04-understand-your-policy.html#flood"]),
+    (r"burn(ed|t)? (down|to the ground)|total loss|lost (my|our|the) (home|house)|(house|home) is gone|destroyed|nothing left", ["first-week.html", "guides/08-contents-inventory.html"]),
+    (r"go(ing)? back (in|inside)|back in(side)? (the|my|our) (house|home)|safe to (go|enter|be) |(enter|re-?enter) the (house|home)|re-?entry", ["guides/08-contents-inventory.html#getting-the-photos-when-the-house-isnt-safe", "today.html#1-are-you-somewhere-safe"]),
+    (r"\\bdeni(ed|al|es)\\b|turned (me|us|it) down|rejected my", ["templates/letters/02-request-written-explanation.html", "guides/11-when-to-get-help.html#ladder"]),
+    (r"offer(ed|ing)?.{0,30}settle|settlement (offer|check|amount)|final offer|sign a release|full and final", ["guides/11-when-to-get-help.html#release"]),
+    (r"still smell|smells? (after|like)|after (the )?clean|already cleaned|cleaned already|failed clearance|clearance failed|dust (keeps|is) coming back", ["guides/10-smoke-water-and-mold.html#already-cleaned"]),
+]
+
+
 def build_search_index(built):
     """A small local index: the mid-claim situations, every section heading, and the letters."""
     import json, html as _h
@@ -775,6 +791,13 @@ def build_search_index(built):
             if t.lower() in skip or u in seen:
                 continue
             idx.append({"t": t, "u": u, "p": title, "k": SEARCH_EXTRA.get(u, "")})
+    by_u = {e["u"]: e for e in idx}
+    for rank, it in enumerate(SEARCH_INTENTS):
+        rx, urls, keep = it[0], it[1], (len(it) > 2 and it[2])
+        re.compile(rx.replace("\\\\", "\\"))
+        for pos, u in enumerate(urls):
+            assert u in by_u, "urgent search phrase points at a missing section: " + u
+            by_u[u].setdefault("x", []).append(dict({"r": rx.replace("\\\\", "\\"), "p": rank * 10 + pos}, **({"k": 1} if keep else {})))
     known = {e["u"] for e in idx}
     for u, k in SEARCH_EXTRA.items():
         assert u in known, "search keyword points at a missing section: " + u
@@ -837,6 +860,21 @@ def write_fire_pages():
         SEO_DESCS[slug + ".md"] = f["DESC"]
         SEARCH_EXTRA[slug + ".html"] = f["SEARCH"]
         ROOT_NAV[slug + ".md"] = "roadmap.html"
+
+
+RETIRED = ["stop only once", "document well past it", "go well past your limit", "paste it below", "in the same spot", "still in his own claim", "your recap stands"]
+
+
+def check_retired(paths):
+    """Fail the build if wording we deliberately removed comes back in any page or download."""
+    bad = []
+    for p in paths:
+        try:
+            t = open(os.path.join(ROOT, p), encoding="utf-8").read().lower()
+        except (IOError, UnicodeDecodeError):
+            continue
+        bad += [(p, w) for w in RETIRED if w in t]
+    assert not bad, "retired wording is back: %r" % bad[:10]
 
 
 def main():
@@ -907,6 +945,12 @@ def main():
     build_skill()
     build_bundle()
     build_search_index(built)
+    import zipfile as _z
+    zt = " ".join(_z.ZipFile(os.path.join(ROOT, "skill", "claim-kit.zip")).read(n).decode("utf-8", "ignore").lower()
+                  for n in _z.ZipFile(os.path.join(ROOT, "skill", "claim-kit.zip")).namelist() if n.endswith(".md"))
+    assert not [w for w in RETIRED if w in zt], "retired wording is in the skill download"
+    check_retired([os.path.join(d, f) for d, _, fs in os.walk(ROOT) if ".git" not in d and "node_modules" not in d
+                   for f in fs if f.endswith((".md", ".html", ".txt"))])
     print("built %d pages + listings + index.html" % len(built))
 
 

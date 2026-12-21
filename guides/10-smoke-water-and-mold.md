@@ -94,7 +94,7 @@ It happens a lot. Yours says remove and theirs says clean, or theirs finds nothi
 - **Look for the usual reasons the two differ.** Samples taken after the surface was cleaned. Countertops tested and floors skipped. Too few samples. No samples from the attic, the ducts or inside walls. A different threshold. Results called "background" with nothing to compare them to.
 - **Ask for the two hygienists to walk the house together,** or at least talk. Sometimes that settles it.
 - **Send your adjuster both reports and your hygienist's written opinion,** and ask which policy language supports the insurer's scope.
-- **Nothing gets cleaned until it's settled.** Ask in writing for living costs to continue until it is.
+- **Hold routine cleaning until the scope is agreed,** and ask in writing for living costs to continue until it is. Emergency work to stop damage that's still happening doesn't wait: get it done, photograph first if it's safe, and keep the receipts.
 - **Still stuck?** See [They said no. Now what?](11-when-to-get-help.md#ladder)
 
 > Here are two testing reports for my house, one from my hygienist and one from the insurer's. Make a table comparing them: where each one sampled, when, the method, the lab, the threshold used and the results. List every place they disagree and the likely reason. Then list questions for each hygienist. Don't interpret health risk.

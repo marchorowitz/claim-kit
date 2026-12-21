@@ -147,7 +147,7 @@ What happened">Any repair that cuts into an older home</td>
 <li><strong>Look for the usual reasons the two differ.</strong> Samples taken after the surface was cleaned. Countertops tested and floors skipped. Too few samples. No samples from the attic, the ducts or inside walls. A different threshold. Results called "background" with nothing to compare them to.</li>
 <li><strong>Ask for the two hygienists to walk the house together,</strong> or at least talk. Sometimes that settles it.</li>
 <li><strong>Send your adjuster both reports and your hygienist's written opinion,</strong> and ask which policy language supports the insurer's scope.</li>
-<li><strong>Nothing gets cleaned until it's settled.</strong> Ask in writing for living costs to continue until it is.</li>
+<li><strong>Hold routine cleaning until the scope is agreed,</strong> and ask in writing for living costs to continue until it is. Emergency work to stop damage that's still happening doesn't wait: get it done, photograph first if it's safe, and keep the receipts.</li>
 <li><strong>Still stuck?</strong> See <a href="11-when-to-get-help.html#ladder">They said no. Now what?</a></li>
 </ul>
 <blockquote><p>Here are two testing reports for my house, one from my hygienist and one from the insurer's. Make a table comparing them: where each one sampled, when, the method, the lab, the threshold used and the results. List every place they disagree and the likely reason. Then list questions for each hygienist. Don't interpret health risk.</p></blockquote>
@@ -237,7 +237,7 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   }
   btn('Copy the letter',text);
   btn('Copy it with a prompt for my AI',function(){
-    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Before the letter, give me a short private note: for each amount and date, where it came from and how current it is. Tell official notices, letters I sent, unsent drafts and your own calculations apart. A notice that money was released doesn't mean I received it. Don't say I still live somewhere, plan something or have been paid unless I confirm it today. Don't say something is attached unless I'm attaching it now. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
   });
   var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
   T.appendChild(ta);

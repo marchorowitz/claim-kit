@@ -159,7 +159,7 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   }
   btn('Copy the letter',text);
   btn('Copy it with a prompt for my AI',function(){
-    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Before the letter, give me a short private note: for each amount and date, where it came from and how current it is. Tell official notices, letters I sent, unsent drafts and your own calculations apart. A notice that money was released doesn't mean I received it. Don't say I still live somewhere, plan something or have been paid unless I confirm it today. Don't say something is attached unless I'm attaching it now. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
   });
   var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
   T.appendChild(ta);

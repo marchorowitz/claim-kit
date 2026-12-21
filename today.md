@@ -1,6 +1,6 @@
 # Help me get through today
 
-Five minutes. Four things. Everything else can wait until tomorrow. You don't need an AI, an account or your policy for any of this.
+Five minutes. Four things. You can do this in pieces. First check for immediate danger, damage that's still happening, and anything due today. You don't need an AI, an account or your policy for any of this.
 
 <p><button type="button" class="copy-all print-btn">Print this page</button></p>
 
@@ -13,7 +13,7 @@ Nothing here matters more than you, your people and your pets. Follow local emer
 If the home is open to the weather or anything is wet, get emergency help to stop it getting worse: a tarp, boarding up, drying out. Keep every receipt, and write down who authorized the work.
 
 - **If you rent,** tell your landlord or property manager right now. The building is theirs to fix.
-- **If there was smoke or ash,** stopping damage is urgent, but cleaning isn't. Don't let anyone clean yet. Let a qualified professional decide what's safe to do.
+- **If there was smoke or ash,** stopping damage is urgent, but routine cleaning isn't. Before anyone cleans, ask a qualified professional what should be sampled or kept first.
 
 ## 3. Call your insurer
 
@@ -27,7 +27,7 @@ If you rent and the place is wet or damaged, send your landlord this:
 
 ## 4. Save one note
 
-Write these down now, on paper or in your phone. Then you're done for today.
+Write these down now, on paper or in your phone. If nobody is in danger, the damage has stopped and nothing is due today, that's enough for today.
 
 | | |
 | --- | --- |

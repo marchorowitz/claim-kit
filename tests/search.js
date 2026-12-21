@@ -1,0 +1,36 @@
+// First-result checks for the site search. Runs the real search code against the real index, outside a browser.
+// Usage: node tests/search.js   (from the repo root, after python3 build.py)
+const fs=require('fs'); const src=fs.readFileSync('assets/search.js','utf8');
+const idx=JSON.parse(fs.readFileSync('assets/search-index.json','utf8'));
+const fakeBox={getAttribute:()=>"",appendChild(){}};
+global.document={querySelectorAll:()=>[fakeBox],createElement:()=>({setAttribute(){},appendChild(){},addEventListener(){},style:{},classList:{add(){},remove(){}}}),getElementById:()=>null};
+global.fetch=()=>Promise.resolve({json:()=>Promise.resolve(idx)});
+global.sessionStorage={getItem:()=>null,setItem(){},removeItem(){}}; global.location={pathname:'/'}; global.window=global; global.addEventListener=()=>{};
+eval(src.replace("function search(q){","global.__load=load; global.__search=search; function search(q){"));
+const A='guides/10-smoke-water-and-mold.html#already-cleaned', D='templates/letters/02-request-written-explanation.html';
+const CASES=[ // [query, expected first result, optional: must also appear in the top three]
+ ["my house burned down","first-week.html"],["Our Home Burned To The Ground","first-week.html"],["palisades house burned down","first-week.html","palisades.html"],
+ ["can I go back inside","guides/08-contents-inventory.html#getting-the-photos-when-the-house-isnt-safe"],["is it safe to go inside","guides/08-contents-inventory.html#getting-the-photos-when-the-house-isnt-safe"],
+ ["the insurance company denied my claim",D],["they denied my claim",D],["denied",D],["my claim was DENIED",D],
+ ["they offered me a settlement","guides/11-when-to-get-help.html#release"],["settlement offer","guides/11-when-to-get-help.html#release"],
+ ["i was just evacuated","today.html"],["eaton fire we were evacuated","today.html","eaton.html"],
+ ["i have nowhere to sleep tonight","today.html","guides/06-ale.html"],["where can we sleep","today.html"],
+ ["there is water coming in","today.html#2-is-damage-still-happening"],["roof is leaking","today.html#2-is-damage-still-happening"],
+ ["the house flooded","guides/10-smoke-water-and-mold.html#water-and-mold","guides/04-understand-your-policy.html#flood"],["flooding in the basement","guides/10-smoke-water-and-mold.html#water-and-mold"],
+ ["still smells",A],["it still smells after cleaning",A],["failed clearance",A],["they cleaned already",A],
+ ["my bank is holding my insurance check","guides/money-help-and-relief.html#when-the-bank-holds-your-insurance-money"],["my bank has my check","guides/money-help-and-relief.html#when-the-bank-holds-your-insurance-money"],
+ ["my rent money runs out tomorrow","guides/06-ale.html#if-your-living-costs-are-about-to-run-out"],["my deadline is tomorrow","guides/11-when-to-get-help.html#deadline-to-sue"],
+ ["the house is not safe","today.html#1-are-you-somewhere-safe"],
+ ["Eaton Fire","eaton.html"],["Eaton Fire mortgage company","eaton.html","guides/money-help-and-relief.html#when-the-bank-holds-your-insurance-money"],
+ ["Palisades ALE ending","palisades.html","guides/06-ale.html#if-your-living-costs-are-about-to-run-out"],["Altadena smoke testing","eaton.html","guides/10-smoke-water-and-mold.html"],
+ ["my house survived","standing-home.html"],["house didn't burn","standing-home.html"],["smoke damage","standing-home.html"],["is it safe to move back","standing-home.html"],
+ ["still displaced","guides/06-ale.html"],["hurricane","guides/state-notes/florida.html#hurricane-deductible"],["I rent","guides/if-you-rent.html"],
+ ["my adjuster won't call me back","guides/warning-signs.html"],["new adjuster","guides/09-working-with-your-adjuster.html#expect-your-adjuster-to-change"],
+ ["EUO","guides/warning-signs.html#euo"],["two-year deadline","two-year-checkup.html"],["january 7","guides/state-notes/california.html#january-7-2027"],
+ ["my hygienist disagrees with theirs","guides/10-smoke-water-and-mold.html#two-reports"],["lost my receipts","guides/07-money-and-budget.html#go-digital-in-the-first-week"],
+];
+const NOT=[["they have not denied anything yet",D]]; // a negated phrase must not trigger the urgent answer
+global.__load('').then(()=>{ let bad=0;
+  for(const [q,first,also] of CASES){ const r=global.__search(q).map(e=>e.u); const ok=r[0]===first&&(!also||r.slice(0,3).includes(also)); if(!ok){bad++;console.log('FAIL',q,'->',r.slice(0,3).join(' | '));} }
+  for(const [q,u] of NOT){ const r=global.__search(q).map(e=>e.u); if(r[0]===u){bad++;console.log('FAIL (negation)',q);} }
+  console.log(bad?('SOME FAILED: '+bad):('ALL PASS: '+(CASES.length+NOT.length)+' searches')); process.exit(bad?1:0); });

@@ -1,6 +1,6 @@
 # Your long-claim checkup
 
-A long claim loses things along the way: a coverage nobody mentioned, a payment that never came, a letter that was never answered. This is a 20-minute check for anyone a year or more into a claim, whatever the disaster. For Eaton and Palisades survivors, it's the two-year checkup. You don't need to fix anything today. Just find out where you stand.
+A long claim loses things along the way: a coverage nobody mentioned, a payment that never came, a letter that was never answered. This is a 20-minute check for anyone a year or more into a claim, whatever the disaster. For Eaton and Palisades survivors, it's the two-year checkup. You can do this in pieces. First check for anything due soon: a deadline, a document waiting for your signature, or coverage about to end. For each line below, mark yes, no, not sure or doesn't apply.
 
 Two years passing doesn't by itself mean you have a deadline. But some deadlines do run from the date of the disaster, so the first section matters most.
 
@@ -9,9 +9,9 @@ Two years passing doesn't by itself mean you have a deadline. But some deadlines
 ## Deadlines
 
 1. **I know what date my insurer is using as my deadline to sue, in writing.** If not, ask today. See [the deadline to sue](guides/11-when-to-get-help.md#deadline-to-sue). For Eaton and Palisades claims, see [January 7, 2027](guides/state-notes/california.md#january-7-2027).
-2. **A policyholder attorney has confirmed that date,** or I have a call booked.
+2. **A policyholder attorney has confirmed that date.** A call on the calendar isn't a confirmed date yet. If the date could be close, ask for a call today.
 3. **I know my deadline to collect full replacement cost,** and I've asked for more time in writing if I need it. See [your state's rules](guides/state-notes/).
-4. **Nothing I've been asked to sign is sitting unread.** See [before you sign a release](guides/11-when-to-get-help.md#release).
+4. **Nothing I've been asked to sign is waiting on me,** read or unread. Reading it isn't the same as having it reviewed. See [before you sign a release](guides/11-when-to-get-help.md#release).
 
 ## Your policy and the money
 
@@ -57,4 +57,4 @@ Two years passing doesn't by itself mean you have a deadline. But some deadlines
 
 ## What to do with your "no" answers
 
-Deadlines first. Then anything where money is waiting on a letter from you. The rest can go one a week. If the list is long, that's normal two years in. [Find your situation](mid-claim.md) and start with one.
+Deadlines first, and anything marked "not sure" in that section counts as a no. Then anything where money is waiting on a letter from you. After that, take them one at a time. If the list is long, that's normal two years in. [Find your situation](mid-claim.md) and start with one.

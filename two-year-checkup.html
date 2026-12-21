@@ -39,16 +39,16 @@
 <article>
 
 <h1 id="your-long-claim-checkup">Your long-claim checkup</h1>
-<p>A long claim loses things along the way: a coverage nobody mentioned, a payment that never came, a letter that was never answered. This is a 20-minute check for anyone a year or more into a claim, whatever the disaster. For Eaton and Palisades survivors, it's the two-year checkup. You don't need to fix anything today. Just find out where you stand.</p>
+<p>A long claim loses things along the way: a coverage nobody mentioned, a payment that never came, a letter that was never answered. This is a 20-minute check for anyone a year or more into a claim, whatever the disaster. For Eaton and Palisades survivors, it's the two-year checkup. You can do this in pieces. First check for anything due soon: a deadline, a document waiting for your signature, or coverage about to end. For each line below, mark yes, no, not sure or doesn't apply.</p>
 <p>Two years passing doesn't by itself mean you have a deadline. But some deadlines do run from the date of the disaster, so the first section matters most.</p>
 <p><button type="button" class="copy-all print-btn">Print this page</button></p>
 
 <details class="jump"><summary>On this page</summary><ul><li><a href="#deadlines">Deadlines</a></li><li><a href="#your-policy-and-the-money">Your policy and the money</a></li><li><a href="#living-costs">Living costs</a></li><li><a href="#the-house">The house</a></li><li><a href="#your-belongings">Your belongings</a></li><li><a href="#the-record">The record</a></li><li><a href="#other-claims">Other claims</a></li><li><a href="#let-your-ai-run-it-with-you">Let your AI run it with you</a></li><li><a href="#what-to-do-with-your-no-answers">What to do with your "no" answers</a></li></ul></details><h2 id="deadlines">Deadlines</h2>
 <ol>
 <li><strong>I know what date my insurer is using as my deadline to sue, in writing.</strong> If not, ask today. See <a href="guides/11-when-to-get-help.html#deadline-to-sue">the deadline to sue</a>. For Eaton and Palisades claims, see <a href="guides/state-notes/california.html#january-7-2027">January 7, 2027</a>.</li>
-<li><strong>A policyholder attorney has confirmed that date,</strong> or I have a call booked.</li>
+<li><strong>A policyholder attorney has confirmed that date.</strong> A call on the calendar isn't a confirmed date yet. If the date could be close, ask for a call today.</li>
 <li><strong>I know my deadline to collect full replacement cost,</strong> and I've asked for more time in writing if I need it. See <a href="guides/state-notes/index.html">your state's rules</a>.</li>
-<li><strong>Nothing I've been asked to sign is sitting unread.</strong> See <a href="guides/11-when-to-get-help.html#release">before you sign a release</a>.</li>
+<li><strong>Nothing I've been asked to sign is waiting on me,</strong> read or unread. Reading it isn't the same as having it reviewed. See <a href="guides/11-when-to-get-help.html#release">before you sign a release</a>.</li>
 </ol>
 <h2 id="your-policy-and-the-money">Your policy and the money</h2>
 <ol start="5">
@@ -91,7 +91,7 @@
 <h2 id="let-your-ai-run-it-with-you">Let your AI run it with you</h2>
 <blockquote><p>Run Claim Kit's two-year claim checkup with me. Ask me these one at a time and keep a list of every "no" and "not sure": my deadline to sue in writing; an attorney confirming it; my replacement cost deadline; anything unsigned; my full policy; every payment and what it was for; what's left under each coverage; held-back depreciation; code upgrades; money my mortgage company holds; unpaid expenses; money from other sources; when living costs end; a written extension request; every version of the estimate; scope disagreements in writing; my own estimate; test reports saved; the empty house insured; the contents inventory; a dated record of delays; call recaps; warning signs; any separate claim against whoever caused it. At the end, give me the list in order of urgency, with deadlines first. Don't work out any deadline for me. Tell me to confirm dates with my insurer in writing and with an attorney.</p></blockquote>
 <h2 id="what-to-do-with-your-no-answers">What to do with your "no" answers</h2>
-<p>Deadlines first. Then anything where money is waiting on a letter from you. The rest can go one a week. If the list is long, that's normal two years in. <a href="mid-claim.html">Find your situation</a> and start with one.</p>
+<p>Deadlines first, and anything marked "not sure" in that section counts as a no. Then anything where money is waiting on a letter from you. After that, take them one at a time. If the list is long, that's normal two years in. <a href="mid-claim.html">Find your situation</a> and start with one.</p>
 
 <footer class="page-end">
 <aside class="feedback" aria-label="Feedback">
@@ -175,7 +175,7 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   }
   btn('Copy the letter',text);
   btn('Copy it with a prompt for my AI',function(){
-    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
+    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Before the letter, give me a short private note: for each amount and date, where it came from and how current it is. Tell official notices, letters I sent, unsent drafts and your own calculations apart. A notice that money was released doesn't mean I received it. Don't say I still live somewhere, plan something or have been paid unless I confirm it today. Don't say something is attached unless I'm attaching it now. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
   });
   var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
   T.appendChild(ta);

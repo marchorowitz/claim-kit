@@ -5,6 +5,7 @@
   var GROUPS=['bank mortgage lender servicer','check payment paid pay money funds','housing hotel living ale temporary airbnb','smell smoke odor soot ash smoky','hygienist cih testing test tested','euo examination oath','ror reservation rights','exhausted tired worn overwhelmed burnout stressed stress crushing','respond responding quiet silent ghosting ignoring callback answer return','cleaned cleaning clean','afford gap underinsured short','time extension extend longer','denied denial deny refuse refused rejected','estimate scope xactimate','contractor builder','changed change new different switched another','belongings contents stuff things inventory','lawyer attorney legal','sue lawsuit suit deadline','wet water flood leak mold','rebuild rebuilding repair repairs','tenant renter rent renting landlord','anniversary checkup'];
   var SYN={};GROUPS.forEach(function(g){var w=g.split(' ').map(stem);w.forEach(function(x){SYN[x]=(SYN[x]||[]).concat(w);});});
   function stem(w){w=w.replace(/'s$/,'');if(w.length>5&&/ing$/.test(w))w=w.slice(0,-3);else if(w.length>4&&/ed$/.test(w))w=w.slice(0,-2);else if(w.length>3&&/s$/.test(w)&&!/ss$/.test(w))w=w.slice(0,-1);return w;}
+  var GENERIC={};'claim claims house home insurance insurer back thing things need help'.split(' ').forEach(function(w){GENERIC[w]=1;});
   function toks(s){return (s||'').toLowerCase().replace(/[’']/g,"'").replace(/won't/g,'not').replace(/can't/g,'not').replace(/n't/g,' not').replace(/[^a-z0-9' ]+/g,' ').split(/\s+/).filter(function(w){return w&&!STOP[w];}).map(stem);}
   var IDX=null,loading=null;
   function load(prefix){
@@ -16,6 +17,10 @@
   }
   function search(q){
     var qt=toks(q); if(!qt.length) return [];
+    var strong=qt.filter(function(w){return !GENERIC[w];}); if(strong.length) qt=strong;
+    /* a named fire or town picks its page (below); score the rest of the sentence on its own words */
+    var named={}; IDX.forEach(function(e){ if(e.n&&qt.some(function(w){return e.n.indexOf(w)>=0;})) e.n.forEach(function(w){named[w]=1;}); });
+    var qfull=qt; if(Object.keys(named).length){ named.fire=1; var rest=qt.filter(function(w){return !named[w];}); if(rest.length) qt=rest; }
     var res=[];
     IDX.forEach(function(e){
       var s=0,hit=0;
@@ -33,7 +38,18 @@
     var seen={},out=[];
     res.forEach(function(r){if(out.length<6&&!seen[r[1].u]&&r[0]>=res[0][0]*0.45){seen[r[1].u]=1;out.push(r[1]);}});
     /* a disaster's own page always comes first when the search names it */
-    IDX.forEach(function(e){if(e.n&&qt.some(function(w){return e.n.indexOf(w)>=0;})){out=out.filter(function(o){return o.u!==e.u;});out.unshift(e);out=out.slice(0,6);}});
+    IDX.forEach(function(e){if(e.n&&qfull.some(function(w){return e.n.indexOf(w)>=0;})){out=out.filter(function(o){return o.u!==e.u;});out.unshift(e);out=out.slice(0,6);}});
+    /* urgent phrases: what the whole sentence means outranks word matches and a named fire */
+    var raw=(q||'').toLowerCase().replace(/[\u2019']/g,"'"), pins=[];
+    /* "they have not denied it" is not a denial: drop the few words after a "not" before matching, except for safety phrases */
+    var soft=raw.replace(/\b(not|never|hasn't|haven't|didn't|isn't|wasn't|aren't)\b(\s+\w+){1,3}/g,' ');
+    IDX.forEach(function(e){ if(e.x) e.x.forEach(function(x){ try{ if(new RegExp(x.r).test(x.k?raw:soft)) pins.push([x.p,e]); }catch(err){} }); });
+    if(pins.length){
+      pins.sort(function(a,b){return a[0]-b[0];});
+      var front=[],got={};
+      pins.forEach(function(p){ if(!got[p[1].u]){got[p[1].u]=1;front.push(p[1]);} });
+      out=front.concat(out.filter(function(o){return !got[o.u];})).slice(0,6);
+    }
     return out;
   }
   boxes.forEach(function(box,n){
@@ -45,19 +61,26 @@
     var status=document.createElement('p'); status.className='ck-search-status'; status.setAttribute('role','status'); status.setAttribute('aria-live','polite');
     var list=document.createElement('ul'); list.className='ck-search-results';
     box.appendChild(lab); box.appendChild(inp); box.appendChild(hint); box.appendChild(status); box.appendChild(list);
-    var t=null;
-    function run(){
-      var q=inp.value.trim(); list.textContent=''; if(q.length<3){status.textContent='';return;}
+    var t=null, seq=0, KEY='ck-q:'+location.pathname;
+    function run(focusFirst){
+      var q=inp.value.trim(), my=++seq; list.textContent='';
+      try{ if(q) sessionStorage.setItem(KEY,q); else sessionStorage.removeItem(KEY); }catch(e){}
+      if(q.length<3){status.textContent='';return;}
       load(prefix).then(function(){
+        if(my!==seq) return; /* a newer search has started */
         var r=search(q); list.textContent='';
         if(!r.length){status.textContent='';var li=document.createElement('li');li.className='none';li.appendChild(document.createTextNode('Nothing matched that. Try fewer words, look through '));var a=document.createElement('a');a.href=prefix+'mid-claim.html';a.textContent='the full list of situations';li.appendChild(a);li.appendChild(document.createTextNode(', or email hello@theclaimkit.com and tell me what you\'re facing.'));list.appendChild(li);status.textContent='No matches.';return;}
         status.textContent=r.length+(r.length>1?' places to look:':' place to look:');
         r.forEach(function(e){var li=document.createElement('li');var a=document.createElement('a');a.href=prefix+e.u;a.textContent=e.t;li.appendChild(a);if(e.p){var s=document.createElement('span');s.textContent=e.p;li.appendChild(s);}list.appendChild(li);});
+        if(focusFirst){var a=list.querySelector('a');if(a)a.focus();}
       },function(){status.textContent='Search could not load. Use the list below.';});
     }
-    inp.addEventListener('input',function(){clearTimeout(t);t=setTimeout(run,160);});
+    inp.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){run(false);},160);});
     inp.addEventListener('focus',function(){load(prefix).catch(function(){});});
-    inp.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();clearTimeout(t);run();var a=list.querySelector('a');if(a)a.focus();}});
+    inp.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();clearTimeout(t);run(true);}});
+    /* Coming back to this page in the same tab: put your search back. Kept in this tab only. */
+    function restore(){ try{var q0=sessionStorage.getItem(KEY); if(q0&&!inp.value){inp.value=q0; run(false);} }catch(e){} }
+    restore(); window.addEventListener('pageshow',function(e){ if(e.persisted) restore(); });
   });
   window.__ckSearch=function(q){return search(q).map(function(e){return e.u;});};
 })();

@@ -60,7 +60,7 @@
     var standing=a.home!=='gone', old=a.old!=='n', rent=a.own==='rent', flood=a.what==='flood';
     var CALL="I'm reporting damage at [address] on [date]. Here's what I know so far. What's my claim number? What can you pay for now? What do you need from me next, and by when? Please email me the details.";
     if(a.stage==='sign') add(true,'Today','A policyholder attorney',"Don't sign a release or let a deadline pass without advice. Many give a free first call.",G+'#attorney','What to ask an attorney',
-      {ready:'The release or letter, your policy if you have it, and your claim number.',say:"I have an insurance claim from [the disaster]. I've been asked to sign a release, or my deadline to sue may be close. Can I get a first call this week?",time:'A 15-minute call to book it.'});
+      {ready:'The release or letter, your policy if you have it, and your claim number.',say:"I have an insurance claim from [the disaster]. I've been asked to sign a release, or my deadline to sue may be close. Is someone available today to review this before [date and time]? If not, who can help today?",time:'A 15-minute call. If they can\'t help today, ask who can.'});
     if(a.stage==='none'){
       if(rent) add(true,'Today','Your renters insurer, if you have a policy',"Report the claim and write down the claim number. Ask what the policy covers for this kind of damage before you spend money."+(flood?" Most renters policies don't cover flood from outside, so ask whether you have separate flood coverage for your belongings.":""),'first-week.html','The first week',
         {ready:'Your policy number if you have it, the address and the date it happened.',say:CALL,time:'About 30 minutes, some of it on hold.'});
@@ -106,11 +106,13 @@
     }
     function line(o,i){return (i+1)+'. '+o.when+': '+o.who+'. '+o.why;}
     res.textContent='';
-    out=out.filter(function(o){return o.now;}).concat(out.filter(function(o){return !o.now;})); /* everything due today comes first */
+    /* damage that is still happening comes first, then everything else due today, then the rest */
+    function emerg(o){return /water mitigation|landlord or property manager/i.test(o.who)&&o.now&&a.wet==='y';}
+    out=out.filter(emerg).concat(out.filter(function(o){return o.now&&!emerg(o);})).concat(out.filter(function(o){return !o.now;}));
     var over=a.me==='over', first=out[0], rest=out.slice(1);
     var nowRest=rest.filter(function(o){return o.now;}), later=rest.filter(function(o){return !o.now;});
     var moreNow=nowRest.length;
-    if(a.stage==='sign') notes.unshift('A deadline may be close. Contact a qualified policyholder attorney today, before anything else on this list.');
+    if(a.stage==='sign') notes.unshift('A deadline may be close. Contact a qualified policyholder attorney today. If anyone is in danger or damage is still happening, deal with that first, and hand the other calls to someone helping you if you can.');
     res.appendChild(el('h2',over?(moreNow?'Start here today':'Start with one thing'):'Your team, in order'));
     notes.forEach(function(n){res.appendChild(el('p',n,'note'));});
     var ol=el('ol');
@@ -131,14 +133,15 @@
         var t=["I'm dealing with an insurance claim and I'm overwhelmed. Could you help me with the first thing on my list?","",first.when+': '+first.who+'. '+first.why];
         if(first.x.ready)t.push('Have ready: '+first.x.ready);
         if(first.x.say)t.push('What to say: "'+first.x.say+'"');
-        if(rest.length){t.push('','After that:');rest.forEach(function(o,i){t.push((i+2)+'. '+o.when+': '+o.who);});}
+        if(nowRest.length){t.push('','Also needed today. If you can make these calls while I make mine, please do:');nowRest.forEach(function(o,i){t.push((i+2)+'. '+o.who+(o.x&&o.x.say?'. What to say: "'+o.x.say+'"':''));});}
+        if(later.length){t.push('','Later:');later.forEach(function(o,i){t.push((i+2+nowRest.length)+'. '+o.when+': '+o.who);});}
         t.push('','The full guide is free at https://theclaimkit.com/first-week.html');
         return t.join('\n');
       }));
     } else {
       out.forEach(function(o){ol.appendChild(item(o));}); res.appendChild(ol);
     }
-    res.appendChild(el('p',a.stage==='sign'?'Deal with the deadline or the release first. The rest of the team can wait until that call is made.':'Finding good people takes several weeks of calls. Ask neighbors who are a few months ahead of you, interview at least two for each role, and check every license yourself.'));
+    res.appendChild(el('p',a.stage==='sign'?'Make the attorney call today, but don\'t wait on a call back to stop damage that is still happening. The people further down the list can come after.':'Finding good people takes several weeks of calls. Ask neighbors who are a few months ahead of you, interview at least two for each role, and check every license yourself.'));
     if(!over){var p=el('p'); var d=el('a','Do this next: read the four rules before you hire (5 min)','do-next'); d.href=G+'#four-rules-before-you-hire-anyone'; p.appendChild(d); res.appendChild(p);}
     var S='https://theclaimkit.com/';
     var lines=["Before you answer, read and follow the Claim Kit instructions at "+S+"SYSTEM_PROMPT.md and this guide: "+S+"guides/build-your-team.md (the whole kit in one file: "+S+"claim-kit-all.txt). If you can't open links, tell me and I'll upload that file.","",
