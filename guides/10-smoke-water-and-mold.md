@@ -74,6 +74,16 @@ Your hygienist decides what fits your house. Use this as a list of questions, no
 
 **Test the house, not every belonging.** See [If your home is still standing](08-contents-inventory.md#standing-home).
 
+## If it's already been cleaned {#already-cleaned}
+
+Cleaning before testing happens a lot. It isn't too late to find out where you stand.
+
+- **Gather the work records:** who cleaned, when, what they did and what they didn't touch, the invoices, and any photos or test results from before or after.
+- **Ask an independent hygienist whether testing now makes sense,** and what a test can and can't show once a house has been cleaned.
+- **If it still smells, the dust keeps coming back, or a clearance test failed,** write down what you notice with dates, and send it to your adjuster in writing with the reports. Ask for the scope to be looked at again.
+- **If you've moved back and you're worried about your family's health,** talk to your doctor and say what the house was exposed to.
+- **Keep the living-cost question in writing too.** If you can't safely stay, say so and say why.
+
 ## If your hygienist and the insurer's disagree {#two-reports}
 
 It happens a lot. Yours says remove and theirs says clean, or theirs finds nothing at all.

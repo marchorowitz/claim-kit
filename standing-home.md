@@ -30,6 +30,7 @@ These claims are often harder than total losses. This page puts everything Claim
 | I have lab reports and can't read them | [Prompts to paste](guides/10-smoke-water-and-mold.md#prompts-to-paste) | 5 min |
 | I need to keep the results straight, room by room | [Test results by location](checklists/test-results-by-location.csv) | 5 min |
 | My hygienist and the insurer's disagree | [If the two reports disagree](guides/10-smoke-water-and-mold.md#two-reports) | 10 min |
+| It was cleaned already, it still smells, or clearance failed | [If it's already been cleaned](guides/10-smoke-water-and-mold.md#already-cleaned) | 5 min |
 | They want to "just clean it" | [What helps for any hidden damage](guides/10-smoke-water-and-mold.md#what-helps-for-any-hidden-damage) | 15 min |
 | Their repair estimate leaves things out | [Check the insurer's repair estimate](guides/check-the-estimate.md) | Half a day |
 

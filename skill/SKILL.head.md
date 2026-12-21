@@ -11,6 +11,7 @@ This skill bundles Claim Kit (https://theclaimkit.com/), a free, open-source too
 
 Read the one that matches the job before you answer. Don't load them all.
 
+- Top-level pages : `today.md` when it just happened and the user has five minutes, `first-week.md` for the first week, `mid-claim.md` to find a situation fast, `standing-home.md` when the house survived, `two-year-checkup.md` for a claim a year or more old, `eaton.md` and `palisades.md` for those two fires, `words.md` for terms. If the user is in an emergency or may have a deadline close, deal with that before any folder setup.
 - `guides/` : one guide per topic. Start with `03-first-72-hours.md` for a new loss, `04-understand-your-policy.md` for coverage questions, `08-contents-inventory.md` for the inventory, `build-your-team.md` for hiring, `warning-signs.md` for trouble, `money-help-and-relief.md` for FEMA, SBA, mortgage and tax relief.
 - `guides/state-notes/` : state rules. If the user's state has no file, look up current rules from official sources and say what you could and couldn't confirm.
 - `templates/letters/` : fill-in letters. Use these as the base for any letter to the insurer.

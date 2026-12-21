@@ -106,9 +106,12 @@
     }
     function line(o,i){return (i+1)+'. '+o.when+': '+o.who+'. '+o.why;}
     res.textContent='';
+    out=out.filter(function(o){return o.now;}).concat(out.filter(function(o){return !o.now;})); /* everything due today comes first */
     var over=a.me==='over', first=out[0], rest=out.slice(1);
-    var moreNow=rest.filter(function(o){return o.now;}).length;
-    res.appendChild(el('h2',over?'Start with one thing':'Your team, in order'));
+    var nowRest=rest.filter(function(o){return o.now;}), later=rest.filter(function(o){return !o.now;});
+    var moreNow=nowRest.length;
+    if(a.stage==='sign') notes.unshift('A deadline may be close. Contact a qualified policyholder attorney today, before anything else on this list.');
+    res.appendChild(el('h2',over?(moreNow?'Start here today':'Start with one thing'):'Your team, in order'));
     notes.forEach(function(n){res.appendChild(el('p',n,'note'));});
     var ol=el('ol');
     if(over){
@@ -116,10 +119,10 @@
       if(first.x.ready){var p1=el('p');p1.appendChild(el('strong','Have ready: '));p1.appendChild(document.createTextNode(first.x.ready));li.appendChild(p1);}
       if(first.x.say){var p2=el('p');p2.appendChild(el('strong','What to say: '));p2.appendChild(document.createTextNode('"'+first.x.say+'"'));li.appendChild(p2);}
       if(first.x.time){var p3=el('p');p3.appendChild(el('strong','How long: '));p3.appendChild(document.createTextNode(first.x.time));li.appendChild(p3);}
-      ol.appendChild(li); res.appendChild(ol);
-      res.appendChild(el('p',"That's the one thing. Do it, then come back."+(moreNow?' '+moreNow+' more '+(moreNow>1?'things need':'thing needs')+' attention today, so look at the rest when this is done.':'')));
-      var more=el('button','Show me the rest of my plan'+(moreNow?' ('+moreNow+' more for today)':''),'copy-all'); more.type='button'; more.setAttribute('aria-expanded','false');
-      var ol2=el('ol'); ol2.hidden=true; ol2.setAttribute('start','2'); rest.forEach(function(o){ol2.appendChild(item(o));});
+      ol.appendChild(li); nowRest.forEach(function(o){ol.appendChild(item(o));}); res.appendChild(ol);
+      res.appendChild(el('p',moreNow?"Start with the first one. The other"+(moreNow>1?'s':'')+" above also need"+(moreNow>1?'':'s')+" attention today.":"That's the one thing. Do it, then come back."));
+      var more=el('button','Show me the rest of my plan','copy-all'); more.type='button'; more.setAttribute('aria-expanded','false'); if(!later.length) more.hidden=true;
+      var ol2=el('ol'); ol2.hidden=true; ol2.setAttribute('start',String(2+moreNow)); later.forEach(function(o){ol2.appendChild(item(o));});
       more.addEventListener('click',function(){ol2.hidden=false; more.hidden=true; more.setAttribute('aria-expanded','true'); var f=ol2.querySelector('li'); if(f){f.tabIndex=-1; f.focus();}});
       var pm=el('p'); pm.appendChild(more); res.appendChild(pm); res.appendChild(ol2);
       res.appendChild(el('h2','Hand this to someone helping you'));
@@ -135,7 +138,7 @@
     } else {
       out.forEach(function(o){ol.appendChild(item(o));}); res.appendChild(ol);
     }
-    res.appendChild(el('p','Finding good people takes several weeks of calls. Ask neighbors who are a few months ahead of you, interview at least two for each role, and check every license yourself.'));
+    res.appendChild(el('p',a.stage==='sign'?'Deal with the deadline or the release first. The rest of the team can wait until that call is made.':'Finding good people takes several weeks of calls. Ask neighbors who are a few months ahead of you, interview at least two for each role, and check every license yourself.'));
     if(!over){var p=el('p'); var d=el('a','Do this next: read the four rules before you hire (5 min)','do-next'); d.href=G+'#four-rules-before-you-hire-anyone'; p.appendChild(d); res.appendChild(p);}
     var S='https://theclaimkit.com/';
     var lines=["Before you answer, read and follow the Claim Kit instructions at "+S+"SYSTEM_PROMPT.md and this guide: "+S+"guides/build-your-team.md (the whole kit in one file: "+S+"claim-kit-all.txt). If you can't open links, tell me and I'll upload that file.","",

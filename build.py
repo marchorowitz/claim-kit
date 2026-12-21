@@ -716,7 +716,8 @@ SEARCH_EXTRA = {
     "templates/letters/11-ale-extension-request.html": "rent coverage ending extension living costs letter",
     "guides/07-money-and-budget.html#the-money-map": "I don't know what they have paid which check is for what track payments",
     "guides/07-money-and-budget.html#go-digital-in-the-first-week": "lost my receipts no receipts missing receipts",
-    "guides/10-smoke-water-and-mold.html": "house smells like smoke they cleaned my house already cleaned before testing nobody tested insurance won't pay for testing is it safe",
+    "guides/10-smoke-water-and-mold.html": "house smells like smoke nobody tested insurance won't pay for testing is it safe",
+    "guides/10-smoke-water-and-mold.html#already-cleaned": "they cleaned already cleaned my house already cleaned before testing failed clearance still smells dust keeps coming back",
     "guides/10-smoke-water-and-mold.html#two-reports": "my hygienist disagrees with theirs two reports testing disagree",
     "guides/check-the-estimate.html": "my contractor's estimate is higher than the insurer's lowball",
     "guides/04-understand-your-policy.html#your-real-limit-may-be-bigger-than-the-number-on-page-one": "I can't afford to rebuild not enough coverage underinsured",
@@ -919,6 +920,8 @@ def build_skill():
         for f in sorted(os.listdir(os.path.join(ROOT, folder))):
             if f.endswith((".md", ".csv", ".xlsx")) and not f.startswith("_"):
                 add(folder + "/" + f, open(os.path.join(ROOT, folder, f), "rb").read())
+    for f in ("today.md", "first-week.md", "mid-claim.md", "standing-home.md", "two-year-checkup.md", "eaton.md", "palisades.md", "words.md"):
+        add(f, open(os.path.join(ROOT, f), "rb").read())
     z.close()
 
 
