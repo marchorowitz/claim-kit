@@ -119,6 +119,8 @@ Some assistants can now read your email, create files and work through steps wit
 - **It drafts, you send.** Nothing goes to the insurer, a contractor or anyone else without you reading it first.
 - **Keep it inside the claim folder.** Give it access to that folder, not your whole drive, if your assistant lets you choose.
 
+**Email is where the numbers live.** If your AI can read your email, it can fill in a letter with what was paid, when and by whom, and show you where each number came from. So don't delete claim email. Connecting email lets your AI company see that whole mailbox, not just the claim. If that bothers you, keep claim mail under one label or use a separate address for the claim. That part is up to you.
+
 ## Privacy
 
 To do this work, your AI will see private things: your policy, photos of your home, receipts, bank statements, letters from your insurer. That's the point. It can't organize what it can't see. So treat your AI account like your bank account:

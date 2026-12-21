@@ -1129,7 +1129,7 @@ Then:
 1. **One home for everything.** Each document lives in one place. If it belongs in two places, keep one copy and a shortcut or link in the other.
 2. **One record of truth for each kind of information:** one money tracker, one deadline list, one contents inventory. Update them in place. Never start "v2" next to "v1."
 3. **Documents beat summaries.** If your notes say $4,000 and the check says $3,600, the check is right.
-4. **Never delete. Archive.** Old versions go into a "History" folder. The version you actually sent to the insurer is frozen. Don't edit it afterward.
+4. **Never delete. Archive.** Old versions go into a "History" folder. The version you actually sent to the insurer is frozen. Don't edit it afterward. **The same goes for email:** keep every message from your insurer, mortgage company, contractors and vendors. Months later, your AI can search them to find what was paid and when, but only if they're still there.
 5. **One inbox.** New files land in one "Inbox" folder. Once a week, file them. A paper in the Inbox still counts, filed or not.
 6. **Label what you retire.** When a file is replaced, rename it "RETIRED [date], replaced by [file]" and move it to History.
 

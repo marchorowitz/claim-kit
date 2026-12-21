@@ -93,3 +93,6 @@ article table{max-width:100%}
 .mock td,.mock th{overflow-wrap:anywhere}
 
 .feedback .fb-note{font-size:14px;color:var(--muted,#5b6470);margin:8px 0 0;max-width:60ch}
+
+.letter-tip{flex-basis:100%;font-size:14px;color:var(--muted);margin:8px 0 0}
+@media print{.letter-tip{display:none}}

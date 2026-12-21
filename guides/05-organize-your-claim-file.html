@@ -20,7 +20,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/site.css?v=4b3f2c78">
-<link rel="stylesheet" href="../assets/a11y.css?v=a3c74c2f">
+<link rel="stylesheet" href="../assets/a11y.css?v=d8ad0bc5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -105,7 +105,7 @@ Service"><strong>A private or open option</strong> (Proton Drive, Nextcloud, or 
 <li><strong>One home for everything.</strong> Each document lives in one place. If it belongs in two places, keep one copy and a shortcut or link in the other.</li>
 <li><strong>One record of truth for each kind of information:</strong> one money tracker, one deadline list, one contents inventory. Update them in place. Never start "v2" next to "v1."</li>
 <li><strong>Documents beat summaries.</strong> If your notes say $4,000 and the check says $3,600, the check is right.</li>
-<li><strong>Never delete. Archive.</strong> Old versions go into a "History" folder. The version you actually sent to the insurer is frozen. Don't edit it afterward.</li>
+<li><strong>Never delete. Archive.</strong> Old versions go into a "History" folder. The version you actually sent to the insurer is frozen. Don't edit it afterward. <strong>The same goes for email:</strong> keep every message from your insurer, mortgage company, contractors and vendors. Months later, your AI can search them to find what was paid and when, but only if they're still there.</li>
 <li><strong>One inbox.</strong> New files land in one "Inbox" folder. Once a week, file them. A paper in the Inbox still counts, filed or not.</li>
 <li><strong>Label what you retire.</strong> When a file is replaced, rename it "RETIRED [date], replaced by [file]" and move it to History.</li>
 </ol>
@@ -275,10 +275,11 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   }
   btn('Copy the letter',text);
   btn('Copy it with a prompt for my AI',function(){
-    return (KIT||'')+"Help me fill in this letter from my claim file. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Before the letter, give me a short private note: for each amount and date, where it came from and how current it is. Tell official notices, letters I sent, unsent drafts and your own calculations apart. A notice that money was released doesn't mean I received it. Don't say I still live somewhere, plan something or have been paid unless I confirm it today. Don't say something is attached unless I'm attaching it now. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
+    return (KIT||'')+"Help me fill in this letter. Find the amounts and dates in my claim folder and, if you can read it, my email. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Before the letter, give me a short private note: for each amount and date, where it came from and how current it is. Tell official notices, letters I sent, unsent drafts and your own calculations apart. A notice that money was released doesn't mean I received it. Don't say I still live somewhere, plan something or have been paid unless I confirm it today. Don't say something is attached unless I'm attaching it now. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
   });
   var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
   T.appendChild(ta);
+  var tip=document.createElement('p'); tip.className='letter-tip'; tip.textContent='Tip: paste the second one into your AI. If it can read your claim folder and email, it can find the amounts and dates for you. Check each number against the source before you send.'; T.appendChild(tip);
 })();
 document.querySelectorAll('.print-btn').forEach(function(b){b.addEventListener('click',function(){window.print()})});
 document.querySelectorAll('article .say').forEach(function(q){
