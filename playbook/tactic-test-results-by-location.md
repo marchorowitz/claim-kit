@@ -5,10 +5,10 @@
 - **Contributed:** November 2026
 
 ## The situation
-Several rounds of environmental testing from different firms produced a stack of long PDFs. Each used different sample IDs and methods, and nobody, including the experts, could easily see which parts of the house kept failing.
+Several rounds of environmental testing from different firms can leave you with a stack of long PDFs. Each uses different sample IDs and methods, and it's hard to see what was found where.
 
-## What we did
-One spreadsheet, one row per sample: room, exact spot, what was tested, method, date, who tested, result, the threshold used, and pass or fail ([template](../checklists/test-results-by-location.csv)). The AI extracted the rows from each new report. Every new round of testing was added as rows, never as a new sheet. We used our own shorthand for spots ("plenum" for one ceiling) consistently.
+## What to do
+One spreadsheet, one row per sample: room, exact spot, what was tested, method, date, who tested, result, the threshold used, and pass or fail ([template](../checklists/test-results-by-location.csv)). Have your AI pull the rows from each new report. Add every new round of testing as rows, never as a new sheet. Use the same name for each spot every time.
 
-## What happened
-It became the one page experts and attorneys asked for. Areas that failed repeatedly were obvious at a glance, which is the evidence that a "clean it" scope isn't working.
+## What you get
+One page shows every result for every spot. Before you compare two results, check that the surface, method, units and dates match, and note any cleaning or work done in between. Ask your hygienist whether two results can fairly be compared.

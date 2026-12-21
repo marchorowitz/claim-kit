@@ -1,6 +1,6 @@
 # Still dealing with the Palisades Fire?
 
-You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. Claim Kit was built by an Eaton Fire survivor, and the insurance problems are the same on both sides of the county.
+You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. Claim Kit was built by an Eaton Fire survivor. Many families face similar questions, though local resources, policies and claim histories vary.
 
 You don't have to start over. Find the part you're dealing with today.
 

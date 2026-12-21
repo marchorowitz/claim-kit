@@ -2,7 +2,7 @@
 
 A claim is long, but it isn't random. Almost every one moves through the same four phases. Find where you are, pick the first thing you haven't done, and do only that today.
 
-**About the times.** They're estimates for a first pass on a fairly simple claim, and they're the floor, not the ceiling. This takes longer than anyone expects. My own claim has averaged close to 40 hours a week for almost two years. If a step takes you three times what it says here, you're not doing it wrong.
+**About the times.** They're estimates for a first pass on a fairly simple claim, and they're the floor, not the ceiling. This takes longer than anyone expects. My own recovery has averaged close to 40 hours a week for almost two years. If a step takes you three times what it says here, you're not doing it wrong.
 
 {{ROADMAP}}
 

@@ -13,7 +13,7 @@ Never underestimate the value of cooperative personal relationships. Your adjust
 
 ## Habits that work
 
-- **Put everything in writing.** After every call, send a recap email the same day ([template](../templates/letters/06-call-recap.md)). If they disagree with your recap, they'll say so. If they don't, your recap stands.
+- **Put everything in writing.** After every call, send a recap email the same day ([template](../templates/letters/06-call-recap.md)). It records what you understood on that day. If they correct it, keep the correction. If they don't answer, mark it "sent, not confirmed."
 - **Be specific.** "Please add HVAC duct cleaning to the scope. The attached lab report shows soot in the return ducts. See policy page 12, Coverage A." That beats "the scope is wrong."
 - **Ask for a written explanation** of every denial, partial payment or change, citing the policy language ([letter](../templates/letters/02-request-written-explanation.md)).
 - **Give a reasonable date** for a reply ("by [date], 15 business days from today").

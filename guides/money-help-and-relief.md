@@ -158,7 +158,7 @@ Money will come from several places: your insurer, FEMA, a loan, grants, a fundr
 **Where it catches people**
 
 - **FEMA and insurance.** FEMA can't pay for what insurance covers. If FEMA helps with rent or repairs and your insurer later pays for the same thing, FEMA can ask for its money back. Send FEMA your insurance settlement or denial letters as they arrive ([FEMA: if you have insurance](https://www.fema.gov/fact-sheet/am-i-eligible-fema-assistance-if-i-have-insurance)).
-- **Fundraisers and gifts.** A general "help our family recover" fundraiser usually doesn't change what FEMA gives you. One raised for a specific cost, such as "to fix our roof," can mean FEMA won't pay for that same cost. Keep the wording general ([FEMA on fundraisers](https://www.fema.gov/disaster/recover/rumor-response)).
+- **Fundraisers and gifts.** A general "help our family recover" fundraiser usually doesn't change what FEMA gives you. One raised for a specific cost, such as "to fix our roof," can mean FEMA won't pay for that same cost. Describe what the fundraiser is for accurately, and keep a record of what it paid for ([FEMA on fundraisers](https://www.fema.gov/disaster/recover/rumor-response)).
 - **SBA loans.** Insurance money for the same damage may have to go toward the loan. See [SBA disaster loans](#sba-disaster-loans).
 - **Grants.** Read the terms. Some can't be used for things insurance has already paid for.
 - **A legal settlement or award** counts as a source too. Your attorney will ask what every other source has already paid.

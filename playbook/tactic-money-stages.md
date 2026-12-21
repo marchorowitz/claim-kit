@@ -5,10 +5,10 @@
 - **Contributed:** November 2026
 
 ## The situation
-"Approved," "they're sending a check," "the bank has it" and "it's paid" got mixed up. The family thought money had arrived that was actually sitting with the mortgage lender, and almost paid a contractor twice.
+"Approved," "they're sending a check," "the bank has it" and "it's paid" are easy to mix up. Money that looks like it has arrived can still be sitting with the mortgage lender.
 
-## What we did
-Every dollar in the money tracker got a stage: estimated, invoiced, submitted, approved, issued, received, deposited, cleared. Only "cleared" counted as money in hand. Checks made out to the mortgage lender were logged as **releases of our own insurance money**, not new money. Each insurer payment was matched to the estimate it paid.
+## What to do
+Give every dollar in the money tracker a stage: estimated, invoiced, submitted, approved, issued, received, deposited, cleared. Only "cleared" counts as money in hand. Log checks made out to the mortgage lender as **releases of your own insurance money**, not new money. Match each insurer payment to the estimate it pays.
 
-## What happened
-At any moment, we could say exactly what the insurer had approved and not paid, and what the lender was still holding. Mismatches between estimates and payments, which are easy for an insurer to blur, became visible.
+## What you get
+At any moment, you can say what has been approved and not yet paid, and what the lender is still holding. Differences between estimates and payments show up, and you can ask about each one in writing.

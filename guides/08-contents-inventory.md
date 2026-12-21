@@ -78,7 +78,7 @@ It's also where the most money is left behind. Every item that never makes the l
 
 - **Work in sessions of 60 to 90 minutes, one room at a time.** Mark each room done on the Summary tab so you can see progress.
 - **Let the AI do the first pass.** It lists and prices what it sees in each photo. You correct ages, quantities and anything only you would know.
-- **Go well past your limit before you stop.** The insurer will take depreciation off and argue some items down, so a total that only just reaches your limit will end up under it. Keep going until your total after depreciation (ACV) is comfortably over the contents limit. Then ask in writing for payment of the full limit.
+- **List everything, and let the records set the total.** List every item actually lost or damaged once, even if your running total goes past a policy limit. Use supportable quantities, age, condition and comparable prices. Say which figures are estimates and where documentation is missing. Depreciation comes off the total, so a list that stops the moment it reaches the limit can end up under it.
 - **Nobody knows your things like you do.** Helpers are worth having, but people who do this for you miss things, mislabel things and guess at what they're looking at. If you can do it yourself, do. If someone helps, give them the shooting method below, check their first room before they do the second, and stay the one who decides what each thing is.
 
 ## Getting the photos when the house isn't safe

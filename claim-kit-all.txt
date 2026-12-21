@@ -590,7 +590,7 @@ WEB: https://theclaimkit.com/eaton.html
 
 # Still dealing with the Eaton Fire?
 
-You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. I'm an Eaton Fire survivor in the same spot.
+You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. I'm an Eaton Fire survivor. I built Claim Kit to help other families find their next step.
 
 You don't have to start over. Find the part you're dealing with today.
 
@@ -662,7 +662,7 @@ For any date that matters, ask your insurer in writing what date it's using and 
 Not every property in the Eaton Fire area answers to the same office. Your address decides it. If you aren't sure which one is yours, call the nearest office below and ask, or look at your property tax bill.
 
 - **Altadena and other unincorporated areas: Los Angeles County.** [Altadena One-Stop Permit Center](https://recovery.lacounty.gov/rebuilding/one-stop-permit-centers/), 464 W Woodbury Rd, Suite 210, Altadena. (626) 424-6743. The County's [rebuilding pages](https://recovery.lacounty.gov/rebuilding/) cover fees, pre-approved plans and the permit steps.
-- **Pasadena: the City of Pasadena.** [Pasadena Permit Center](https://www.cityofpasadena.net/planning/permit-center/), City Hall, 100 N Garfield Ave. (626) 744-4200.
+- **Pasadena: the City of Pasadena.** [Pasadena Permit Center](https://www.cityofpasadena.net/planning/permit-center/apply-for-permit/), 175 N Garfield Ave. (626) 744-4200. Check the hours before you go.
 - **Sierra Madre: the City of Sierra Madre.** City Hall, 232 W Sierra Madre Blvd. Start at [sierramadreca.gov](https://www.sierramadreca.gov/).
 - **Repairs to a standing home** need permits too, depending on the work. Ask your office before demolition starts.
 
@@ -701,7 +701,7 @@ WEB: https://theclaimkit.com/palisades.html
 
 # Still dealing with the Palisades Fire?
 
-You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. Claim Kit was built by an Eaton Fire survivor, and the insurance problems are the same on both sides of the county.
+You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. Claim Kit was built by an Eaton Fire survivor. Many families face similar questions, though local resources, policies and claim histories vary.
 
 You don't have to start over. Find the part you're dealing with today.
 
@@ -1107,7 +1107,7 @@ Pick a service your AI can connect to, so it can read your files, sort them and 
 | **iCloud Drive** | Few AI assistants can read it directly | Fine for backing up phone photos, but you'll be uploading files to your AI by hand |
 | **A private or open option** (Proton Drive, Nextcloud, or a folder on your own computer) | Most assistants can't connect; a model running on your own computer can read a local folder | The most private choice. Nothing goes to a big cloud company. Expect more hands-on work |
 
-I used Google Drive for my own claim, because every assistant I tried could read it. That's a report, not a rule. Claim Kit is plain files and works the same in any of these.
+I used Google Drive, because every assistant I tried could read it. That's a report, not a rule. Claim Kit is plain files and works the same in any of these.
 
 AI connections change often. Check your assistant's settings for "connectors," "apps" or "integrations."
 
@@ -1624,7 +1624,7 @@ Money will come from several places: your insurer, FEMA, a loan, grants, a fundr
 **Where it catches people**
 
 - **FEMA and insurance.** FEMA can't pay for what insurance covers. If FEMA helps with rent or repairs and your insurer later pays for the same thing, FEMA can ask for its money back. Send FEMA your insurance settlement or denial letters as they arrive ([FEMA: if you have insurance](https://www.fema.gov/fact-sheet/am-i-eligible-fema-assistance-if-i-have-insurance)).
-- **Fundraisers and gifts.** A general "help our family recover" fundraiser usually doesn't change what FEMA gives you. One raised for a specific cost, such as "to fix our roof," can mean FEMA won't pay for that same cost. Keep the wording general ([FEMA on fundraisers](https://www.fema.gov/disaster/recover/rumor-response)).
+- **Fundraisers and gifts.** A general "help our family recover" fundraiser usually doesn't change what FEMA gives you. One raised for a specific cost, such as "to fix our roof," can mean FEMA won't pay for that same cost. Describe what the fundraiser is for accurately, and keep a record of what it paid for ([FEMA on fundraisers](https://www.fema.gov/disaster/recover/rumor-response)).
 - **SBA loans.** Insurance money for the same damage may have to go toward the loan. See [SBA disaster loans](#sba-disaster-loans).
 - **Grants.** Read the terms. Some can't be used for things insurance has already paid for.
 - **A legal settlement or award** counts as a source too. Your attorney will ask what every other source has already paid.
@@ -2143,7 +2143,7 @@ It's also where the most money is left behind. Every item that never makes the l
 
 - **Work in sessions of 60 to 90 minutes, one room at a time.** Mark each room done on the Summary tab so you can see progress.
 - **Let the AI do the first pass.** It lists and prices what it sees in each photo. You correct ages, quantities and anything only you would know.
-- **Go well past your limit before you stop.** The insurer will take depreciation off and argue some items down, so a total that only just reaches your limit will end up under it. Keep going until your total after depreciation (ACV) is comfortably over the contents limit. Then ask in writing for payment of the full limit.
+- **List everything, and let the records set the total.** List every item actually lost or damaged once, even if your running total goes past a policy limit. Use supportable quantities, age, condition and comparable prices. Say which figures are estimates and where documentation is missing. Depreciation comes off the total, so a list that stops the moment it reaches the limit can end up under it.
 - **Nobody knows your things like you do.** Helpers are worth having, but people who do this for you miss things, mislabel things and guess at what they're looking at. If you can do it yourself, do. If someone helps, give them the shooting method below, check their first room before they do the second, and stay the one who decides what each thing is.
 
 ## Getting the photos when the house isn't safe
@@ -2337,7 +2337,7 @@ Never underestimate the value of cooperative personal relationships. Your adjust
 
 ## Habits that work
 
-- **Put everything in writing.** After every call, send a recap email the same day ([template](../templates/letters/06-call-recap.md)). If they disagree with your recap, they'll say so. If they don't, your recap stands.
+- **Put everything in writing.** After every call, send a recap email the same day ([template](../templates/letters/06-call-recap.md)). It records what you understood on that day. If they correct it, keep the correction. If they don't answer, mark it "sent, not confirmed."
 - **Be specific.** "Please add HVAC duct cleaning to the scope. The attached lab report shows soot in the return ducts. See policy page 12, Coverage A." That beats "the scope is wrong."
 - **Ask for a written explanation** of every denial, partial payment or change, citing the policy language ([letter](../templates/letters/02-request-written-explanation.md)).
 - **Give a reasonable date** for a reply ("by [date], 15 business days from today").
@@ -2762,7 +2762,7 @@ WEB: https://theclaimkit.com/guides/rebuild.html
 
 Getting paid is one project. Getting the work done is another, with its own paperwork, its own experts and its own ways to lose money. This page is about the second one, whether you're repairing a standing home or rebuilding from the ground up.
 
-I'm not through this part of my own claim yet. What's here is the standard advice from contractor license boards and consumer agencies, plus what neighbors further along have told me. It will grow as more of us get through it.
+I'm not through this part myself yet. What's here is the standard advice from contractor license boards and consumer agencies, plus what neighbors further along have told me. It will grow as more of us get through it.
 
 One thing to know going in: nobody pays you for the time this takes. You're still your own best advocate, and you'll make a lot of calls even with a good team.
 
@@ -2881,22 +2881,22 @@ WEB: https://theclaimkit.com/guides/state-notes/california.html
 
 Everything for these two fires is gathered on the [Eaton Fire](../../eaton.md) and [Palisades Fire](../../palisades.md) pages.
 
-*Checked December 19, 2026. This section hasn't been reviewed by an attorney yet.*
+*Checked December 20, 2026. This section hasn't been reviewed by an attorney yet.*
 
 **January 7, 2027 is not the same deadline to sue for everyone. Don't assume it's your date, and don't assume you have extra time either.**
 
 On December 4, 2026, the California Department of Insurance told insurers ([Bulletin 2026-14](https://www.insurance.ca.gov/0250-insurers/0300-insurers/0200-bulletins/bulletin-notices-commiss-opinion/upload/Bulletin-2026-14-24-Month-Statute-of-Limitations-under-CA-Insurance-Code-Sect-2071.pdf); [consumer alert](https://www.insurance.ca.gov/0400-news/0102-alerts/2026/Misleading-Los-Angeles-Wildfire-Survivor.cfm)):
 
 - The 24 months to sue your insurer pauses while your claim is being investigated, until it's denied. For many people that puts the date well past January 7, 2027. Your date depends on your own claim's history.
-- An insurer must give you at least 60 days' written notice before your deadline, with a date worked out for your claim. If it sent you the wrong date, it should send a corrected one.
+- Insurers are generally required to give at least 60 days' written notice before the deadline, with a date worked out for your claim. Don't wait for it. The rule has exceptions, and a notice can be late or wrong.
 - You don't have to sign a tolling agreement, or any other agreement with an end date, to keep your claim moving or to be paid.
-- You can ask your insurer in writing to extend your deadline to January 7, 2028. The Department has asked insurers to say yes, in writing.
+- If you ask for a 12-month extension, to January 7, 2028, the Department has asked insurers to grant it in writing. That only helps if it gives you more time than you already have. For some people the real deadline is already later than that.
 
 What to do now:
 
 1. Ask your insurer, in writing, what date it's using as your deadline to sue and how it worked that date out.
-2. Ask in writing for the extension to January 7, 2028, and keep the answer.
-3. Gather your policy, your claim notice, the insurer's letters, and any written denial or extension. Have a California policyholder attorney confirm your date. Do this now, not in the last week.
+2. Have a California policyholder attorney calculate your deadline now, including any time the clock was paused. Bring your policy, your claim notice, the insurer's letters, and any written denial or extension. Do this now, not in the last week.
+3. Ask the attorney whether a written extension would give you more time. A request alone doesn't confirm an extension, so get the answer in writing, and have the attorney read any end date before you agree to it.
 4. If you're told you must sign something by January 7 to keep getting paid, don't sign it before you've had advice. You can also call the Department's consumer hotline: 1-800-927-4357.
 
 This is about suing your **insurer**. A claim against whoever caused the fire has its own deadline. Ask the attorney handling that.
@@ -2917,7 +2917,7 @@ Some of these apply to **every claim**. Others apply only after a **declared sta
     - quote the section number in your letter. A missed deadline goes in your [warning-signs log](../warning-signs.md), and repeated ones are worth a complaint (below).
 - **Time to collect full replacement cost: declared emergencies.** After a declared state of emergency, the time is longer than in an ordinary claim (Insurance Code §2051.5). Check the current length before assuming any deadline.
 - **Deadline to sue your insurer: every claim.** The standard policy gives you 12 months from the loss, or 24 months when the loss is tied to a declared state of emergency (Insurance Code §2071). The clock can pause while the insurer is still deciding your claim, and those rules are technical. Have an attorney confirm your date well before it. For Eaton and Palisades claims, see [January 7, 2027](#january-7-2027) above.
-- **Living costs (ALE): declared emergencies.** After a declared state of emergency, ALE has a minimum duration, plus extensions when delays are outside your control (Insurance Code §2060). Ask for any extension in writing, before your ALE runs out. In an ordinary claim, your policy's wording decides how long ALE lasts; many say "the shortest time required to repair or replace," which can't end while the repair estimate is still in dispute. Ask in writing, before the cutoff, and say why the repair hasn't started.
+- **Living costs (ALE): declared emergencies.** After a declared state of emergency, ALE has a minimum duration, plus extensions when delays are outside your control (Insurance Code §2060). Ask for any extension in writing, before your ALE runs out. In an ordinary claim, your policy's wording decides how long ALE lasts; many say "the shortest time required to repair or replace," and many also have a dollar cap or an end date. An open dispute over the repair estimate is a reason to ask for more time. It doesn't guarantee it. Ask in writing, before the cutoff, and say why the repair hasn't started.
 - **Contents: declared disasters.** After a declared disaster, insurers must offer an advance payment on contents without a full itemized inventory in many total-loss cases, and must accept an inventory in a reasonable format rather than only their own form. The percentages and caps were changed in 2025. Check the current numbers.
 - **Complaints: every claim.** The California Department of Insurance takes complaints about claim handling, free: 1-800-927-4357, [insurance.ca.gov](https://www.insurance.ca.gov).
 - **FAIR Plan:** the [California FAIR Plan](https://www.cfpnet.com) is the last-resort fire policy. It usually needs a "difference in conditions" (DIC) policy alongside it for broader coverage.

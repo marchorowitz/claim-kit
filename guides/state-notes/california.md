@@ -6,22 +6,22 @@
 
 Everything for these two fires is gathered on the [Eaton Fire](../../eaton.md) and [Palisades Fire](../../palisades.md) pages.
 
-*Checked December 19, 2026. This section hasn't been reviewed by an attorney yet.*
+*Checked December 20, 2026. This section hasn't been reviewed by an attorney yet.*
 
 **January 7, 2027 is not the same deadline to sue for everyone. Don't assume it's your date, and don't assume you have extra time either.**
 
 On December 4, 2026, the California Department of Insurance told insurers ([Bulletin 2026-14](https://www.insurance.ca.gov/0250-insurers/0300-insurers/0200-bulletins/bulletin-notices-commiss-opinion/upload/Bulletin-2026-14-24-Month-Statute-of-Limitations-under-CA-Insurance-Code-Sect-2071.pdf); [consumer alert](https://www.insurance.ca.gov/0400-news/0102-alerts/2026/Misleading-Los-Angeles-Wildfire-Survivor.cfm)):
 
 - The 24 months to sue your insurer pauses while your claim is being investigated, until it's denied. For many people that puts the date well past January 7, 2027. Your date depends on your own claim's history.
-- An insurer must give you at least 60 days' written notice before your deadline, with a date worked out for your claim. If it sent you the wrong date, it should send a corrected one.
+- Insurers are generally required to give at least 60 days' written notice before the deadline, with a date worked out for your claim. Don't wait for it. The rule has exceptions, and a notice can be late or wrong.
 - You don't have to sign a tolling agreement, or any other agreement with an end date, to keep your claim moving or to be paid.
-- You can ask your insurer in writing to extend your deadline to January 7, 2028. The Department has asked insurers to say yes, in writing.
+- If you ask for a 12-month extension, to January 7, 2028, the Department has asked insurers to grant it in writing. That only helps if it gives you more time than you already have. For some people the real deadline is already later than that.
 
 What to do now:
 
 1. Ask your insurer, in writing, what date it's using as your deadline to sue and how it worked that date out.
-2. Ask in writing for the extension to January 7, 2028, and keep the answer.
-3. Gather your policy, your claim notice, the insurer's letters, and any written denial or extension. Have a California policyholder attorney confirm your date. Do this now, not in the last week.
+2. Have a California policyholder attorney calculate your deadline now, including any time the clock was paused. Bring your policy, your claim notice, the insurer's letters, and any written denial or extension. Do this now, not in the last week.
+3. Ask the attorney whether a written extension would give you more time. A request alone doesn't confirm an extension, so get the answer in writing, and have the attorney read any end date before you agree to it.
 4. If you're told you must sign something by January 7 to keep getting paid, don't sign it before you've had advice. You can also call the Department's consumer hotline: 1-800-927-4357.
 
 This is about suing your **insurer**. A claim against whoever caused the fire has its own deadline. Ask the attorney handling that.
@@ -42,7 +42,7 @@ Some of these apply to **every claim**. Others apply only after a **declared sta
     - quote the section number in your letter. A missed deadline goes in your [warning-signs log](../warning-signs.md), and repeated ones are worth a complaint (below).
 - **Time to collect full replacement cost: declared emergencies.** After a declared state of emergency, the time is longer than in an ordinary claim (Insurance Code §2051.5). Check the current length before assuming any deadline.
 - **Deadline to sue your insurer: every claim.** The standard policy gives you 12 months from the loss, or 24 months when the loss is tied to a declared state of emergency (Insurance Code §2071). The clock can pause while the insurer is still deciding your claim, and those rules are technical. Have an attorney confirm your date well before it. For Eaton and Palisades claims, see [January 7, 2027](#january-7-2027) above.
-- **Living costs (ALE): declared emergencies.** After a declared state of emergency, ALE has a minimum duration, plus extensions when delays are outside your control (Insurance Code §2060). Ask for any extension in writing, before your ALE runs out. In an ordinary claim, your policy's wording decides how long ALE lasts; many say "the shortest time required to repair or replace," which can't end while the repair estimate is still in dispute. Ask in writing, before the cutoff, and say why the repair hasn't started.
+- **Living costs (ALE): declared emergencies.** After a declared state of emergency, ALE has a minimum duration, plus extensions when delays are outside your control (Insurance Code §2060). Ask for any extension in writing, before your ALE runs out. In an ordinary claim, your policy's wording decides how long ALE lasts; many say "the shortest time required to repair or replace," and many also have a dollar cap or an end date. An open dispute over the repair estimate is a reason to ask for more time. It doesn't guarantee it. Ask in writing, before the cutoff, and say why the repair hasn't started.
 - **Contents: declared disasters.** After a declared disaster, insurers must offer an advance payment on contents without a full itemized inventory in many total-loss cases, and must accept an inventory in a reasonable format rather than only their own form. The percentages and caps were changed in 2025. Check the current numbers.
 - **Complaints: every claim.** The California Department of Insurance takes complaints about claim handling, free: 1-800-927-4357, [insurance.ca.gov](https://www.insurance.ca.gov).
 - **FAIR Plan:** the [California FAIR Plan](https://www.cfpnet.com) is the last-resort fire policy. It usually needs a "difference in conditions" (DIC) policy alongside it for broader coverage.

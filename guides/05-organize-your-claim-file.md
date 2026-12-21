@@ -18,7 +18,7 @@ Pick a service your AI can connect to, so it can read your files, sort them and 
 | **iCloud Drive** | Few AI assistants can read it directly | Fine for backing up phone photos, but you'll be uploading files to your AI by hand |
 | **A private or open option** (Proton Drive, Nextcloud, or a folder on your own computer) | Most assistants can't connect; a model running on your own computer can read a local folder | The most private choice. Nothing goes to a big cloud company. Expect more hands-on work |
 
-I used Google Drive for my own claim, because every assistant I tried could read it. That's a report, not a rule. Claim Kit is plain files and works the same in any of these.
+I used Google Drive, because every assistant I tried could read it. That's a report, not a rule. Claim Kit is plain files and works the same in any of these.
 
 AI connections change often. Check your assistant's settings for "connectors," "apps" or "integrations."
 

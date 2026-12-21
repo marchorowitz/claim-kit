@@ -1,6 +1,6 @@
 # Still dealing with the Eaton Fire?
 
-You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. I'm an Eaton Fire survivor in the same spot.
+You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. I'm an Eaton Fire survivor. I built Claim Kit to help other families find their next step.
 
 You don't have to start over. Find the part you're dealing with today.
 
@@ -72,7 +72,7 @@ For any date that matters, ask your insurer in writing what date it's using and 
 Not every property in the Eaton Fire area answers to the same office. Your address decides it. If you aren't sure which one is yours, call the nearest office below and ask, or look at your property tax bill.
 
 - **Altadena and other unincorporated areas: Los Angeles County.** [Altadena One-Stop Permit Center](https://recovery.lacounty.gov/rebuilding/one-stop-permit-centers/), 464 W Woodbury Rd, Suite 210, Altadena. (626) 424-6743. The County's [rebuilding pages](https://recovery.lacounty.gov/rebuilding/) cover fees, pre-approved plans and the permit steps.
-- **Pasadena: the City of Pasadena.** [Pasadena Permit Center](https://www.cityofpasadena.net/planning/permit-center/), City Hall, 100 N Garfield Ave. (626) 744-4200.
+- **Pasadena: the City of Pasadena.** [Pasadena Permit Center](https://www.cityofpasadena.net/planning/permit-center/apply-for-permit/), 175 N Garfield Ave. (626) 744-4200. Check the hours before you go.
 - **Sierra Madre: the City of Sierra Madre.** City Hall, 232 W Sierra Madre Blvd. Start at [sierramadreca.gov](https://www.sierramadreca.gov/).
 - **Repairs to a standing home** need permits too, depending on the work. Ask your office before demolition starts.
 

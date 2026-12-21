@@ -2,7 +2,7 @@
 
 Getting paid is one project. Getting the work done is another, with its own paperwork, its own experts and its own ways to lose money. This page is about the second one, whether you're repairing a standing home or rebuilding from the ground up.
 
-I'm not through this part of my own claim yet. What's here is the standard advice from contractor license boards and consumer agencies, plus what neighbors further along have told me. It will grow as more of us get through it.
+I'm not through this part myself yet. What's here is the standard advice from contractor license boards and consumer agencies, plus what neighbors further along have told me. It will grow as more of us get through it.
 
 One thing to know going in: nobody pays you for the time this takes. You're still your own best advocate, and you'll make a lot of calls even with a good team.
 

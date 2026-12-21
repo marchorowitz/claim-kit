@@ -34,7 +34,7 @@ Running the insurance claim became a second job, about 40 hours a week. He has l
 
 ## The short version
 
-- **What it is.** A step-by-step roadmap, 15 plain-English guides, 9 letter templates, an inventory workbook and trackers, written so an AI assistant can work through them with you.
+- **What it is.** A step-by-step roadmap, 18 plain-English guides, 11 letter templates, an inventory workbook and trackers, written so an AI assistant can work through them with you.
 - **How it works.** You point ChatGPT, Claude, Gemini or an open model on your own computer at the kit. It reads your policy with you, keeps your file organized, tracks money and deadlines, and drafts letters. You send every letter yourself.
 - **What it covers.** Fire, smoke, flood and storm claims, from the first week to closing out, with state pages for California and Florida so far.
 - **What it costs.** Nothing. There are no accounts and no logins, and Claim Kit never sees anyone's claim.
@@ -54,7 +54,7 @@ These are free to quote.
 
 **He can talk about** the night of the fire, two years of being displaced, what a claim asks of a family whose home is still standing, why he built Claim Kit, and how people use AI on a claim.
 
-**He can't talk about** his own insurer or his own case. His claim is still open, and nothing in Claim Kit is about it.
+**He keeps private** the details of his own insurance claim and any legal proceedings.
 
 ## Who advises Claim Kit
 

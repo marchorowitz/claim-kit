@@ -14,7 +14,7 @@ There are five of us. We've moved four times: a friend's place for a few days, a
 
 A claim is a second job. For almost two years it's taken me about 40 hours a week: photos, receipts, inventories, letters, phone calls, experts, deadlines. Nobody hands you a system. I had to invent one, alone, while also being a dad and trying to make a living.
 
-I started using AI to keep up. It sorted thousands of photos, read the policy with me, tracked every dollar and deadline, and drafted letters I could send with a clear head. It didn't replace the lawyer or the experts. It made me organized enough to work with them.
+I started using AI to keep up. It sorted thousands of photos, read the policy with me, helped me keep track of money and deadlines, and drafted letters I could send with a clear head. It didn't replace the lawyer or the experts. It made me organized enough to work with them.
 
 ## Why I'm sharing it
 
@@ -27,10 +27,10 @@ Disasters are getting more common, and insurance is getting harder to hold on to
 ## What it is, and isn't
 
 - **Free and open source.** Use it, change it, share it.
-- **Works with the AI you already have.** I've run my own claim on both ChatGPT and Claude. Gemini or an open model on your own computer work too.
+- **Works with the AI you already have.** I've used both ChatGPT and Claude. Gemini or an open model on your own computer work too.
 - **Not a law firm or a public adjuster.** It's guides, letters, trackers and instructions for your AI.
 - **Your claim stays private, and you stay anonymous.** Claim Kit never sees your claim. Your files, your policy and your conversations stay in your own folder and your own AI, not on this site. There are no accounts and no logins. Nothing here asks for your data unless you choose to sign up for updates. The site counts visits with [GoatCounter](https://www.goatcounter.com/), which uses no cookies and collects nothing that identifies you. If you share what worked for the [playbook](playbook/), it's published only with your permission, with names, addresses, insurers and claim numbers removed, and never with who sent it. With a claim or lawsuit still open, that matters.
-- **Not my case.** My own claim is still open, so nothing here is about my insurer or my file. It's the method, with the personal details taken out.
+- **Not my case.** I keep the details of my own insurance claim and legal matters private. This is the method, with the personal details taken out.
 
 ## About me
 

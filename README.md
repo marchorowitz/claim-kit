@@ -6,7 +6,7 @@ Claim Kit is a free, open-source toolkit for people dealing with a home insuranc
 
 - sort your photos, receipts and emails into a claim file you can actually find things in
 - explain your policy in plain English, including Coverage A, B, C and D, ALE, code upgrades and the fine print
-- track every deadline and every dollar, from "estimate" to "money in the bank"
+- keep track of deadlines and money, from "estimate" to "money in the bank"
 - draft clear, documented, polite letters to your adjuster
 - tell you when it's time to bring in a public adjuster or an attorney
 
@@ -18,7 +18,7 @@ Disaster help tends to focus on homes that burned down or flooded out. **Homes t
 
 **If you live in the wildland-urban interface (WUI) and a fire burned nearby, test your home, even if it looks fine.** After the 2025 Eaton Fire, researchers and residents found lead and other toxic metals in homes miles downwind, including homes that had already been professionally cleaned. See [the research](research/).
 
-Claim Kit was built from inside a real claim. Its author has spent nearly two years on a smoke-damage claim after the January 2025 Eaton Fire in Altadena, California, and used AI to keep it organized. This kit is that workflow with the personal details taken out.
+Claim Kit was built by an Eaton Fire survivor. Its author has spent nearly two years on his family's recovery after the January 2025 Eaton Fire in Altadena, California, and used AI to stay organized. This kit is that method with the personal details taken out.
 
 ---
 
