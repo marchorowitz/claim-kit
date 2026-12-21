@@ -43,6 +43,9 @@
   var pager=art.querySelector('.pager'), end=art.querySelector('footer.page-end');
   var bottom=link('bottom'+(fromHub?' main':''));
   if(pager) pager.parentNode.insertBefore(bottom,pager); else if(end) art.insertBefore(bottom,end); else art.appendChild(bottom);
+  /* If the section marker already sits just above the end of the page, one back button is enough. */
+  var sec=art.querySelector('.ck-back.section');
+  if(sec&&bottom.getBoundingClientRect().top-sec.getBoundingClientRect().bottom<1200) bottom.parentNode.removeChild(bottom);
   if(fromHub&&pager){
     var lab=pager.querySelector('a.next span'); if(lab&&/Do this next/.test(lab.textContent)) lab.textContent='Next guide in the series';
     var cheer=pager.querySelector('.cheer'); if(cheer) cheer.hidden=true;

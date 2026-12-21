@@ -17,9 +17,9 @@ with sync_playwright() as p:
             pg.goto(B+hub); pg.wait_for_timeout(60)
             pg.evaluate("h=>{[...document.querySelectorAll('article a[href]:not(.ck-back a)')].find(a=>a.getAttribute('href')===h).click()}",h); pg.wait_for_load_state(); pg.wait_for_timeout(120)
             if name(pg)==hub: continue
-            n=pg.locator('.ck-back.bottom a').count()
-            if n!=1: bad.append((h,'no link')); continue
-            pg.click('.ck-back.bottom a'); pg.wait_for_load_state(); pg.wait_for_timeout(120)
+            ends=pg.locator('.ck-back.bottom a, .ck-back.section a')
+            if ends.count()<1: bad.append((h,'no link')); continue
+            ends.last.click(); pg.wait_for_load_state(); pg.wait_for_timeout(120)
             if name(pg)!=hub: bad.append((h,name(pg)))
         check(f"{hub}: all {len(hrefs)} links come back to it", not bad)
         if bad: print("   ",bad[:5])
