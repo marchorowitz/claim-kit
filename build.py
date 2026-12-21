@@ -281,7 +281,7 @@ CHEERS = [
 
 
 def sidebar(prefix, current_guide):
-    out, group = ['<aside class="side" aria-label="Guides">'], None
+    out, group = ['<aside class="side" aria-label="Guides"><p class="side-title">All the guides, in order</p>'], None
     for slug, title, g, _ in GUIDES:
         if g != group:
             if group:
@@ -310,7 +310,7 @@ def pager(prefix, slug):
         parts.append('<a class="next" href="%sroadmap.html"><span>Do this next</span><strong>Back to the roadmap</strong>'
                      '<em>See where you are</em></a>' % prefix)
     if i > 0:
-        parts.append('<a class="prev" href="%sguides/%s.html">Back: %s</a>' % (prefix, GUIDES[i-1][0], html.escape(GUIDES[i-1][1])))
+        parts.append('<a class="prev" href="%sguides/%s.html">Previous guide: %s</a>' % (prefix, GUIDES[i-1][0], html.escape(GUIDES[i-1][1])))
     parts.append("</nav>")
     return "".join(parts)
 
@@ -613,6 +613,7 @@ if(all){{all.addEventListener('click',function(){{
 </script>
 <script src="{prefix}assets/a11y.js"></script>
 <script src="{prefix}assets/progress.js"></script>
+<script src="{prefix}assets/back.js"></script>
 <script data-goatcounter="https://claimkit.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
