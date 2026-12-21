@@ -302,7 +302,11 @@ def pager(prefix, slug):
         return ""
     i = slugs.index(slug)
     parts = ['<nav class="pager" aria-label="Next step">', '<p class="cheer">%s</p>' % CHEERS[i % len(CHEERS)]]
-    if i < len(GUIDES) - 1:
+    if i < len(GUIDES) - 1 and GUIDES[i][2] == "Before anything happens" and GUIDES[i + 1][2] != GUIDES[i][2]:
+        # The getting-ready guides end here. Don't send someone with no loss into the first 72 hours.
+        parts.append('<a class="next" href="%sroadmap.html"><span>You\'re ready</span><strong>See the whole roadmap</strong>'
+                     '<em>What to do if something happens</em></a>' % prefix)
+    elif i < len(GUIDES) - 1:
         s, title, _, time = GUIDES[i + 1]
         parts.append('<a class="next" href="%sguides/%s.html"><span>Do this next</span><strong>%s</strong>'
                      '<em>%s</em></a>' % (prefix, s, html.escape(title), html.escape(time)))

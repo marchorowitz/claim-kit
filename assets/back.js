@@ -1,25 +1,38 @@
-/* "Back to where you were": remembers the page you came from, in this tab only. Nothing is sent anywhere. */
+/* "Back to where you were": a link to the page you just came from on this site. Runs in your browser. Nothing is sent anywhere. */
 (function(){
-  var here=location.pathname.replace(/index\.html$/,'');
-  function get(){try{return JSON.parse(sessionStorage.getItem('ck-trail')||'[]');}catch(e){return [];}}
-  function set(t){try{sessionStorage.setItem('ck-trail',JSON.stringify(t.slice(-12)));}catch(e){}}
+  var clean=function(p){return p.replace(/index\.html$/,'');};
+  var here=clean(location.pathname);
+  var home=!!document.body.getAttribute('data-home');
   var h1=document.querySelector('article h1, main h1, h1');
-  var title=document.body.getAttribute('data-home')?'the home page':(h1?h1.textContent.trim():document.title);
+  var title=home?'the home page':(h1?h1.textContent.trim():document.title);
   title=title.replace(/^Still dealing with (the .+)\?$/,'$1 page');
-  var trail=get();
-  // Going back: drop everything after the earlier visit to this page.
-  for(var i=trail.length-1;i>=0;i--){ if(trail[i].u===here){ trail=trail.slice(0,i); break; } }
-  var prev=trail.length?trail[trail.length-1]:null;
-  trail.push({u:here,t:title}); set(trail);
-  if(!prev||document.body.getAttribute('data-home')) return;
+  /* Remember this page's name, in this tab only, so the next page can say where "back" goes. */
+  var names={}; try{names=JSON.parse(sessionStorage.getItem('ck-names')||'{}');}catch(e){}
+  names[here]=title; try{sessionStorage.setItem('ck-names',JSON.stringify(names));}catch(e){}
+  if(home) return;
+  /* The page you came from is whatever the browser says sent you here. */
+  var from=null; try{var r=new URL(document.referrer); if(r.origin===location.origin) from=clean(r.pathname);}catch(e){}
+  if(!from||from===here) return;
   var art=document.querySelector('article'); if(!art) return;
+  var label=names[from]||'the page you were on';
+  /* Pages people use to find their situation. Coming from one of these, the way back matters more than the next guide in the series. */
+  var fromHub=/(\/|eaton\.html|palisades\.html|mid-claim\.html|standing-home\.html|two-year-checkup\.html|today\.html|who-do-i-need\.html|first-week\.html)$/.test(from);
   function link(cls){
     var p=document.createElement('p'); p.className='ck-back '+cls;
-    var a=document.createElement('a'); a.href=prev.u; a.textContent='← Back to '+(prev.t.length>48?prev.t.slice(0,46)+'…':prev.t);
+    var a=document.createElement('a'); a.href=from; a.textContent='← Back to '+(label.length>48?label.slice(0,46)+'…':label);
+    a.addEventListener('click',function(ev){
+      /* Use the browser's own history when it has that page right behind this one: you land where you were on the page, not at the top. */
+      if(history.length>1&&!ev.metaKey&&!ev.ctrlKey&&!ev.shiftKey&&!ev.altKey){ev.preventDefault();history.back();}
+    });
     p.appendChild(a); return p;
   }
   art.insertBefore(link('top'),art.firstChild);
   var pager=art.querySelector('.pager'), end=art.querySelector('footer.page-end');
-  var bottom=link('bottom');
+  var bottom=link('bottom'+(fromHub?' main':''));
   if(pager) pager.parentNode.insertBefore(bottom,pager); else if(end) art.insertBefore(bottom,end); else art.appendChild(bottom);
+  if(fromHub&&pager){
+    var lab=pager.querySelector('a.next span'); if(lab&&/Do this next/.test(lab.textContent)) lab.textContent='Next guide in the series';
+    var cheer=pager.querySelector('.cheer'); if(cheer) cheer.hidden=true;
+    pager.classList.add('quiet');
+  }
 })();
