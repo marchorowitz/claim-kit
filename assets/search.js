@@ -62,24 +62,33 @@
     var list=document.createElement('ul'); list.className='ck-search-results';
     box.appendChild(lab); box.appendChild(inp); box.appendChild(hint); box.appendChild(status); box.appendChild(list);
     var t=null, seq=0, KEY='ck-q:'+location.pathname;
+    /* Counting: one event when the person stops typing for 2 seconds or presses Enter, and only if the
+       results changed. The words typed are never sent; only "searched" or "found nothing". */
+    var st=null, lastSig='', quiet=false;
+    function settle(n, now){
+      clearTimeout(st); if(quiet) return;
+      var fire=function(){ var sig=n+':'+inp.value.trim().length+':'+list.textContent.length; if(sig===lastSig) return; lastSig=sig;
+        try{ if(window.ckTrack){ window.ckTrack('ck-search'); if(!n) window.ckTrack('ck-search-zero-results'); } }catch(e){} };
+      if(now) fire(); else st=setTimeout(fire,2000);
+    }
     function run(focusFirst){
       var q=inp.value.trim(), my=++seq; list.textContent='';
       try{ if(q) sessionStorage.setItem(KEY,q); else sessionStorage.removeItem(KEY); }catch(e){}
       if(q.length<3){status.textContent='';return;}
       load(prefix).then(function(){
         if(my!==seq) return; /* a newer search has started */
-        var r=search(q); list.textContent='';
+        var r=search(q); list.textContent=''; settle(r.length, focusFirst);
         if(!r.length){status.textContent='';var li=document.createElement('li');li.className='none';li.appendChild(document.createTextNode('Nothing matched that. Try fewer words, look through '));var a=document.createElement('a');a.href=prefix+'mid-claim.html';a.textContent='the full list of situations';li.appendChild(a);li.appendChild(document.createTextNode(', or email hello@theclaimkit.com and tell me what you\'re facing.'));list.appendChild(li);status.textContent='No matches.';return;}
         status.textContent=r.length+(r.length>1?' places to look:':' place to look:');
         r.forEach(function(e){var li=document.createElement('li');var a=document.createElement('a');a.href=prefix+e.u;a.textContent=e.t;li.appendChild(a);if(e.p){var s=document.createElement('span');s.textContent=e.p;li.appendChild(s);}list.appendChild(li);});
         if(focusFirst){var a=list.querySelector('a');if(a)a.focus();}
       },function(){status.textContent='Search could not load. Use the list below.';});
     }
-    inp.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){run(false);},160);});
+    inp.addEventListener('input',function(){quiet=false;clearTimeout(t);t=setTimeout(function(){run(false);},160);});
     inp.addEventListener('focus',function(){load(prefix).catch(function(){});});
-    inp.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();clearTimeout(t);run(true);}});
+    inp.addEventListener('keydown',function(ev){if(ev.key==='Enter'){quiet=false;ev.preventDefault();clearTimeout(t);run(true);}});
     /* Coming back to this page in the same tab: put your search back. Kept in this tab only. */
-    function restore(){ try{var q0=sessionStorage.getItem(KEY); if(q0&&!inp.value){inp.value=q0; run(false);} }catch(e){} }
+    function restore(){ try{var q0=sessionStorage.getItem(KEY); if(q0&&!inp.value){quiet=true;inp.value=q0; run(false);} }catch(e){} }
     restore(); window.addEventListener('pageshow',function(e){ if(e.persisted) restore(); });
   });
   window.__ckSearch=function(q){return search(q).map(function(e){return e.u;});};

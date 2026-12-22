@@ -21,7 +21,7 @@
     q.appendChild(el('span','Prompt','prompt-label'));
     q.appendChild(el('p',text));
     var b=el('button','Copy','copy'); b.type='button';
-    b.addEventListener('click',function(){navigator.clipboard.writeText(text).then(function(){b.textContent='Copied'},function(){b.textContent='Select and copy'});});
+    b.addEventListener('click',function(){navigator.clipboard.writeText(text).then(function(){try{if(window.ckTrack)window.ckTrack('ck-state-prompt-copy')}catch(e){}b.textContent='Copied'},function(){try{if(window.ckTrack)window.ckTrack('ck-copy-failed')}catch(e){}b.textContent='Select and copy'});});
     q.appendChild(b); out.appendChild(q);
     out.appendChild(el('p','3. Check what it finds against the official page before you rely on it. AI can get laws wrong.'));
   });

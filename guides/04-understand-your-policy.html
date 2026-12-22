@@ -217,6 +217,7 @@ Coverage"><strong>F — Medical payments to others</strong></td>
   <span><a href="https://docs.google.com/forms/d/e/1FAIpQLSeRukv-XNaCUmzDXPZAsbb9CWKe4EgpbKk9mJtFB0BznAeTNw/viewform" target="_blank" rel="noopener">Get updates</a> · <a href="../press.html">Press</a> · <a href="https://github.com/marchorowitz/claim-kit" target="_blank" rel="noopener">GitHub</a> · <a href="../about.html">Maintained by Marc Horowitz</a> · Los Angeles</span>
 </div></footer>
 <script>
+function ckT(n){try{if(window.ckTrack)window.ckTrack(n)}catch(e){}}
 var KIT="Before you answer, read and follow the Claim Kit instructions at https://theclaimkit.com/SYSTEM_PROMPT.md and this guide: https://theclaimkit.com/guides/04-understand-your-policy.md (the whole kit in one file: https://theclaimkit.com/claim-kit-all.txt). If you can't open links, tell me and I'll upload that file.\n\n";
 var firstQ=document.querySelector('article blockquote:not(.note-quote)');
 if(firstQ && KIT){
@@ -230,6 +231,7 @@ document.querySelectorAll('.video-embed[data-yt]').forEach(function(w){
   b.addEventListener('click',function(){
     var f=document.createElement('iframe');
     f.src='https://www.youtube-nocookie.com/embed/'+w.getAttribute('data-yt')+'?autoplay=1&rel=0';
+    ckT('ck-video-play');
     f.title='ABC7 Eyewitness News story on Claim Kit'; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
     w.innerHTML=''; w.appendChild(f);
   });
@@ -245,7 +247,7 @@ document.querySelectorAll('article a[href^="mailto:"]').forEach(function(a){
   if(a.textContent.indexOf('@')<0) return;
   var b=document.createElement('button'); b.type='button'; b.className='copy-email'; b.textContent='Copy'; b.setAttribute('aria-label','Copy '+addr);
   b.addEventListener('click',function(){
-    navigator.clipboard.writeText(addr).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},function(){b.textContent='Select the address and copy it'});
+    navigator.clipboard.writeText(addr).then(function(){ckT('ck-email-copy');b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},function(){b.textContent='Select the address and copy it'});
   });
   a.insertAdjacentElement('afterend',b);
 });
@@ -256,7 +258,7 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
   b.addEventListener('click',function(){
     var t=Array.from(q.querySelectorAll('p')).map(function(p){return p.innerText}).join('\n\n');
     if(KIT) t=KIT+t;
-    navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},function(){b.textContent='Select and copy'});
+    navigator.clipboard.writeText(t).then(function(){ckT('ck-prompt-copy');b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},function(){ckT('ck-copy-failed');b.textContent='Select and copy'});
   });
   q.append(b);
 });
@@ -273,29 +275,29 @@ document.querySelectorAll('article blockquote:not(.note-quote)').forEach(functio
     return out.join('\n\n');
   }
   var ta=document.createElement('textarea'); ta.readOnly=true; ta.rows=12; ta.hidden=true; ta.className='quiz-copy'; ta.setAttribute('aria-label','The letter, to copy');
-  function btn(label,get){
+  function btn(label,get,ev){
     var b=document.createElement('button'); b.type='button'; b.className='copy-all'; b.textContent=label;
     b.addEventListener('click',function(){
       var t=get();
-      function fb(){ta.value=t; ta.hidden=false; ta.focus(); ta.select(); b.textContent='Select the text below and copy it';}
-      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent=label},2000)},fb); else fb();
+      function fb(){ckT('ck-copy-failed');ta.value=t; ta.hidden=false; ta.focus(); ta.select(); b.textContent='Select the text below and copy it';}
+      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ckT(ev);b.textContent='Copied'; setTimeout(function(){b.textContent=label},2000)},fb); else fb();
     });
     T.appendChild(b); return b;
   }
-  btn('Copy the letter',text);
+  btn('Copy the letter',text,'ck-template-copy');
   btn('Copy it with a prompt for my AI',function(){
     return (KIT||'')+"Help me fill in this letter. Find the amounts and dates in my claim folder and, if you can read it, my email. Ask me for anything you can't find. Don't invent facts, dates, amounts, attachments or policy language. Leave a [bracket] wherever you don't know. Before the letter, give me a short private note: for each amount and date, where it came from and how current it is. Tell official notices, letters I sent, unsent drafts and your own calculations apart. A notice that money was released doesn't mean I received it. Don't say I still live somewhere, plan something or have been paid unless I confirm it today. Don't say something is attached unless I'm attaching it now. Delete any sentence that isn't true for me, and tell me which ones you deleted. Don't send anything. Here's the letter:\n\n"+text();
-  });
-  var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){window.print()}); T.appendChild(p);
+  },'ck-template-ai-copy');
+  var p=document.createElement('button'); p.type='button'; p.className='copy-all letter-print'; p.textContent='Print'; p.addEventListener('click',function(){ckT('ck-print');window.print()}); T.appendChild(p);
   T.appendChild(ta);
   var tip=document.createElement('p'); tip.className='letter-tip'; tip.textContent='Tip: paste the second one into your AI. If it can read your claim folder and email, it can find the amounts and dates for you. Check each number against the source before you send.'; T.appendChild(tip);
 })();
-document.querySelectorAll('.print-btn').forEach(function(b){b.addEventListener('click',function(){window.print()})});
+document.querySelectorAll('.print-btn').forEach(function(b){b.addEventListener('click',function(){ckT('ck-print');window.print()})});
 document.querySelectorAll('article .say').forEach(function(q){
   var b=document.createElement('button'); b.type='button'; b.className='say-copy'; b.textContent='Copy what to say';
   b.addEventListener('click',function(){
     var t=Array.from(q.querySelectorAll('p')).map(function(p){return p.innerText}).join('\n\n');
-    navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'; setTimeout(function(){b.textContent='Copy what to say'},1600)},function(){b.textContent='Select the text and copy it'});
+    navigator.clipboard.writeText(t).then(function(){ckT('ck-say-copy');b.textContent='Copied'; setTimeout(function(){b.textContent='Copy what to say'},1600)},function(){ckT('ck-copy-failed');b.textContent='Select the text and copy it'});
   });
   q.append(b);
 });
@@ -323,12 +325,13 @@ var all=document.getElementById('copy-all');
 if(all){all.addEventListener('click',function(){
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;
   while(n && !n.classList.contains('pager') && !n.classList.contains('meta')){t.push(n.innerText); n=n.nextElementSibling;}
-  navigator.clipboard.writeText(t.join('\n\n')).then(function(){all.textContent='Copied'},function(){all.textContent='Select the text below and copy it'});
+  navigator.clipboard.writeText(t.join('\n\n')).then(function(){ckT('ck-page-copy');all.textContent='Copied'},function(){ckT('ck-copy-failed');all.textContent='Select the text below and copy it'});
 });}
 </script>
 <script src="../assets/a11y.js?v=579df9f6"></script>
-<script src="../assets/progress.js?v=567f406a"></script>
+<script src="../assets/progress.js?v=46baf1bf"></script>
 <script src="../assets/back.js?v=a4cd2f50"></script>
+<script src="../assets/track.js?v=b4ceb964"></script>
 <script data-goatcounter="https://claimkit.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

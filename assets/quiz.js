@@ -37,13 +37,14 @@
     msg.hidden=false;msg.textContent='Cleared. Your answers are gone from this browser.';
     var f=form.querySelector('input');if(f)f.focus();
   });
-  function copyBtn(label,getText,cls){
+  function ckT(n){try{if(window.ckTrack)window.ckTrack(n)}catch(e){}}
+  function copyBtn(label,getText,cls,ev){
     var wrap=el('div'); var cb=el('button',label,cls||'copy-all'); cb.type='button';
     var ta=document.createElement('textarea'); ta.readOnly=true; ta.rows=8; ta.hidden=true; ta.className='quiz-copy'; ta.setAttribute('aria-label','Text to copy');
     cb.addEventListener('click',function(){
       var txt=getText();
-      function fallback(){ta.value=txt; ta.hidden=false; ta.focus(); ta.select(); cb.textContent='Select the text below and copy it';}
-      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){cb.textContent='Copied'; setTimeout(function(){cb.textContent=label;},2400);},fallback);}
+      function fallback(){ckT('ck-copy-failed');ta.value=txt; ta.hidden=false; ta.focus(); ta.select(); cb.textContent='Select the text below and copy it';}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){if(ev)ckT(ev);cb.textContent='Copied'; setTimeout(function(){cb.textContent=label;},2400);},fallback);}
       else fallback();
     });
     wrap.appendChild(cb); wrap.appendChild(ta); return wrap;
@@ -137,7 +138,7 @@
         if(later.length){t.push('','Later:');later.forEach(function(o,i){t.push((i+2+nowRest.length)+'. '+o.when+': '+o.who);});}
         t.push('','The full guide is free at https://theclaimkit.com/first-week.html');
         return t.join('\n');
-      }));
+      },null,'ck-questionnaire-helper-copy'));
     } else {
       out.forEach(function(o){ol.appendChild(item(o));}); res.appendChild(ol);
     }
@@ -154,8 +155,8 @@
     var txt=lines.join('\n');
     res.appendChild(el('h2','Take this to your AI'));
     res.appendChild(el('p','Optional. This copies your answers and your list as a message for your own AI, so it can help you find and talk to each person. Your answers stay in this browser until you paste them somewhere.'));
-    res.appendChild(copyBtn('Copy my results for my AI',function(){return txt;}));
-    shown=true;
+    res.appendChild(copyBtn('Copy my results for my AI',function(){return txt;},null,'ck-questionnaire-ai-copy'));
+    shown=true; ckT('ck-questionnaire-results');
     res.focus(); res.scrollIntoView({block:'start'});
   });
 })();

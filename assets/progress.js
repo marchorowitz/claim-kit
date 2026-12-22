@@ -35,7 +35,15 @@
     box.appendChild(s); box.appendChild(r); box.hidden = false;
   }
   ticks.forEach(function (b) {
-    b.addEventListener('click', function () { done[b.dataset.key] = !done[b.dataset.key]; save(done); paint(); });
+    b.addEventListener('click', function () {
+      done[b.dataset.key] = !done[b.dataset.key]; save(done); paint();
+      try {
+        if (window.ckTrack && done[b.dataset.key]) {
+          window.ckTrack('ck-roadmap-step-done');
+          if (ticks.every(function (t) { return done[t.dataset.key]; })) window.ckTrack('ck-roadmap-complete');
+        }
+      } catch (e) {}
+    });
   });
   paint();
 })();
