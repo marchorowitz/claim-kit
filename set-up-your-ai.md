@@ -8,7 +8,7 @@ Your AI does the sorting, tracking and drafting. You make every decision. You ca
 | [2. Help me with one task](#one-task) | 5 to 15 minutes | Explain a letter, draft a reply, compare two estimates |
 | [3. Set up my whole claim](#the-four-steps) | 2 to 3 hours, once | A claim folder your AI can read, with trackers it keeps up |
 
-**Before you paste or upload anything:** Claim Kit never sees what you type into your AI. Your AI company does. Black out Social Security, card and bank account numbers first, and turn off "use my chats for training" in its settings. [More on privacy](#privacy).
+**Before you paste or upload anything:** Claim Kit never sees what you type into your AI. Your AI company does. Turn on two-step sign-in for your AI account and turn off "use my chats for training" in its settings. If you like, you can also black out Social Security, card and bank account numbers. [More on privacy](#privacy).
 
 **Works in your language.** Write or talk to your AI in Spanish, Chinese, Korean, Armenian, Tagalog, Vietnamese or any language it speaks, and it answers in that language. Claim Kit's instructions tell it to. [More languages](read-in-your-language.md)
 
@@ -36,7 +36,7 @@ If it can't open links and you want the whole kit loaded, download [the whole ki
 
 ## 2. Help me with one task {#one-task}
 
-*5 to 15 minutes each.* Start a chat with one of the prompts above, attach the document, and paste one of these. Black out account numbers first.
+*5 to 15 minutes each.* Start a chat with one of the prompts above, attach the document, and paste one of these. If you like, black out account numbers first.
 
 > Here's a letter from my insurer. Explain it in plain words. Quote the sentences that matter, tell me any date in it and what the date is for, and list what I need to do. Tell me what you're unsure about.
 
@@ -125,10 +125,10 @@ Some assistants can now read your email, create files and work through steps wit
 
 To do this work, your AI will see private things: your policy, photos of your home, receipts, bank statements, letters from your insurer. That's the point. It can't organize what it can't see. So treat your AI account like your bank account:
 
-- **Lock it down.** A strong password you don't use anywhere else, plus two-step sign-in or a passkey.
+- **Lock it down.** A strong password you don't use anywhere else, plus two-step sign-in or a passkey. Do the same for the email and the cloud folder your AI can read, and keep a passcode on your phone and computer. This does more to protect you than anything else on this list.
 - **Turn off training.** In your AI's privacy or data settings, turn off the option that lets it use your chats to train its models.
 - **Keep it in one place.** Put your claim in one project or folder, and only share it with people you'd hand the paper file to.
-- **Leave out what it doesn't need.** Full Social Security, card and bank account numbers almost never help. Black them out, or keep the last four digits.
+- **Leave out what it doesn't need, if you want to.** Full Social Security, card and bank account numbers almost never help. You can black them out or keep just the last four digits. It's up to you, and it's fine to skip it if it would stop you from getting started.
 - **Want more control?** An AI that runs on your own computer keeps everything off the internet. It takes more setup.
 
 One exception: the shared playbook is public. When you add what worked for you, leave out your name, address, policy numbers and account details.
