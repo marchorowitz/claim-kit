@@ -53,7 +53,7 @@ If you can keep paying without hardship, it's the simplest way to protect your c
 If your home was destroyed or is still unlivable because of the Eaton or Palisades Fire, California gives you more time. Starting **January 1, 2027**, a new law (AB 1847) allows up to **24 months** of forbearance in total, 12 more than the earlier law (AB 238).
 
 - **Who:** homes destroyed or made unlivable by those fires, where the fires caused you financial hardship. When you ask, you confirm the home is still unlivable.
-- **By when:** ask before **January 7, 2029**. If the state of emergency ends sooner, the deadline is 6 months after it ends.
+- **By when:** ask your servicer before **January 7, 2029, or 6 months after the state of emergency declared January 7, 2025 ends, whichever comes first**. Don't count on the 2029 date. This is separate from any deadline to sue your insurer.
 - **Which loans:** most of them, including Fannie Mae, Freddie Mac, FHA, VA and USDA loans. The exception is when the loan's investor rules let the servicer say no. If that's the reason, they have to show you the rule.
 - **Paying it back:** the paused payments normally move to the end of the loan. If you were current, they can't make you pay it all at once. It's a pause, not forgiveness.
 - **Credit:** they can't report the account as late while it's in forbearance.
