@@ -86,6 +86,16 @@ One exception: the shared playbook is public. When you add what worked for you, 
 
 Got a letter that moved your adjuster? A checklist that saved you a week? Add it to the playbook so the next family has it. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Development & Acknowledgments
+
+Claim Kit was conceived, designed and developed by Marc Horowitz, an artist and Eaton Fire survivor, with assistance from OpenAI's ChatGPT and Anthropic's Claude.
+
+Both AI platforms contributed to various stages of the project, including research, information architecture, writing, software development, testing and refinement.
+
+The project grew out of practical methods developed while navigating the aftermath of the January 2025 Eaton Fire in Altadena, California.
+
+Claim Kit is independently developed and maintained. It is not affiliated with or endorsed by OpenAI or Anthropic. Its resources are designed to remain accessible across multiple AI platforms, including ChatGPT, Claude, Gemini and compatible open models.
+
 ## License
 
 Text and templates: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Use them, change them and share them, just keep them open.

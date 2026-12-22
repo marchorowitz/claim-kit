@@ -44,6 +44,16 @@ Since 2024 I've been in OpenAI's Artist Program, testing AI tools before they're
 
 This is the most useful thing I've made.
 
+## How Claim Kit was built
+
+I created Claim Kit using a combination of my own experience navigating the aftermath of the Eaton Fire and the capabilities of OpenAI's ChatGPT and Anthropic's Claude.
+
+Both tools played meaningful roles throughout the process, from research, organization and writing to programming, testing and refinement.
+
+Much of what became Claim Kit grew out of the ways I was already using AI to make sense of an extraordinarily complicated situation. I wanted to take what I had learned and make it available to anyone facing something similar.
+
+Claim Kit is an independent, open-source project. It is not affiliated with or endorsed by OpenAI or Anthropic. It is designed to work across multiple AI platforms so that people can choose the tools that work best for them.
+
 ## Advisors
 
 Claim Kit is getting an informal group of advisors: people who do this work for a living and tell me when I've got something wrong.
