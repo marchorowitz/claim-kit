@@ -66,6 +66,7 @@ For any date that matters, ask your insurer in writing what date it's using and 
 | The bank has my insurance check | [When the bank holds your insurance money](guides/money-help-and-relief.md#when-the-bank-holds-your-insurance-money) | 10 min |
 | I need them to release it on a schedule | [Letter: request a release plan](templates/letters/09-mortgage-release-plan.md) | 5 min |
 | I can't keep up the payments | [Pausing or lowering payments](guides/money-help-and-relief.md#pausing-or-lowering-payments) | 10 min |
+| My home is still unlivable and I need more time on the mortgage | [Up to 24 months under AB 1847](guides/money-help-and-relief.md#ab-1847) | 5 min |
 
 ## Rebuilding and permits {#permits}
 
