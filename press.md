@@ -12,7 +12,7 @@ The name is Claim Kit. The web address is [theclaimkit.com](https://theclaimkit.
 
 <div class="video-embed" data-yt="eLqoaA-fd7g"><button type="button" class="video-play" aria-label="Play the ABC7 story (opens a YouTube player)"><img src="assets/press/abc7-video.jpg" alt="Marc Horowitz interviewed by ABC7 Eyewitness News, with the on-screen text: Your insurer has a claims team. Now you do too." width="1280" height="720" loading="lazy"><span class="video-play-icon" aria-hidden="true"></span></button></div>
 
-Footage belongs to ABC7, shared with permission. [Watch on YouTube](https://youtu.be/eLqoaA-fd7g).
+Footage belongs to ABC7, shared with permission. [Read the story on abc7.com](https://abc7.com/post/eaton-fire-survivor-altadena-creates-free-ai-powered-tool-help-others-navigate-insurance-claims/20186173/), [watch it on abc7.com](https://abc7.com/videoClip/20185259/), or [watch on YouTube](https://youtu.be/eLqoaA-fd7g).
 
 ## The story
 
