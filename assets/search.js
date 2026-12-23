@@ -11,16 +11,19 @@
   function load(prefix){
     if(IDX) return Promise.resolve(IDX);
     if(!loading) loading=fetch(prefix+'assets/search-index.json').then(function(r){return r.json();}).then(function(d){
-      d.forEach(function(e){var m={};toks(e.t).forEach(function(w){m[w]=Math.max(m[w]||0,4);});toks(e.k).forEach(function(w){m[w]=Math.max(m[w]||0,3);});toks(e.p).forEach(function(w){m[w]=Math.max(m[w]||0,1);});e.m=m;});
+      d.forEach(function(e){var m={};toks(e.t).forEach(function(w){m[w]=Math.max(m[w]||0,4);});toks(e.k).forEach(function(w){m[w]=Math.max(m[w]||0,3);});if(!e.g)toks(e.p).forEach(function(w){m[w]=Math.max(m[w]||0,1);});toks(e.h).forEach(function(w){m[w]=Math.max(m[w]||0,3);});e.m=m;});
       IDX=d;return d;});
     return loading;
   }
+  /* The words on the page itself. Used only for words that no title, heading or keyword has, so it fills gaps without reshuffling good answers. */
+  function body(e){ if(!e.bm){e.bm={};(e.b||'').split(' ').forEach(function(x){var p=x.split('~'),w=stem(p[0]);if(w)e.bm[w]=(e.bm[w]||0)+(+p[1]||1);});} return e.bm; }
   function search(q){
     var qt=toks(q); if(!qt.length) return [];
     var strong=qt.filter(function(w){return !GENERIC[w];}); if(strong.length) qt=strong;
     /* a named fire or town picks its page (below); score the rest of the sentence on its own words */
     var named={}; IDX.forEach(function(e){ if(e.n&&qt.some(function(w){return e.n.indexOf(w)>=0;})) e.n.forEach(function(w){named[w]=1;}); });
     var qfull=qt; if(Object.keys(named).length){ named.fire=1; var rest=qt.filter(function(w){return !named[w];}); if(rest.length) qt=rest; }
+    var gap={}; qt.forEach(function(w){ if(!IDX.some(function(e){return !e.g&&(e.m[w]||(SYN[w]&&SYN[w].some(function(x){return e.m[x];})));})) gap[w]=1; });
     var res=[];
     IDX.forEach(function(e){
       var s=0,hit=0;
@@ -28,15 +31,21 @@
         var best=e.m[w]||0;
         if(!best&&SYN[w]) SYN[w].forEach(function(x){if(e.m[x])best=Math.max(best,e.m[x]*0.8);});
         if(!best&&w.length>=4) for(var k in e.m){if(k.indexOf(w)===0||(k.length>=4&&w.indexOf(k)===0)){best=Math.max(best,e.m[k]*0.6);}}
+        if(gap[w]&&e.b){var c=body(e)[w]; if(c) best=Math.max(best,1+0.25*Math.min(c,6));}
         if(best){s+=best;hit++;}
       });
       if(!hit) return;
-      s=s*(hit/qt.length)*(e.s?1.5:1);
+      s=s*(hit/qt.length)*(e.s?1.5:1)*(e.g?0.75:1);
       res.push([s,e]);
     });
     res.sort(function(a,b){return b[0]-a[0];});
     var seen={},out=[];
     res.forEach(function(r){if(out.length<6&&!seen[r[1].u]&&r[0]>=res[0][0]*0.45){seen[r[1].u]=1;out.push(r[1]);}});
+    /* few matches: add sections whose own text uses every word */
+    if(out.length<4){
+      var more=[]; IDX.forEach(function(e){ if(!e.b||seen[e.u]) return; var n=0; if(qt.every(function(w){var c=(body(e)[w]||0)+(e.m[w]?2:0); n+=c; return c;})) more.push([n,e]); });
+      more.sort(function(a,b){return b[0]-a[0];}); more.slice(0,4-out.length).forEach(function(r){seen[r[1].u]=1;out.push(r[1]);});
+    }
     /* a disaster's own page always comes first when the search names it */
     IDX.forEach(function(e){if(e.n&&qfull.some(function(w){return e.n.indexOf(w)>=0;})){out=out.filter(function(o){return o.u!==e.u;});out.unshift(e);out=out.slice(0,6);}});
     /* urgent phrases: what the whole sentence means outranks word matches and a named fire */

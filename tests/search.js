@@ -27,10 +27,17 @@ const CASES=[ // [query, expected first result, optional: must also appear in th
  ["still displaced","guides/06-ale.html"],["hurricane","guides/state-notes/florida.html#hurricane-deductible"],["I rent","guides/if-you-rent.html"],
  ["my adjuster won't call me back","guides/warning-signs.html"],["new adjuster","guides/09-working-with-your-adjuster.html#expect-your-adjuster-to-change"],
  ["EUO","guides/warning-signs.html#euo"],["two-year deadline","two-year-checkup.html"],["january 7","guides/state-notes/california.html#january-7-2027"],
- ["my hygienist disagrees with theirs","guides/10-smoke-water-and-mold.html#two-reports"],["lost my receipts","guides/07-money-and-budget.html#go-digital-in-the-first-week"],
+ ["my hygienist disagrees with theirs","guides/10-smoke-water-and-mold.html#two-reports"],["tolling","guides/11-when-to-get-help.html#deadline-to-sue","words.html#term-tolling-agreement"],["tolling agreement","guides/11-when-to-get-help.html#deadline-to-sue"],["statute of limitations","guides/11-when-to-get-help.html#deadline-to-sue"],
+ ["lost my receipts","guides/07-money-and-budget.html#go-digital-in-the-first-week"],
 ];
+const STOPPED=new Set((src.match(/var STOP=\{\};'([^']+)'/)||['',''])[1].split(' '));
 const NOT=[["they have not denied anything yet",D]]; // a negated phrase must not trigger the urgent answer
 global.__load('').then(()=>{ let bad=0;
   for(const [q,first,also] of CASES){ const r=global.__search(q).map(e=>e.u); const ok=r[0]===first&&(!also||r.slice(0,3).includes(also)); if(!ok){bad++;console.log('FAIL',q,'->',r.slice(0,3).join(' | '));} }
   for(const [q,u] of NOT){ const r=global.__search(q).map(e=>e.u); if(r[0]===u){bad++;console.log('FAIL (negation)',q);} }
+  // Every glossary term must bring up its own entry or a page about it, and every word on the site must find something.
+  let words=0; const all=new Set();
+  idx.forEach(e=>{ if(e.g){ const r=global.__search(e.t); if(!r.length){bad++;console.log('FAIL (glossary term finds nothing)',e.t);} } (e.b||'').split(' ').forEach(x=>{const w=x.split('~')[0]; if(w.length>3&&!/n't$/.test(w)) all.add(w);}); });
+  all.forEach(w=>{ words++; if(!global.__search(w).length&&!STOPPED.has(w)){bad++;console.log('FAIL (word on the site finds nothing)',w);} });
+  console.log('checked '+idx.filter(e=>e.g).length+' glossary terms and '+words+' words');
   console.log(bad?('SOME FAILED: '+bad):('ALL PASS: '+(CASES.length+NOT.length)+' searches')); process.exit(bad?1:0); });

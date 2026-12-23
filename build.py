@@ -643,6 +643,10 @@ def letter_parts(text):
     return "\n".join(pre) + "\n", "\n".join(lines[start:end]).strip() + "\n", "\n".join(lines[end + 1:])
 
 
+def term_id(term):
+    return "term-" + re.sub(r"[^a-z0-9]+", "-", re.sub("<[^>]+>", "", html.unescape(term)).lower()).strip("-")
+
+
 def render(rel_md):
     src_dir = os.path.dirname(rel_md)
     text = open(os.path.join(ROOT, rel_md), encoding="utf-8").read()
@@ -659,6 +663,8 @@ def render(rel_md):
         body = markdown.markdown(text, extensions=EXT)
     body = re.sub(r"<table>", '<div class="table"><table>', body).replace("</table>", "</table></div>")
     body = re.sub(r"<blockquote>\s*(.*?)\s*</blockquote>", split_quotes, body, flags=re.S)
+    if rel_md == "words.md":  # an address for every term, so search can land on the exact one
+        body = re.sub(r"<li><strong>(.*?)</strong>", lambda m: '<li id="%s"><strong>%s</strong>' % (term_id(m.group(1)), m.group(1)), body)
     body = rewrite_links(body, src_dir)
     body = re.sub(r"<table>.*?</table>", label_cells, body, flags=re.S)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body)
@@ -721,6 +727,7 @@ def first_heading(path):
 
 
 SEARCH_EXTRA = {
+    "guides/11-when-to-get-help.html#deadline-to-sue": "tolling agreement tolled pause the deadline statute of limitations suit limitation time limit lawsuit",
     "guides/warning-signs.html": "adjuster won't call me back not responding no answer ignoring emails silent stalling delay insurer isn't responding",
     "guides/06-ale.html#if-your-living-costs-are-about-to-run-out": "rent coverage is ending hotel cut off temporary housing running out stop paying for housing ALE ending",
     "templates/letters/03-contents-inventory-extension.html": "I need more time extension inventory deadline",
@@ -761,7 +768,7 @@ SEARCH_INTENTS = [
 
 
 def build_search_index(built):
-    """A small local index: the mid-claim situations, every section heading, and the letters."""
+    """A local index: the mid-claim situations, every section heading, every glossary term, the letters, and the words on every page."""
     import json, html as _h
     strip = lambda s: _h.unescape(re.sub("<[^>]+>", "", s)).strip()
     idx, seen = [], set()
@@ -796,6 +803,42 @@ def build_search_index(built):
             if t.lower() in skip or u in seen:
                 continue
             idx.append({"t": t, "u": u, "p": title, "k": SEARCH_EXTRA.get(u, "")})
+    by_u = {e["u"]: e for e in idx}
+    # Full text. "h" is the page's own heading when the entry goes by another name; "b" is the words in that section.
+    body_words = lambda s: re.findall(r"[a-z0-9]+(?:'[a-z]+)?", strip(re.sub(r"<(script|style).*?</\1>", " ", re.sub(r"(</[^>]+>|<br ?/?>)", r"\1 ", s), flags=re.S)).lower().replace("\u2019", "'"))
+    def add_text(e, words):
+        n = {}
+        for w in words:
+            if len(w) > 2:
+                n[w] = n.get(w, 0) + 1
+        e["b"] = " ".join(w if c == 1 else "%s~%d" % (w, min(c, 9)) for w, c in sorted(n.items()))
+    for out in sorted(set(built)):
+        rel = out.replace(os.sep, "/")
+        if rel not in by_u or rel == "words.html":  # glossary terms get their own entries below
+            continue
+        art = open(os.path.join(ROOT, out), encoding="utf-8").read().split("<article", 1)[-1].split("</article>", 1)[0]
+        art = re.sub(r'<details class="jump">.*?</details>', "", art, flags=re.S)
+        if "n" in by_u[rel]:
+            add_text(by_u[rel], body_words(art))
+            continue
+        parts = re.split(r'<h[23] id="([^"]+)"[^>]*>(.*?)</h[23]>', art, flags=re.S)
+        texts = {rel: body_words(parts[0].split(">", 1)[-1])}
+        here = rel
+        for hid, htxt, sec in zip(parts[1::3], parts[2::3], parts[3::3]):
+            u = rel + "#" + hid
+            if u in by_u:
+                here = u
+                if strip(htxt) != by_u[u]["t"]:
+                    by_u[u]["h"] = strip(htxt)
+            texts.setdefault(here, []).extend(body_words(sec))
+        for u, w in texts.items():
+            add_text(by_u[u], w)
+    if os.path.exists(os.path.join(ROOT, "words.html")):
+        page = open(os.path.join(ROOT, "words.html"), encoding="utf-8").read()
+        for tid, term, meaning in re.findall(r'<li id="(term-[^"]+)"><strong>(.*?)</strong>(.*?)</li>', page, flags=re.S):
+            meaning = strip(meaning)
+            first = re.match(r".{20,170}?[.?!](?= |$)", meaning)
+            idx.append({"t": strip(term).rstrip("."), "u": "words.html#" + tid, "p": first.group(0) if first else meaning[:150], "g": 1})
     by_u = {e["u"]: e for e in idx}
     for rank, it in enumerate(SEARCH_INTENTS):
         rx, urls, keep = it[0], it[1], (len(it) > 2 and it[2])
