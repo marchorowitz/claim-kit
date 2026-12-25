@@ -450,7 +450,6 @@ html:not(.js) .reading-mode,html:not(.js) .drawer-toggle {display:none;}
 .first-week-button {justify-self:start;margin-top:.43rem;}
 .ck-path:hover .stage-go {text-decoration-thickness:2px;}
 .under-doors {border:0;padding:1.05rem 0 0;gap:.46rem 1.25rem;color:var(--body);}
-.ck-credit {margin-top:1.05rem;}
 /* The remaining sections follow the published guide. */
 #how,.resource-band,.help-band,.stats-section {border-top:1px solid var(--rule);}
 #how,.help-band {background:var(--bg);}
@@ -480,6 +479,7 @@ summary::-webkit-details-marker {display:none;}
 .branch li:last-child {border:0;}
 .branch li::before {content:"";position:absolute;left:-.92rem;top:1.55rem;width:.6rem;border-top:1px solid var(--rule);}
 .branch li>a {flex:1;display:grid;min-width:0;min-height:var(--tap);gap:.1rem;padding:.65rem 0;text-decoration:none;font-weight:530;color:var(--ink);}
+.branch li .time {text-align: start; max-width: none;}
 .branch li>a:hover span:first-child {text-decoration:underline;}
 .branch li:has(:checked) a>span:first-child {text-decoration:line-through;color:var(--muted);}
 .branch .check-hit {width:var(--tap);min-height:var(--tap);}
@@ -528,7 +528,6 @@ html:not(.js) .all-detail,html:not(.js) #copy-email {display:none;}
 .ck-back {margin:.5rem 0 1.2rem;}
 .ck-back span {display:block;color:var(--muted);}
 @media(max-width:42.99rem) {
-  .ck-purpose h1 .last-word {display:block;}
   .fire-buttons {grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;}
   .fire-buttons a {min-width:0;column-gap:.35rem;padding-inline:clamp(.55rem,2.6vw,1rem);line-height:1.3;text-align:left;}
   .fire-buttons a span {flex:none;}
@@ -582,7 +581,7 @@ html:not(.js) .all-detail,html:not(.js) #copy-email {display:none;}
   .stage-panel {display:grid;grid-template-columns:minmax(0,.66fr) minmax(0,1.55fr);gap:0 2.75rem;}
   .stage-panel>.route-title {max-width:12ch;}
   .ck-paths {grid-column:2;}
-  .stage-panel .under-doors,.stage-panel .ck-credit {grid-column:1/-1;}
+  .stage-panel .under-doors {grid-column:1/-1;}
   .ck-path {grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);}
   .ck-path .stage-copy {grid-column:2;grid-row:1;}
   .ck-path .stage-go,.ck-path .first-week-button {grid-column:2;grid-row:2;justify-self:start;}
@@ -613,10 +612,12 @@ html:not(.js) .all-detail,html:not(.js) #copy-email {display:none;}
 .ck-purpose {container-type: inline-size;}
 .ck-purpose h1 {
   max-width: none;
-  font-size: min(var(--title), 15.8cqi);
+  font-size: min(clamp(3.4rem, 5.25vw, 5.1rem), 9.8vw);
+  font-size: min(clamp(3.4rem, 5.25vw, 5.1rem), 11cqi);
+  line-height: 1.06;
+  letter-spacing: -1px;
 }
 .ck-purpose h1 .title-lead, .ck-purpose h1 em {white-space: nowrap;}
-.ck-purpose h1 .last-word {display: block;}
 .ck-intro .stage-panel {
   --inset: clamp(1rem, 3vw, 2.65rem);
   display: block;
@@ -694,6 +695,9 @@ html:not(.js) .all-detail,html:not(.js) #copy-email {display:none;}
 .ck-today .watch {flex: none; width: 1.7rem; height: 1.7rem;}
 .ck-today strong {display: block; color: inherit;}
 .ck-assistance .ck-founder {margin: 0;}
+@media (max-width: 47.999rem) {
+  .ck-assistance .ck-founder {order: -1;}
+}
 .ck-founder .founder-link {display: block; white-space: nowrap;}
 .ck-intro .ck-search-block {
   width: 100%;
@@ -720,7 +724,7 @@ html:not(.js) .all-detail,html:not(.js) #copy-email {display:none;}
   line-height: 1.6;
 }
 .ck-intro .under-doors a[lang] {white-space: nowrap;}
-.ck-intro .ck-credit {margin-top: 1.2rem; color: var(--muted);}
+.ck-purpose .ck-credit {margin-top: .8rem; color: var(--muted); text-wrap: balance;}
 .people .ck-deck {font: inherit; letter-spacing: normal; color: var(--body);}
 .people .ck-deck em {display: inline; font: inherit; color: inherit;}
 @media (max-width: 37.499rem) {
@@ -729,15 +733,13 @@ html:not(.js) .all-detail,html:not(.js) #copy-email {display:none;}
   .fire-buttons a {font-size: clamp(.92rem, 4vw, 1rem);}
 }
 @media (min-width: 37.5rem) {
-  .ck-purpose h1 {font-size: min(clamp(3.4rem, 5.25vw, 5.1rem), 11.5cqi); text-align: center;}
-  .ck-purpose h1 .last-word {display: inline;}
+  .ck-purpose h1, .ck-purpose .ck-credit {text-align: center;}
   .ck-intro .stage-panel {padding-bottom: 1.25rem;}
   .ck-intro .ck-path .first-week-button {width: auto;}
 }
 @media (min-width: 48rem) {
   .ck-intro {grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr); column-gap: 3rem;}
   .ck-intro > :is(.ck-purpose,.stage-panel,.ck-support) {grid-column: 1 / -1;}
-  .ck-intro .ck-assistance {align-self: center;}
   .ck-intro .ck-today {max-width: 24rem;}
   .ck-intro .route-title {text-align: center; margin-bottom: .9rem;}
   .ck-intro .ck-paths {grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem .4rem;}
@@ -757,5 +759,34 @@ html:not(.js) .all-detail,html:not(.js) #copy-email {display:none;}
   .ck-intro {display: block;}
   .ck-purpose {container-type: normal;}
   .ck-purpose h1 {font-size: 2.4rem;}
-  .ck-purpose h1 .last-word {display: inline;}
+}
+
+/* Show all three examples on wide screens, in print and without scripting. */
+.more-examples {display: none;}
+@media screen and (max-width: 43.999rem) {
+  .more-examples {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: var(--tap);
+    padding: .75rem 1rem;
+    color: var(--link);
+    background: var(--quiet);
+    border-block: 1px solid var(--rule);
+    font: 600 1rem/1.4 var(--sans);
+    text-align: start;
+    gap: 1rem;
+  }
+  .more-examples:is(:hover,:active) {background: var(--row-over);}
+  .more-examples::after {
+    content: "";
+    flex: none;
+    width: .55rem;
+    height: .55rem;
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-.12rem) rotate(45deg);
+  }
+  .more-examples[aria-expanded="true"]::after {transform: translateY(.12rem) rotate(225deg);}
+  .more-examples:not([hidden])[aria-expanded="false"] ~ .example-card {display: none;}
 }

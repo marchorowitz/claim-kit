@@ -92,6 +92,15 @@
   });
   window.addEventListener('pagehide',()=>{if(reading)stop();});
 
+  const examples = document.querySelector('.more-examples');
+  if (examples) {
+    examples.addEventListener('click', () => {
+      const expanded = examples.getAttribute('aria-expanded') === 'true';
+      examples.setAttribute('aria-expanded', String(!expanded));
+    });
+    examples.hidden = false;
+  }
+
   const jump = document.querySelector('.week-rail .jump');
   if (jump) {
     const wide = matchMedia('(min-width:43rem)');
