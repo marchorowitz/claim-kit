@@ -300,13 +300,11 @@ html:not(.js) .drawer-toggle,html:not(.js) .theme-toggle { display: none }
 .band { background: var(--quiet) }
 .section-space { padding-block: clamp(2.65rem,6vw,6rem) }
 .section-intro { display: grid; gap: .62rem; margin-bottom: clamp(1.45rem,3.4vw,3.2rem); min-width: 0 }
-.section-intro>.eyebrow { order: 2 }
-.section-intro>h2 { order: 0; max-width: 22ch }
-.section-intro>p:last-child:not(.eyebrow) { order: 1; max-width: 59ch; font-size: 1.065rem }
+.section-intro>p:last-child:not(.eyebrow) { max-width: 59ch; font-size: 1.065rem }
 .example-grid,.help-grid,.stats,.resources { display: grid; gap: 1.75rem }
+.example-grid { grid-template-columns: minmax(0,1fr) }
 .example-card { min-width: 0; display: flex; flex-direction: column }
-.example-card h3 { order: 0 }
-.example-card>.sub { order: 1; margin-top: .3rem }
+.example-card>.sub { margin-bottom: .3rem }
 .example-card>p:last-child { order: 2; margin-top: .45rem }
 .example { order: 3; margin-top: 1rem; padding: 1.05rem; font-size: .96rem; background: var(--surface); color: var(--body); line-height: 1.54 }
 .tag { font-size: .9rem; color: var(--muted); display: inline-block; padding-bottom: .35rem }
@@ -317,7 +315,15 @@ html:not(.js) .drawer-toggle,html:not(.js) .theme-toggle { display: none }
 .bubble+.bubble { margin-top: .5rem }
 .bubble b { display: block; font-size: .88rem; color: var(--muted) }
 .letter { font: 1rem/1.58 var(--serif) }
-.letter span { font-style: italic }
+.letter .blank {
+  padding: .04em .25em;
+  background: var(--tint);
+  color: var(--ink);
+  font-style: italic;
+  border-bottom: 1px solid currentColor;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
 .btn { display: inline-flex; align-items: center; min-height: 2.9rem; padding: .53rem 1.05rem; border-radius: .22rem; background: var(--btn); color: var(--btn-ink); font-size: 1rem; font-weight: 620; text-decoration: none }
 .btn:hover { text-decoration: underline }
 .example-grid+p { margin-top: 1.45rem }
@@ -339,8 +345,6 @@ html:not(.js) .drawer-toggle,html:not(.js) .theme-toggle { display: none }
 .phase li:has(:checked)>a>span:first-child { color: var(--muted); text-decoration: line-through }
 .time { color: var(--muted); font-size: .91rem; font-weight: 400 }
 .resources article { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: .7rem }
-.resources h2 { order: 0; max-width: 18ch }
-.resources .eyebrow { order: 1 }
 .resources p:not(.eyebrow) { order: 2 }
 .resources a,.resources figure { order: 3 }
 .resources figure { order: 4; margin: .35rem 0 0; width: 100%; max-width: 30rem }
@@ -366,6 +370,17 @@ figcaption { margin-top: .5rem }
   .door .go { text-align: right }
   .stats { gap: 1rem }
 }
+.example td .keep { white-space: nowrap }
+@media (max-width: 360px) {
+  .example-card:first-child .example { padding-inline: .5rem }
+  .example :is(th,td):first-child { padding-left: 0 }
+  .example :is(th,td):last-child { padding-right: 0 }
+}
+@media (min-width: 1100px) {
+  .example-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(.9rem,2.8vw,2.45rem) }
+  .example-card { display: grid; grid-template-rows: subgrid; grid-row: span 4; gap: 0 }
+  .example { align-self: stretch }
+}
 @media (min-width:44rem) {
   .local-fire strong { flex-basis: auto }
   .phase { display: grid; grid-template-columns: minmax(0,.72fr) minmax(0,1.5fr); gap: clamp(1.75rem,4.5vw,4rem); padding-block: 1.75rem }
@@ -373,9 +388,6 @@ figcaption { margin-top: .5rem }
   .phase li>a { display: flex; align-items: baseline; justify-content: space-between; gap: .9rem }
   .time { text-align: right; max-width: 33%; flex-shrink: 0 }
   .help-grid,.resources,.stats { grid-template-columns: repeat(2,minmax(0,1fr)) }
-  .example-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(.9rem,2.8vw,2.45rem) }
-  .example-card { display: grid; grid-template-rows: subgrid; grid-row: span 4; gap: 0 }
-  .example { align-self: stretch }
 }
 @media (min-width:57rem) {
   .mast-row { min-height: 4.65rem; flex-wrap: nowrap }
@@ -419,7 +431,7 @@ body { font: 400 1.0625rem/1.6 var(--sans); }
 h1,h2,h3 {font-weight:400;font-synthesis:none;}
 h2 {font-size:clamp(2rem,3.45vw,3.52rem);line-height:1.08;letter-spacing:-.045em;}
 h3 {letter-spacing:-.033em;}
-em,i,cite,.letter span {font-style:normal;}
+em,i,cite {font-style:normal;}
 .brand,.stage-k,.branch-label,.eyebrow,.sub,.tag {font-style:normal;}
 .sr,.skip {position:absolute;}
 /* Separate reader utilities and navigation, as in the reference. Both open in the flow. */
