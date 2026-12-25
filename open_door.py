@@ -27,8 +27,13 @@ def versioned(relative):
     data = (ROOT / relative).read_bytes()
     return relative + "?v=" + hashlib.sha256(data).hexdigest()[:8]
 
-def icon_links(prefix=""):
+# Opt in only the pages selected for review. Other pages keep their original assets.
+FOREST_PAGES = {"index.html", "first-week.html", "mid-claim.html", "roadmap.html"}
+
+def icon_links(prefix="", forest=False):
     def item(rel, name, attributes=""):
+        if forest:
+            name = "assets/forest/" + posixpath.basename(name)
         return '<link rel="%s"%s href="%s%s">' % (rel, attributes, prefix, versioned(name))
     lines = [item("icon", "favicon.ico", ' type="image/x-icon" sizes="16x16 32x32 48x48"')]
     # Give the native optical drawings exact sizes, so the browser selects them for small slots.
@@ -40,6 +45,18 @@ def icon_links(prefix=""):
               item("apple-touch-icon", "apple-touch-icon-dark.png", ' sizes="180x180" media="(prefers-color-scheme: dark)"'),
               item("manifest", "site.webmanifest")]
     return "\n".join(lines)
+
+def review_head(page, path, prefix=""):
+    if path not in FOREST_PAGES:
+        return page
+    # Limit media replacements to head metadata. Leave article and download links intact.
+    head, body = page.split("</head>", 1)
+    for name in ("home-sky-wide.png", "first-week-sky-wide.png", "og-3.png", "press/claim-kit-logo.png"):
+        head = head.replace(SITE + "assets/" + name, SITE + "assets/forest/" + name)
+    head += '\n<meta name="theme-color" media="(prefers-color-scheme: light)" content="#1F4A36">\n'
+    head += '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1F18">\n'
+    head += stylesheet(prefix, "forest/open-door.css", media="screen") + "\n"
+    return head + "</head>" + body
 
 def home_roadmap(phases):
     rows = []
@@ -139,8 +156,9 @@ def article_main(main, kind):
     return re.sub(r'<article>(.*?)</article>', reshape, main, count=1, flags=re.S)
 
 
-def stylesheet(prefix,name):
-    return '<link rel="stylesheet" href="'+prefix+versioned('assets/'+name)+'">'
+def stylesheet(prefix, name, media=""):
+    attr = f' media="{media}"' if media else ''
+    return f'<link rel="stylesheet"{attr} href="{prefix}{versioned("assets/" + name)}">'
 
 def script(prefix,name, defer=True):
     return '<script '+('defer ' if defer else '')+'src="'+prefix+versioned('assets/'+name)+'"></script>'
@@ -148,8 +166,10 @@ def script(prefix,name, defer=True):
 def write_home(phases):
     s=(ROOT/'site/home.html').read_text()
     index=(ROOT/'assets/search-index.json').read_text().replace('</','<\\/')
-    return (s.replace('{{ROADMAP}}',home_roadmap(phases)).replace('{{SEARCH_INDEX}}',index)
-            .replace('{{HEADER}}',header('index.html')).replace('{{ICON_LINKS}}',icon_links()))
+    icons = icon_links(forest='index.html' in FOREST_PAGES)
+    page = (s.replace('{{ROADMAP}}', home_roadmap(phases)).replace('{{SEARCH_INDEX}}', index)
+             .replace('{{HEADER}}', header('index.html')).replace('{{ICON_LINKS}}', icons))
+    return review_head(page, 'index.html')
 
 def style_page(page):
     if 'name="open-door-build"' in page:
@@ -197,7 +217,7 @@ def style_page(page):
     page=re.sub(r'<a class="skip" href="[^"]*#main">', '<a class="skip" href="#main">',page,count=1)
     page=page.replace('<body>', '<body class="'+('publication-page' if kind == 'first-week' else 'sample-page')+'">',1)
     page=re.sub(r'</main>\s*<footer><div class="wrap">','</main><footer class="site-foot"><div class="wrap foot-row">',page,count=1)
-    head='<meta name="open-door-build" content="1"><meta name="color-scheme" content="light dark">'+script(prefix,'open-door-boot.js',False)+icon_links(prefix)
+    head='<meta name="open-door-build" content="1"><meta name="color-scheme" content="light dark">'+script(prefix,'open-door-boot.js',False)+icon_links(prefix, path in FOREST_PAGES)
     head+=stylesheet(prefix,'open-door.css')
     if kind != 'first-week':
         head += stylesheet(prefix, 'article.css')
@@ -208,4 +228,5 @@ def style_page(page):
             head += stylesheet(prefix, 'planning.css')
     head+=stylesheet(prefix,'open-door-controls.css')
     page=page.replace('</head>',head+'</head>',1)
+    page = review_head(page, path, prefix)
     return page.replace('</body>','<div id="runtime-message" class="sr" role="status" aria-live="polite"></div>'+script(prefix,'open-door-reader.js')+script(prefix,'balance-headings.js')+'</body>',1)

@@ -17,6 +17,11 @@
     root.dataset.theme=colorSetting==='device'?(device.matches?'dark':'light'):colorSetting;
     root.dataset.text=['large','largest'].includes(prefs.size)?prefs.size:'normal';
     root.dataset.contrast=prefs.contrast?'yes':'no';
+    const themeColors=all('meta[name="theme-color"]');
+    if(themeColors.length && mast){
+      const color=getComputedStyle(mast).backgroundColor;
+      for(const tag of themeColors)tag.content=color;
+    }
     for(const b of all('[data-color-choice]'))b.setAttribute('aria-pressed',String(b.dataset.colorChoice===colorSetting));
     byId('contrast').setAttribute('aria-pressed',String(Boolean(prefs.contrast)));
     all('[data-size]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.size===root.dataset.text)));

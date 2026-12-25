@@ -1,0 +1,173 @@
+/* Color overrides for the four-page design review. Keep print and forced colors independent. */
+:root {
+  --bg: #F5EFE0;
+  --surface: #FBF7EC;
+  --ink: #17233F;
+  --body: #252C3C;
+  --muted: #4C5648;
+  --link: #17233F;
+  --accent: #7A1F2E;
+  --tint: #E4E0CC;
+  --quiet: #ECE5D2;
+  --line: #ADA98F;
+  --rule: #75806B;
+  --field-line: #75806B;
+  --btn: #17233F;
+  --btn-ink: #FBF7EC;
+  --focus: #17233F;
+  --routing: #E4E0CC;
+  --road: #E4E0CC;
+  --band: #ECE5D2;
+  --hero: #F5EFE0;
+  --panel: #1F4A36;
+  --panel-ink: #FBF7EC;
+  --punch: #FBF7EC;
+  --tab: #7A1F2E;
+  --panel-rule: #75806B;
+  --mast: #1F4A36;
+  --mast-ink: #F5EFE0;
+  --stamp: #E6D3A0;
+}
+:root[data-theme=dark] {
+  --bg: #0F1F18;
+  --surface: #172B22;
+  --ink: #F3ECDA;
+  --body: #E3DDCB;
+  --muted: #BCC7B4;
+  --link: #E8DCB4;
+  --accent: #E6D3A0;
+  --tint: #1F3D2D;
+  --quiet: #152820;
+  --line: #476353;
+  --rule: #7C9684;
+  --field-line: #7C9684;
+  --btn: #F1E7CB;
+  --btn-ink: #12241B;
+  --focus: #F3ECDA;
+  --routing: #1F3D2D;
+  --road: #1F3D2D;
+  --band: #152820;
+  --hero: #0F1F18;
+  --panel: #F1E7CB;
+  --panel-ink: #12241B;
+  --punch: #12241B;
+  --tab: #8E2D3C;
+  --panel-rule: #7C9684;
+  --mast: #0F1F18;
+  --mast-ink: #F3ECDA;
+  --stamp: #F3ECDA;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --bg: #0F1F18;
+    --surface: #172B22;
+    --ink: #F3ECDA;
+    --body: #E3DDCB;
+    --muted: #BCC7B4;
+    --link: #E8DCB4;
+    --accent: #E6D3A0;
+    --tint: #1F3D2D;
+    --quiet: #152820;
+    --line: #476353;
+    --rule: #7C9684;
+    --field-line: #7C9684;
+    --btn: #F1E7CB;
+    --btn-ink: #12241B;
+    --focus: #F3ECDA;
+    --routing: #1F3D2D;
+    --road: #1F3D2D;
+    --band: #152820;
+    --hero: #0F1F18;
+    --panel: #F1E7CB;
+    --panel-ink: #12241B;
+    --punch: #12241B;
+    --tab: #8E2D3C;
+    --panel-rule: #7C9684;
+    --mast: #0F1F18;
+    --mast-ink: #F3ECDA;
+    --stamp: #F3ECDA;
+  }
+}
+:root[data-contrast=yes][data-theme=light] {
+  --bg: #FFFBF0;
+  --surface: #FFFDF7;
+  --ink: #0C162D;
+  --body: #111929;
+  --muted: #253428;
+  --link: #0C162D;
+  --accent: #641526;
+  --tint: #F1EEDC;
+  --quiet: #F6F1E2;
+  --line: #697462;
+  --rule: #465440;
+  --field-line: #465440;
+  --btn: #0C162D;
+  --btn-ink: #FFFDF7;
+  --focus: #0C162D;
+  --routing: #F1EEDC;
+  --road: #F1EEDC;
+  --band: #F6F1E2;
+  --hero: #FFFBF0;
+  --panel: #153624;
+  --panel-ink: #FFFDF7;
+  --punch: #FFFDF7;
+  --tab: #7A1F2E;
+  --panel-rule: #465440;
+  --mast: #153624;
+  --mast-ink: #FFFDF7;
+  --stamp: #F7E8B8;
+}
+:root[data-contrast=yes][data-theme=dark] {
+  --bg: #07120D;
+  --surface: #0C1C14;
+  --ink: #FFFCF1;
+  --body: #FFFCF1;
+  --muted: #E0EBD6;
+  --link: #F8EAC2;
+  --accent: #FAEBBA;
+  --tint: #112B1C;
+  --quiet: #0E1F15;
+  --line: #A8BBA5;
+  --rule: #C8D7BE;
+  --field-line: #C8D7BE;
+  --btn: #FFFCF1;
+  --btn-ink: #07120D;
+  --focus: #FFFCF1;
+  --routing: #112B1C;
+  --road: #112B1C;
+  --band: #0E1F15;
+  --hero: #07120D;
+  --panel: #FFFCF1;
+  --panel-ink: #07120D;
+  --punch: #07120D;
+  --tab: #BE5360;
+  --panel-rule: #C8D7BE;
+  --mast: #07120D;
+  --mast-ink: #FFFCF1;
+  --stamp: #FFFCF1;
+}
+
+:root, :root[data-theme], :root:not([data-theme]) {
+  --action-fill: var(--btn);
+  --action-ink: var(--btn-ink);
+  --action-over: color-mix(in srgb, var(--btn), var(--bg) 12%);
+  --action-soft: var(--quiet);
+  --action-soft-ink: var(--link);
+  --action-soft-over: color-mix(in srgb, var(--quiet), var(--link) 10%);
+  --row-over: color-mix(in srgb, var(--quiet), var(--ink) 7%);
+  --route-over: color-mix(in srgb, var(--routing), var(--ink) 8%);
+}
+.ck-mast {
+  --bg: var(--mast);
+  --ink: var(--mast-ink);
+  --body: var(--mast-ink);
+  --link: var(--mast-ink);
+  --focus: var(--mast-ink);
+  --line: color-mix(in srgb, var(--mast), var(--mast-ink) 32%);
+  --rule: color-mix(in srgb, var(--mast), var(--mast-ink) 70%);
+  --row-over: color-mix(in srgb, var(--mast), var(--mast-ink) 12%);
+  --action-fill: var(--mast-ink);
+  --action-ink: var(--mast);
+  --action-over: color-mix(in srgb, var(--mast-ink), var(--mast) 12%);
+}
+.ck-mast .brand .home-file {color: var(--stamp);}
