@@ -121,7 +121,12 @@
   .sample-page .side-title {border-block:1px solid var(--rule);}
   .sample-page .guide-copy {padding-inline: .65rem;}
   .sample-page .sample-hero {border:1px solid var(--line);border-top-color:var(--rule);}
-  .sample-page .letter-hero {grid-template-columns:minmax(0,1.22fr) minmax(0,.8fr);gap:clamp(1.9rem,5vw,5rem);align-items:center;}
+  /* Titles sit in the reading column, so size them to it: one line wherever the words fit. */
+  .sample-page .article-title {font-size: clamp(2.5rem, 3.6vw, 3rem);}
+  .sample-page .guide-hero .article-title {max-width: none; text-wrap: balance;}
+  .sample-page .letter-hero {grid-template-columns: minmax(0,1fr); gap: .7rem;}
+  .sample-page .letter-hero .article-title {max-width: none; text-wrap: balance;}
+  .sample-page .letter-hero > :not(.article-title) {max-width: 68ch;}
   .sample-page .letter-work {grid-template-columns:minmax(12rem,.68fr) minmax(0,2.03fr);gap:clamp(2rem,4.8vw,4.8rem);padding-top:clamp(1.9rem,4vw,3.5rem);}
   .sample-page .letter-tools {position:sticky;top:1rem;}
 }

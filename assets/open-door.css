@@ -862,3 +862,6 @@ html:not(.js) .all-detail,html:not(.js) #copy-email {display:none;}
   .more-examples[aria-expanded="true"]::after {transform: translateY(.12rem) rotate(225deg);}
   .more-examples:not([hidden])[aria-expanded="false"] ~ .example-card {display: none;}
 }
+
+/* First Week title stays on one line beside its intro on wide screens. */
+@media (min-width: 52rem) { .week-hero h1 {font-size: clamp(3.4rem, 5.6vw, 4.5rem);} }
