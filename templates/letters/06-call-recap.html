@@ -23,7 +23,7 @@
 <link rel="icon" type="image/png" sizes="16x16" media="(prefers-color-scheme: dark)" href="../../assets/favicon-16-dark.png?v=d7a52681">
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png?v=6643741d">
 <link rel="apple-touch-icon" sizes="180x180" media="(prefers-color-scheme: dark)" href="../../apple-touch-icon-dark.png?v=b39c2c7d">
-<link rel="manifest" href="../../site.webmanifest?v=92668290"><link rel="stylesheet" href="../../assets/open-door.css?v=8881324a"><link rel="stylesheet" href="../../assets/article.css?v=cf82264a"><link rel="stylesheet" href="../../assets/open-door-controls.css?v=a6a22f6c"></head>
+<link rel="manifest" href="../../site.webmanifest?v=92668290"><link rel="stylesheet" href="../../assets/open-door.css?v=3887a6fa"><link rel="stylesheet" href="../../assets/article.css?v=233c566f"><link rel="stylesheet" href="../../assets/open-door-controls.css?v=552d1d36"></head>
 <body class="sample-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast ck-mast" data-reading="closed" data-menu="closed"><div class="wrap brand-row"><a class="brand" href="../../index.html" aria-label="Claim Kit"><svg class="home-file" viewBox="4 7 24 19" width="36" height="28.5" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M6 7H11.68L16 10H26.25Q28 10 28 11.75V24Q28 26 26 26H6Q4 26 4 24V9Q4 7 6 7Z M16 12L23 17.5V24H9V17.5Z"/></svg><span class="wordmark">Claim Kit</span></a><button id="nav-toggle" class="nav-toggle drawer-toggle" type="button" aria-controls="menu-drawer" aria-expanded="false">Menu</button><div id="menu-drawer" class="menu-drawer"><nav class="site-nav" id="site-nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../roadmap.html">Roadmap</a><a href="../../guides/index.html">Guides</a><a href="../../tools.html" aria-current="page">Tools</a><a href="../../set-up-your-ai.html">Set up your AI</a><a href="../../about.html">About</a><a href="../../about.html#contact">Contact</a><a href="https://www.instagram.com/theclaimkit/" target="_blank" rel="noopener">Instagram</a></nav><button id="reading-toggle" class="reading-toggle drawer-toggle" type="button" aria-controls="access-items" aria-expanded="false">Display options</button><div class="access-items" id="access-items" role="group" aria-label="Reading options">
@@ -150,26 +150,6 @@ document.querySelectorAll('article .say').forEach(function(q){
   });
   q.append(b);
 });
-if(/first-week\.html$/.test(location.pathname)){(function(){
-  var made=[];
-  document.querySelectorAll('article ol > li').forEach(function(li){
-    var box=(li.firstElementChild&&li.firstElementChild.tagName==='P'&&li.firstElementChild.querySelector('strong'))?li.firstElementChild:li;
-    var s=box.querySelector(':scope > strong'); if(!s) return;
-    var rest=[], n=s.nextSibling;
-    while(n&&((n.nodeType===3&&!n.textContent.trim())||(n.nodeType===1&&n.tagName==='EM'))) n=n.nextSibling;
-    while(n){rest.push(n); n=n.nextSibling;}
-    if(box!==li){var m=box.nextSibling; while(m){rest.push(m); m=m.nextSibling;}}
-    var len=rest.reduce(function(a,x){return a+(x.textContent||'').trim().length},0);
-    if(len<90) return;
-    var d=document.createElement('details'); d.className='fw-more'; var sm=document.createElement('summary'); sm.textContent='How, and why it matters'; d.appendChild(sm);
-    var inner=document.createElement('div'); rest.forEach(function(x){inner.appendChild(x)}); d.appendChild(inner); li.appendChild(d); made.push(d);
-  });
-  if(!made.length) return;
-  var b=document.createElement('button'); b.type='button'; b.className='fw-all'; b.textContent='Show all the detail'; b.setAttribute('aria-pressed','false');
-  b.addEventListener('click',function(){var open=b.getAttribute('aria-pressed')!=='true'; made.forEach(function(d){d.open=open}); b.setAttribute('aria-pressed',open?'true':'false'); b.textContent=open?'Hide the detail':'Show all the detail';});
-  var h=document.querySelector('article h2'); if(h) h.parentNode.insertBefore(b,h);
-  if(location.hash){var t=document.getElementById(location.hash.slice(1)); if(t){var dd=t.closest('details'); if(dd) dd.open=true;}}
-})();}
 var all=document.getElementById('copy-all');
 if(all){all.addEventListener('click',function(){
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;
@@ -182,5 +162,5 @@ if(all){all.addEventListener('click',function(){
 <script src="../../assets/back.js?v=4a200bf7"></script>
 <script src="../../assets/track.js?v=b4ceb964"></script>
 <script data-goatcounter="https://claimkit.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<div id="runtime-message" class="sr" role="status" aria-live="polite"></div><script defer src="../../assets/open-door-reader.js?v=2ab081f6"></script><script defer src="../../assets/balance-headings.js?v=5bff1435"></script></body>
+<div id="runtime-message" class="sr" role="status" aria-live="polite"></div><script defer src="../../assets/open-door-reader.js?v=70e5932b"></script><script defer src="../../assets/balance-headings.js?v=5bff1435"></script></body>
 </html>
