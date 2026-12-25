@@ -240,3 +240,9 @@ main[tabindex="-1"]:focus, .quiz .result[tabindex="-1"]:focus, [tabindex="-1"]:i
 }
 /* Room between the end-of-section note and the back button under it. */
 body .ck-back.main > .ck-back-note, body .ck-back-note {margin-bottom: 1.15rem;}
+/* Phones: breathing room between a section heading and the paragraph under it. */
+@media (max-width: 51.99rem) {
+  .section-intro > h2 + p {margin-top: 1rem;}
+}
+/* Space above an embedded video that follows a paragraph. */
+main p + div:has(> iframe), main p + .video-embed {margin-top: 1.6rem !important;}
