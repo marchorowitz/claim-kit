@@ -35,7 +35,6 @@
 }
 .ck-back.main > span {margin: .85rem 0 .55rem;}
 .sample-page :is(.copy-all,.copy,.copy-email,.quiz-copy,.ck-query) {border-radius: 0;}
-.foot-row a {display: inline-flex; align-items: center; min-height: 44px; max-width: 100%;}
 
 /* The mid-claim finder uses the same search field and wrapped example as Home. */
 html:not(.js) .ck-search {display: none;}
