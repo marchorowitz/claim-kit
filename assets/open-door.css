@@ -377,9 +377,10 @@ figcaption { margin-top: .5rem }
   .example :is(th,td):last-child { padding-right: 0 }
 }
 @media (min-width: 1100px) {
-  .example-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(.9rem,2.8vw,2.45rem) }
+  .example-grid { grid-template-columns: minmax(21rem,1fr) repeat(2,minmax(0,1fr)); gap: clamp(.9rem,2.8vw,2.45rem) }
   .example-card { display: grid; grid-template-rows: subgrid; grid-row: span 4; gap: 0 }
   .example { align-self: stretch }
+  .example th:is(:first-child,:last-child) { width: 1%; white-space: nowrap }
 }
 @media (min-width:44rem) {
   .local-fire strong { flex-basis: auto }
