@@ -236,5 +236,5 @@ main[tabindex="-1"]:focus, .quiz .result[tabindex="-1"]:focus, [tabindex="-1"]:i
 }
 /* Phone tap targets for the stand-alone links in the home help sections. */
 @media (max-width: 42.99rem) {
-  :is(.help-grid, .resources) article > a {display: inline-flex; align-items: center; min-height: var(--tap);}
+  :is(.help-grid, .resources, .stats) article > a {display: inline-flex; align-items: center; min-height: var(--tap);}
 }
