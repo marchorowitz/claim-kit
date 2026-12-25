@@ -83,7 +83,7 @@ html:not(.js) .ck-search {display: none;}
     content: attr(data-label); display: block; color: var(--ink); font-size: .96rem;
     font-weight: 650; line-height: 1.4; margin-bottom: .25rem;
   }
-  .reading-body .table:not(.situation-list) td[data-label="To read"]:last-child::before {display: inline-block; margin: 0 .5rem 0 0;}
+  .reading-body .table:not(.situation-list):has(th:not(:empty)) td[data-label="To read"]:last-child::before {display: inline-block; margin: 0 .5rem 0 0;}
 
   /* Mid-claim keeps the semantic table headers, with one block per situation. */
   .reading-body .situation-list tbody tr {

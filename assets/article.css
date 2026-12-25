@@ -10,7 +10,7 @@
 .sample-page article, .sample-page .copy-area {min-width: 0;}
 .sample-page .article-title {
   font: 400 clamp(2.65rem, 5.1vw, 4.95rem)/1.025 var(--serif);
-  letter-spacing: -.052em;
+  letter-spacing: -1px;
   color: var(--ink);
   text-wrap: pretty;
   margin: 0;
@@ -40,25 +40,18 @@
 .sample-page .copy-area {max-width: var(--read); margin-inline: auto;}
 .sample-page .guide-copy {padding: clamp(1.55rem,3.2vw,2.8rem) 0 0;}
 .sample-page .guide-copy p, .sample-page .letter-content p {overflow-wrap: break-word;}
-.sample-page .guide-copy p + p, .sample-page .sample-section p + p {margin-top: 1rem;}
-.sample-page .guide-opening>p:first-child {font-size: clamp(1.12rem,1.5vw,1.26rem); line-height: 1.55; letter-spacing: -.009em;}
-.sample-page .guide-opening>p:last-child {margin-top: 1.2rem;}
+.sample-page .guide-copy p + p {margin-top: 1rem;}
 .sample-page .guide-copy strong, .sample-page .letter-content strong {font-weight: 650; color: var(--ink);}
 .sample-page .jump {border: 1px solid var(--line); border-block-color: var(--rule); background: var(--routing); padding-inline: 1.15rem; margin: 1.65rem 0 2.1rem;}
 .sample-page .jump summary {justify-content: space-between; min-height: var(--tap); padding: .7rem 0; font-size: 1rem; font-weight: 600;}
 .sample-page .jump ul {margin: 0 0 .85rem; padding-inline-start: .2rem;}
 .sample-page .jump li {padding-inline-start: 1rem;}
 .sample-page .jump li a {min-height: var(--tap); line-height: 1.4; padding-block: .38rem;}
-.sample-page .sample-section {border-top: 1px solid var(--rule); padding: clamp(1.45rem,3.4vw,2.75rem) 0 0; margin-top: clamp(2.1rem,4.4vw,3.8rem);}
-.sample-page .jump+.sample-section {margin-top: 0; border-top: 0; padding-top: 0;}
-.sample-page .sample-section h2 {font: 400 clamp(2rem,3.35vw,3.1rem)/1.07 var(--serif); letter-spacing: -.044em; margin: 0 0 1.05rem; text-wrap: pretty; scroll-margin-top: 1.8rem;}
-.sample-page .sample-section h3 {font: 400 clamp(1.52rem,2.2vw,2.05rem)/1.15 var(--serif); letter-spacing: -.031em; color: var(--ink); margin: 1.75rem 0 .75rem; scroll-margin-top: 1.5rem;}
-.sample-page .sample-section ul, .sample-page .sample-section ol, .sample-page #letter ol {margin: 1rem 0; padding-inline-start: 1.7rem;}
-.sample-page .sample-section li, .sample-page #letter li {padding-inline-start: .23rem;}
-.sample-page .sample-section li+li, .sample-page #letter li+li {margin-top: .78rem;}
-.sample-page .sample-section li::marker, .sample-page #letter li::marker {color: var(--accent); font-weight: 650; font-variant-numeric: tabular-nums;}
-.sample-page .sample-section li>ul {border-inline-start: 1px solid var(--line); padding-inline-start: 1.5rem;}
-.sample-page .sample-section a, .sample-page .letter-content a, .sample-page .page-end a {overflow-wrap: anywhere;}
+.sample-page #letter ol {margin: 1rem 0; padding-inline-start: 1.7rem;}
+.sample-page #letter li {padding-inline-start: .23rem;}
+.sample-page #letter li+li {margin-top: .78rem;}
+.sample-page #letter li::marker {color: var(--accent); font-weight: 650; font-variant-numeric: tabular-nums;}
+.sample-page .letter-content a, .sample-page .page-end a {overflow-wrap: anywhere;}
 .sample-page .table {margin: 1.45rem 0; overflow: visible; width: 100%;}
 .sample-page .table table {width: 100%; border-collapse: collapse; font: inherit; font-size: 1rem; line-height: 1.48;}
 .sample-page .table th, .sample-page .table td {padding: .75rem .9rem; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top;}
@@ -71,14 +64,14 @@
 .sample-page .prompt p {font: 400 1.0625rem/1.57 var(--sans); color: var(--body);}
 .sample-page .prompt button {margin-top: 1.1rem;}
 .sample-page .copy-all, .sample-page .copy, .sample-page .copy-email {
-  min-height: var(--tap); padding: .64rem 1rem; border: 1px solid var(--field-line); border-radius: .27rem;
+  min-height: var(--tap); padding: .64rem 1rem; border: 1px solid var(--field-line); border-radius: 0;
   background: var(--surface); color: var(--link); font: 600 1rem/1.4 var(--sans); text-align: center; cursor: pointer;
 }
 .sample-page .copy-all:hover, .sample-page .copy:hover, .sample-page .copy-email:hover {text-decoration:underline; text-underline-offset: .2em;}
 .sample-page .copy-email {margin-inline: .5rem; min-height: 2.25rem; padding: .27rem .62rem; font-size: .93rem;}
-.sample-page .quiz-copy {width: 100%; padding: .8rem; border: 1px solid var(--field-line); border-radius: .2rem; background: var(--surface); color: var(--body); font: 1rem/1.48 var(--sans); resize: vertical;}
-.sample-page .letter-hero {display: grid; gap: 1.15rem;}
-.sample-page .letter-hero .article-title {max-width: 23ch;}
+.sample-page .quiz-copy {width: 100%; padding: .8rem; border: 1px solid var(--field-line); border-radius: 0; background: var(--surface); color: var(--body); font: 1rem/1.48 var(--sans); resize: vertical;}
+.sample-page .letter-hero {display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.15rem;}
+.sample-page .letter-hero .article-title {max-width: 23ch; overflow-wrap: anywhere;}
 .sample-page .letter-hero>p {max-width: 52ch; font-size: clamp(1.12rem,1.5vw,1.28rem); line-height: 1.52; color: var(--body);}
 .sample-page .letter-work {display: grid; gap: 2rem; align-items: start; padding-top: 1.9rem;}
 .sample-page .letter-tools {position: relative; border-top: 1px solid var(--rule); padding-top: .85rem; display: grid; grid-template-columns: minmax(0,1fr); gap: .55rem;}
@@ -98,7 +91,7 @@
 .sample-page .pager .next {display: grid; gap: .22rem; padding: 1rem 1.16rem; border: 1px solid var(--line); background: var(--routing); text-decoration: none;}
 .sample-page .pager .next span,.sample-page .pager .next em {font: 400 .97rem/1.45 var(--sans); color: var(--muted);}
 .sample-page .pager .next strong {font: 400 clamp(1.45rem,2vw,1.8rem)/1.13 var(--serif); color: var(--ink); letter-spacing: -.025em;}
-.sample-page .pager .next:hover strong {text-decoration: underline;}
+.sample-page .pager .next:is(:hover,:active) strong {text-decoration: none;}
 .sample-page .pager .prev {display: inline-flex; align-items: center; width: fit-content; min-height: var(--tap); font-size: 1rem;}
 .sample-page .page-end {padding-top: 1.4rem; margin-top: 1.5rem; border-top: 1px solid var(--rule);}
 .sample-page .page-end .feedback>strong {display: block; color:var(--ink); font: 400 clamp(1.6rem,2.5vw,2.2rem)/1.17 var(--serif); letter-spacing: -.025em;}
@@ -145,7 +138,6 @@
   .sample-page #letter p {orphans:3;widows:3;}
   .sample-page #letter p:first-child {border:0;margin:0 0 10pt;padding:0;font-size:12pt;}
   .sample-page .article-title {font-size:30pt;}
-  .sample-page .sample-section {break-inside:auto;}
   .sample-page h2,.sample-page h3 {break-after:avoid;}
   .sample-page .prompt {break-inside:avoid;}
 }

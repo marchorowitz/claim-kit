@@ -292,7 +292,7 @@ def sidebar(prefix, current_guide):
         out.append('<li><a href="%sguides/%s.html"%s>%s</a></li>' % (prefix, slug, cur, html.escape(title)))
     out.append('</ol><h2>Your state</h2><ol><li><a href="%sguides/state-notes/index.html"%s>'
                'State rules</a></li></ol></details>'
-               '<script>(function(){var d=document.querySelector(".side-fold");if(d&&window.matchMedia&&matchMedia("(max-width:820px)").matches)d.removeAttribute("open");})();</script></aside>'
+               '<script>(function(){var d=document.querySelector(".side-fold");if(!d||!window.matchMedia)return;var wide=matchMedia("(min-width:52rem)");d.open=wide.matches;wide.addEventListener("change",function(e){d.open=e.matches;});})();</script></aside>'
                % (prefix, ' aria-current="page"' if current_guide in ("california", "florida", "README") else ""))
     return "".join(out)
 
@@ -694,7 +694,7 @@ def render(rel_md):
         stitle=html.escape(brand_title(SEO_TITLES.get(rel_md.replace(os.sep, "/"), title))),
         ld=ld_json(rel_md, SEO_TITLES.get(rel_md.replace(os.sep, "/"), title), html.unescape(SEO_DESCS.get(rel_md.replace(os.sep, "/")) or describe(body, title)), canon),
         title=html.escape(title), prefix=prefix, nav=nav_html(prefix, current_nav),
-        side=sidebar(prefix, slug if is_guide else None) if is_guide else "",
+        side=sidebar(prefix, slug if is_state or slug != "README" else None) if is_guide else "",
         copyall='<button type="button" class="copy-all" id="copy-all">Copy the instructions</button>' if rel_md == "SYSTEM_PROMPT.md" else "",
         solo="" if is_guide else " solo", feedback=feedback_url(title, rel_md), kitline=kit_line(rel_md), body=body, pager=(pager(prefix, slug) if is_guide else "") + extra, repo=REPO, src=rel_md.replace(os.sep, "/"))
     with open(os.path.join(ROOT, out), "w", encoding="utf-8") as f:

@@ -1,19 +1,146 @@
-/* Keep the reading columns and controls of the published guides. */
-:root {--accent-soft:var(--quiet);--warn-soft:var(--quiet);--warn-ink:var(--ink);}
-.publication-page main.layout {padding-block:clamp(1.5rem,4vw,3rem);}
-.publication-page main article>*+* {margin-block-start:1rem;}
-.publication-page main article :is(h2,h3) {margin-block-start:1.4em;}
-.publication-page .side {align-self:start;}
-.publication-page .page-end {margin-top:2rem;}
-.publication-page .phase {background:var(--quiet);color:var(--body);}
-.publication-page .phase .phase-head>span {font-family:var(--sans);font-style:normal;}
-.publication-page .site-foot,.sample-page .site-foot {clear:both;}
-
-/* Utility controls in the site's other guides use the same pressed treatment. */
-.publication-page .say-copy {background:var(--action-soft);color:var(--action-soft-ink);min-height:52px;text-decoration:none;}
-@media (hover:hover) {
-  .publication-page .say-copy:hover {background:var(--action-soft-over);text-decoration:none;}
-  .publication-page .video-play:hover .video-play-icon {background:var(--action-over);color:var(--action-ink);}
+/* Directories, worksheets and other publications use the guide reading column. */
+.reading-body > :is(.cards,.picker), .reading-body li[id^="term-"] {scroll-margin-top: 1rem;}
+.reading-hero #copy-all {display: block; margin: 0 auto 1.25rem;}
+.reading-body h4 {margin: 1.5rem 0 .65rem; color: var(--ink);}
+.reading-body code {font: .94em/1.55 ui-monospace, monospace; background: var(--band); padding: .08em .23em;}
+.reading-body pre {white-space: pre-wrap; overflow-wrap: anywhere; background: var(--band); padding: 1rem 1.2rem;}
+.reading-body pre code {padding: 0;}
+.reading-body blockquote:not(.prompt) {
+  margin: 1.35rem 0;
+  padding: var(--tool-pad);
+  border-inline-start: 3px solid var(--accent);
+  background: var(--quiet);
 }
-.publication-page .say-copy:active {background:var(--action-soft-over);text-decoration:none;}
-.publication-page .video-play:active .video-play-icon {background:var(--action-over);color:var(--action-ink);}
+.sample-page .pager .next :is(strong,span,em) {color: inherit;}
+.sample-page .pager .prev {max-width: 100%;}
+.sample-page .pager.quiet a.next {
+  --button-fill: var(--band);
+  --button-ink: var(--ink);
+  --button-over: var(--row-over);
+}
+
+/* Each item in a directory has a single, full-size link. */
+.sample-page .reading-layout:has(.cards.rich) .copy-area {max-width: 100%;}
+.reading-layout .reading-body:has(> .cards.rich) > :is(p,.page-end,h2,h3) {
+  max-width: 44rem; margin-inline: auto;
+}
+.reading-body > ul.cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  list-style: none;
+  border-block: 1px solid var(--rule);
+  margin: 1.5rem 0;
+  padding: 0;
+}
+.reading-body > ul.cards.rich {
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  gap: 1rem;
+  border: 0;
+}
+.reading-body > ul.cards > li {margin: 0; padding: 0; min-width: 0;}
+.cards:not(.rich) li + li {border-top: 1px solid var(--line);}
+.cards a {
+  display: block;
+  position: relative;
+  height: 100%;
+  min-height: var(--tap);
+  background: var(--band);
+  color: var(--link);
+  font-weight: 600;
+  line-height: 1.45;
+  padding: 1rem 2.7rem 1rem var(--tool-pad);
+  overflow-wrap: anywhere;
+}
+.cards a::after {
+  content: "";
+  position: absolute;
+  inset: 1.45rem 1.3rem auto auto;
+  width: .5rem;
+  height: .5rem;
+  border: solid var(--link);
+  border-width: 1.5px 1.5px 0 0;
+  transform: rotate(45deg);
+}
+.cards.rich a {
+  display: flex;
+  flex-direction: column;
+  gap: .55rem;
+  border-top: 1px solid var(--rule);
+  padding-block: var(--tool-pad);
+  background: var(--routing);
+  color: var(--ink);
+  font: var(--tool-title);
+  letter-spacing: -.025em;
+}
+.cards.rich a::after {top: calc(var(--tool-pad) + .6rem);}
+.cards span {color: var(--body); font: 400 1rem/1.5 var(--sans); letter-spacing: normal;}
+.cards .time {
+  align-self: stretch;
+  margin-top: auto;
+  padding-top: .45rem;
+  max-width: none;
+  text-align: start;
+  font-size: .95rem;
+  color: var(--muted);
+}
+.cards a:is(:hover, :active) {background: var(--row-over);}
+
+/* State selector and glossary. */
+.picker {
+  margin: 1.5rem 0;
+  background: var(--quiet);
+  border-block: 1px solid var(--rule);
+  padding: var(--tool-pad);
+}
+.picker label {display: block; margin-bottom: .85rem; color: var(--ink); font: var(--tool-title);}
+.picker select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--tap);
+  padding: .75rem;
+  font: 400 1rem/1.4 var(--sans);
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--field-line);
+  border-radius: 0;
+}
+.picker select:focus-visible {outline: 3px solid var(--focus); outline-offset: 3px;}
+.reading-body > ul:has(> li[id^="term-"]) {list-style: none; padding: 0;}
+.reading-body > ul li[id^="term-"] {margin: 0; border-top: 1px solid var(--line); padding: 1rem 0;}
+.reading-body li[id^="term-"]:target {background: var(--routing); padding-inline: 1rem;}
+
+/* Press downloads, embedded interviews and photos. Keep round portraits. */
+.press-logos {background: var(--quiet); padding: var(--tool-pad); line-height: 1.5;}
+.press-logos a {display: inline-flex; align-items: center; min-height: 44px; max-width: 100%;}
+article figure img, article div:has(> iframe) {border-radius: 0 !important;}
+article figure figcaption {font-size: .96rem !important; line-height: 1.55;}
+.video-embed {position: relative; aspect-ratio: 16/9; margin: 1.2rem 0 .6rem; background: var(--band);}
+.video-embed :is(iframe, .video-play) {position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0;}
+.video-play img {display: block; width: 100%; height: 100%; object-fit: cover;}
+.video-play-icon {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 3rem;
+  background: var(--action-fill);
+  color: var(--action-ink);
+}
+.video-play-icon::after {
+  content: "";
+  margin-left: .18rem;
+  border: .7rem solid transparent;
+  border-left: 1.1rem solid currentColor;
+  border-right: 0;
+}
+.video-play:is(:hover, :active) .video-play-icon {background: var(--action-over);}
+@media (max-width: 51.99rem) {
+  .reading-hero #copy-all {margin-inline: 0;}
+}
+@media print {
+  .reading-body :is(.video-embed,div:has(> iframe),.picker), .reading-hero #copy-all {display: none;}
+  .reading-body .cards li {break-inside: avoid;}
+}
