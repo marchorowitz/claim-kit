@@ -232,7 +232,7 @@ html:not(.js) .ck-mast .drawer-toggle {display: none;}
 main[tabindex="-1"]:focus, .quiz .result[tabindex="-1"]:focus, [tabindex="-1"]:is(section,article,div,h1,h2,h3):focus {outline: none;}
 /* The inline email Copy button stays small beside its sentence on wide screens. */
 @media (min-width: 43rem) {
-  body :is(.copy-email, #copy-email) {min-height: 2rem; padding: .18rem .6rem; font-size: .88rem; vertical-align: baseline;}
+  :root body :is(.copy-email, #copy-email, .page-end .copy-email, .week-end .copy-email, .feedback .copy-email, .foot-row .copy-email) {min-height: 2rem; padding: .18rem .6rem; font-size: .88rem; vertical-align: baseline;}
 }
 /* Phone tap targets for the stand-alone links in the home help sections. */
 @media (max-width: 42.99rem) {
@@ -246,3 +246,7 @@ body .ck-back.main > .ck-back-note, body .ck-back-note {margin-bottom: 1.15rem;}
 }
 /* Space above an embedded video that follows a paragraph. */
 main p + div:has(> iframe), main p + .video-embed {margin-top: 1.6rem !important;}
+/* Phones: every email Copy button is the same size. */
+@media (max-width: 42.99rem) {
+  :root body :is(.copy-email, #copy-email) {min-height: 52px; padding-inline: .9rem;}
+}
