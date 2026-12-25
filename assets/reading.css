@@ -79,11 +79,31 @@ html:not(.js) .ck-search {display: none;}
   .reading-body .table tbody tr {border-top: 1px solid var(--rule); margin-bottom: 1.4rem;}
   .sample-page .reading-body .table tr > td {width: auto !important; padding: .75rem .9rem; font-weight: 400;}
   .reading-body .table tr > td:first-child {background: var(--band);}
-  .reading-body .table:has(th:not(:empty)) td[data-label]:not([data-label=""])::before {
+  .reading-body .table:not(.situation-list):has(th:not(:empty)) td[data-label]:not([data-label=""])::before {
     content: attr(data-label); display: block; color: var(--ink); font-size: .96rem;
     font-weight: 650; line-height: 1.4; margin-bottom: .25rem;
   }
-  .reading-body .table:has(th:not(:empty)) td[data-label="To read"]:last-child::before {display: inline-block; margin: 0 .5rem 0 0;}
+  .reading-body .table:not(.situation-list) td[data-label="To read"]:last-child::before {display: inline-block; margin: 0 .5rem 0 0;}
+
+  /* Mid-claim keeps the semantic table headers, with one block per situation. */
+  .reading-body .situation-list tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) fit-content(34%);
+    gap: .45rem .85rem;
+    align-items: baseline;
+    margin: 0;
+    padding: 1rem;
+    background: var(--band);
+  }
+  .reading-body .situation-list tbody tr:last-child {border-bottom: 1px solid var(--rule);}
+  .sample-page .reading-body .situation-list tbody tr > td {
+    padding: 0; border: 0; line-height: 1.45; min-width: 0;
+  }
+  .reading-body .situation-list td:first-child {grid-column: 1 / -1;}
+  .reading-body .situation-list td a {font-weight: 600; padding-block: .4rem;}
+  .reading-body .situation-list td:last-child {
+    justify-self: end; font-size: .95rem; color: var(--muted); font-variant-numeric: tabular-nums;
+  }
 }
 @media print {
   .reading-hero .article-title {text-align: start; margin: 0; max-width: none;}

@@ -184,6 +184,8 @@ def style_page(page):
         transformed=week_main(main[0])
     elif uses_article_layout:
         transformed=article_main(main[0],kind)
+        if path == 'mid-claim.html':
+            transformed = transformed.replace('<div class="table">', '<div class="table situation-list">')
     else:
         transformed=main[0].replace('id="main"','id="main" tabindex="-1"',1)
     page=page[:main.start()]+transformed+page[main.end():]

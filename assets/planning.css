@@ -1,6 +1,6 @@
 /* The standalone roadmap and questionnaire retain their script-generated controls. */
 .reading-body:has(> .phases) {max-width: 100%;}
-.reading-body:has(> .phases) > :is(p,.page-end) {max-width: var(--read); margin-inline: auto;}
+.reading-body:has(> .phases) > :is(p,.page-end) {max-width: 44rem; margin-inline: auto;}
 :is(.phase,.quiz .result) ol {margin: 1.5rem 0; padding: 0; list-style: none;}
 :is(.phase,.quiz .result) ol > li {min-width: 0; margin: 0; padding: 0;}
 
