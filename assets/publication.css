@@ -1,0 +1,19 @@
+/* Keep the reading columns and controls of the published guides. */
+:root {--accent-soft:var(--quiet);--warn-soft:var(--quiet);--warn-ink:var(--ink);}
+.publication-page main.layout {padding-block:clamp(1.5rem,4vw,3rem);}
+.publication-page main article>*+* {margin-block-start:1rem;}
+.publication-page main article :is(h2,h3) {margin-block-start:1.4em;}
+.publication-page .side {align-self:start;}
+.publication-page .page-end {margin-top:2rem;}
+.publication-page .phase {background:var(--quiet);color:var(--body);}
+.publication-page .phase .phase-head>span {font-family:var(--sans);font-style:normal;}
+.publication-page .site-foot,.sample-page .site-foot {clear:both;}
+
+/* Utility controls in the site's other guides use the same pressed treatment. */
+.publication-page .say-copy {background:var(--action-soft);color:var(--action-soft-ink);min-height:52px;text-decoration:none;}
+@media (hover:hover) {
+  .publication-page .say-copy:hover {background:var(--action-soft-over);text-decoration:none;}
+  .publication-page .video-play:hover .video-play-icon {background:var(--action-over);color:var(--action-ink);}
+}
+.publication-page .say-copy:active {background:var(--action-soft-over);text-decoration:none;}
+.publication-page .video-play:active .video-play-icon {background:var(--action-over);color:var(--action-ink);}

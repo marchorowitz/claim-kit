@@ -4,12 +4,13 @@
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
   function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
   var done = load();
-  var ticks = Array.from(document.querySelectorAll('.tick'));
+  var ticks = Array.from(document.querySelectorAll('.tick,.road-check'));
   function paint() {
     ticks.forEach(function (b) {
       var on = !!done[b.dataset.key];
-      b.setAttribute('aria-pressed', String(on));
-      b.parentNode.classList.toggle('done', on);
+      if (b.matches('input')) b.checked=on;
+      else b.setAttribute('aria-pressed', String(on));
+      b.closest('li').classList.toggle('done', on);
     });
     resume();
   }
@@ -22,7 +23,7 @@
     var next = ticks.filter(function (b) { return !done[b.dataset.key]; })[0];
     var s = document.createElement('span');
     if (next) {
-      var a = next.parentNode.querySelector('a');
+      var a = next.closest('li').querySelector('a');
       s.appendChild(document.createTextNode('Welcome back. ' + count + ' done. Your next step: '));
       var l = document.createElement('a'); l.href = a.getAttribute('href');
       l.textContent = a.querySelector('span').textContent + ' (' + a.querySelector('.time').textContent + ')';
@@ -35,7 +36,7 @@
     box.appendChild(s); box.appendChild(r); box.hidden = false;
   }
   ticks.forEach(function (b) {
-    b.addEventListener('click', function () {
+    b.addEventListener(b.matches('input') ? 'change' : 'click', function () {
       done[b.dataset.key] = !done[b.dataset.key]; save(done); paint();
       try {
         if (window.ckTrack && done[b.dataset.key]) {

@@ -9,7 +9,7 @@ Edit the Markdown, run this, and commit both.
 import datetime, json
 import subprocess
 import html, os, re
-import markdown
+import open_door
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 REPO = "https://github.com/marchorowitz/claim-kit"
@@ -235,7 +235,7 @@ def new_tabs(page):
 def stamp(page):
     """Add a version to style and script links so browsers fetch the new file after every change."""
     import hashlib
-    page = new_tabs(page)
+    page = new_tabs(open_door.style_page(page))
     def ver(m):
         name = m.group(2)
         path = os.path.join(ROOT, "assets", name)
@@ -243,7 +243,7 @@ def stamp(page):
             return m.group(0)
         h = hashlib.sha1(open(path, "rb").read()).hexdigest()[:8]
         return '%sassets/%s?v=%s"' % (m.group(1), name, h)
-    return re.sub(r'((?:href|src)="(?:\.\./)*)assets/([\w.-]+\.(?:css|js|svg))"', ver, page)
+    return re.sub(r'((?:href|src)="(?:/|(?:\.\./)*))assets/([\w.-]+\.(?:css|js|svg))(?:\?v=[a-f0-9]{8})?"', ver, page)
 
 
 def split_quotes(m):
@@ -648,6 +648,7 @@ def term_id(term):
 
 
 def render(rel_md):
+    import markdown
     src_dir = os.path.dirname(rel_md)
     text = open(os.path.join(ROOT, rel_md), encoding="utf-8").read()
     EXT = ["tables", "fenced_code", "sane_lists", "attr_list", "toc"]
@@ -789,7 +790,7 @@ def build_search_index(built):
         if rel.startswith(("playbook/", "prompts/")) or rel in ("404.html", "LICENSE.html", "DISCLAIMER.html", "CONTRIBUTING.html", "SYSTEM_PROMPT.html", "mid-claim.html"):
             continue
         page = open(os.path.join(ROOT, out), encoding="utf-8").read()
-        art = page.split("<article", 1)[-1]
+        art = page.split("<main" if rel == "first-week.html" else "<article", 1)[-1]
         h1 = re.search(r"<h1[^>]*>(.*?)</h1>", art, flags=re.S)
         title = strip(h1.group(1)) if h1 else rel
         if rel not in seen:
@@ -816,7 +817,7 @@ def build_search_index(built):
         rel = out.replace(os.sep, "/")
         if rel not in by_u or rel == "words.html":  # glossary terms get their own entries below
             continue
-        art = open(os.path.join(ROOT, out), encoding="utf-8").read().split("<article", 1)[-1].split("</article>", 1)[0]
+        art = open(os.path.join(ROOT, out), encoding="utf-8").read().split("<main" if rel == "first-week.html" else "<article", 1)[-1].split("</main>" if rel == "first-week.html" else "</article>", 1)[0]
         art = re.sub(r'<details class="jump">.*?</details>', "", art, flags=re.S)
         if "n" in by_u[rel]:
             add_text(by_u[rel], body_words(art))
@@ -963,12 +964,6 @@ def main():
             items.insert(0, (f, f.replace("-", " ").replace(".xlsx", "").capitalize() + " workbook (Excel / Google Sheets, " + what + ")"))
     index_page("checklists", "Checklists and trackers",
                "Shot lists and document lists, plus spreadsheet templates. They download and open in Google Sheets, Excel or Numbers.", items)
-    # homepage
-    home = open(os.path.join(ROOT, "site/home.html"), encoding="utf-8").read()
-    home = home.replace("{{ROADMAP}}", roadmap_html(""))
-    home = home.replace("{{NAV}}", nav_html("", "index.html"))
-    home = stamp(home)
-    open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(home)
     # 404 page: GitHub Pages serves it from any address, so its links must not be relative
     p404 = os.path.join(ROOT, "404.html")
     if os.path.exists(p404):
@@ -993,6 +988,8 @@ def main():
     build_skill()
     build_bundle()
     build_search_index(built)
+    with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
+        f.write(stamp(open_door.write_home(PHASES)))
     import zipfile as _z
     zt = " ".join(_z.ZipFile(os.path.join(ROOT, "skill", "claim-kit.zip")).read(n).decode("utf-8", "ignore").lower()
                   for n in _z.ZipFile(os.path.join(ROOT, "skill", "claim-kit.zip")).namelist() if n.endswith(".md"))

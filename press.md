@@ -72,6 +72,8 @@ His work is in the collections of the Getty and Fondation Louis Vuitton. It has 
 
 These are free to use with stories about Claim Kit. Please credit "Courtesy of Marc Horowitz." More photos and location shoots are available on request.
 
+<p class="press-logos"><strong>Claim Kit logo</strong> · <a href="assets/press/claim-kit-logo.svg">Light SVG</a> · <a href="assets/press/claim-kit-logo.png">Light PNG</a> · <a href="assets/press/claim-kit-logo-dark.svg">Dark SVG</a> · <a href="assets/press/claim-kit-logo-dark.png">Dark PNG</a> · <a href="assets/press/claim-kit-logos.zip">Download all four logo files</a></p>
+
 <figure style="margin:0 0 20px"><img src="assets/marc-studio.jpg" width="1200" height="900" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block" alt="Marc Horowitz in his painting studio, holding a brush, with large paintings on the wall beside him."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">Marc Horowitz in his studio. <a href="assets/marc-studio.jpg">Open the full-size photo</a>.</figcaption></figure>
 
 <figure style="margin:0 0 20px"><img src="assets/ash-bottle-rack.jpg" width="1200" height="901" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block" alt="A baby bottle drying rack covered in fine ash, inside a home that survived the Eaton Fire."><figcaption style="font-size:14px;color:var(--muted);margin-top:6px">A baby bottle rack inside a home that survived the Eaton Fire. <a href="assets/ash-bottle-rack.jpg">Open the full-size photo</a>.</figcaption></figure>

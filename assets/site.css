@@ -160,7 +160,7 @@ article>h1+p,article>.time-badge+p{font-size:19px}
 .resume[hidden]{display:none}
 
 /* brand: soft, rounded, one blue */
-.brand{font-weight:800;letter-spacing:-.035em;font-size:24px}
+.brand{font-weight:800;letter-spacing:.025em;font-size:24px}
 .time-badge,.time,.phase-head .n,.side h2,.prompt-label,.result .when,.pager a span,.time-badge span{letter-spacing:.02em}
 .time-badge,.time{font-weight:600}
 .side h2,.phase-head .n,.prompt-label,.time-badge span,.pager a span{font-weight:600;font-size:13px}

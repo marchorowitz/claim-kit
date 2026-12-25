@@ -10,7 +10,9 @@
   var IDX=null,loading=null;
   function load(prefix){
     if(IDX) return Promise.resolve(IDX);
-    if(!loading) loading=fetch(prefix+'assets/search-index.json').then(function(r){return r.json();}).then(function(d){
+    var embedded=document.getElementById('ck-search-data');
+    if(!loading) loading=(embedded ? Promise.resolve().then(function(){return JSON.parse(embedded.textContent);}) :
+      fetch(prefix+'assets/search-index.json').then(function(r){return r.json();})).then(function(d){
       d.forEach(function(e){var m={};toks(e.t).forEach(function(w){m[w]=Math.max(m[w]||0,4);});toks(e.k).forEach(function(w){m[w]=Math.max(m[w]||0,3);});if(!e.g)toks(e.p).forEach(function(w){m[w]=Math.max(m[w]||0,1);});toks(e.h).forEach(function(w){m[w]=Math.max(m[w]||0,3);});e.m=m;});
       IDX=d;return d;});
     return loading;
@@ -63,13 +65,20 @@
   }
   boxes.forEach(function(box,n){
     var prefix=box.getAttribute('data-prefix')||'';
-    var id='ck-q'+n;
-    var lab=document.createElement('label'); lab.htmlFor=id; lab.textContent=box.getAttribute('data-label')||"What's happening with your claim?";
-    var inp=document.createElement('input'); inp.type='search'; inp.id=id; inp.autocomplete='off'; inp.placeholder='For example: my bank has my check'; inp.setAttribute('aria-describedby',id+'-h');
-    var hint=document.createElement('p'); hint.id=id+'-h'; hint.className='ck-search-hint'; hint.textContent='Type it in your own words. What you type stays on this device.';
-    var status=document.createElement('p'); status.className='ck-search-status'; status.setAttribute('role','status'); status.setAttribute('aria-live','polite');
-    var list=document.createElement('ul'); list.className='ck-search-results';
-    box.appendChild(lab); box.appendChild(inp); box.appendChild(hint); box.appendChild(status); box.appendChild(list);
+    var inp, status, list;
+    if (box.getAttribute('data-rendered') === 'true') {
+      inp=box.querySelector('input[type="search"]');
+      status=box.querySelector('[role="status"]');
+      list=box.querySelector('ul');
+    } else {
+      var id='ck-q'+n;
+      var lab=document.createElement('label'); lab.htmlFor=id; lab.textContent=box.getAttribute('data-label')||"What's happening with your claim?";
+      inp=document.createElement('input'); inp.type='search'; inp.id=id; inp.autocomplete='off'; inp.placeholder='For example: my bank has my check'; inp.setAttribute('aria-describedby',id+'-h');
+      var hint=document.createElement('p'); hint.id=id+'-h'; hint.className='ck-search-hint'; hint.textContent='Type it in your own words. What you type stays on this device.';
+      status=document.createElement('p'); status.className='ck-search-status'; status.setAttribute('role','status'); status.setAttribute('aria-live','polite');
+      list=document.createElement('ul'); list.className='ck-search-results';
+      box.appendChild(lab); box.appendChild(inp); box.appendChild(hint); box.appendChild(status); box.appendChild(list);
+    }
     var t=null, seq=0, KEY='ck-q:'+location.pathname;
     /* Counting: one event when the person stops typing for 2 seconds or presses Enter, and only if the
        results changed. The words typed are never sent; only "searched" or "found nothing". */

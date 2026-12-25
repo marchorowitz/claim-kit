@@ -1,0 +1,177 @@
+"""Apply the Open Door templates to Claim Kit's generated HTML."""
+import hashlib
+import html
+import json
+import posixpath
+import re
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parent
+SITE = "https://theclaimkit.com/"
+
+def versioned(relative):
+    data = (ROOT / relative).read_bytes()
+    return relative + "?v=" + hashlib.sha256(data).hexdigest()[:8]
+
+def icon_links(prefix=""):
+    def item(rel, name, attributes=""):
+        return '<link rel="%s"%s href="%s%s">' % (rel, attributes, prefix, versioned(name))
+    lines = [item("icon", "favicon.ico", ' type="image/x-icon" sizes="16x16 32x32 48x48"')]
+    # Give the native optical drawings exact sizes, so the browser selects them for small slots.
+    for size in (192, 32, 16):
+        for suffix, mode in (("", "light"), ("-dark", "dark")):
+            lines.append(item("icon", f"assets/favicon-{size}{suffix}.png",
+                              f' type="image/png" sizes="{size}x{size}" media="(prefers-color-scheme: {mode})"'))
+    lines += [item("apple-touch-icon", "apple-touch-icon.png", ' sizes="180x180"'),
+              item("apple-touch-icon", "apple-touch-icon-dark.png", ' sizes="180x180" media="(prefers-color-scheme: dark)"'),
+              item("manifest", "site.webmanifest")]
+    return "\n".join(lines)
+
+def home_roadmap(phases):
+    rows = []
+    for phase, (name, intro, tasks) in enumerate(phases, 1):
+        steps = []
+        for n, (title, time, link) in enumerate(tasks, 1):
+            label = html.escape(title, quote=True)
+            steps.append(f'<li><label class="check-hit"><input type="checkbox" class="road-check" data-key="p{phase}-t{n}" aria-label="Mark done: {label}"></label>'
+                         f'<a href="{html.escape(link, quote=True)}"><span>{html.escape(title)}</span><span class="time">{html.escape(time)}</span></a></li>')
+        rows.append(f'<details class="branch"><summary><h3><span class="branch-label">Phase {phase}</span>'
+                    f'<span class="branch-name">{html.escape(name)}</span><span class="branch-count">{len(tasks)} steps</span></h3></summary>'
+                    f'<div class="branch-content"><p>{html.escape(intro)}</p><ol id="phase-steps-{phase}">{"".join(steps)}</ol></div></details>')
+    return "\n".join(rows)
+
+def local_links(markup, path):
+    """Resolve the approved design's same-site links relative to this page."""
+    directory = posixpath.dirname(path) or "."
+    def replace(match):
+        attr, value = match.groups()
+        url = urlsplit(value)
+        dest = url.path.lstrip("/") or "index.html"
+        if dest == path and url.fragment:
+            target = "#" + url.fragment
+        else:
+            target = posixpath.relpath(dest, directory)
+            if url.query:
+                target += "?" + url.query
+            if url.fragment:
+                target += "#" + url.fragment
+        return attr + '="' + target + '"'
+    return re.sub(r'\b(href|src)="(https://theclaimkit\.com/[^"]*)"', replace, markup)
+
+def header(path, original_nav=""):
+    chrome = (ROOT / "site/open-door-header.html").read_text()
+    if original_nav:
+        chrome = re.sub(r'(<nav\b[^>]*>).*?(</nav>)', lambda m: m[1]+original_nav+m[2], chrome, count=1, flags=re.S)
+    return local_links(chrome, path)
+
+def week_main(main):
+    article = re.search(r'<article[^>]*>(.*?)</article>', main, re.S)[1].strip()
+    opening = re.match(r'(<h1\b.*?</h1>)\s*<p>(.*?)</p>\s*<p>(.*?)</p>\s*(<p>.*?</p>)\s*(<details class="jump".*?</details>)(.*)',article,re.S)
+    title, intro, help_line, glossary, jump, body = opening.groups()
+    help_link=re.search(r'<a href="([^"]+)">',help_line)[1]
+    button='<a class="week-today" href="'+help_link+'">'+re.sub(r'</?a\b[^>]*>','',help_line)+'</a>'
+    footer_at=body.index('<footer class="page-end">')
+    steps,footer=body[:footer_at],body[footer_at:]
+    def details(match):
+        original=match[1].strip()
+        content=original
+        if content.startswith("<p>") and content.endswith("</p>") and content.count("<p>")==1:
+            content=content[3:-4].strip()
+        pieces=re.fullmatch(r'(<strong>.*?</strong>(?:\s*<em>.*?</em>)?)\s*(.*)',content,re.S)
+        if not pieces or len(html.unescape(re.sub(r'<[^>]+>', '',pieces[2])).strip()) < 90:
+            return match[0]
+        lead, detail=pieces.groups()
+        return '<li>'+lead+' <details class="more fw-more"><summary>How, and why it matters</summary><div>'+detail+'</div></details></li>'
+    def numbered(group):
+        ol=group[0].replace('<ol','<ol class="week-steps"',1)
+        return re.sub(r'<li>(.*?)</li>',details,ol,flags=re.S)
+
+    steps=re.sub(r'<ol\b[^>]*>.*?</ol>',numbered,steps,flags=re.S)
+    sections=['<section>'+part+'</section>' for part in re.split(r'(?=<h2\b)',steps) if part.strip()]
+    return ('<main id="main" tabindex="-1"><div class="week-hero"><div class="wrap">'+title+'<div class="week-introduction"><p class="lead">'+intro+'</p>'+button+glossary.replace('<p>','<p class="gloss">',1)+'</div></div></div>'
+            '<div class="wrap week-grid"><aside class="week-rail">'+jump+'<button type="button" class="all-detail fw-all" aria-pressed="false">Show all the detail</button></aside>'
+            '<article class="week-body">'+''.join(sections)+footer.replace('class="page-end"','class="page-end week-end"',1)+'</article></div></main>')
+
+def article_main(main, kind):
+    main=re.sub(r'<main\b[^>]*>',f'<main class="sample-layout {kind}-layout" id="main" tabindex="-1">',main,count=1)
+    def reshape(match):
+        body=match[1].strip()
+        body=re.sub(r'<h1(\s[^>]*)?>',lambda m:'<h1 class="article-title"'+(m[1] or '')+'>',body,count=1)
+        if kind=="letter":
+            intro, tools, content = re.match(r'(.*?)(<div class="letter-tools"[^>]*></div>)(.*)',body,re.S).groups()
+            inner='<div class="sample-hero letter-hero">'+intro+'</div><div class="letter-work">'+tools+'<div class="letter-content">'+content+'</div></div>'
+        else:
+            intro, opening, jump, rest = re.match(r'(.*?</p>)(.*?)(<details class="jump".*?</details>)(.*)',body,re.S).groups()
+            split=re.search(r'<(?:nav class="pager"|footer class="page-end")',rest)
+            stop=split.start() if split else len(rest)
+            parts=['<section class="sample-section">'+v+'</section>' for v in re.split(r'(?=<h2\b)',rest[:stop]) if v.strip()]
+            inner='<div class="sample-hero guide-hero">'+intro+'</div><div class="copy-area guide-copy"><div class="guide-opening">'+opening+'</div>'+jump+''.join(parts)+rest[stop:]+'</div>'
+        return '<article class="sample-article">'+inner+'</article>'
+    return re.sub(r'<article>(.*?)</article>',reshape,main,count=1,flags=re.S)
+
+def stylesheet(prefix,name):
+    return '<link rel="stylesheet" href="'+prefix+versioned('assets/'+name)+'">'
+
+def script(prefix,name, defer=True):
+    return '<script '+('defer ' if defer else '')+'src="'+prefix+versioned('assets/'+name)+'"></script>'
+
+def write_home(phases):
+    s=(ROOT/'site/home.html').read_text()
+    index=(ROOT/'assets/search-index.json').read_text().replace('</','<\\/')
+    return (s.replace('{{ROADMAP}}',home_roadmap(phases)).replace('{{SEARCH_INDEX}}',index)
+            .replace('{{HEADER}}',header('index.html')).replace('{{ICON_LINKS}}',icon_links()))
+
+def style_page(page):
+    if 'name="open-door-build"' in page:
+        return page
+    canonical=re.search(r'<link rel="canonical" href="https://theclaimkit\.com/([^"]*)"',page)
+    if not canonical and '<main' in page and 'content="noindex' in page:
+        path='404.html'
+    elif canonical:
+        path=canonical[1] or 'index.html'
+    else:
+        return page
+    if path=='index.html':
+        return page
+    prefix='/' if path=='404.html' else '../'*path.count('/')
+    kind=('first-week' if path=='first-week.html' else 'guide' if path=='guides/10-smoke-water-and-mold.html'
+          else 'letter' if path.startswith('templates/letters/') and 'id="letter-tools"' in page else 'article')
+    if kind in ("first-week", "guide", "letter"):
+        page=re.sub(r'<link [^>]*(?:fonts\.googleapis\.com|assets/(?:site|a11y)\.css)[^>]*>\s*', '',page)
+    if kind=="first-week":
+        page=page.replace('property="og:image" content="https://theclaimkit.com/assets/og-3.png"',
+                          'property="og:image" content="https://theclaimkit.com/assets/first-week-sky-wide.png"')
+    page=page.replace('<html lang="en">',f'<html lang="en" data-page="{kind}" data-edition="open-door" data-text="normal" data-contrast="no">',1)
+    page=re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>\s*','',page)
+    page=page.replace('"logo": "https://theclaimkit.com/assets/og-3.png"', '"logo": "https://theclaimkit.com/assets/press/claim-kit-logo.png"')
+    # The new First Week layout renders and controls the same disclosures on the server.
+    if kind=="first-week":
+        page=page.replace("if(/first-week", "if(!document.querySelector('.week-body') && /first-week",1)
+    main=re.search(r'<main\b.*?</main>',page,re.S)
+    if not main:
+        return page
+    if kind=='first-week':
+        transformed=week_main(main[0])
+    elif kind in ('guide','letter'):
+        transformed=article_main(main[0],kind)
+    else:
+        transformed=main[0].replace('id="main"','id="main" tabindex="-1"',1)
+    page=page[:main.start()]+transformed+page[main.end():]
+    old_chrome=re.search(r'<div class="a11y"\b.*?</header>',page,re.S) or re.search(r'<div class="a11y".*?</header>',page,re.S)
+    if old_chrome:
+        nav=re.search(r'<nav\b[^>]*>(.*?)</nav>',old_chrome[0],re.S)
+        page=page[:old_chrome.start()]+header(path,nav[1] if nav else '')+page[old_chrome.end():]
+    page=re.sub(r'<script src="[^"]*assets/a11y\.js(?:\?[^"]*)?"></script>', '',page)
+    page=re.sub(r'<a class="skip" href="[^"]*#main">', '<a class="skip" href="#main">',page,count=1)
+    page=page.replace('<body>', '<body class="'+('sample-page' if kind in ('guide','letter') else 'publication-page')+'">',1)
+    page=re.sub(r'</main>\s*<footer><div class="wrap">','</main><footer class="site-foot"><div class="wrap foot-row">',page,count=1)
+    head='<meta name="open-door-build" content="1"><meta name="color-scheme" content="light dark">'+script(prefix,'open-door-boot.js',False)+icon_links(prefix)
+    head+=stylesheet(prefix,'open-door.css')
+    if kind in ('guide','letter'):
+        head+=stylesheet(prefix,'article.css')
+    if kind=='article':
+        head+=stylesheet(prefix,'publication.css')
+    head+=stylesheet(prefix,'open-door-controls.css')
+    page=page.replace('</head>',head+'</head>',1)
+    return page.replace('</body>','<div id="runtime-message" class="sr" role="status" aria-live="polite"></div>'+script(prefix,'open-door-reader.js')+script(prefix,'balance-headings.js')+'</body>',1)
