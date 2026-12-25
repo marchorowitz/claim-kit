@@ -1,0 +1,93 @@
+/* Reading pages share the guide hero and type scale, without a guides sidebar. */
+.sample-page .reading-layout {max-width: 68rem;}
+.reading-hero .article-title {max-width: 25ch; margin-inline: auto; text-align: center; letter-spacing: -1px; text-wrap: balance;}
+.reading-body {
+  --tool-pad: clamp(1rem, 2.45vw, 1.5rem);
+  --tool-title: 400 clamp(1.45rem, 2.2vw, 1.9rem)/1.15 var(--serif);
+  overflow-wrap: anywhere;
+}
+.reading-body > p:first-child {font-size: clamp(1.12rem,1.5vw,1.26rem); line-height: 1.55; letter-spacing: -.009em;}
+.reading-body > p:first-child > strong:has(+ a[href="#whats-urgent-right-now"]) {display: block; text-wrap: balance;}
+.reading-body > :is(div,ul,ol,blockquote,script) + p {margin-top: 1rem;}
+.reading-body > hr {border: 0; border-top: 1px solid var(--line); margin-block: 2rem;}
+.reading-body > :not(.jump,hr) + h2 {
+  border-top: 1px solid var(--rule);
+  padding-top: clamp(1.45rem,3.4vw,2.75rem);
+  margin-top: clamp(2.1rem,4.4vw,3.8rem);
+}
+.reading-body > h2 {
+  font: 400 clamp(2rem,3.35vw,3.1rem)/1.07 var(--serif);
+  letter-spacing: -1px; margin-bottom: 1.05rem; scroll-margin-top: 1.8rem;
+}
+.reading-body > h3 {
+  font: 400 clamp(1.52rem,2.2vw,2.05rem)/1.15 var(--serif);
+  letter-spacing: max(-.03em, -1px); margin: 1.75rem 0 .75rem; scroll-margin-top: 1.5rem;
+}
+.reading-body > :is(ol,ul), .reading-body li > :is(ol,ul) {margin: 1rem 0; padding-inline-start: 1.7rem;}
+.reading-body > :is(ol,ul) li {padding-inline-start: .23rem;}
+.reading-body > :is(ol,ul) li + li {margin-top: .78rem;}
+.reading-body > :is(ol,ul) li::marker {color: var(--accent); font-weight: 650;}
+.reading-body > :is(ol,ul) li > ul {border-inline-start: 1px solid var(--line);}
+.sample-page .ck-back.top {max-width: none;}
+.ck-back.main > a, a.do-next {
+  display: inline-flex; align-items: center; justify-content: center; text-align: center;
+  font: 600 1rem/1.4 var(--sans); min-height: var(--tap); padding: .74rem 1.1rem;
+}
+.ck-back.main > span {margin: .85rem 0 .55rem;}
+.sample-page :is(.copy-all,.copy,.copy-email,.quiz-copy,.ck-query) {border-radius: 0;}
+.foot-row a {display: inline-flex; align-items: center; min-height: 44px; max-width: 100%;}
+
+/* The mid-claim finder uses the same search field and wrapped example as Home. */
+html:not(.js) .ck-search {display: none;}
+.reading-body .ck-search {
+  margin: 1.5rem 0; padding: var(--tool-pad);
+  background: var(--quiet); border-block: 1px solid var(--rule);
+}
+.ck-search label {
+  display: block; color: var(--ink); margin-bottom: .85rem;
+  font: var(--tool-title); letter-spacing: -.03em; text-wrap: balance;
+}
+.ck-search :is(.ck-search-hint, .ck-search-status) {font-size: .96rem; color: var(--muted); margin: .65rem 0 0;}
+.ck-search :is(.ck-search-status, .ck-search-results):empty {display: none;}
+.ck-search-results {list-style: none; margin: .65rem 0 0; padding: 0;}
+.ck-search-results li {padding: .85rem 0; border-top: 1px solid var(--line);}
+.ck-search-results a {font-weight: 600;}
+.ck-search-results span {display: block; font-size: .96rem; margin-top: .25rem;}
+
+/* Call scripts on Today. */
+.reading-body :is(.say,.note) {
+  margin: 1.2rem 0; padding: var(--tool-pad);
+  background: var(--tint); border-inline-start: 3px solid var(--accent);
+}
+.say-copy {
+  min-height: var(--tap); max-width: 100%; padding: .7rem 1.15rem; margin-top: 1rem;
+  font: 600 1rem/1.4 var(--sans); background: var(--action-fill); color: var(--action-ink);
+}
+.say-copy:is(:hover,:active) {background: var(--action-over);}
+
+/* Keep column labels with each value on narrow screens, including the fire tables. */
+.reading-body .table :is(td,th) {overflow-wrap: anywhere;}
+.sample-page .reading-body .table tr > td:first-child:nth-last-child(2) {width: 37%;}
+.reading-body .table thead:not(:has(th:not(:empty))) {display: none;}
+@media (max-width: 51.99rem) {
+  .reading-hero .article-title {text-align: start; margin: 0;}
+}
+@media screen and (max-width: 43rem) {
+  .say-copy {width: 100%;}
+  .sample-page .reading-body .table table, .reading-body .table :is(tbody,tr,td) {display: block;}
+  .reading-body .table thead {position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);}
+  .reading-body .table tbody tr {border-top: 1px solid var(--rule); margin-bottom: 1.4rem;}
+  .sample-page .reading-body .table tr > td {width: auto !important; padding: .75rem .9rem; font-weight: 400;}
+  .reading-body .table tr > td:first-child {background: var(--band);}
+  .reading-body .table:has(th:not(:empty)) td[data-label]:not([data-label=""])::before {
+    content: attr(data-label); display: block; color: var(--ink); font-size: .96rem;
+    font-weight: 650; line-height: 1.4; margin-bottom: .25rem;
+  }
+  .reading-body .table:has(th:not(:empty)) td[data-label="To read"]:last-child::before {display: inline-block; margin: 0 .5rem 0 0;}
+}
+@media print {
+  .reading-hero .article-title {text-align: start; margin: 0; max-width: none;}
+  .reading-body :is(.ck-search,.say-copy,.print-btn) {display: none;}
+  .reading-body > :not(.jump,hr) + h2 {margin-top: 1.25rem; padding-top: .7rem;}
+  .reading-body .say, .reading-body tr {break-inside: avoid;}
+}

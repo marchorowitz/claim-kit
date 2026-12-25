@@ -10,6 +10,23 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent
 SITE = "https://theclaimkit.com/"
 
+READING_PAGES = {
+    "mid-claim.html", "today.html", "eaton.html", "palisades.html",
+}
+
+# Use search.js's existing rendered-input path. The visible example can wrap on phones.
+CLAIM_SEARCH = """<div class="ck-search" data-prefix="" data-rendered="true">
+<label for="ck-q0">What's happening with your claim?</label>
+<div class="search-frame ck-query">
+  <i aria-hidden="true"></i>
+  <input type="search" id="ck-q0" autocomplete="off" placeholder="For example: my bank has my check" aria-describedby="ck-q0-h">
+  <span class="wrapped-example" aria-hidden="true">For example: my bank has my check</span>
+</div>
+<p id="ck-q0-h" class="ck-search-hint">Type it in your own words. What you type stays on this device.</p>
+<p class="ck-search-status" role="status" aria-live="polite"></p>
+<ul class="ck-search-results"></ul>
+</div>"""
+
 def versioned(relative):
     data = (ROOT / relative).read_bytes()
     return relative + "?v=" + hashlib.sha256(data).hexdigest()[:8]
@@ -98,6 +115,15 @@ def article_main(main, kind):
     def reshape(match):
         body=match[1].strip()
         body=re.sub(r'<h1(\s[^>]*)?>',lambda m:'<h1 class="article-title"'+(m[1] or '')+'>',body,count=1)
+        if kind == "reading":
+            # Keep adjacent sections as siblings for back.js and the original article
+            # tag for the fire pages' search index.
+            title, close, rest = body.partition("</h1>")
+            if not close:
+                raise ValueError("Missing reading page title")
+            rest = rest.replace('<div class="ck-search" data-prefix=""></div>', CLAIM_SEARCH)
+            return (f'<article><div class="sample-hero reading-hero">{title}{close}</div>'
+                    f'<div class="copy-area guide-copy reading-body">{rest}</div></article>')
         if kind=="letter":
             intro, tools, content = re.match(r'(.*?)(<div class="letter-tools"[^>]*></div>)(.*)',body,re.S).groups()
             inner='<div class="sample-hero letter-hero">'+intro+'</div><div class="letter-work">'+tools+'<div class="letter-content">'+content+'</div></div>'
@@ -136,8 +162,10 @@ def style_page(page):
         return page
     prefix='/' if path=='404.html' else '../'*path.count('/')
     kind=('first-week' if path=='first-week.html' else 'guide' if path=='guides/10-smoke-water-and-mold.html'
-          else 'letter' if path.startswith('templates/letters/') and 'id="letter-tools"' in page else 'article')
-    if kind in ("first-week", "guide", "letter"):
+          else 'letter' if path.startswith('templates/letters/') and 'id="letter-tools"' in page
+          else 'reading' if path in READING_PAGES else 'article')
+    uses_article_layout = kind in ("guide", "letter", "reading")
+    if kind != "article":
         page=re.sub(r'<link [^>]*(?:fonts\.googleapis\.com|assets/(?:site|a11y)\.css)[^>]*>\s*', '',page)
     if kind=="first-week":
         page=page.replace('property="og:image" content="https://theclaimkit.com/assets/og-3.png"',
@@ -153,7 +181,7 @@ def style_page(page):
         return page
     if kind=='first-week':
         transformed=week_main(main[0])
-    elif kind in ('guide','letter'):
+    elif uses_article_layout:
         transformed=article_main(main[0],kind)
     else:
         transformed=main[0].replace('id="main"','id="main" tabindex="-1"',1)
@@ -164,12 +192,14 @@ def style_page(page):
         page=page[:old_chrome.start()]+header(path,nav[1] if nav else '')+page[old_chrome.end():]
     page=re.sub(r'<script src="[^"]*assets/a11y\.js(?:\?[^"]*)?"></script>', '',page)
     page=re.sub(r'<a class="skip" href="[^"]*#main">', '<a class="skip" href="#main">',page,count=1)
-    page=page.replace('<body>', '<body class="'+('sample-page' if kind in ('guide','letter') else 'publication-page')+'">',1)
+    page=page.replace('<body>', '<body class="'+('sample-page' if uses_article_layout else 'publication-page')+'">',1)
     page=re.sub(r'</main>\s*<footer><div class="wrap">','</main><footer class="site-foot"><div class="wrap foot-row">',page,count=1)
     head='<meta name="open-door-build" content="1"><meta name="color-scheme" content="light dark">'+script(prefix,'open-door-boot.js',False)+icon_links(prefix)
     head+=stylesheet(prefix,'open-door.css')
-    if kind in ('guide','letter'):
+    if uses_article_layout:
         head+=stylesheet(prefix,'article.css')
+    if kind == 'reading':
+        head += stylesheet(prefix, 'reading.css')
     if kind=='article':
         head+=stylesheet(prefix,'publication.css')
     head+=stylesheet(prefix,'open-door-controls.css')
