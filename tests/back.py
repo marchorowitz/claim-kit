@@ -25,7 +25,7 @@ with sync_playwright() as p:
         if bad: print("   ",bad[:5])
     # 2. three levels deep and back up, one step at a time
     pg.goto(B+"index.html"); pg.wait_for_timeout(150)
-    pg.click('.fires-btns a[href="eaton.html"]'); pg.wait_for_load_state(); pg.wait_for_timeout(150)
+    pg.click('.fire-buttons a[href="eaton.html"]'); pg.wait_for_load_state(); pg.wait_for_timeout(150)
     pg.click('article a[href="guides/money-help-and-relief.html#when-the-bank-holds-your-insurance-money"]'); pg.wait_for_load_state(); pg.wait_for_timeout(150)
     check("guide from Eaton says back to the Eaton Fire page", pg.locator('.ck-back.top a').inner_text()=="← Back to the Eaton Fire page")
     check("next guide is demoted when you came from a situation page", pg.locator('.pager a.next span').text_content()=="Next guide in the series")
@@ -48,10 +48,10 @@ with sync_playwright() as p:
     check(f"back returns to your place on the page ({y0} -> {y1})", name(pg)=="eaton.html" and y0>500 and abs(y1-y0)<200)
     # 4b. the reviewer's two cases: jump around inside the page first, then press Back
     pg.goto(B+"index.html"); pg.wait_for_timeout(150)
-    pg.click('.fires-btns a[href="eaton.html"]'); pg.wait_for_load_state(); pg.wait_for_timeout(200)
+    pg.click('.fire-buttons a[href="eaton.html"]'); pg.wait_for_load_state(); pg.wait_for_timeout(200)
     pg.evaluate("document.querySelector('details.jump').open=true"); pg.click('details.jump a[href="#whats-urgent-right-now"]'); pg.wait_for_timeout(200)
     pg.click('.ck-back.top a'); pg.wait_for_timeout(500); check("Home -> Eaton -> On this page -> Back lands on home", name(pg) in ("index","index.html",""))
-    pg.click('.fires-btns a[href="eaton.html"]'); pg.wait_for_load_state(); pg.wait_for_timeout(200)
+    pg.click('.fire-buttons a[href="eaton.html"]'); pg.wait_for_load_state(); pg.wait_for_timeout(200)
     pg.click('article a[href="guides/10-smoke-water-and-mold.html#two-reports"]'); pg.wait_for_load_state(); pg.wait_for_timeout(200)
     pg.evaluate("document.querySelector('details.jump').open=true"); pg.click('details.jump a[href="#water-and-mold"]'); pg.wait_for_timeout(200)
     pg.evaluate("document.querySelector('details.jump').open=true"); pg.click('details.jump a[href="#smoke-ash-and-toxins"]'); pg.wait_for_timeout(200)

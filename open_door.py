@@ -95,7 +95,7 @@ def week_main(main):
         if not pieces or len(html.unescape(re.sub(r'<[^>]+>', '',pieces[2])).strip()) < 90:
             return match[0]
         lead, detail=pieces.groups()
-        return '<li>'+lead+' <details class="more fw-more"><summary>How, and why it matters</summary><div>'+detail+'</div></details></li>'
+        return '<li>'+lead+' <details class="more"><summary>How, and why it matters</summary><div>'+detail+'</div></details></li>'
     def numbered(group):
         ol=group[0].replace('<ol','<ol class="week-steps"',1)
         return re.sub(r'<li>(.*?)</li>',details,ol,flags=re.S)
@@ -103,7 +103,7 @@ def week_main(main):
     steps=re.sub(r'<ol\b[^>]*>.*?</ol>',numbered,steps,flags=re.S)
     sections=['<section>'+part+'</section>' for part in re.split(r'(?=<h2\b)',steps) if part.strip()]
     return ('<main id="main" tabindex="-1"><div class="week-hero"><div class="wrap">'+title+'<div class="week-introduction"><p class="lead">'+intro+'</p>'+button+glossary.replace('<p>','<p class="gloss">',1)+'</div></div></div>'
-            '<div class="wrap week-grid"><aside class="week-rail">'+jump+'<button type="button" class="all-detail fw-all" aria-pressed="false">Show all the detail</button></aside>'
+            '<div class="wrap week-grid"><aside class="week-rail">'+jump+'<button type="button" class="all-detail" aria-pressed="false">Show all the detail</button></aside>'
             '<article class="week-body">'+''.join(sections)+footer.replace('class="page-end"','class="page-end week-end"',1)+'</article></div></main>')
 
 def article_main(main, kind):
@@ -179,9 +179,6 @@ def style_page(page):
     page=page.replace('<html lang="en">',f'<html lang="en" data-page="{kind}" data-edition="open-door" data-text="normal" data-contrast="no">',1)
     page=re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>\s*','',page)
     page=page.replace('"logo": "https://theclaimkit.com/assets/og-3.png"', '"logo": "https://theclaimkit.com/assets/press/claim-kit-logo.png"')
-    # The new First Week layout renders and controls the same disclosures on the server.
-    if kind=="first-week":
-        page=page.replace("if(/first-week", "if(!document.querySelector('.week-body') && /first-week",1)
     main=re.search(r'<main\b.*?</main>',page,re.S)
     if not main:
         return page

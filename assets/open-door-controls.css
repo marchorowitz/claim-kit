@@ -10,16 +10,16 @@ body a[href]:is(:hover,:active),body a[href]:hover :is(.stage-go,.go) {text-deco
 body :is(a.ck-path,a.door,a.brand,.branch li>a,.phase li>a,.cards a,.ck-query a):any-link {text-decoration-line:none;}
 body :is(.ck-path .stage-go,.door .go,.branch li>a span:first-child,.phase li>a span:first-child,.cards a strong) {text-decoration-line:underline;text-underline-offset:.19em;text-decoration-thickness:.075em;}
 body :is(.ck-path,.door,.branch li>a,.phase li>a,.cards a):is(:hover,:active) :is(.stage-go,.go,span:first-child,strong) {text-decoration-thickness:.145em;}
-body :is(.fire-buttons a,.fires-btns a,.first-week-button,.week-today,a.do-next,.btn-primary,.action-button,.copy-all,.quiz button,.pager .next,.ck-today-action,.copy,.copy-email,#copy-email,.all-detail,.ck-back.main a,.btn-ghost,.btn) {
+body :is(.fire-buttons a,.first-week-button,.week-today,a.do-next,.btn-primary,.action-button,.copy-all,.quiz button,.pager .next,.ck-today-action,.copy,.copy-email,#copy-email,.all-detail,.ck-back.main a,.btn-ghost,.btn) {
   --button-fill:var(--action-fill);--button-ink:var(--action-ink);--button-over:var(--action-over);
   background-color:var(--button-fill)!important;color:var(--button-ink)!important;border-color:var(--button-fill);text-decoration:none!important;
   cursor:pointer;touch-action:manipulation;
 }
 body :is(.ck-today-action,.copy,.copy-email,#copy-email,.all-detail,.btn-ghost,.letter-tools .copy-all:not(:first-child)) {--button-fill:var(--action-soft);--button-ink:var(--action-soft-ink);--button-over:var(--action-soft-over);border:1px solid var(--line);}
 @media(hover:hover) {
-  body :is(.fire-buttons a,.fires-btns a,.first-week-button,.week-today,a.do-next,.btn-primary,.action-button,.copy-all,.quiz button,.pager .next,.ck-today-action,.copy,.copy-email,#copy-email,.all-detail,.ck-back.main a,.btn-ghost,.btn):hover {background-color:var(--button-over)!important;text-decoration:none!important;}
+  body :is(.fire-buttons a,.first-week-button,.week-today,a.do-next,.btn-primary,.action-button,.copy-all,.quiz button,.pager .next,.ck-today-action,.copy,.copy-email,#copy-email,.all-detail,.ck-back.main a,.btn-ghost,.btn):hover {background-color:var(--button-over)!important;text-decoration:none!important;}
 }
-body :is(.fire-buttons a,.fires-btns a,.first-week-button,.week-today,a.do-next,.btn-primary,.action-button,.copy-all,.quiz button,.pager .next,.ck-today-action,.copy,.copy-email,#copy-email,.all-detail,.ck-back.main a,.btn-ghost,.btn):active {background-color:var(--button-over)!important;text-decoration:none!important;}
+body :is(.fire-buttons a,.first-week-button,.week-today,a.do-next,.btn-primary,.action-button,.copy-all,.quiz button,.pager .next,.ck-today-action,.copy,.copy-email,#copy-email,.all-detail,.ck-back.main a,.btn-ghost,.btn):active {background-color:var(--button-over)!important;text-decoration:none!important;}
 body :is(.pager .next,.ck-today-action,.week-today,.copy-all,.btn) :is(strong,em,span) {text-decoration:none!important;}
 body :is(a,button,summary,input):focus-visible {outline:3px solid var(--focus,var(--accent,#315675));outline-offset:3px;}
 @media screen and (max-width:42.99rem){

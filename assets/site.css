@@ -227,7 +227,4 @@ footer.page-end{border-bottom:0}
 .say{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px 14px;margin:12px 0}
 .say p{margin:0 0 10px}
 .say .say-copy{font:inherit;font-weight:600;font-size:14px;min-height:40px;padding:6px 14px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
-.fw-more{margin:8px 0 2px}
-.fw-more>summary{cursor:pointer;font-weight:600;color:var(--accent);padding:6px 0;min-height:32px}
-.fw-all{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;margin:0 0 8px}
-@media print{.print-btn,.say .say-copy,.fw-all,.ck-search{display:none!important}.fw-more>summary{display:none}article td{height:2.2em}}
+@media print{.print-btn,.say .say-copy,.ck-search{display:none!important}article td{height:2.2em}}

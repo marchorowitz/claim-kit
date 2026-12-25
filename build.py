@@ -593,26 +593,6 @@ document.querySelectorAll('article .say').forEach(function(q){{
   }});
   q.append(b);
 }});
-if(/first-week\\.html$/.test(location.pathname)){{(function(){{
-  var made=[];
-  document.querySelectorAll('article ol > li').forEach(function(li){{
-    var box=(li.firstElementChild&&li.firstElementChild.tagName==='P'&&li.firstElementChild.querySelector('strong'))?li.firstElementChild:li;
-    var s=box.querySelector(':scope > strong'); if(!s) return;
-    var rest=[], n=s.nextSibling;
-    while(n&&((n.nodeType===3&&!n.textContent.trim())||(n.nodeType===1&&n.tagName==='EM'))) n=n.nextSibling;
-    while(n){{rest.push(n); n=n.nextSibling;}}
-    if(box!==li){{var m=box.nextSibling; while(m){{rest.push(m); m=m.nextSibling;}}}}
-    var len=rest.reduce(function(a,x){{return a+(x.textContent||'').trim().length}},0);
-    if(len<90) return;
-    var d=document.createElement('details'); d.className='fw-more'; var sm=document.createElement('summary'); sm.textContent='How, and why it matters'; d.appendChild(sm);
-    var inner=document.createElement('div'); rest.forEach(function(x){{inner.appendChild(x)}}); d.appendChild(inner); li.appendChild(d); made.push(d);
-  }});
-  if(!made.length) return;
-  var b=document.createElement('button'); b.type='button'; b.className='fw-all'; b.textContent='Show all the detail'; b.setAttribute('aria-pressed','false');
-  b.addEventListener('click',function(){{var open=b.getAttribute('aria-pressed')!=='true'; made.forEach(function(d){{d.open=open}}); b.setAttribute('aria-pressed',open?'true':'false'); b.textContent=open?'Hide the detail':'Show all the detail';}});
-  var h=document.querySelector('article h2'); if(h) h.parentNode.insertBefore(b,h);
-  if(location.hash){{var t=document.getElementById(location.hash.slice(1)); if(t){{var dd=t.closest('details'); if(dd) dd.open=true;}}}}
-}})();}}
 var all=document.getElementById('copy-all');
 if(all){{all.addEventListener('click',function(){{
   var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;

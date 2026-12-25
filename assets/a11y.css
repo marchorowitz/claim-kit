@@ -50,9 +50,6 @@
 
 .fires{margin:0 0 24px;padding:16px;border:2px solid var(--accent);border-radius:14px;background:var(--surface)}
 .fires strong{display:block;font-size:19px;line-height:1.35;color:var(--ink);margin:0 0 12px}
-.fires-btns{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
-.fires-btns a{flex:1 1 140px;min-height:48px;display:flex;align-items:center;justify-content:center;padding:10px 14px;border:2px solid var(--accent);border-radius:10px;font-size:17px;font-weight:600;text-decoration:none;color:var(--accent);background:var(--bg)}
-.fires-btns a:hover,.fires-btns a:focus-visible{background:var(--accent);color:var(--bg)}
 .fires-more{font-size:16px}
 
 .ck-back{margin:0 0 14px;font-size:16px}
