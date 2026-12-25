@@ -56,6 +56,7 @@ def review_head(page, path, prefix=""):
     head += '\n<meta name="theme-color" media="(prefers-color-scheme: light)" content="#1F4A36">\n'
     head += '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1F18">\n'
     head += stylesheet(prefix, "forest/open-door.css", media="screen") + "\n"
+    head += stylesheet(prefix, "forest/wordmark.css") + "\n"
     return head + "</head>" + body
 
 def home_roadmap(phases):
