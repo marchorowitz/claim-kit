@@ -71,6 +71,11 @@ html:not(.js) .ck-search {display: none;}
 @media (max-width: 51.99rem) {
   .reading-hero .article-title {text-align: start; margin: 0;}
 }
+@media (min-width: 52rem) {
+  /* Title box matches the reading column: same width, heading on the text's left edge. */
+  .sample-page .reading-hero {max-width: calc(var(--read) + 2 * var(--inset) - 1.3rem); margin-inline: auto;}
+  .reading-hero .article-title {max-width: none; margin: 0; text-align: start;}
+}
 @media screen and (max-width: 43rem) {
   .say-copy {width: 100%;}
   .sample-page .reading-body .table table, .reading-body .table :is(tbody,tr,td) {display: block;}

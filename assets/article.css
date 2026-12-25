@@ -15,7 +15,7 @@
   text-wrap: pretty;
   margin: 0;
 }
-.sample-page .sample-hero {background: var(--quiet); border-block: 1px solid var(--rule); padding: clamp(1.55rem, 3.75vw, 3.4rem) var(--inset);}
+.sample-page .sample-hero {background: var(--quiet); border-block: 1px solid var(--rule); padding: clamp(1rem, 1.9vw, 1.5rem) var(--inset);}
 .sample-page .guide-hero .article-title {max-width: 20ch;}
 .sample-page .time-badge {
   display: grid; grid-template-columns: auto minmax(0,1fr); gap: .85rem;
@@ -38,7 +38,7 @@
 .sample-page .side-fold li a[aria-current=page] {background: var(--routing); border-inline-start: 3px solid var(--link); padding-inline-start: calc(.65rem - 3px); font-weight: 650; color: var(--ink);}
 .sample-page .side-fold a:hover, .sample-page .side-fold a:focus-visible {text-decoration: underline;}
 .sample-page .copy-area {max-width: var(--read); margin-inline: auto;}
-.sample-page .guide-copy {padding: clamp(1.55rem,3.2vw,2.8rem) 0 0;}
+.sample-page .guide-copy {padding: clamp(1.25rem,2.2vw,1.75rem) 0 0;}
 .sample-page .guide-copy p, .sample-page .letter-content p {overflow-wrap: break-word;}
 .sample-page .guide-copy p + p {margin-top: 1rem;}
 .sample-page .guide-copy strong, .sample-page .letter-content strong {font-weight: 650; color: var(--ink);}
