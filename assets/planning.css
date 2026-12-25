@@ -126,10 +126,16 @@ main article .quiz .result li > strong {display: block; font: var(--tool-title);
 article .result .quiz-copy {margin-top: .7rem;}
 
 article .result > h2 {
-  font: 400 clamp(2rem,3.35vw,3.1rem)/1.07 var(--serif);
-  letter-spacing: -1px;
-  margin-bottom: 1rem;
+  font: 400 clamp(1.65rem,2.5vw,2.1rem)/1.12 var(--serif);
+  letter-spacing: -.02em;
+  margin: 2.4rem 0 .8rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--line);
 }
+article .result > h2:first-child {margin-top: 0; padding-top: 0; border-top: 0;}
+article .result > p {margin-top: .9rem;}
+article .result > p + :is(button, div, p:has(> button:only-child)) {margin-top: 1rem;}
+article .result :is(p, div) > button {margin-top: .35rem;}
 article .result > div + p {margin-top: 1.4rem;}
 @media (max-width: 42.99rem) {
   article .quiz button {width: 100%;}
