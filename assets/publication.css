@@ -11,7 +11,6 @@
   border-inline-start: 3px solid var(--accent);
   background: var(--quiet);
 }
-.sample-page .pager .next :is(strong,span,em) {color: inherit;}
 .sample-page .pager .prev {max-width: 100%;}
 .sample-page .pager.quiet a.next {
   --button-fill: var(--band);

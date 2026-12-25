@@ -91,6 +91,7 @@
 .sample-page .pager .next {display: grid; gap: .22rem; padding: 1rem 1.16rem; border: 1px solid var(--line); background: var(--routing); text-decoration: none;}
 .sample-page .pager .next span,.sample-page .pager .next em {font: 400 .97rem/1.45 var(--sans); color: var(--muted);}
 .sample-page .pager .next strong {font: 400 clamp(1.45rem,2vw,1.8rem)/1.13 var(--serif); color: var(--ink); letter-spacing: -.025em;}
+.sample-page .pager .next :is(strong,span,em) {color: inherit;}
 .sample-page .pager .next:is(:hover,:active) strong {text-decoration: none;}
 .sample-page .pager .prev {display: inline-flex; align-items: center; width: fit-content; min-height: var(--tap); font-size: 1rem;}
 .sample-page .page-end {padding-top: 1.4rem; margin-top: 1.5rem; border-top: 1px solid var(--rule);}

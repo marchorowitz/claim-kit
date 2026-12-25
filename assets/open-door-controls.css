@@ -1,10 +1,4 @@
 /* One interaction rule for the site's text links and action buttons. */
-:root {--action-fill:var(--btn,#315675);--action-ink:var(--btn-ink,#fff);--action-over:#284a65;--action-soft:var(--quiet,#d7e4ec);--action-soft-over:#c4d7e3;--action-soft-ink:var(--link,#234b67);}
-:root[data-theme=dark] {--action-fill:var(--btn,#bcd9ed);--action-ink:var(--btn-ink,#1d2932);--action-over:#a6cbe2;--action-soft:var(--quiet,#202b32);--action-soft-over:#324652;--action-soft-ink:var(--link,#bad8ea);}
-@media(prefers-color-scheme:dark){
-  :root:not([data-theme]) {--action-fill:var(--btn,#bcd9ed);--action-ink:var(--btn-ink,#1d2932);--action-over:#a6cbe2;--action-soft:var(--quiet,#202b32);--action-soft-over:#324652;--action-soft-ink:var(--link,#bad8ea);}
-}
-:root[data-contrast=yes],:root[data-contrast=high] {--action-over:color-mix(in srgb,var(--action-fill),var(--action-ink) 15%);}
 body a[href],body a[href]:visited {text-decoration-line:underline;text-decoration-thickness:.075em;text-underline-offset:.19em;}
 body a[href]:is(:hover,:active),body a[href]:hover :is(.stage-go,.go) {text-decoration-thickness:.145em;}
 body :is(a.ck-path,a.door,a.brand,.branch li>a,.phase li>a,.cards a,.ck-query a):any-link {text-decoration-line:none;}
@@ -21,14 +15,11 @@ body :is(.ck-today-action,.copy,.copy-email,#copy-email,.all-detail,.btn-ghost,.
 }
 body :is(.fire-buttons a,.first-week-button,.week-today,a.do-next,.btn-primary,.action-button,.copy-all,.quiz button,.pager .next,.ck-today-action,.copy,.copy-email,#copy-email,.all-detail,.ck-back.main a,.btn-ghost,.btn):active {background-color:var(--button-over)!important;text-decoration:none!important;}
 body :is(.pager .next,.ck-today-action,.week-today,.copy-all,.btn) :is(strong,em,span) {text-decoration:none!important;}
-body :is(a,button,summary,input):focus-visible {outline:3px solid var(--focus,var(--accent,#315675));outline-offset:3px;}
+body :is(a,button,summary,input):focus-visible {outline:3px solid var(--focus);outline-offset:3px;}
 @media screen and (max-width:42.99rem){
   body :is(.letter-tools .copy-all,.prompt .copy,.quiz button,a.do-next,.ck-back.main a,.copy-all.print-btn) {width:100%;min-height:52px;}
 }
 
-:root {--row-over:#e7eff5;--route-over:#e4edf3;}
-:root[data-theme=dark] {--row-over:#31414b;--route-over:#364b59;}
-@media(prefers-color-scheme:dark){:root:not([data-theme]) {--row-over:#31414b;--route-over:#364b59;}}
 :is(h1,h2,h3,h4,h5,h6),.fire-row>strong,.branch-name,.fires-strip strong {text-wrap:balance;}
 body .ck-purpose h1 {text-wrap:initial;}
 .ck-path:link,.ck-path:visited {cursor:pointer;}
@@ -57,15 +48,10 @@ body .ck-primary:active .first-week-button {background-color:var(--action-over)!
 body .ck-mast #access-items :is(button,a):active {background-color:var(--row-over);}
 body .ck-mast #access-items button[aria-pressed=true]:active {background-color:var(--action-over);}
 .ck-mast .access-items a[href] {text-decoration-line:none;}
-:root:not([data-theme=dark]) {--row-over:#fff;}
-@media (prefers-color-scheme:dark) {:root:not([data-theme]) {--row-over:#31414b;}}
 body :is(.pager .next,a.do-next,.week-body a.btn) {--button-over:color-mix(in srgb,var(--button-fill),white 13%);}
 
 body :is(.jump,.side-fold) a[href] {text-decoration-line:underline;}
 .pager .next strong {text-wrap:balance;}
-:root {--row-over:#e9f0f5;}
-:root[data-theme=dark] {--row-over:#31414b;}
-@media(prefers-color-scheme:dark){:root:not([data-theme]) {--row-over:#31414b;}}
 .ck-mast #access-items button[aria-pressed=true]:is(:hover,:active) {background:var(--action-over);}
 
 /* Desktop navigation sits between the identity and the reading controls. */
@@ -91,8 +77,13 @@ body :is(.jump,.side-fold) a[href] {text-decoration-line:underline;}
   font-kerning: none;
   letter-spacing: .01em;
 }
-/* The 24 × 19 icon aligns with the visible C of Liberation Serif. */
-.ck-mast .brand .home-file {width: .849em; height: auto; flex: none; color: var(--action-fill);}
+.ck-mast .brand .wordmark {
+  font-family: "Libre Caslon Text", var(--serif);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: .01em;
+}
+.ck-mast .brand .home-file {width: .849em; height: auto; flex: none; color: var(--stamp);}
 .ck-mast #nav-toggle {grid-area: menu; justify-self: end;}
 .ck-mast :is(#nav-toggle,#reading-toggle) {
   display: inline-flex;
@@ -231,3 +222,8 @@ html:not(.js) .ck-mast .drawer-toggle {display: none;}
   footer .copy-email {min-height: 52px;}
 }
 @media print {.ck-mast {display: none !important;}}
+
+/* Preserve a 52px menu target beside the wider wordmark at large text sizes. */
+@media (max-width: 22.5rem) {
+  :root:is([data-text=large], [data-text=largest]) .ck-mast #nav-toggle {padding-inline: .1rem;}
+}

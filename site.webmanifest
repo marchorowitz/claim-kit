@@ -3,8 +3,8 @@
   "short_name": "Claim Kit",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#F9FAFB",
-  "theme_color": "#315675",
+  "background_color": "#F5EFE0",
+  "theme_color": "#1F4A36",
   "icons": [
     {
       "src": "assets/favicon-192.png",
