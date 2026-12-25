@@ -239,4 +239,4 @@ main[tabindex="-1"]:focus, .quiz .result[tabindex="-1"]:focus, [tabindex="-1"]:i
   :is(.help-grid, .resources, .stats) article > a {display: inline-flex; align-items: center; min-height: var(--tap);}
 }
 /* Room between the end-of-section note and the back button under it. */
-body .ck-back-note {margin-bottom: 1.15rem;}
+body .ck-back.main > .ck-back-note, body .ck-back-note {margin-bottom: 1.15rem;}
