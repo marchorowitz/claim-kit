@@ -1,0 +1,141 @@
+/* The standalone roadmap and questionnaire retain their script-generated controls. */
+.reading-body:has(> .phases) {max-width: 100%;}
+.reading-body:has(> .phases) > :is(p,.page-end) {max-width: var(--read); margin-inline: auto;}
+:is(.phase,.quiz .result) ol {margin: 1.5rem 0; padding: 0; list-style: none;}
+:is(.phase,.quiz .result) ol > li {min-width: 0; margin: 0; padding: 0;}
+
+/* Keep the phase description next to its steps only when the panel itself is wide. */
+main article .phases {container-type: inline-size; margin: 2rem 0; border: 0;}
+main article .phase {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  background: var(--road);
+  border-block: 1px solid var(--rule);
+  padding: var(--tool-pad);
+}
+article .phase + .phase {margin-top: 1.5rem;}
+article .phase-head .n, article .result .when {
+  color: var(--link);
+  font: 600 .96rem/1.4 var(--sans);
+}
+main article .phase .phase-head h3 {
+  margin: 0;
+  font: 400 clamp(1.75rem, 2.8vw, 2.35rem)/1.1 var(--serif);
+  letter-spacing: max(-.03em, -1px);
+}
+article .phase-head p:last-of-type {color: var(--body); font-size: 1rem;}
+main article .phases .phase ol {margin: 0; min-width: 0;}
+main article .phases .phase li {align-items: stretch; border-top: 1px solid var(--line); border-bottom: 0;}
+main article .phases .phase li a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  justify-content: normal;
+  padding: .75rem .4rem;
+  font-size: 1rem;
+  gap: .15rem;
+  color: var(--link);
+}
+main article .phase .time {font-size: .95rem; text-align: start; max-width: none;}
+article .tick {
+  flex: 0 0 44px;
+  min-height: var(--tap);
+  display: grid;
+  align-items: start;
+  justify-items: center;
+  padding: .82rem 0 0;
+  color: var(--ink);
+}
+article .tick::before, article .tick::after {box-sizing: border-box; grid-area: 1 / 1; content: "";}
+article .tick::before {width: 1.35rem; height: 1.35rem; border: 2px solid var(--field-line); background: var(--surface);}
+article .tick[aria-pressed=true]::before {background: var(--btn); border-color: var(--btn);}
+article .tick[aria-pressed=true]::after {
+  width: .38rem;
+  height: .73rem;
+  margin-top: .27rem;
+  border: solid var(--btn-ink);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+main article .phase li.done a span:first-child {color: var(--muted); text-decoration-line: line-through;}
+article .phase :is(.tick, a):is(:hover, :active) {background: var(--row-over);}
+@container (min-width: 42rem) {
+  main article .phase {grid-template-columns: minmax(0, .85fr) minmax(0, 1.5fr); gap: 2rem;}
+  main article .phases .phase li:first-child {border-top: 0;}
+}
+
+/* Question groups and the personalized action list. */
+article .quiz button {
+  min-height: var(--tap);
+  max-width: 100%;
+  padding: .7rem 1.15rem;
+  line-height: 1.4;
+  margin-top: 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-wrap: pretty;
+}
+article .quiz form {margin: 2rem 0;}
+article .quiz fieldset {
+  min-width: 0;
+  padding: var(--tool-pad);
+  margin: 0 0 1rem;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  background: var(--band);
+}
+article .quiz legend {
+  float: left;
+  width: 100%;
+  padding: 0;
+  margin-bottom: .85rem;
+  color: var(--ink);
+  font: var(--tool-title);
+  letter-spacing: -.02em;
+}
+article .quiz label {
+  clear: both;
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  min-height: 48px;
+  padding: .72rem .6rem;
+  color: var(--ink);
+  line-height: 1.45;
+  cursor: pointer;
+}
+article .quiz label:is(:hover, :active) {background: var(--surface);}
+article .quiz label:has(:checked) {background: var(--tint);}
+article .quiz input[type=radio] {flex: none; margin: .14rem 0 0; width: 1.25rem; height: 1.25rem; accent-color: var(--btn);}
+#quiz button.quiz-reset {
+  --button-fill: var(--action-soft);
+  --button-ink: var(--action-soft-ink);
+  --button-over: var(--action-soft-over);
+  margin-inline-start: .65rem;
+}
+article .quiz .result {scroll-margin-top: 1rem;}
+main article .quiz .result ol li {
+  background: var(--band);
+  border-top: 1px solid var(--line);
+  padding: var(--tool-pad);
+}
+main article .quiz .result li.now {background: var(--routing);}
+article .result .when {display: block; margin-bottom: .4rem;}
+main article .quiz .result li > strong {display: block; font: var(--tool-title); letter-spacing: -.02em; margin-bottom: .55rem;}
+article .result .quiz-copy {margin-top: .7rem;}
+
+article .result > h2 {
+  font: 400 clamp(2rem,3.35vw,3.1rem)/1.07 var(--serif);
+  letter-spacing: -1px;
+  margin-bottom: 1rem;
+}
+article .result > div + p {margin-top: 1.4rem;}
+@media (max-width: 42.99rem) {
+  article .quiz button {width: 100%;}
+  #quiz button.quiz-reset {margin-inline-start: 0;}
+}
+@media print {
+  article .quiz button {display: none;}
+  article :is(.quiz fieldset, .quiz .result li, .phase li) {break-inside: avoid;}
+}

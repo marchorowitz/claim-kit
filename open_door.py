@@ -12,6 +12,7 @@ SITE = "https://theclaimkit.com/"
 
 READING_PAGES = {
     "mid-claim.html", "today.html", "eaton.html", "palisades.html",
+    "before.html", "roadmap.html", "who-do-i-need.html",
 }
 
 # Use search.js's existing rendered-input path. The visible example can wrap on phones.
@@ -200,6 +201,8 @@ def style_page(page):
         head+=stylesheet(prefix,'article.css')
     if kind == 'reading':
         head += stylesheet(prefix, 'reading.css')
+        if path in ("roadmap.html", "who-do-i-need.html"):
+            head += stylesheet(prefix, 'planning.css')
     if kind=='article':
         head+=stylesheet(prefix,'publication.css')
     head+=stylesheet(prefix,'open-door-controls.css')
