@@ -542,7 +542,11 @@ document.querySelectorAll('article a[href^="mailto:"]').forEach(function(a){{
     navigator.clipboard.writeText(addr).then(function(){{ckT('ck-email-copy');b.textContent='Copied'; setTimeout(function(){{b.textContent='Copy'}},1600)}},function(){{b.textContent='Select the address and copy it'}});
   }});
   var line=a.closest('.contact-line');
-  if(line) line.append(b);
+  if(line) {{ line.append(b); return; }}
+  // Keep punctuation beside the email without including it in the link or copied address.
+  var next=a.nextSibling;
+  var punctuation=next && next.nodeType===Node.TEXT_NODE && next.data.match(/^[.,;:!?]+/);
+  if(punctuation) next.splitText(punctuation[0].length).before(b);
   else a.after(b);
 }});
 document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){{
