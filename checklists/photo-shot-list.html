@@ -23,7 +23,7 @@
 <link rel="icon" type="image/png" sizes="16x16" media="(prefers-color-scheme: dark)" href="../assets/favicon-16-dark.png?v=d7a52681">
 <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png?v=6643741d">
 <link rel="apple-touch-icon" sizes="180x180" media="(prefers-color-scheme: dark)" href="../apple-touch-icon-dark.png?v=b39c2c7d">
-<link rel="manifest" href="../site.webmanifest?v=92668290"><link rel="stylesheet" href="../assets/open-door.css?v=3887a6fa"><link rel="stylesheet" href="../assets/article.css?v=233c566f"><link rel="stylesheet" href="../assets/reading.css?v=d90a0ad6"><link rel="stylesheet" href="../assets/publication.css?v=42afec2c"><link rel="stylesheet" href="../assets/open-door-controls.css?v=552d1d36"></head>
+<link rel="manifest" href="../site.webmanifest?v=92668290"><link rel="stylesheet" href="../assets/open-door.css?v=3887a6fa"><link rel="stylesheet" href="../assets/article.css?v=a56bc80d"><link rel="stylesheet" href="../assets/reading.css?v=d90a0ad6"><link rel="stylesheet" href="../assets/publication.css?v=42afec2c"><link rel="stylesheet" href="../assets/open-door-controls.css?v=452a032e"></head>
 <body class="sample-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast ck-mast" data-reading="closed" data-menu="closed"><div class="wrap brand-row"><a class="brand" href="../index.html" aria-label="Claim Kit"><svg class="home-file" viewBox="4 7 24 19" width="36" height="28.5" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M6 7H11.68L16 10H26.25Q28 10 28 11.75V24Q28 26 26 26H6Q4 26 4 24V9Q4 7 6 7Z M16 12L23 17.5V24H9V17.5Z"/></svg><span class="wordmark">Claim Kit</span></a><button id="nav-toggle" class="nav-toggle drawer-toggle" type="button" aria-controls="menu-drawer" aria-expanded="false">Menu</button><div id="menu-drawer" class="menu-drawer"><nav class="site-nav" id="site-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../roadmap.html">Roadmap</a><a href="../guides/index.html">Guides</a><a href="../tools.html" aria-current="page">Tools</a><a href="../set-up-your-ai.html">Set up your AI</a><a href="../about.html">About</a><a href="../about.html#contact">Contact</a><a href="https://www.instagram.com/theclaimkit/" target="_blank" rel="noopener">Instagram</a></nav><button id="reading-toggle" class="reading-toggle drawer-toggle" type="button" aria-controls="access-items" aria-expanded="false">Display options</button><div class="access-items" id="access-items" role="group" aria-label="Reading options">
@@ -74,7 +74,7 @@
 <footer class="page-end">
 <aside class="feedback" aria-label="Feedback">
 <strong>Confused, or is your situation not covered?</strong>
-<p>Email me at <a href="mailto:hello@theclaimkit.com">hello@theclaimkit.com</a>. I can't advise on your claim, but I read everything and answer when I can. Leave out names, addresses and policy numbers.</p>
+<p><span class="contact-line"><span>Email me at <a href="mailto:hello@theclaimkit.com">hello@theclaimkit.com</a>.</span></span> I can't advise on your claim, but I read everything and answer when I can. Leave out names, addresses and policy numbers.</p>
 <p><a class="fb" href="https://docs.google.com/forms/d/e/1FAIpQLSdC4QCeAP7FX6S5CeoAx4HvMq7E2kkfbRTBdYJAyuo-njyuXg/viewform?usp=pp_url&amp;entry.1316754273=Photo%20and%20video%20shot%20list" target="_blank" rel="noopener">Tell us what was missing</a> <a href="https://github.com/marchorowitz/claim-kit/blob/main/checklists/photo-shot-list.md" target="_blank" rel="noopener">or suggest an edit</a></p>
 <p class="fb-note">The form doesn't ask for your name. "Suggest an edit" opens GitHub, where what you write is public and shows your username. Either way, leave out names, addresses and claim details.</p>
 </aside>
@@ -117,7 +117,9 @@ document.querySelectorAll('article a[href^="mailto:"]').forEach(function(a){
   b.addEventListener('click',function(){
     navigator.clipboard.writeText(addr).then(function(){ckT('ck-email-copy');b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},function(){b.textContent='Select the address and copy it'});
   });
-  a.insertAdjacentElement('afterend',b);
+  var line=a.closest('.contact-line');
+  if(line) line.append(b);
+  else a.after(b);
 });
 document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){
   q.classList.add('prompt');

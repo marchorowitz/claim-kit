@@ -496,7 +496,7 @@ PAGE = """<!doctype html>
 <footer class="page-end">
 <aside class="feedback" aria-label="Feedback">
 <strong>Confused, or is your situation not covered?</strong>
-<p>Email me at <a href="mailto:hello@theclaimkit.com">hello@theclaimkit.com</a>. I can't advise on your claim, but I read everything and answer when I can. Leave out names, addresses and policy numbers.</p>
+<p><span class="contact-line"><span>Email me at <a href="mailto:hello@theclaimkit.com">hello@theclaimkit.com</a>.</span></span> I can't advise on your claim, but I read everything and answer when I can. Leave out names, addresses and policy numbers.</p>
 <p><a class="fb" href="{feedback}">Tell us what was missing</a> <a href="{repo}/blob/main/{src}">or suggest an edit</a></p>
 <p class="fb-note">The form doesn't ask for your name. "Suggest an edit" opens GitHub, where what you write is public and shows your username. Either way, leave out names, addresses and claim details.</p>
 </aside>
@@ -541,7 +541,9 @@ document.querySelectorAll('article a[href^="mailto:"]').forEach(function(a){{
   b.addEventListener('click',function(){{
     navigator.clipboard.writeText(addr).then(function(){{ckT('ck-email-copy');b.textContent='Copied'; setTimeout(function(){{b.textContent='Copy'}},1600)}},function(){{b.textContent='Select the address and copy it'}});
   }});
-  a.insertAdjacentElement('afterend',b);
+  var line=a.closest('.contact-line');
+  if(line) line.append(b);
+  else a.after(b);
 }});
 document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){{
   q.classList.add('prompt');

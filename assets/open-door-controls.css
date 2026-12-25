@@ -37,6 +37,12 @@ body .ck-primary .first-week-button {color:var(--action-ink);background-color:va
 body .ck-path {scroll-margin-block:.5rem;}
 body .ck-path:focus-visible {outline-offset:3px;}
 :root body :is(#copy-email,.page-end .copy-email,.week-end .copy-email,.feedback .copy-email,.foot-row .copy-email) {min-height:52px;padding-inline:.9rem;}
+.feedback .contact-line {display:flex; align-items:center; gap:.6rem; margin-block:.5rem;}
+.feedback .contact-line > span {min-width:0; overflow-wrap:anywhere;}
+.feedback .contact-line .copy-email {margin:0; flex:none; max-width:50%;}
+@media (max-width:23rem) {
+  .feedback .contact-line:has(.copy-email) {flex-wrap:wrap;}
+}
 body .sample-page .side-fold summary,.ck-mast .drawer-toggle,.branch summary,.jump summary,.side-fold summary {cursor:pointer;}
 @media(hover:hover){
   body :is(.site-nav a,.nav nav a,#reading-toggle,#nav-toggle,.branch summary,.jump summary,.side-fold summary,.all-detail):hover {background-color:var(--row-over)!important;}

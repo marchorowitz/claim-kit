@@ -109,8 +109,8 @@
   .sample-page .side+.sample-article .sample-hero {border-top:0;}
 }
 @media (max-width: 42.99rem) {
-  .sample-page .copy-email,.sample-page .prompt .copy {width:100%;min-height:var(--tap);margin-inline:0;}
-  .sample-page .copy-email {display:block;margin-block:.45rem;}
+  .sample-page .prompt .copy {width:100%;min-height:var(--tap);margin-inline:0;}
+  .sample-page .copy-email {max-width:100%;min-height:var(--tap);margin-block:.2rem;}
   .sample-page .letter-work {gap:1.65rem;padding-top:1.25rem;}
   .sample-page .letter-tools {border-top:0;padding-top:0;}
 }
