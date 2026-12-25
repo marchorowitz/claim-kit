@@ -865,3 +865,12 @@ html:not(.js) .all-detail,html:not(.js) #copy-email {display:none;}
 
 /* First Week title stays on one line beside its intro on wide screens. */
 @media (min-width: 52rem) { .week-hero h1 {font-size: clamp(3.4rem, 5.6vw, 4.5rem);} }
+/* Stacked view: a thin line separates the three starting points. */
+@media (max-width: 47.99rem) {
+  .ck-intro .ck-path + .ck-path {position: relative; margin-top: .35rem; padding-top: 1.35rem;}
+  .ck-intro .ck-path + .ck-path::before {
+    content: ""; position: absolute; top: 0;
+    left: calc(var(--inset) * .55); right: calc(var(--inset) * .55);
+    border-top: 1px solid var(--rule);
+  }
+}
