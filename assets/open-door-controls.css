@@ -248,5 +248,5 @@ body .ck-back.main > .ck-back-note, body .ck-back-note {margin-bottom: 1.15rem;}
 main p + div:has(> iframe), main p + .video-embed {margin-top: 1.6rem !important;}
 /* Phones: every email Copy button is the same size. */
 @media (max-width: 42.99rem) {
-  :root body :is(.copy-email, #copy-email) {min-height: 52px; padding-inline: .9rem;}
+  :root body :is(.copy-email, #copy-email, .page-end .copy-email, .week-end .copy-email, .feedback .copy-email, .foot-row .copy-email) {min-height: 44px; padding: .2rem .7rem; font-size: .9rem;}
 }
