@@ -28,7 +28,10 @@ def versioned(relative):
     return relative + "?v=" + hashlib.sha256(data).hexdigest()[:8]
 
 # Opt in only the pages selected for review. Other pages keep their original assets.
-FOREST_PAGES = {"index.html", "first-week.html", "mid-claim.html", "roadmap.html"}
+FOREST_PAGES = {
+    "index.html", "first-week.html", "mid-claim.html", "roadmap.html",
+    "guides/04-understand-your-policy.html",
+}
 
 def icon_links(prefix="", forest=False):
     def item(rel, name, attributes=""):

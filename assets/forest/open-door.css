@@ -1,4 +1,4 @@
-/* Color overrides for the four-page design review. Keep print and forced colors independent. */
+/* Color overrides for the design review. Keep print and forced colors independent. */
 :root {
   --bg: #F5EFE0;
   --surface: #FBF7EC;
