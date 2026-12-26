@@ -55,7 +55,7 @@ def run(width, height, mobile):
 
         # 2. prompt copy: one event, even with a fast double click
         n = len(hits)
-        pg.click("article blockquote.prompt button.copy"); pg.click("article blockquote.prompt button.copy")
+        pg.evaluate("document.querySelectorAll('details.read-more').forEach(d=>d.open=true)"); pg.click("article blockquote.prompt button.copy"); pg.click("article blockquote.prompt button.copy")
         pg.wait_for_timeout(600)
         check(tag + " prompt copy counted once", evnames(n) == ["ck-prompt-copy"], str(evnames(n)))
         ev = [e for e in events(n) if e.get("e") == "true"]
@@ -141,7 +141,7 @@ def run(width, height, mobile):
         ctx.route("https://gc.zgo.at/**", lambda r: r.abort())
         pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
         pg.goto(B + "guides/08-contents-inventory.html"); pg.wait_for_timeout(800)
-        pg.click("article blockquote.prompt button.copy"); pg.wait_for_timeout(3000)
+        pg.evaluate("document.querySelectorAll('details.read-more').forEach(d=>d.open=true)"); pg.click("article blockquote.prompt button.copy"); pg.wait_for_timeout(3000)
         check(tag + " with GoatCounter blocked, copy still works and nothing errors",
               pg.locator("article blockquote.prompt button.copy").first.inner_text() in ("Copied", "Copy") and not errs, str(errs))
         b.close()

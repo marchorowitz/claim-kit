@@ -635,6 +635,81 @@ def term_id(term):
     return "term-" + re.sub(r"[^a-z0-9]+", "-", re.sub("<[^>]+>", "", html.unescape(term)).lower()).strip("-")
 
 
+# Long guides open with a short version and fold each section's detail under "Read more".
+# The short version uses the guide's own statements; nothing is added.
+SHORT_VERSIONS = {
+    "guides/08-contents-inventory.md": [
+        "**Start from the workbook** and go one room at a time.",
+        "**For a full house, plan on months.** Work in sessions of 60 to 90 minutes.",
+        "**List everything actually lost or damaged,** small stuff included. Every item that never makes the list is an item nobody pays for.",
+        "**Let your AI do the first pass:** placing the photos and finding prices. Check every price yourself, and don't guess high.",
+        "**House still standing?** Don't throw things out until the contents part of your claim is settled (food is the exception), and do the inventory as things are packed.",
+        "**House not safe?** Ask whether you should go in at all before you take photos. Your health comes before the inventory.",
+    ],
+}
+
+
+def top_blocks(fragment):
+    """Split an HTML fragment into its top-level elements."""
+    from html.parser import HTMLParser
+    VOID = {"br", "hr", "img", "input", "meta", "link", "source", "wbr", "col"}
+    cuts = []
+
+    class P(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=False)
+            self.depth = 0
+
+        def _pos(self):
+            line, col = self.getpos()
+            return starts[line - 1] + col
+
+        def handle_starttag(self, tag, attrs):
+            if self.depth == 0:
+                cuts.append(self._pos())
+            if tag not in VOID:
+                self.depth += 1
+
+        def handle_startendtag(self, tag, attrs):
+            if self.depth == 0:
+                cuts.append(self._pos())
+
+        def handle_endtag(self, tag):
+            if tag not in VOID:
+                self.depth -= 1
+
+    starts = [0]
+    for line in fragment.split("\n")[:-1]:
+        starts.append(starts[-1] + len(line) + 1)
+    P().feed(fragment)
+    cuts.append(len(fragment))
+    return [fragment[a:b] for a, b in zip(cuts, cuts[1:]) if fragment[a:b].strip()]
+
+
+def fold_sections(body):
+    """Keep each section's heading and opening lines in view; put the rest under Read more."""
+    words = lambda h: len(re.sub(r"<[^>]+>", " ", h).split())
+    parts = re.split(r'(?=<h2 id=")', body)
+    out = [parts[0]]
+    for sec in parts[1:]:
+        m = re.match(r'(<h2 id="[^"]+"[^>]*>(.*?)</h2>)(.*)', sec, flags=re.S)
+        head, name, rest = m.group(1), re.sub(r"<[^>]+>", "", m.group(2)), m.group(3)
+        blocks = top_blocks(rest)
+        keep = 1
+        if blocks and re.sub(r"<[^>]+>", "", blocks[0]).strip().endswith(":") and len(blocks) > 1:
+            keep = 2  # a lead-in line stays with the list or table it introduces
+        shown, hidden = blocks[:keep], blocks[keep:]
+        if words(rest) < 150 or words("".join(hidden)) < 60 or re.search(r"isn.t safe|not safe|safety", name, flags=re.I):  # safety steps stay in view
+            out.append(sec)
+            continue
+        out.append(head + "".join(shown)
+                   + '<details class="read-more"><summary>Read more<span class="sr"> about: %s</span></summary><div class="read-more-body">%s</div></details>'
+                   % (html.escape(name), "".join(hidden)))
+    return "".join(out)
+
+
+
+
 def render(rel_md):
     import markdown
     src_dir = os.path.dirname(rel_md)
@@ -674,6 +749,14 @@ def render(rel_md):
         jump = ('<details class="jump"><summary>On this page</summary><ul>%s</ul></details>'
                 % "".join('<li><a href="#%s">%s</a></li>' % (i, re.sub("<[^>]+>", "", h)) for i, h in heads))
         body = re.sub(r"(<h2 )", jump + r"\1", body, count=1)
+    short = SHORT_VERSIONS.get(rel_md.replace(os.sep, "/"))
+    if short:
+        import markdown as _md
+        box = ('<div class="short-version"><p class="short-label">The short version</p><ul>%s</ul>'
+               '<button type="button" class="fold-all" aria-pressed="false">Show all the detail</button></div>'
+               % "".join("<li>%s</li>" % _md.markdown(x)[3:-4] for x in short))
+        body = fold_sections(body)
+        body = re.sub(r'(</h1>(?:<p class="time-badge">.*?</p>)?)', lambda m: m.group(1) + box, body, count=1, flags=re.S)
     is_state = rel_md.replace(os.sep, "/").startswith("guides/state-notes/")
     extra = "" if (is_guide and not is_state and pager(prefix, slug)) else back_links(prefix, rel_md, out)
     canon = SITE + ("" if out == "index.html" else out.replace(os.sep, "/"))

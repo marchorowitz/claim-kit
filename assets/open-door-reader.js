@@ -131,6 +131,27 @@
     };
     trackSection(); addEventListener('scroll',trackSection,{passive:true});
   }
+  // Long guides: sections fold under "Read more". A link or search result that lands inside one opens it.
+  const folds = all('details.read-more');
+  if (folds.length) {
+    const openFor = () => {
+      let target; try { target = byId(decodeURIComponent(location.hash.slice(1))); } catch (e) {}
+      const fold = target && target.closest('details.read-more');
+      if (fold && !fold.open) { fold.open = true; target.scrollIntoView(); }
+    };
+    openFor(); addEventListener('hashchange', openFor);
+    document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href*="#"]'); if (a) setTimeout(openFor, 0); });
+    const every = document.querySelector('.fold-all');
+    if (every) {
+      const sync = () => {
+        const opened = folds.every(f => f.open);
+        every.setAttribute('aria-pressed', String(opened));
+        every.textContent = opened ? 'Hide the detail' : 'Show all the detail';
+      };
+      folds.forEach(f => f.addEventListener('toggle', sync));
+      every.addEventListener('click', () => { const open = !folds.every(f => f.open); folds.forEach(f => f.open = open); sync(); });
+    }
+  }
   let printState;
   addEventListener('beforeprint', () => {if (printState) return; printState=all('main details').map(d=>[d,d.open]); printState.forEach(([d])=>d.open=true);});
   addEventListener('afterprint', () => {if (printState) printState.forEach(([d,open])=>d.open=open); printState=null;});

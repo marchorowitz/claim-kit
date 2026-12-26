@@ -271,3 +271,21 @@ main p.press-logos {margin-bottom: 1.5rem;}
   .sample-page .reading-layout .ck-back.top {max-width: calc(var(--read) + 2 * var(--inset) - 1.3rem); margin-inline: auto;}
   .sample-page .letter-layout .ck-back.top {max-width: none; margin-inline: 0;}
 }
+
+/* Long guides: the short version up top, and each section's detail under "Read more". */
+.short-version {margin: 0 0 1.6rem; padding: 1.1rem 1.25rem 1.2rem; background: var(--tint); border-left: 4px solid var(--accent);}
+.short-version .short-label {margin: 0 0 .55rem; font: 650 .95rem/1.3 var(--sans); letter-spacing: .01em; color: var(--muted);}
+.short-version ul {margin: 0; padding-left: 1.15rem;}
+.short-version li {margin: 0;}
+.short-version li + li {margin-top: .5rem;}
+.short-version .fold-all {margin-top: 1rem; color: var(--link); border: 1px solid var(--field-line, var(--line)); background: var(--surface); padding: .5rem .85rem; min-height: var(--tap); border-radius: .24rem; font: 600 .95rem/1.3 var(--sans); cursor: pointer;}
+html:not(.js) .short-version .fold-all {display: none;}
+details.read-more {margin: .9rem 0 0;}
+details.read-more > summary {display: inline-flex; align-items: center; gap: .55rem; min-height: var(--tap); padding: .3rem .9rem .3rem .75rem; cursor: pointer; list-style: none; font: 650 1rem/1.4 var(--sans); color: var(--link); border: 1px solid var(--line); border-radius: .24rem; background: var(--surface);}
+details.read-more > summary::-webkit-details-marker {display: none;}
+details.read-more > summary::before {content: "+"; font: 500 1.3rem/1 var(--sans);}
+details.read-more[open] > summary::before {content: "\2212";}
+details.read-more[open] > summary {margin-bottom: 1rem;}
+details.read-more > summary:is(:hover, :focus-visible) {background: var(--tint);}
+.read-more-body > :first-child {margin-top: 0;}
+@media print { details.read-more > summary, .short-version .fold-all {display: none;} }
