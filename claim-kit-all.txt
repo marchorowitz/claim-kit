@@ -525,7 +525,7 @@ WEB: https://theclaimkit.com/two-year-checkup.html
 
 # Your long-claim checkup
 
-A long claim loses things along the way: a coverage nobody mentioned, a payment that never came, a letter that was never answered. This is a 20-minute check for anyone a year or more into a claim, whatever the disaster. For Eaton and Palisades survivors, it's the two-year checkup. You can do this in pieces. First check for anything due soon: a deadline, a document waiting for your signature, or coverage about to end. For each line below, mark yes, no, not sure or doesn't apply.
+A long claim loses things along the way: a coverage nobody mentioned, a payment that never came, a letter that was never answered. This is a 20-minute check for anyone a year or more into a claim, whatever the disaster. For Eaton and Palisades survivors, it's the two-year checkup. You can do this in pieces. First check for anything due soon: a deadline, a document waiting for your signature, or coverage about to end. Tick each line that's a clear yes, or that doesn't apply to you. Anything left unticked is your list.
 
 Two years passing doesn't by itself mean you have a deadline. But some deadlines do run from the date of the disaster, so the first section matters most.
 
@@ -582,7 +582,7 @@ Two years passing doesn't by itself mean you have a deadline. But some deadlines
 
 ## What to do with your "no" answers
 
-Deadlines first, and anything marked "not sure" in that section counts as a no. Then anything where money is waiting on a letter from you. After that, take them one at a time. If the list is long, that's normal two years in. [Find your situation](mid-claim.md) and start with one.
+Deadlines first, and if you're not sure about one in that section, it counts as a no. Then anything where money is waiting on a letter from you. After that, take them one at a time. If the list is long, that's normal two years in. [Find your situation](mid-claim.md) and start with one.
 
 ======================================================================
 SECTION 5  FILE: eaton.md

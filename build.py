@@ -610,6 +610,7 @@ if(all){{all.addEventListener('click',function(){{
 </script>
 <script src="{prefix}assets/a11y.js"></script>
 <script src="{prefix}assets/progress.js"></script>
+<script src="{prefix}assets/checks.js"></script>
 <script src="{prefix}assets/back.js"></script>
 <script src="{prefix}assets/track.js"></script>
 <script data-goatcounter="https://claimkit.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -790,6 +791,42 @@ def fold_sections(body):
 
 
 
+# Checklists you can tick. The ticks are kept in the reader's own browser (assets/checks.js), never sent anywhere.
+TICK_NUMBERED = {"two-year-checkup.md"}
+
+
+def tick_lists(body, rel):
+    """Turn "[ ]" list items, and the numbered lines of the checkup, into real checkboxes."""
+    n = [0]
+    page = re.sub(r"[^a-z0-9]+", "-", rel.lower()[:-3]).strip("-")
+
+    def box(inner):
+        n[0] += 1
+        key = "%s:%d" % (page, n[0])
+        plain = html.escape(re.sub(r"<[^>]+>", "", inner).strip()[:80], quote=True)
+        if "<a " in inner:   # links inside: keep them clickable, so only the box toggles
+            return '<li class="ck-check"><input type="checkbox" class="list-check" data-key="%s" aria-label="Done: %s"><span>%s</span></li>' % (key, plain, inner)
+        return '<li class="ck-check"><label><input type="checkbox" class="list-check" data-key="%s"><span>%s</span></label></li>' % (key, inner)
+
+    def ul(m):
+        items = re.findall(r"<li>\[ \]\s*(.*?)</li>", m.group(0), flags=re.S)
+        if not items or len(items) != m.group(0).count("<li>"):
+            return m.group(0)
+        return '<ul class="ck-checks">%s</ul>' % "".join(box(i.strip()) for i in items)
+
+    body = re.sub(r"<ul>(?:(?!<ul>).)*?</ul>", ul, body, flags=re.S)
+    if rel in TICK_NUMBERED:
+        def ol(m):
+            items = re.findall(r"<li>(.*?)</li>", m.group(2), flags=re.S)
+            start = int(re.search(r"\d+", m.group(1) or "1").group(0)) if m.group(1) else 1
+            return '<ol class="ck-checks"%s>%s</ol>' % (m.group(1) or "", "".join(
+                box('<span class="ck-num">%d.</span> %s' % (start + k, i.strip())) for k, i in enumerate(items)))
+        body = re.sub(r"<ol( start=\"\d+\")?>(.*?)</ol>", ol, body, flags=re.S)
+    return body
+
+
+
+
 def render(rel_md):
     import markdown
     src_dir = os.path.dirname(rel_md)
@@ -810,6 +847,7 @@ def render(rel_md):
     if rel_md == "words.md":  # an address for every term, so search can land on the exact one
         body = re.sub(r"<li><strong>(.*?)</strong>", lambda m: '<li id="%s"><strong>%s</strong>' % (term_id(m.group(1)), m.group(1)), body)
     body = rewrite_links(body, src_dir)
+    body = tick_lists(body, rel_md.replace(os.sep, "/"))
     body = re.sub(r"<table>.*?</table>", label_cells, body, flags=re.S)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body)
     title = re.sub("<[^>]+>", "", m.group(1)) if m else os.path.basename(rel_md)

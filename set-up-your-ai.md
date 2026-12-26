@@ -18,7 +18,7 @@ Your AI does the sorting, tracking and drafting. You make every decision. You ca
 | --- | --- |
 | Sorts photos, receipts and emails into your claim folder | Decide what's true and what matters |
 | Explains the policy and every insurer letter in plain words | Talk to the adjuster |
-| Keeps the deadline list, money tracker and warning-signs log | Sign anything |
+| Keeps the deadline list, money tracker and warning-signs log | Sign anything that needs a signature |
 | Does the first pass of the contents inventory from photos | Send every letter and email |
 | Drafts letters for you to review | Make every legal and money decision |
 

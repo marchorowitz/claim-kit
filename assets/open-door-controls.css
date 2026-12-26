@@ -307,3 +307,18 @@ details.read-more > summary:is(:hover, :focus-visible) {background: var(--tint);
 .read-more-body > :is(ol,ul) li::marker {color: var(--accent); font-weight: 650;}
 .read-more-body > :is(ol,ul) li > ul {border-inline-start: 1px solid var(--line);}
 .read-more-body > p + p {margin-top: 1rem;}
+
+/* Checklists you can tick. */
+main :is(ul, ol).ck-checks {list-style: none; margin: 1rem 0; padding: 0;}
+main .ck-checks > li.ck-check {margin: 0; padding: 0; border-top: 1px solid var(--line);}
+main .ck-checks > li.ck-check:last-child {border-bottom: 1px solid var(--line);}
+main .ck-checks > li.ck-check > label, main .ck-checks > li.ck-check:not(:has(> label)) {display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); gap: .75rem; align-items: start; padding: .7rem .3rem; min-height: var(--tap);}
+main .ck-checks > li.ck-check > label {cursor: pointer;}
+main .ck-checks input.list-check {width: 1.35rem; height: 1.35rem; margin: .18rem 0 0; accent-color: var(--btn); cursor: pointer;}
+main .ck-checks > li.ck-check.done > label > span, main .ck-checks > li.ck-check.done > span {color: var(--muted);}
+main .ck-checks > li.ck-check > label:hover {background: var(--tint);}
+.ck-checks-bar {display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: 1rem 0 0; font: 500 .95rem/1.4 var(--sans); color: var(--muted);}
+.ck-checks-bar button {color: var(--link); border: 1px solid var(--line); background: var(--surface); padding: .3rem .7rem; min-height: 2.2rem; border-radius: .24rem; font: 600 .9rem/1.3 var(--sans); cursor: pointer;}
+html:not(.js) .ck-checks-bar {display: none;}
+@media print { .ck-checks-bar {display: none;} }
+main .ck-checks .ck-num {font-weight: 650; color: var(--accent); margin-right: .15rem;}

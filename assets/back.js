@@ -57,6 +57,8 @@
   var bottom=link('bottom'+(fromHub?' main':''));
   if(pager) pager.parentNode.insertBefore(bottom,pager); else if(end) end.parentNode.insertBefore(bottom,end); else art.appendChild(bottom);
   /* If the section marker already sits just above the end of the page, one back button is enough. */
+  /* With that button showing, the link to the section's list is no longer the way "back": drop the word so the page has one Back. */
+  try{ var up=art.querySelector('.pager a.prev'); if(up&&/^Back: /.test(up.textContent)) up.textContent=up.textContent.replace(/^Back: /,''); }catch(e){}
   var sec=art.querySelector('.ck-back.section');
   if(sec&&bottom.getBoundingClientRect().top-sec.getBoundingClientRect().bottom<1200) bottom.parentNode.removeChild(bottom);
   if(fromHub&&pager){
