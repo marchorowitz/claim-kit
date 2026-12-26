@@ -255,3 +255,6 @@ main p + div:has(> iframe), main p + .video-embed {margin-top: 1.6rem !important
 @media (max-width: 42.99rem) {
   .copy-break {display: block; height: .2rem;}
 }
+/* Space after the "Before you send" box and the logo downloads box when a heading or photo follows. */
+main .letter-check + :is(h2, h3) {margin-top: 2.2rem;}
+main .press-logos + figure {margin-top: 1.5rem;}
