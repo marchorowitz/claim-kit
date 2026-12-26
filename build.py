@@ -646,7 +646,76 @@ SHORT_VERSIONS = {
         "**House still standing?** Don't throw things out until the contents part of your claim is settled (food is the exception), and do the inventory as things are packed.",
         "**House not safe?** Ask whether you should go in at all before you take photos. Your health comes before the inventory.",
     ],
+    "guides/money-help-and-relief.md": [
+        "**Most have deadlines,** so do them in the first month.",
+        "**Check whether your area qualifies for FEMA help,** and apply even if you have insurance.",
+        "**Apply for every grant you might qualify for before you borrow.**",
+        "**If you can't make your mortgage payment,** call now and ask only about disaster forbearance.",
+        "**SBA disaster loans** are for homeowners and renters, not just businesses. If you can get by without one, do.",
+        "**You can't be paid twice for the same loss.** Write down five things for every dollar that comes in.",
+    ],
+    "guides/04-understand-your-policy.md": [
+        "**Get the whole thing:** the full policy form and every endorsement, as a certified copy, for the term the loss happened in.",
+        "**Your real limit may be bigger than the number on page one.** Endorsements can raise it, and nobody is going to point that out for you.",
+        "**With a replacement cost policy, insurers often pay actual cash value first** and hold back depreciation until you repair or replace. That held-back money is usually recoverable.",
+        "**Find the deadlines on day one:** your duties after the loss, any proof of loss, and how long you have to sue.",
+        "**Rebuild, buy elsewhere or sell?** There's no rush to make that decision on day one.",
+    ],
+    "guides/build-your-team.md": [
+        "**You build the team in stages, not all at once.** Plan on several weeks of calls and interviews for each stage.",
+        "**Don't let anyone rush you into signing on the spot.**",
+        "**Start with your neighbors.** The most useful people in your claim are often the ones going through the same thing.",
+        "**Know who each person works for.** The insurer's adjuster and the insurer's preferred cleaning company work for the insurer.",
+        "**Interview at least two or three for every role.**",
+    ],
+    "guides/07-money-and-budget.md": [
+        "**Set things up so most spending records itself.** Put everything on one or two credit cards and ask for emailed receipts.",
+        "**Pull 12 months of bank and credit card statements from before the disaster.** That's your baseline.",
+        "**Keep separate buckets.** Different money has different jobs.",
+        "**Watch out for spending rebuild money on living costs.** It's easy to do when cash is tight, and painful later.",
+        "**Pace yourself.** A claim is closer to a job than a chore, and worn-out people settle for less.",
+    ],
+    "guides/11-when-to-get-help.md": [
+        "**Signs it's time:** a large gap between the insurer's number and your contractor's, repeated denials without policy language, pressure to sign a release, or you're exhausted.",
+        "**If they said no, work up one step at a time.** Each step builds the record for the next one.",
+        "**Know your deadline to sue.** An open claim doesn't stop the clock on its own.",
+        "**Don't sign a release until every coverage is settled.** A release usually ends your whole claim for good.",
+        "**United Policyholders offers free help.**",
+    ],
+    "guides/rebuild.md": [
+        "**Settle the scope with your insurer as far as you can before any work starts.** Work that isn't in an agreed estimate is work you may end up paying for.",
+        "**You build this team yourself.** You don't have to use the builders your insurer recommends.",
+        "**Never start on a handshake.** In the contract, payments follow finished work, not dates.",
+        "**Line up the money before you sign:** when your mortgage company releases money, and when the contractor expects to be paid.",
+        "**When they find more damage,** stop work in that spot and send it to your adjuster in writing the same day.",
+    ],
+    "guides/05-organize-your-claim-file.md": [
+        "**Choose one cloud storage service for your claim.** Every photo, receipt, letter and spreadsheet goes there, and nowhere else.",
+        "**One record of truth for each kind of information:** one money tracker, one deadline list, one contents inventory.",
+        "**Documents beat summaries.** Never delete. Archive.",
+        "**Keep one status page, START HERE, at the top of the folder.** You, your AI and anyone helping you read it first.",
+        "**Start a new chat for each new job.** Long chats go bad.",
+    ],
+    "guides/warning-signs.md": [
+        "**A warning sign is not proof that your insurer has done anything illegal.** What you can do is notice, write it down, and ask in writing.",
+        "**Log it, ask in writing, and count.** Three or more signs, or any one of the starred ones, means it's time to talk to a policyholder attorney.",
+        "**Stay calm, and keep the record clean.** Every email and call note is part of a record.",
+        "**A reservation of rights letter, an examination under oath or a call from a special investigator:** talk to a policyholder attorney first.",
+        "**Keep it off social media.**",
+    ],
+    "guides/check-the-estimate.md": [
+        "**Don't accept it blindly.** These estimates are written fast, often from one visit.",
+        "**Get the whole thing:** every line item and the sketch.",
+        "**Check the measurements,** then look for what's missing, room by room.",
+        "**The prices will probably be low.** You need numbers: a line-by-line estimate from your own general contractor.",
+        "**Ask why, in writing.**",
+        "**Save every version.** Each new one can add what you asked for and quietly drop something else.",
+    ],
 }
+
+
+# Folded the same way; its short version is still being reviewed.
+FOLD_ONLY = {"guides/10-smoke-water-and-mold.md"}
 
 
 def top_blocks(fragment):
@@ -698,8 +767,12 @@ def fold_sections(body):
         keep = 1
         if blocks and re.sub(r"<[^>]+>", "", blocks[0]).strip().endswith(":") and len(blocks) > 1:
             keep = 2  # a lead-in line stays with the list or table it introduces
+        if blocks and (re.match(r"\s*<h[3-6]", blocks[0]) or re.match(r"\s*<p><strong>[^<]*</strong></p>\s*$", blocks[0])):
+            keep = 0  # a sub-heading on its own says nothing; it goes inside with its text
         shown, hidden = blocks[:keep], blocks[keep:]
-        if words(rest) < 150 or words("".join(hidden)) < 60 or re.search(r"isn.t safe|not safe|safety", name, flags=re.I):  # safety steps stay in view
+        if (words(rest) < 150 or words("".join(hidden)) < 60
+                or re.search(r"isn.t safe|not safe|safety", name, flags=re.I)        # safety steps stay in view
+                or re.search(r"\b988\b|Distress Helpline", rest)):                # and so does the way to reach a crisis line
             out.append(sec)
             continue
         out.append(head + "".join(shown)
@@ -750,11 +823,12 @@ def render(rel_md):
                 % "".join('<li><a href="#%s">%s</a></li>' % (i, re.sub("<[^>]+>", "", h)) for i, h in heads))
         body = re.sub(r"(<h2 )", jump + r"\1", body, count=1)
     short = SHORT_VERSIONS.get(rel_md.replace(os.sep, "/"))
+    if short or rel_md.replace(os.sep, "/") in FOLD_ONLY:
+        body = fold_sections(body)
     if short:
         import markdown as _md
         box = ('<div class="short-version"><p class="short-label">The short version</p><ul>%s</ul></div>'
                % "".join("<li>%s</li>" % _md.markdown(x)[3:-4] for x in short))
-        body = fold_sections(body)
         body = re.sub(r'(</h1>(?:<p class="time-badge">.*?</p>)?)', lambda m: m.group(1) + box, body, count=1, flags=re.S)
     is_state = rel_md.replace(os.sep, "/").startswith("guides/state-notes/")
     extra = "" if (is_guide and not is_state and pager(prefix, slug)) else back_links(prefix, rel_md, out)
