@@ -143,10 +143,12 @@
     document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href*="#"]'); if (a) setTimeout(openFor, 0); });
     const every = document.querySelector('.fold-all');
     if (every) {
+      const note = document.createElement('span'); note.className = 'fold-note'; note.setAttribute('role', 'status'); every.after(note);
       const sync = () => {
         const opened = folds.every(f => f.open);
         every.setAttribute('aria-pressed', String(opened));
         every.textContent = opened ? 'Hide the detail' : 'Show all the detail';
+        note.textContent = opened ? 'Every section below is now open. Scroll down to read.' : '';
       };
       folds.forEach(f => f.addEventListener('toggle', sync));
       every.addEventListener('click', () => { const open = !folds.every(f => f.open); folds.forEach(f => f.open = open); sync(); });

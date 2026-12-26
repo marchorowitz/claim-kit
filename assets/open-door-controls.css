@@ -289,3 +289,8 @@ details.read-more[open] > summary {margin-bottom: 1rem;}
 details.read-more > summary:is(:hover, :focus-visible) {background: var(--tint);}
 .read-more-body > :first-child {margin-top: 0;}
 @media print { details.read-more > summary, .short-version .fold-all {display: none;} }
+
+/* Says what the Show all the detail button just did, since the change happens further down the page. */
+.short-version .fold-note {display: block; margin-top: .6rem; font: 600 .95rem/1.4 var(--sans); color: var(--ink);}
+.short-version .fold-note:empty {display: none;}
+.short-version .fold-all[aria-pressed="true"] {background: var(--btn); color: var(--btn-ink); border-color: var(--btn);}
