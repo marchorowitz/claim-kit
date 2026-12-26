@@ -29,6 +29,16 @@ const CASES=[ // [query, expected first result, optional: must also appear in th
  ["EUO","guides/warning-signs.html#euo"],["two-year deadline","two-year-checkup.html"],["january 7","guides/state-notes/california.html#january-7-2027"],
  ["my hygienist disagrees with theirs","guides/10-smoke-water-and-mold.html#two-reports"],["tolling","guides/11-when-to-get-help.html#deadline-to-sue","words.html#term-tolling-agreement"],["tolling agreement","guides/11-when-to-get-help.html#deadline-to-sue"],["statute of limitations","guides/11-when-to-get-help.html#deadline-to-sue"],
  ["lost my receipts","guides/07-money-and-budget.html#go-digital-in-the-first-week"],
+ // plain-language searches that share no words with the page that answers them
+ ["I'm overwhelmed and don't know where to start","today.html"],["i am overwhelmed","first-week.html#look-after-yourselves"],["what do i do","today.html"],["help","today.html"],["i dont know what to do","today.html"],
+ ["i give up","first-week.html#look-after-yourselves"],["i'm so tired of this","first-week.html#look-after-yourselves"],
+ ["my neighbor got more money than me","guides/check-the-estimate.html"],["they lowballed me","guides/check-the-estimate.html"],
+ ["I can't afford rent anymore","guides/06-ale.html#if-your-living-costs-are-about-to-run-out"],["i'm a renter","guides/if-you-rent.html"],
+ ["i lost everything","first-week.html"],["my dog","today.html#1-are-you-somewhere-safe"],["pet boarding","guides/06-ale.html"],
+ ["nonrenewal","guides/01-shopping-for-insurance.html#if-you-cant-find-coverage"],["my contractor ripped me off","guides/build-your-team.html#contractor"],
+ ["mi casa se quem\u00f3","read-in-your-language.html"],["\u6211\u7684\u623f\u5b50\u70e7\u4e86","read-in-your-language.html"],["do you have this in spanish","read-in-your-language.html"],
+ // and these must not be hijacked by the new phrases
+ ["what do i do if my claim is denied",D],["what should i do about smoke damage","standing-home.html"],["my rent money runs out tomorrow","guides/06-ale.html#if-your-living-costs-are-about-to-run-out"],
 ];
 const STOPPED=new Set((src.match(/var STOP=\{\};'([^']+)'/)||['',''])[1].split(' '));
 const NOT=[["they have not denied anything yet",D]]; // a negated phrase must not trigger the urgent answer

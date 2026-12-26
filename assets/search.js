@@ -20,7 +20,7 @@
   /* The words on the page itself. Used only for words that no title, heading or keyword has, so it fills gaps without reshuffling good answers. */
   function body(e){ if(!e.bm){e.bm={};(e.b||'').split(' ').forEach(function(x){var p=x.split('~'),w=stem(p[0]);if(w)e.bm[w]=(e.bm[w]||0)+(+p[1]||1);});} return e.bm; }
   function search(q){
-    var qt=toks(q); if(!qt.length) return [];
+    var qt=toks(q); if(!qt.length){ if(!/\S/.test(q||'')) return []; qt=['\u0000']; } /* only small words, or another alphabet: nothing to score, but a whole-sentence match below can still answer */
     var strong=qt.filter(function(w){return !GENERIC[w];}); if(strong.length) qt=strong;
     /* a named fire or town picks its page (below); score the rest of the sentence on its own words */
     var named={}; IDX.forEach(function(e){ if(e.n&&qt.some(function(w){return e.n.indexOf(w)>=0;})) e.n.forEach(function(w){named[w]=1;}); });
