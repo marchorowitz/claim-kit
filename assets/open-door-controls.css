@@ -258,3 +258,16 @@ main p + div:has(> iframe), main p + .video-embed {margin-top: 1.6rem !important
 /* Space after the "Before you send" box and the logo downloads box when a heading or photo follows. */
 main .letter-check + :is(h2, h3) {margin-top: 2.2rem;}
 main .press-logos + figure {margin-top: 1.5rem;}
+/* The back button is the same padded button on every page type, letters included. */
+:root body :is(.ck-back.main > a, a.do-next) {
+  display: inline-flex; align-items: center; justify-content: center; text-align: center;
+  font: 600 1rem/1.4 var(--sans); min-height: var(--tap); padding: .74rem 1.1rem;
+}
+.sample-page .letter-content .ck-back {max-width: none; margin: 1.7rem 0 .6rem;}
+/* Logo downloads box: room before the photo under it. */
+main p.press-logos {margin-bottom: 1.5rem;}
+/* The back link at the top lines up with the left edge of the title box on every page type. */
+@media (min-width: 52rem) {
+  .sample-page .reading-layout .ck-back.top {max-width: calc(var(--read) + 2 * var(--inset) - 1.3rem); margin-inline: auto;}
+  .sample-page .letter-layout .ck-back.top {max-width: none; margin-inline: 0;}
+}
