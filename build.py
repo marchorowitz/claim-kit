@@ -752,8 +752,7 @@ def render(rel_md):
     short = SHORT_VERSIONS.get(rel_md.replace(os.sep, "/"))
     if short:
         import markdown as _md
-        box = ('<div class="short-version"><p class="short-label">The short version</p><ul>%s</ul>'
-               '<button type="button" class="fold-all" aria-pressed="false">Show all the detail</button></div>'
+        box = ('<div class="short-version"><p class="short-label">The short version</p><ul>%s</ul></div>'
                % "".join("<li>%s</li>" % _md.markdown(x)[3:-4] for x in short))
         body = fold_sections(body)
         body = re.sub(r'(</h1>(?:<p class="time-badge">.*?</p>)?)', lambda m: m.group(1) + box, body, count=1, flags=re.S)

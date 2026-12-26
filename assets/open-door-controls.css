@@ -294,3 +294,16 @@ details.read-more > summary:is(:hover, :focus-visible) {background: var(--tint);
 .short-version .fold-note {display: block; margin-top: .6rem; font: 600 .95rem/1.4 var(--sans); color: var(--ink);}
 .short-version .fold-note:empty {display: none;}
 .short-version .fold-all[aria-pressed="true"] {background: var(--btn); color: var(--btn-ink); border-color: var(--btn);}
+
+/* Blocks inside a Read more section get the same spacing as the rest of the guide. */
+.read-more-body > :is(div,ul,ol,blockquote,script) + p {margin-top: 1rem;}
+.read-more-body > h3 {
+  font: 400 clamp(1.52rem,2.2vw,2.05rem)/1.15 var(--serif);
+  letter-spacing: max(-.03em, -1px); margin: 1.75rem 0 .75rem; scroll-margin-top: 1.5rem;
+}
+.read-more-body > :is(ol,ul), .read-more-body li > :is(ol,ul) {margin: 1rem 0; padding-inline-start: 1.7rem;}
+.read-more-body > :is(ol,ul) li {padding-inline-start: .23rem;}
+.read-more-body > :is(ol,ul) li + li {margin-top: .78rem;}
+.read-more-body > :is(ol,ul) li::marker {color: var(--accent); font-weight: 650;}
+.read-more-body > :is(ol,ul) li > ul {border-inline-start: 1px solid var(--line);}
+.read-more-body > p + p {margin-top: 1rem;}
