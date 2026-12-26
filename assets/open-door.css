@@ -14,8 +14,8 @@
 }
 @font-face {
   font-family: "Libre Caslon Text";
-  src: url("fonts/LibreCaslonText-Regular.ttf") format("truetype");
-  font-display: swap;
+  src: url("fonts/LibreCaslonText-Regular.woff2") format("woff2"), url("fonts/LibreCaslonText-Regular.ttf") format("truetype");
+  font-display: block; /* the name waits a moment for its own face, so it never changes size after it appears */
   font-weight: 400;
   font-style: normal;
 }

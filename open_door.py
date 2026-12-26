@@ -201,6 +201,7 @@ def style_page(page):
     page=page.replace('<body>', '<body class="'+('publication-page' if kind == 'first-week' else 'sample-page')+'">',1)
     page=re.sub(r'</main>\s*<footer><div class="wrap">','</main><footer class="site-foot"><div class="wrap foot-row">',page,count=1)
     head='<meta name="open-door-build" content="1"><meta name="color-scheme" content="light dark">'+script(prefix,'open-door-boot.js',False)+icon_links(prefix)
+    head+='<link rel="preload" as="font" type="font/woff2" crossorigin href="'+prefix+'assets/fonts/LibreCaslonText-Regular.woff2">'
     head+=stylesheet(prefix,'open-door.css')
     if kind != 'first-week':
         head += stylesheet(prefix, 'article.css')
