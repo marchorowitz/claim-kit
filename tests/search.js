@@ -30,8 +30,8 @@ const CASES=[ // [query, expected first result, optional: must also appear in th
  ["my hygienist disagrees with theirs","guides/10-smoke-water-and-mold.html#two-reports"],["tolling","guides/11-when-to-get-help.html#deadline-to-sue","words.html#term-tolling-agreement"],["tolling agreement","guides/11-when-to-get-help.html#deadline-to-sue"],["statute of limitations","guides/11-when-to-get-help.html#deadline-to-sue"],
  ["lost my receipts","guides/07-money-and-budget.html#go-digital-in-the-first-week"],
  // plain-language searches that share no words with the page that answers them
- ["I'm overwhelmed and don't know where to start","today.html"],["i am overwhelmed","first-week.html#look-after-yourselves"],["what do i do","today.html"],["help","today.html"],["i dont know what to do","today.html"],
- ["i give up","first-week.html#look-after-yourselves"],["i'm so tired of this","first-week.html#look-after-yourselves"],
+ ["I'm overwhelmed and don't know where to start","today.html"],["i am overwhelmed","guides/07-money-and-budget.html#pace-yourself","first-week.html#look-after-yourselves"],["what do i do","today.html"],["help","today.html"],["i dont know what to do","today.html"],
+ ["i give up","guides/07-money-and-budget.html#pace-yourself","first-week.html#look-after-yourselves"],["i'm so tired of this","guides/07-money-and-budget.html#pace-yourself"],["I'm exhausted","guides/07-money-and-budget.html#pace-yourself"],
  ["my neighbor got more money than me","guides/check-the-estimate.html"],["they lowballed me","guides/check-the-estimate.html"],
  ["I can't afford rent anymore","guides/06-ale.html#if-your-living-costs-are-about-to-run-out"],["i'm a renter","guides/if-you-rent.html"],
  ["i lost everything","first-week.html"],["my dog","today.html#1-are-you-somewhere-safe"],["pet boarding","guides/06-ale.html"],
