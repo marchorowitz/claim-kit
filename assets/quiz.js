@@ -80,8 +80,8 @@
     if(standing&&(smoke||water||old)){
       if(rent) add(false,'Before you move back in','Your landlord, about testing','Ask in writing what was tested, by whom, and for the results, before cleaning starts if you can.'+(smoke?' Smoke and ash can carry lead, asbestos and other metals you can\'t see.':'')+(water?' Water means mold risk.':'')+' For your own belongings, ask your renters insurer whether it covers testing or cleaning.','guides/if-you-rent.html','If you rent');
       else {
-        var why='Have the home tested before anything is cleaned or torn out.'+(smoke?' Smoke and ash can carry lead, asbestos and other metals you can\'t see.':'')+(water?' Water means mold risk.':'')+(old?' Older homes often have lead paint and asbestos that damage or repairs can disturb.':'')+(a.home==='fine'?' A home that looks fine can still test dirty.':'')+' Ask the insurer in writing to pay before you hire. Their hygienist works for them, so get your own.';
-        add(a.home!=='fine','Before any cleaning','Your own independent industrial hygienist (CIH)',why,G+'#cih','What to ask a hygienist',
+        var why='Have the home tested before anything is cleaned or torn out.'+(smoke?' Smoke and ash can carry lead, asbestos and other metals you can\'t see.':'')+(water?' Water means mold risk.':'')+(old?' Older homes often have lead paint and asbestos that damage or repairs can disturb.':'')+(a.home==='fine'?' A home that looks fine can still test dirty.':'')+' Ask the insurer in writing to pay before you hire. Their hygienist works for them, so get your own. An industrial hygienist (IH) can do the first round of testing. For a cleanup plan or a dispute, you\'ll want a certified one (CIH), who can write the protocol.';
+        add(a.home!=='fine','Before any cleaning','Your own independent industrial hygienist (IH or CIH)',why,G+'#cih','What to ask a hygienist',
           {ready:'Your address, what happened, and how old the home is.',time:'Several calls over a week or two.'});
       }
     }
