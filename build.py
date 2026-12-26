@@ -647,7 +647,7 @@ SHORT_VERSIONS = {
         "**House not safe?** Ask whether you should go in at all before you take photos. Your health comes before the inventory.",
     ],
     "guides/money-help-and-relief.md": [
-        "**Most have deadlines,** so do them in the first month.",
+        "**Most of this help has a deadline,** so apply in the first month.",
         "**Check whether your area qualifies for FEMA help,** and apply even if you have insurance.",
         "**Apply for every grant you might qualify for before you borrow.**",
         "**If you can't make your mortgage payment,** call now and ask only about disaster forbearance.",
