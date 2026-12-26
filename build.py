@@ -646,6 +646,13 @@ SHORT_VERSIONS = {
         "**House still standing?** Don't throw things out until the contents part of your claim is settled (food is the exception), and do the inventory as things are packed.",
         "**House not safe?** Ask whether you should go in at all before you take photos. Your health comes before the inventory.",
     ],
+    "guides/10-smoke-water-and-mold.md": [
+        "**A house that's still standing after a disaster isn't necessarily a house that's OK.**",
+        "**Document before cleaning.**",
+        "**With water, act fast, and keep the receipts.** Water that sits turns into mold within a day or two.",
+        "**Get independent testing.**",
+        "**If your hygienist and the insurer's disagree,** get their whole report in writing.",
+    ],
     "guides/money-help-and-relief.md": [
         "**Most of this help has a deadline,** so apply in the first month.",
         "**Check whether your area qualifies for FEMA help,** and apply even if you have insurance.",
@@ -714,8 +721,8 @@ SHORT_VERSIONS = {
 }
 
 
-# Folded the same way; its short version is still being reviewed.
-FOLD_ONLY = {"guides/10-smoke-water-and-mold.md"}
+# Pages folded the same way without a short version.
+FOLD_ONLY = set()
 
 
 def top_blocks(fragment):
