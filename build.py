@@ -548,6 +548,8 @@ document.querySelectorAll('article a[href^="mailto:"]').forEach(function(a){{
   var punctuation=next && next.nodeType===Node.TEXT_NODE && next.data.match(/^[.,;:!?]+/);
   if(punctuation) next.splitText(punctuation[0].length).before(b);
   else a.after(b);
+  // On phones the sentence continues on its own line under the button.
+  var br=document.createElement('span'); br.className='copy-break'; br.setAttribute('aria-hidden','true'); b.after(br);
 }});
 document.querySelectorAll('article blockquote:not(.note-quote)').forEach(function(q){{
   q.classList.add('prompt');

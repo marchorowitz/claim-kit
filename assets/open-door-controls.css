@@ -250,3 +250,8 @@ main p + div:has(> iframe), main p + .video-embed {margin-top: 1.6rem !important
 @media (max-width: 42.99rem) {
   :root body :is(.copy-email, #copy-email, .page-end .copy-email, .week-end .copy-email, .feedback .copy-email, .foot-row .copy-email) {min-height: 44px; padding: .2rem .7rem; font-size: .9rem;}
 }
+/* Phones: text after an inline Copy button starts on a new line instead of leaving one word beside it. */
+.copy-break {display: none;}
+@media (max-width: 42.99rem) {
+  .copy-break {display: block; height: .2rem;}
+}
