@@ -419,3 +419,5 @@ html:not(.js) .ck-mast .search-toggle {display: none;}
   #letter > p:nth-last-child(4) {break-after: avoid; break-inside: avoid;}
   #letter p, #letter li {orphans: 3; widows: 3;}
 }
+/* First week: a little air between a step's first line and its "How, and why it matters". */
+li > details.more {margin-top: .45rem;}
