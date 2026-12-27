@@ -6,7 +6,7 @@
   var SYN={};GROUPS.forEach(function(g){var w=g.split(' ').map(stem);w.forEach(function(x){SYN[x]=(SYN[x]||[]).concat(w);});});
   function stem(w){w=w.replace(/'s$/,'');if(w.length>5&&/ing$/.test(w))w=w.slice(0,-3);else if(w.length>4&&/ed$/.test(w))w=w.slice(0,-2);else if(w.length>3&&/s$/.test(w)&&!/ss$/.test(w))w=w.slice(0,-1);return w;}
   var GENERIC={};'claim claims house home insurance insurer back thing things need help'.split(' ').forEach(function(w){GENERIC[w]=1;});
-  function toks(s){return (s||'').toLowerCase().replace(/[’']/g,"'").replace(/won't/g,'not').replace(/can't/g,'not').replace(/n't/g,' not').replace(/[^a-z0-9' ]+/g,' ').split(/\s+/).filter(function(w){return w&&!STOP[w];}).map(stem);}
+  function toks(s){return (s||'').toLowerCase().replace(/[’']/g,"'").replace(/\b(i|we|you|they|he|she|it|that|there|here|what|who|how|where)'(m|re|ve|ll|d|s)\b/g,' ').replace(/won't/g,'not').replace(/can't/g,'not').replace(/n't/g,' not').replace(/[^a-z0-9' ]+/g,' ').split(/\s+/).filter(function(w){return w&&!STOP[w];}).map(stem);}
   var IDX=null,loading=null;
   function load(prefix){
     if(IDX) return Promise.resolve(IDX);
