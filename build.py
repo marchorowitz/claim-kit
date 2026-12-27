@@ -861,6 +861,17 @@ def render(rel_md):
     is_guide = top == "guides"
     current_nav = SECTION_FOR.get(top, ROOT_NAV.get(rel_md, ""))
     body = body.replace("<p>{{ROADMAP}}</p>", roadmap_html(prefix))
+    if "{{ROADMAP}}" in text:  # the phases are third-level headings: give screen readers the level above them
+        body = body.replace('<section class="phase">', '<h2 class="sr">The steps, by phase</h2><section class="phase">', 1)
+    # A sub-heading that comes before any section heading keeps its look but takes its proper level.
+    first = re.search(r"<h([23])\b", body.split("</h1>", 1)[-1])
+    if first and first.group(1) == "3" and '<h2 class="sr">' not in body:
+        body = re.sub(r'<h3 id="([^"]+)">(.*?)</h3>', r'<h2 id="\1" class="as-h3">\2</h2>', body, count=1, flags=re.S)
+    if rel_md == "read-in-your-language.md":  # each language's section says which language it is, for screen readers and read-aloud
+        def tag_lang(m):
+            code = m.group(2)
+            return re.sub(r"<(h2|h3|p|ul|ol|blockquote|div)\b([^>]*)>", lambda t: '<%s%s lang="%s">' % (t.group(1), t.group(2), code), m.group(0))
+        body = re.sub(r'(<h2 id="(es|zh|ko|hy|tl|vi)">.*?)(?=<h2 id=|$)', tag_lang, body, flags=re.S)
     times = {g[0]: g[3] for g in GUIDES}
     if is_guide and slug in times:
         body = re.sub(r"(<h1[^>]*>.*?</h1>)", r'\1<p class="time-badge"><span>Time</span> %s</p>' % html.escape(times[slug]), body, count=1)

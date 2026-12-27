@@ -326,3 +326,19 @@ main .ck-checks .ck-num {font-weight: 650; color: var(--accent); margin-right: .
 @media print {
   .sample-page .letter-content > :not(#letter), .sample-page .letter-hero {display: none !important;}
 }
+
+/* Print is always dark ink on white, whatever theme or contrast setting the screen uses. */
+@media print {
+  html:root, html:root[data-theme], html:root[data-contrast], html:root[data-contrast=yes][data-theme=dark], html:root[data-contrast=yes][data-theme=light] {
+    color-scheme: light; --bg: white; --page: white; --surface: white; --ink: #111; --body: #222; --muted: #444; --link: #222; --accent: #333;
+    --quiet: white; --tint: white; --routing: white; --road: white; --band: white; --line: #999; --rule: #777; --btn: white; --btn-ink: #111; --action-fill: white; --action-ink: #111; --action-over: white;
+  }
+  html:root body {background: white; color: #222;}
+  /* Buttons print as outlined dark text, so they stay readable when the browser leaves backgrounds out. */
+  html:root body :is(a.btn, .first-week-button, a.do-next, a.week-today, .fire-buttons a, .ck-back.main > a, button) {background: white !important; color: #111 !important; border: 1px solid #777 !important;}
+  html:root body :is(a.btn, .first-week-button, a.do-next, a.week-today, .fire-buttons a, .ck-back.main > a) * {color: #111 !important;}
+}
+/* The heading the Skip link lands on shows that it has the focus. */
+main h1.skip-landed:focus {outline: 2px solid var(--link); outline-offset: .3rem;}
+/* A second-level heading drawn at third-level size, where it comes before any section heading. */
+body .reading-body > h2.as-h3 {font: 400 clamp(1.52rem,2.2vw,2.05rem)/1.15 var(--serif); letter-spacing: max(-.03em, -1px); margin: 1.75rem 0 .75rem; padding-top: 0; border-top: 0; scroll-margin-top: 1.5rem;}
