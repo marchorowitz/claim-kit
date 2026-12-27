@@ -7,15 +7,15 @@ For a total or near-total loss, insurers usually want a list of everything you o
 **Start from the workbook: [contents-inventory.xlsx](../checklists/contents-inventory.xlsx).** It works in Google Sheets (upload it to Google Drive and open it), Excel and Numbers. It has a cover page, an inventory with a photo beside every item, totals by room, and the depreciation math built in. It's laid out the way professional adjusters' reports are, so it reads as serious from page one.
 
 ## How to build it
-
 1. **Fill in the cover page:** claim details, your local sales tax rate, and your Coverage C (contents) limit.
-2. **Go room by room.** List the rooms first, then fill each one.
-3. **Use memory joggers:** photos from your phone, social media and old listings; online order history (Amazon, Target, Home Depot); credit card statements; receipts; videos of birthdays and holidays.
-4. **Don't forget the small stuff:** kitchen drawers, cleaning supplies, linens, the garage, tools, spices, kids' toys, holiday decorations. It adds up to a large share of the total.
-5. **For each item:** description, brand or model, quantity, today's price for a comparable new item, age, condition and category.
-6. **Let your AI place the photos.** See the next section. You shouldn't be inserting pictures one by one.
-7. **Ask whether you can use your own format.** Many insurers accept your own spreadsheet. Some states require them to.
-8. **Ask about an advance or a "no-itemization" payment** for contents, especially after a declared disaster. Some states require insurers to offer one. See [your state's rules](state-notes/).
+2. **Work one room at a time, and photograph before you type anything.** See [how to shoot them](#photos-how-to-shoot-them).
+3. **Let your AI draft the rows from your photos.** It names the photos, makes one row per item and attaches each photo to its row. See [the one job to give it](#photos-let-your-ai-do-it-in-one-pass). You shouldn't be inserting pictures one by one or matching them by hand.
+4. **Check its work.** Answer its questions, correct its guesses, then add what only you know: age, condition and quantity.
+5. **Add what no photo shows.** Use memory joggers: photos from your phone, social media and old listings; online order history (Amazon, Target, Home Depot); credit card statements; receipts; videos of birthdays and holidays.
+6. **Don't forget the small stuff:** kitchen drawers, cleaning supplies, linens, the garage, tools, spices, kids' toys, holiday decorations. It adds up to a large share of the total.
+7. **Price it in batches.** See [pricing with your AI](#pricing-with-your-ai). Every row ends up with a description, brand or model, quantity, today's price for a comparable new item, age, condition and category.
+8. **Ask whether you can use your own format.** Many insurers accept your own spreadsheet. Some states require them to.
+9. **Ask about an advance or a "no-itemization" payment** for contents, especially after a declared disaster. Some states require insurers to offer one. See [your state's rules](state-notes/).
 
 ## If your home is still standing {#standing-home}
 
@@ -35,7 +35,7 @@ When the house survives, your belongings are still inside it, and so is whatever
 
 **Do the inventory as things are packed, not after**
 
-- **Once it's boxed, it's very hard to unpack it all and photograph it.** Photograph each item on its way into the box ([how to shoot it](#photos-let-your-ai-do-it-in-one-pass)).
+- **Once it's boxed, it's very hard to unpack it all and photograph it.** Photograph each item on its way into the box ([how to shoot it](#photos-how-to-shoot-them)).
 - **Number every box and label it by room,** if you can. Put the box number on the item's row in the inventory.
 - **If you do it yourself, wear proper protection.** You're probably the most reliable person for the job. See [Getting the photos when the house isn't safe](#getting-the-photos-when-the-house-isnt-safe).
 
@@ -54,32 +54,6 @@ When the house survives, your belongings are still inside it, and so is whatever
 - **Don't test your belongings one by one unless you have to.** There's no clear place to stop. If your things were in the house and the house tested dirty, your hygienist can speak to the contents from those results.
 
 Valuable pieces that can be restored are their own case. See [Things that survived](#things-that-survived-art-rare-books-instruments-heirlooms).
-
-## Rather use a dedicated tool? {#tools}
-
-Some free tools do the first pass of the inventory for you. [Bevel](https://www.bevelmade.com/) was started after the founder's parents lost their home in the 2025 Palisades Fire. You upload photos, videos and old pictures, its AI pulls out the items and suggests prices, and you get a spreadsheet to send your insurer. It's free for disaster survivors.
-
-Before you choose one:
-
-- **Know who runs it.** Bevel is a venture-funded company, not a nonprofit. Read its privacy policy and ask what happens to your photos and data before you upload.
-- **Your photos go to its servers.** With the method below, your files are stored in your own claim folder. Your AI company still processes whatever you show it, so [check its privacy settings first](../set-up-your-ai.md#privacy).
-- **The checks still apply.** Whatever builds the list, check every price, the small stuff, RCV and depreciation before you send it.
-- **You can mix.** Let a tool do the first pass, then put its spreadsheet in your claim folder and finish it with your AI and the workbook.
-
-## How long this really takes
-
-This is the biggest job in the claim, and the one most people underestimate. For a full house, plan on **months**.
-
-- **Photographing: half a day to a full day per room.** Kitchens, garages and closets take longer.
-- **Getting it into the workbook: about the same again per room,** even with AI doing the first pass.
-- **Then pricing and checking,** in batches.
-
-It's also where the most money is left behind. Every item that never makes the list is an item nobody pays for, and a thin inventory is easy to settle cheaply. A thorough one, room by room with a photo on every row, is hard to argue with.
-
-- **Work in sessions of 60 to 90 minutes, one room at a time.** Mark each room done on the Summary tab so you can see progress.
-- **Let the AI do the first pass.** It lists and prices what it sees in each photo. You correct ages, quantities and anything only you would know.
-- **List everything, and let the records set the total.** List every item actually lost or damaged once, even if your running total goes past a policy limit. Use supportable quantities, age, condition and comparable prices. Say which figures are estimates and where documentation is missing. Depreciation comes off the total, so a list that stops the moment it reaches the limit can end up under it.
-- **Nobody knows your things like you do.** Helpers are worth having, but people who do this for you miss things, mislabel things and guess at what they're looking at. If you can do it yourself, do. If someone helps, give them the shooting method below, check their first room before they do the second, and stay the one who decides what each thing is.
 
 ## Getting the photos when the house isn't safe
 
@@ -104,16 +78,25 @@ A home with smoke, ash, soot, mold or disturbed building materials can make you 
 
 Whichever way you get them, the photos land in your claim folder by room, and from there you can sit somewhere safe and start naming things.
 
-## Photos: let your AI do it in one pass
+## Photos: how to shoot them
+The order you shoot in is what lets your AI match every photo to the right item. Keep the order and you never have to match anything by hand.
 
-Matching photos to rows is the hardest part of the whole inventory when you do it by hand. Don't do it by hand.
+1. **Start each room with a photo of a card with the room's name on it.** It marks where the room begins.
+2. **Take a wide shot of the area you're working on:** a wall, a shelf, a closet. This one is for you. It never goes in the inventory. It's there so you and your AI can check that nothing was missed.
+3. **Then one clear photo of each item.** Fill the frame, plain background if you can.
+4. **For anything pricey, take the detail shot right after:** the label, model plate, serial number or ISBN. Always shoot it immediately after the item it belongs to. That order is how your AI knows the two photos are one thing and not two.
+5. **Finish one item before you start the next.** Item, its details, next item.
+6. **Don't write anything down as you go.** Your AI drafts the rows from the photos, and you correct them afterward.
 
-**How to shoot it**
+**Keep a few note cards and a marker with you**
 
-1. **Start with a wide shot of the area you're working on:** a wall, a shelf, a closet. This one is for you. It never goes in the inventory. It's there so you and your AI can check that nothing was missed.
-2. **Then one clear photo of each item.** Fill the frame, plain background if you can.
-3. **For anything pricey, take the detail shot right after:** the label, model plate, serial number or ISBN. Always shoot it immediately after the item it belongs to. That order is how your AI knows the two photos are one thing and not two.
-4. **Move on to the next item.** Item, its details, next item.
+Some things your AI won't recognize: an odd antique, a family piece, something handmade. When you reach one, write a line on a card and photograph the card right after the item. Say what it is, the year it was made if you know it, and anything else that matters. The card travels with the item like any other detail shot, and your AI reads it. You'll need this for a handful of items, not all of them.
+
+**Keep the order safe**
+
+- Shoot a room in one go, on one phone if you can.
+- Upload each room's photos to its own folder just as they came off the phone. Don't rename, edit, crop or reorder them first.
+- If two people shoot the same room, give each person their own folder.
 
 **How the names keep it straight**
 
@@ -123,19 +106,20 @@ Matching photos to rows is the hardest part of the whole inventory when you do i
 | The stand mixer | `KIT-014` | Yes. This is the row's photo |
 | The mixer's model plate | `KIT-014a` | Same row. Listed beside the main photo |
 | A second angle of the mixer | `KIT-014b` | Same row |
+| A note card you wrote about an old clock | `KIT-016a` | Same row as the clock, `KIT-016`. Your AI reads the card |
 | The toaster | `KIT-015` | Yes. Next row |
 
 One number is one item is one row. Letters are extra photos of that same item. `W` is a wide shot.
 
-**The one job to give your AI**
+## Photos: let your AI do it in one pass
+Matching photos to rows is the hardest part of the whole inventory when you do it by hand. Don't do it by hand. Upload the photos to your claim folder, one subfolder per room, separate from your house-damage photos. Then give your AI this one job:
 
-Upload the photos to your claim folder, one subfolder per room, separate from your house-damage photos. Then:
-
-> My inventory photos are in my claim folder under [folder name], one folder per room, in the order I took them. Do all of this in one pass. Work on copies and leave my original photos untouched. (1) Rename every copy. Wide shots of a whole wall or shelf become [ROOM]-W01, W02 and so on. Each item gets a number, like KIT-014. A close-up of a label, model plate or serial number, or a second angle, taken right after an item belongs to that item and gets a letter: KIT-014a, KIT-014b. Keep a list of old names and new names. (2) Fill in my contents-inventory workbook with one row per item number. Never make a row for a wide shot or a lettered photo. (3) Put a thumbnail of the item's main photo in the Photo column, no wider than 150 pixels. (4) Beside it, put the photo ID and a link to the full-size photo, and list any lettered photos for that item. (5) Read labels and model plates and use them for the brand and model. (6) Compare each room's rows against its wide shots and tell me about anything visible in a wide shot that has no row. (7) If you can't tell whether two photos are the same item, don't guess: list them for me to decide. Keep every formula in the workbook.
+> My inventory photos are in my claim folder under [folder name], one folder per room. Do all of this in one pass. Work on copies and leave my original photos untouched. First put each folder's photos in order by the date and time each was taken, not by file name. A photo of a card with a room's name on it starts that room and gets no row. A photo of a handwritten note taken right after an item is my description of that item: use what it says, and give it a letter like any other detail photo. (1) Rename every copy. Wide shots of a whole wall or shelf become [ROOM]-W01, W02 and so on. Each item gets a number, like KIT-014. A close-up of a label, model plate or serial number, or a second angle, taken right after an item belongs to that item and gets a letter: KIT-014a, KIT-014b. Keep a list of old names and new names. (2) Fill in my contents-inventory workbook with one row per item number. Never make a row for a wide shot or a lettered photo. (3) Put a thumbnail of the item's main photo in the Photo column, no wider than 150 pixels. (4) Beside it, put the photo ID and a link to the full-size photo, and list any lettered photos for that item. (5) Read labels and model plates and use them for the brand and model. (6) Compare each room's rows against its wide shots and tell me about anything visible in a wide shot that has no row. (7) If you can't tell whether two photos are the same item, don't guess: list them for me to decide. (8) Where you aren't sure what an item is, give your best description and mark the row so I can check those first. Keep every formula in the workbook.
 
 **What you check**
 
 - Answer the AI's "same item or two items?" list first. It's usually short.
+- Correct its guesses. It will get some items wrong, especially unusual ones. That's expected, and fixing a row takes less time than writing every row yourself.
 - Skim each room's rows against its wide shots. Fix quantities and anything only you would know, like age.
 - Merge duplicates at the end of each room, not as you go.
 - Spend your time on the rows the AI marked as unsure.
@@ -144,9 +128,39 @@ Upload the photos to your claim folder, one subfolder per room, separate from yo
 
 Full-size photos make the file enormous, and you'll need to email this as a PDF at the end. Small thumbnails let you see each item while you work, and the link beside each one opens the full photo when you or the adjuster needs it.
 
+**If the order got scrambled**
+
+Ask your AI to put the photos back in order by the date and time each was taken, which is stored inside the photo, and to show you the list before it renames anything. If that information is gone (some apps strip it when they share or edit a photo), sort that room's photos into item groups by hand first. It's slower, but it's one room, not the whole house.
+
 **If your AI can't do all of it**
 
 Assistants differ. One that can work with files in your folder can rename photos and build the workbook. A plain chat assistant may only be able to list the items. If yours can't place thumbnails, have it rename the photos and fill in the photo ID and link on each row. That alone solves the matching problem.
+
+## How long this really takes
+
+This is the biggest job in the claim, and the one most people underestimate. For a full house, plan on **months**.
+
+- **Photographing: half a day to a full day per room.** Kitchens, garages and closets take longer.
+- **Getting it into the workbook: about the same again per room,** even with AI doing the first pass.
+- **Then pricing and checking,** in batches.
+
+It's also where the most money is left behind. Every item that never makes the list is an item nobody pays for, and a thin inventory is easy to settle cheaply. A thorough one, room by room with a photo on every row, is hard to argue with.
+
+- **Work in sessions of 60 to 90 minutes, one room at a time.** Mark each room done on the Summary tab so you can see progress.
+- **Let the AI do the first pass.** It lists and prices what it sees in each photo. You correct ages, quantities and anything only you would know.
+- **List everything, and let the records set the total.** List every item actually lost or damaged once, even if your running total goes past a policy limit. Use supportable quantities, age, condition and comparable prices. Say which figures are estimates and where documentation is missing. Depreciation comes off the total, so a list that stops the moment it reaches the limit can end up under it.
+- **Nobody knows your things like you do.** Helpers are worth having, but people who do this for you miss things, mislabel things and guess at what they're looking at. If you can do it yourself, do. If someone helps, give them the shooting method below, check their first room before they do the second, and stay the one who decides what each thing is.
+
+## Rather use a dedicated tool? {#tools}
+
+Some free tools do the first pass of the inventory for you. [Bevel](https://www.bevelmade.com/) was started after the founder's parents lost their home in the 2025 Palisades Fire. You upload photos, videos and old pictures, its AI pulls out the items and suggests prices, and you get a spreadsheet to send your insurer. It's free for disaster survivors.
+
+Before you choose one:
+
+- **Know who runs it.** Bevel is a venture-funded company, not a nonprofit. Read its privacy policy and ask what happens to your photos and data before you upload.
+- **Your photos go to its servers.** With the method below, your files are stored in your own claim folder. Your AI company still processes whatever you show it, so [check its privacy settings first](../set-up-your-ai.md#privacy).
+- **The checks still apply.** Whatever builds the list, check every price, the small stuff, RCV and depreciation before you send it.
+- **You can mix.** Let a tool do the first pass, then put its spreadsheet in your claim folder and finish it with your AI and the workbook.
 
 ## Pricing with your AI
 

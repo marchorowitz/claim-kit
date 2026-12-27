@@ -645,6 +645,7 @@ SHORT_VERSIONS = {
         "**Start from the workbook** and go one room at a time.",
         "**For a full house, plan on months.** Work in sessions of 60 to 90 minutes.",
         "**List everything actually lost or damaged,** small stuff included. Every item that never makes the list is an item nobody pays for.",
+        "**Photograph first, type later.** The order you shoot in is what lets your AI match every photo to the right item.",
         "**Let your AI do the first pass:** placing the photos and finding prices. Check every price yourself, and don't guess high.",
         "**House still standing?** Don't throw things out until the contents part of your claim is settled (food is the exception), and do the inventory as things are packed.",
         "**House not safe?** Ask whether you should go in at all before you take photos. Your health comes before the inventory.",
@@ -781,7 +782,7 @@ def fold_sections(body):
             keep = 0  # a sub-heading on its own says nothing; it goes inside with its text
         shown, hidden = blocks[:keep], blocks[keep:]
         if (words(rest) < 150 or words("".join(hidden)) < 60
-                or re.search(r"isn.t safe|not safe|safety", name, flags=re.I)        # safety steps stay in view
+                or re.search(r"isn.t safe|not safe|safety|how to shoot", name, flags=re.I)  # safety steps stay in view, and so does the shooting order
                 or re.search(r"\b988\b|Distress Helpline", rest)):                # and so does the way to reach a crisis line
             out.append(sec)
             continue
