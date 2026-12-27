@@ -25,6 +25,7 @@ Not sure who you need on your side? [Take the 2-minute questionnaire](who-do-i-n
 | If this is you | Go here | To read |
 | --- | --- | --- |
 | The insurer has gone quiet, or keeps saying no without reasons | [Warning signs](guides/warning-signs.md) | 15 min |
+| My claim was denied, or they paid too little | [What to do, in order](denied.md) | 5 min |
 | They've said no and I don't know what to try next | [They said no. Now what?](guides/11-when-to-get-help.md#ladder) | 10 min |
 | They say it's wear and tear, or that it was already there | [If they say it's wear and tear](guides/check-the-estimate.md#wear-and-tear) | 10 min |
 | My adjuster changed again | [Expect your adjuster to change](guides/09-working-with-your-adjuster.md#expect-your-adjuster-to-change) | 5 min |

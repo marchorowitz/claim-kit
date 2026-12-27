@@ -440,11 +440,13 @@ li > details.more {margin-top: .45rem;}
 @media (min-width: 44rem) { .ck-art-hero {height: clamp(5rem, 8.5vw, 7.4rem); margin: 0 0 .5rem 1.6rem;} }
 /* Home: beside each starting point on a phone, above it once the three sit side by side. */
 .ck-intro .ck-path {position: relative;}
-.ck-art-path {position: absolute; top: 1.05rem; right: calc(var(--inset) * .55); height: 3.5rem;}
-.ck-intro .ck-path:has(.ck-art-path) :is(.stage-k, h3) {padding-right: 5.4rem;}
+/* The three home drawings share one box, so a wide one (the camera) is no bigger on the page than a tall one (the house). */
+.ck-art-path {position: absolute; top: 1.05rem; right: calc(var(--inset) * .55); height: 3.3rem; aspect-ratio: 380 / 343;}
+.ck-intro .ck-path:has(.ck-art-path) :is(.stage-k, h3) {padding-right: 5rem;}
 @media (min-width: 48rem) {
-  .ck-art-path {top: 1rem; right: auto; left: calc(var(--inset) * .55); height: clamp(5rem, 8vw, 6.4rem);}
-  .ck-intro .ck-path:has(.ck-art-path) {padding-top: calc(clamp(5rem, 8vw, 6.4rem) + 2rem);}
+  .ck-art-path {top: 1rem; right: auto; left: calc(var(--inset) * .55); height: clamp(4.5rem, 6.8vw, 5.5rem);}
+  .ck-art-path i {-webkit-mask-position: left bottom; mask-position: left bottom;}
+  .ck-intro .ck-path:has(.ck-art-path) {padding-top: calc(clamp(4.5rem, 6.8vw, 5.5rem) + 1.9rem);}
   .ck-intro .ck-path:has(.ck-art-path) :is(.stage-k, h3) {padding-right: 0;}
 }
 @media print { .ck-art {display: none !important;} }

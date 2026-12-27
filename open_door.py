@@ -84,7 +84,7 @@ ART={
     "guides/10-smoke-water-and-mold.html":"drop","guides/11-when-to-get-help.html":"scales","guides/build-your-team.html":"hardhat",
     "guides/check-the-estimate.html":"magnifier","guides/empty-house.html":"house","guides/if-you-rent.html":"keys",
     "guides/money-help-and-relief.html":"lifebuoy","guides/rebuild.html":"hammer","guides/warning-signs.html":"flag",
-    "before.html":"umbrella","mid-claim.html":"folder","standing-home.html":"house","two-year-checkup.html":"calendar",
+    "before.html":"umbrella","mid-claim.html":"folder","standing-home.html":"house","denied.html":"document","two-year-checkup.html":"calendar",
     "templates/letters/index.html":"envelope","checklists/index.html":"clipboard",
 }
 def art_span(name, prefix="", cls=""):

@@ -94,7 +94,7 @@ NAV = [("index.html", "Home"), ("roadmap.html", "Roadmap"), ("guides/index.html"
        ("tools.html", "Tools"), ("set-up-your-ai.html", "Set up your AI"), ("about.html", "About")]
 SECTION_FOR = {"guides": "guides/index.html", "templates": "tools.html",
                "checklists": "tools.html", "prompts": "tools.html", "playbook": "tools.html"}
-ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "before.md": "roadmap.html", "mid-claim.md": "roadmap.html", "standing-home.md": "roadmap.html", "two-year-checkup.md": "roadmap.html",
+ROOT_NAV = {"roadmap.md": "roadmap.html", "first-week.md": "roadmap.html", "before.md": "roadmap.html", "mid-claim.md": "roadmap.html", "standing-home.md": "roadmap.html", "denied.md": "roadmap.html", "two-year-checkup.md": "roadmap.html",
             "tools.md": "tools.html", "who-do-i-need.md": "tools.html", "words.md": "tools.html",
             "set-up-your-ai.md": "set-up-your-ai.html", "SYSTEM_PROMPT.md": "set-up-your-ai.html",
             "README.md": "set-up-your-ai.html", "about.md": "about.html", "press.md": "about.html"}
@@ -173,7 +173,7 @@ def build_bundle():
     parts = ["CLAIM KIT: the whole kit in one file\n" + SITE + "\nFree, open source (CC BY-SA 4.0). Self-help, not legal advice.\n"]
     sp = open(os.path.join(ROOT, "SYSTEM_PROMPT.md"), encoding="utf-8").read().split("\n---\n", 1)[1].strip()
     parts.append(bar + "\nINSTRUCTIONS FOR THE AI (written by the user, to you)\n" + bar + "\n\n" + sp)
-    files = ["first-week.md", "mid-claim.md", "standing-home.md", "two-year-checkup.md", "eaton.md", "palisades.md", "before.md", "words.md"] + ["guides/%s.md" % g[0] for g in GUIDES]
+    files = ["first-week.md", "mid-claim.md", "denied.md", "standing-home.md", "two-year-checkup.md", "eaton.md", "palisades.md", "before.md", "words.md"] + ["guides/%s.md" % g[0] for g in GUIDES]
     files += ["guides/state-notes/california.md", "guides/state-notes/florida.md"]
     files += sorted("templates/letters/" + f for f in os.listdir(os.path.join(ROOT, "templates/letters")) if f.endswith(".md"))
     files += sorted("checklists/" + f for f in os.listdir(os.path.join(ROOT, "checklists")) if f.endswith(".md"))
@@ -209,6 +209,7 @@ def build_bundle():
               "- [Eaton Fire](%seaton.md): Insurance deadlines, standing homes, living costs, stalled claims, permit offices and local help for Eaton Fire survivors (Altadena, Pasadena, Sierra Madre)." % SITE,
               "- [Palisades Fire](%spalisades.md): The same for Palisades Fire survivors (Pacific Palisades, Malibu, Topanga, Sunset Mesa)." % SITE,
               "- [If your home is still standing](%sstanding-home.md): Smoke, ash, testing, cleaning, belongings and moving back, sorted by situation." % SITE,
+              "- [Claim denied or underpaid](%sdenied.md): What to do, in order, when the insurer says no or pays too little." % SITE,
               "- [Long-claim checkup](%stwo-year-checkup.md): A 20-minute checklist for a claim a year or more old, including the two-year mark." % SITE,
               "- [In the middle of a claim](%smid-claim.md): Find your situation and go straight to the right section." % SITE]
     lines += ["", "## More", "- [Letter templates](%stemplates/letters/index.html): Policy requests, ALE cover letter, re-inspection, call recap, testing and clearance, code upgrades, mortgage release." % SITE,
@@ -342,6 +343,7 @@ def back_links(prefix, rel_md, out):
 
 # Search descriptions for pages whose first paragraph is too short or shared with another page.
 SEO_DESCS = {
+    "denied.md": "Home insurance claim denied or underpaid? What to do, in order: get the reason in writing, answer with evidence, go up a level, and when to bring in help.",
     "standing-home.md": "Your house survived, but is it safe? Testing, cleaning, belongings and living costs for a standing-home insurance claim, sorted by situation.",
     "two-year-checkup.md": "A 20-minute checkup for a home insurance claim that has run a year or more: deadlines, money still owed, living costs, estimates and records.",
     "about.md": "Claim Kit is built by Marc Horowitz, an Eaton Fire survivor. Why it exists, who advises on it, and how to reach him.",
@@ -388,6 +390,7 @@ SEO_TITLES = {
     "first-week.md": "What to do right after a fire or disaster: first claim steps",
     "before.md": "Before a disaster: a home insurance checkup",
     "mid-claim.md": "Help in the middle of a home insurance claim",
+    "denied.md": "Home insurance claim denied or underpaid? What to do next",
     "standing-home.md": "House survived a fire? Smoke damage claim help",
     "two-year-checkup.md": "Two-year insurance claim checkup: what you may have missed",
     "roadmap.md": "Home insurance claim roadmap after a disaster",
@@ -960,6 +963,7 @@ SEARCH_EXTRA = {
     "two-year-checkup.html": "two year anniversary two-year deadline january 7 checkup what did I miss still dealing long claim",
     "guides/06-ale.html": "still displaced can't go home yet where do we live",
     "today.html": "it just happened today emergency five minutes what do I do first",
+    "denied.html": "claim denied denial rejected turned down refused underpaid paid too little not enough appeal fight dispute they said no",
     "standing-home.html": "my house survived didn't burn still standing smoke damage ash soot lead contaminated house is it safe to move back partial loss",
 }
 
@@ -977,7 +981,7 @@ SEARCH_INTENTS = [
     (r"flood", ["guides/10-smoke-water-and-mold.html#water-and-mold", "guides/04-understand-your-policy.html#flood"]),
     (r"burn(ed|t)? (down|to the ground)|total loss|lost (my|our|the) (home|house)|lost everything|(house|home) is gone|destroyed|nothing left", ["first-week.html", "guides/08-contents-inventory.html"]),
     (r"go(ing)? back (in|inside)|back in(side)? (the|my|our) (house|home)|safe to (go|enter|be) |(enter|re-?enter) the (house|home)|re-?entry", ["guides/08-contents-inventory.html#getting-the-photos-when-the-house-isnt-safe", "today.html#1-are-you-somewhere-safe"]),
-    (r"\\bdeni(ed|al|es)\\b|turned (me|us|it) down|rejected my", ["templates/letters/02-request-written-explanation.html", "guides/11-when-to-get-help.html#ladder"]),
+    (r"\\bdeni(ed|al|es)\\b|turned (me|us|it) down|rejected my|under.?paid|paid (me |us )?too little|offer(ed)? (is |was )?too low|\\bappeal", ["denied.html", "templates/letters/02-request-written-explanation.html", "guides/11-when-to-get-help.html#ladder"]),
     (r"offer(ed|ing)?.{0,30}settle|settlement (offer|check|amount)|final offer|sign a release|full and final", ["guides/11-when-to-get-help.html#release"]),
     (r"still smell|smells? (after|like)|after (the )?clean|already cleaned|cleaned already|failed clearance|clearance failed|dust (keeps|is) coming back", ["guides/10-smoke-water-and-mold.html#already-cleaned"]),
     (r"can'?t (go|get|move|be) (back )?(home|in(to)? (my|the|our) (house|home|place|apartment))|(not|aren'?t|isn'?t) allowed (back )?(home|in)|locked out of (my|the|our) (house|home|place|apartment)|can'?t (live|stay) (there|at home|in (my|the|our) (house|home|place|apartment))", ["today.html", "guides/06-ale.html"], True),
@@ -1265,7 +1269,7 @@ def build_skill():
         for f in sorted(os.listdir(os.path.join(ROOT, folder))):
             if f.endswith((".md", ".csv", ".xlsx")) and not f.startswith("_"):
                 add(folder + "/" + f, open(os.path.join(ROOT, folder, f), "rb").read())
-    for f in ("today.md", "first-week.md", "mid-claim.md", "standing-home.md", "two-year-checkup.md", "eaton.md", "palisades.md", "words.md"):
+    for f in ("today.md", "first-week.md", "mid-claim.md", "denied.md", "standing-home.md", "two-year-checkup.md", "eaton.md", "palisades.md", "words.md"):
         add(f, open(os.path.join(ROOT, f), "rb").read())
     z.close()
 

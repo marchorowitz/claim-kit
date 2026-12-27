@@ -7,7 +7,7 @@ global.document={querySelectorAll:()=>[fakeBox],createElement:()=>({setAttribute
 global.fetch=()=>Promise.resolve({json:()=>Promise.resolve(idx)});
 global.sessionStorage={getItem:()=>null,setItem(){},removeItem(){}}; global.location={pathname:'/'}; global.window=global; global.addEventListener=()=>{};
 eval(src.replace("function search(q){","global.__load=load; global.__search=search; function search(q){"));
-const A='guides/10-smoke-water-and-mold.html#already-cleaned', D='templates/letters/02-request-written-explanation.html';
+const A='guides/10-smoke-water-and-mold.html#already-cleaned', D='denied.html';
 const CASES=[ // [query, expected first result, optional: must also appear in the top three]
  ["my house burned down","first-week.html"],["Our Home Burned To The Ground","first-week.html"],["palisades house burned down","first-week.html","palisades.html"],
  ["can I go back inside","guides/08-contents-inventory.html#getting-the-photos-when-the-house-isnt-safe"],["is it safe to go inside","guides/08-contents-inventory.html#getting-the-photos-when-the-house-isnt-safe"],
@@ -38,7 +38,7 @@ const CASES=[ // [query, expected first result, optional: must also appear in th
  ["nonrenewal","guides/01-shopping-for-insurance.html#if-you-cant-find-coverage"],["my contractor ripped me off","guides/build-your-team.html#contractor"],
  ["mi casa se quem\u00f3","read-in-your-language.html"],["\u6211\u7684\u623f\u5b50\u70e7\u4e86","read-in-your-language.html"],["do you have this in spanish","read-in-your-language.html"],
  // and these must not be hijacked by the new phrases
- ["what do i do if my claim is denied",D],["what should i do about smoke damage","standing-home.html"],["my rent money runs out tomorrow","guides/06-ale.html#if-your-living-costs-are-about-to-run-out"],
+ ["what do i do if my claim is denied",D],["my insurer underpaid my claim",D],["they paid too little",D],["how do i appeal",D],["what should i do about smoke damage","standing-home.html"],["my rent money runs out tomorrow","guides/06-ale.html#if-your-living-costs-are-about-to-run-out"],
  // happening right now goes to the safety step; the past, named fires and policy questions do not
  ["my kitchen is on fire right now","today.html#1-are-you-somewhere-safe"],["there is a gas leak","today.html#1-are-you-somewhere-safe"],["I smell gas","today.html#1-are-you-somewhere-safe"],
  ["the Eaton fire","eaton.html"],["my house was on fire in January","eaton.html"],["my kitchen caught fire last year","eaton.html"],["there was a gas leak last year","two-year-checkup.html"],

@@ -54,6 +54,7 @@ For any date that matters, ask your insurer in writing what date it's using and 
 | If this is you | Go here | To read |
 | --- | --- | --- |
 | My adjuster won't answer, or keeps changing | [Warning signs](guides/warning-signs.md) | 20 min |
+| My claim was denied, or they paid too little | [What to do, in order](denied.md) | 5 min |
 | I got a denial, or a payment with no explanation | [Letter: ask for a written explanation](templates/letters/02-request-written-explanation.md) | 5 min |
 | Their estimate is low, or a new version showed up | [When they send a new version](guides/check-the-estimate.md#versions) | 10 min |
 | They said no | [They said no. Now what?](guides/11-when-to-get-help.md#ladder) | 10 min |
