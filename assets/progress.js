@@ -37,7 +37,8 @@
   }
   ticks.forEach(function (b) {
     b.addEventListener(b.matches('input') ? 'change' : 'click', function () {
-      done[b.dataset.key] = !done[b.dataset.key]; save(done); paint();
+      var on = b.matches('input') ? b.checked : b.getAttribute('aria-pressed') !== 'true'; done = load(); /* the latest saved ticks, so another open tab's ticks are kept */
+      if (on) done[b.dataset.key] = true; else delete done[b.dataset.key]; save(done); paint();
       try {
         if (window.ckTrack && done[b.dataset.key]) {
           window.ckTrack('ck-roadmap-step-done');
@@ -46,5 +47,7 @@
       } catch (e) {}
     });
   });
+  window.addEventListener('storage', function (e) { if (!e.key || e.key === KEY) { done = load(); paint(); } });
+  window.addEventListener('pageshow', function () { done = load(); paint(); });
   paint();
 })();

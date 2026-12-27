@@ -322,3 +322,7 @@ main .ck-checks > li.ck-check > label:hover {background: var(--tint);}
 html:not(.js) .ck-checks-bar {display: none;}
 @media print { .ck-checks-bar {display: none;} }
 main .ck-checks .ck-num {font-weight: 650; color: var(--accent); margin-right: .15rem;}
+/* Printing a letter prints the letter: nothing written for the person preparing it (the intro, the tips) goes to the recipient. */
+@media print {
+  .sample-page .letter-content > :not(#letter), .sample-page .letter-hero {display: none !important;}
+}

@@ -96,7 +96,7 @@
       load(prefix).then(function(){
         if(my!==seq) return; /* a newer search has started */
         var r=search(q); list.textContent=''; settle(r.length, focusFirst);
-        if(!r.length){status.textContent='';var li=document.createElement('li');li.className='none';li.appendChild(document.createTextNode('Nothing matched that. Try fewer words, look through '));var a=document.createElement('a');a.href=prefix+'mid-claim.html';a.textContent='the full list of situations';li.appendChild(a);li.appendChild(document.createTextNode(', or email hello@theclaimkit.com and tell me what you\'re facing.'));list.appendChild(li);status.textContent='No matches.';return;}
+        if(!r.length){status.textContent='';var li=document.createElement('li');li.className='none';li.appendChild(document.createTextNode('Nothing matched that. Try fewer words, look through '));var a=document.createElement('a');a.href=prefix+'mid-claim.html#urgent-deal-with-these-today';a.textContent='the full list of situations';a.addEventListener('click',function(){inp.value='';list.textContent='';status.textContent='';});li.appendChild(a);li.appendChild(document.createTextNode(', or email hello@theclaimkit.com and tell me what you\'re facing.'));list.appendChild(li);status.textContent='No matches.';return;}
         status.textContent=r.length+(r.length>1?' places to look:':' place to look:');
         r.forEach(function(e){var li=document.createElement('li');var a=document.createElement('a');a.href=prefix+e.u;a.textContent=e.t;li.appendChild(a);if(e.p){var s=document.createElement('span');s.textContent=e.p;li.appendChild(s);}list.appendChild(li);});
         if(focusFirst){var a=list.querySelector('a');if(a)a.focus();}

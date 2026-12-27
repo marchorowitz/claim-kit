@@ -497,7 +497,7 @@ PAGE = """<!doctype html>
 <aside class="feedback" aria-label="Feedback">
 <strong>Confused, or is your situation not covered?</strong>
 <p><span class="contact-line"><span>Email me at <a href="mailto:hello@theclaimkit.com">hello@theclaimkit.com</a>.</span></span> I can't advise on your claim, but I read everything and answer when I can. Leave out names, addresses and policy numbers.</p>
-<p><a class="fb" href="{feedback}">Tell us what was missing</a> <a href="{repo}/blob/main/{src}">or suggest an edit</a></p>
+<p><a class="fb" href="{feedback}">Tell us what was missing</a> <a href="{srcurl}">or suggest an edit</a></p>
 <p class="fb-note">The form doesn't ask for your name. "Suggest an edit" opens GitHub, where what you write is public and shows your username. Either way, leave out names, addresses and claim details.</p>
 </aside>
 <p class="meta"><strong>Disclaimer.</strong> Claim Kit is a free self-help tool, not legal advice. This is an early version, built from one family's claim and not yet reviewed by licensed experts. Check everything against your own policy. <a href="{prefix}DISCLAIMER.html">Full disclaimer</a>.</p>
@@ -603,9 +603,11 @@ document.querySelectorAll('article .say').forEach(function(q){{
 }});
 var all=document.getElementById('copy-all');
 if(all){{all.addEventListener('click',function(){{
-  var hr=document.querySelector('article hr'); var t=[]; var n=hr?hr.nextElementSibling:null;
-  while(n && !n.classList.contains('pager') && !n.classList.contains('meta')){{t.push(n.innerText); n=n.nextElementSibling;}}
-  navigator.clipboard.writeText(t.join('\\n\\n')).then(function(){{ckT('ck-page-copy');all.textContent='Copied'}},function(){{ckT('ck-copy-failed');all.textContent='Select the text below and copy it'}});
+  /* The instructions themselves, exactly as written, with nothing from the page around them. */
+  var src=document.getElementById('prompt-text'); var text='';
+  try{{text=JSON.parse(src.textContent);}}catch(e){{}}
+  if(!text) return;
+  navigator.clipboard.writeText(text).then(function(){{ckT('ck-page-copy');all.textContent='Copied'}},function(){{ckT('ck-copy-failed');all.textContent='Select the text below and copy it'}});
 }});}}
 </script>
 <script src="{prefix}assets/a11y.js"></script>
@@ -884,11 +886,19 @@ def render(rel_md):
         ld=ld_json(rel_md, SEO_TITLES.get(rel_md.replace(os.sep, "/"), title), html.unescape(SEO_DESCS.get(rel_md.replace(os.sep, "/")) or describe(body, title)), canon),
         title=html.escape(title), prefix=prefix, nav=nav_html(prefix, current_nav),
         side=sidebar(prefix, slug if is_state or slug != "README" else None) if is_guide else "",
-        copyall='<button type="button" class="copy-all" id="copy-all">Copy the instructions</button>' if rel_md == "SYSTEM_PROMPT.md" else "",
-        solo="" if is_guide else " solo", feedback=feedback_url(title, rel_md), kitline=kit_line(rel_md), body=body, pager=(pager(prefix, slug) if is_guide else "") + extra, repo=REPO, src=rel_md.replace(os.sep, "/"))
+        copyall=('<button type="button" class="copy-all" id="copy-all">Copy the instructions</button>'
+                 '<script type="application/json" id="prompt-text">%s</script>' % json.dumps(
+                     open(os.path.join(ROOT, "SYSTEM_PROMPT.md"), encoding="utf-8").read().split("\n---\n", 1)[1].strip()).replace("</", "<\\/")
+                 ) if rel_md == "SYSTEM_PROMPT.md" else "",
+        solo="" if is_guide else " solo", feedback=feedback_url(title, rel_md), kitline=kit_line(rel_md), body=body, pager=(pager(prefix, slug) if is_guide else "") + extra, repo=REPO, src=rel_md.replace(os.sep, "/"),
+        srcurl=(REPO + "/tree/main/" + os.path.dirname(rel_md).replace(os.sep, "/")) if rel_md.replace(os.sep, "/") in GENERATED_SOURCES else REPO + "/blob/main/" + rel_md.replace(os.sep, "/"))
     with open(os.path.join(ROOT, out), "w", encoding="utf-8") as f:
         f.write(stamp(page))
     return out
+
+
+# Listing pages are built from a file that only exists during the build, so "suggest an edit" points at the folder.
+GENERATED_SOURCES = set()
 
 
 def index_page(rel_dir, title, intro, items):
@@ -903,6 +913,7 @@ def index_page(rel_dir, title, intro, items):
         return
     with open(path, "w", encoding="utf-8") as f:
         f.write(body_md)
+    GENERATED_SOURCES.add(tmp.replace(os.sep, "/"))
     try:
         render(tmp)
     finally:
@@ -944,6 +955,8 @@ SEARCH_EXTRA = {
 # Urgent phrases. When what someone types matches one of these, the listed pages come first, in order.
 SEARCH_INTENTS = [
     (r"anyone.{0,20}(hurt|danger)|not safe|unsafe", ["today.html#1-are-you-somewhere-safe"], True),
+    # Happening right now. Past events, named fires and policy questions are left to the ordinary search.
+    (r"^(?!.*\\b(was|were|had|last (year|month|week|night)|years? ago|months? ago|weeks? ago|exclu\\w*|cover\\w*|polic\\w*|claim\\w*|deni\\w*)\\b).*\\b(on fire|is burning|are burning|fire in (my|the|our)|gas leak|leaking gas|smell(s|ing)? (of |like )?gas|carbon monoxide|co alarm|downed (power )?lines?|live wires?|sparking|smoke (is )?(filling|coming)|call(ing)? 911)", ["today.html#1-are-you-somewhere-safe"], True),
     (r"evacuat", ["today.html", "first-week.html"]),
     (r"(house|home|place).{0,25}(survived|still standing|didn't burn|did not burn|made it)|survived the fire|standing home", ["standing-home.html"], True),
     (r"nowhere to (sleep|stay|go|live)|(place|somewhere|where).{0,14}(sleep|stay)|\\bshelter\\b|\\btonight\\b|homeless", ["today.html", "guides/06-ale.html"]),
@@ -954,6 +967,8 @@ SEARCH_INTENTS = [
     (r"\\bdeni(ed|al|es)\\b|turned (me|us|it) down|rejected my", ["templates/letters/02-request-written-explanation.html", "guides/11-when-to-get-help.html#ladder"]),
     (r"offer(ed|ing)?.{0,30}settle|settlement (offer|check|amount)|final offer|sign a release|full and final", ["guides/11-when-to-get-help.html#release"]),
     (r"still smell|smells? (after|like)|after (the )?clean|already cleaned|cleaned already|failed clearance|clearance failed|dust (keeps|is) coming back", ["guides/10-smoke-water-and-mold.html#already-cleaned"]),
+    (r"can'?t (go|get|move|be) (back )?(home|in(to)? (my|the|our) (house|home|place|apartment))|(not|aren'?t|isn'?t) allowed (back )?(home|in)|locked out of (my|the|our) (house|home|place|apartment)|can'?t (live|stay) (there|at home|in (my|the|our) (house|home|place|apartment))", ["today.html", "guides/06-ale.html"], True),
+    (r"^\\s*(the |my |our )?first (week|few days|days|steps?)\\W*$|(do|should|to do) (i |we )?(do )?(in |during )?(the |my )?first week", ["first-week.html"], True),
     # Plain-language searches that share no words with the page that answers them.
     (r"can'?t (afford|pay|make|cover) (the |my |our )?rent|afford (the |my |our )?rent|behind on (the |my |our )?rent|rent.{0,20}(run|ran|running) out", ["guides/06-ale.html#if-your-living-costs-are-about-to-run-out", "guides/money-help-and-relief.html#the-short-list", "guides/if-you-rent.html"], True),
     (r"neighbou?rs?.{0,40}(got|get|getting|received|paid|more|bigger|better)|(got|getting|paid|offered) (way |much |a lot )?(more|less) than|low ?ball|(offer|estimate|payment|check|amount) (is|was|seems|looks|came in) (way |too |so |really )?(low|small)|under ?paid|not enough (money|to rebuild|to repair)|short ?changed", ["guides/check-the-estimate.html", "guides/09-working-with-your-adjuster.html#common-moves-and-calm-answers"]),
@@ -1145,6 +1160,7 @@ def main():
     gp = os.path.join(ROOT, "guides", "README.md")
     open(gp, "w", encoding="utf-8").write(gmd)
     try:
+        GENERATED_SOURCES.add("guides/README.md")
         render(os.path.join("guides", "README.md"))
     finally:
         os.remove(gp)

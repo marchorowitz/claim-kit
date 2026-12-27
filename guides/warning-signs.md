@@ -75,7 +75,7 @@ A reservation of rights, an EUO or a denial can make you want to tell everyone. 
 
 ## What "talk to a lawyer" means here
 
-Bring your claim file, your communications log and your warning-signs log. A good policyholder attorney can usually tell in one conversation whether you have a problem worth their time. To find one, ask neighbors and recovery groups who they used, or call your state bar's lawyer referral service. United Policyholders keeps a [help directory](https://uphelp.org). See [Build your team](build-your-team.md#attorney) for what to ask, and [When to get help](11-when-to-get-help.md).
+Bring your claim file, your communications log and your warning-signs log. A good policyholder attorney can usually tell in one conversation whether you have a problem worth their time. To find one, ask neighbors and recovery groups who they used, or call your state bar's lawyer referral service. United Policyholders keeps a [help directory](https://uphelp.org/recovery/professional-help-directory/). See [Build your team](build-your-team.md#attorney) for what to ask, and [When to get help](11-when-to-get-help.md).
 
 You can also file a free complaint with your state's department of insurance. It creates a record and sometimes gets a stalled claim moving.
 

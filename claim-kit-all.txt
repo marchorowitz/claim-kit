@@ -1861,7 +1861,7 @@ The architect, general contractor, permit expediter and the rest of the building
     - Your state bar, for attorneys and referral services
     - The certified industrial hygienist roster at [gobgc.org](https://gobgc.org), and AIHA's consultant listing at [aiha.org](https://www.aiha.org)
     - The National Association of Public Insurance Adjusters, [napia.com](https://www.napia.com)
-    - United Policyholders' help directory, [uphelp.org](https://uphelp.org)
+    - United Policyholders' [help directory](https://uphelp.org/recovery/professional-help-directory/)
 
 A listing in a directory isn't an endorsement. Always check the license yourself.
 
@@ -2585,7 +2585,7 @@ A reservation of rights, an EUO or a denial can make you want to tell everyone. 
 
 ## What "talk to a lawyer" means here
 
-Bring your claim file, your communications log and your warning-signs log. A good policyholder attorney can usually tell in one conversation whether you have a problem worth their time. To find one, ask neighbors and recovery groups who they used, or call your state bar's lawyer referral service. United Policyholders keeps a [help directory](https://uphelp.org). See [Build your team](build-your-team.md#attorney) for what to ask, and [When to get help](11-when-to-get-help.md).
+Bring your claim file, your communications log and your warning-signs log. A good policyholder attorney can usually tell in one conversation whether you have a problem worth their time. To find one, ask neighbors and recovery groups who they used, or call your state bar's lawyer referral service. United Policyholders keeps a [help directory](https://uphelp.org/recovery/professional-help-directory/). See [Build your team](build-your-team.md#attorney) for what to ask, and [When to get help](11-when-to-get-help.md).
 
 You can also file a free complaint with your state's department of insurance. It creates a record and sometimes gets a stalled claim moving.
 
@@ -2978,7 +2978,7 @@ Florida's deadlines to **report** a claim are some of the shortest in the countr
 - **New or reopened claim: 1 year** from the date of loss, for losses under policies issued or renewed since December 16, 2022. Older policies and losses had longer windows (2 or 3 years). If yours might be one, ask an attorney which applies.
 - **Supplemental claim: 18 months** from the date of loss. A supplemental claim is more damage from the same event, or costs that came up during repairs. If repairs turn up hidden damage, report it in writing right away, not when the job is done.
 - **Deadline to sue: 5 years** from the date of loss for breach of the insurance contract (§95.11). The short reporting deadlines above don't change this, but missing them can bar the claim itself.
-- **Notice before suing:** at least 10 business days before a lawsuit, a notice of intent has to be filed through the Department of Financial Services ([online](https://piitil.myfloridacfo.gov/ViewNotice)). The insurer must answer in writing within 10 business days (§627.70152). Your attorney handles this.
+- **Notice before suing:** at least 10 business days before a lawsuit, a notice of intent has to be filed through the Department of Financial Services ([online](https://piitil.myfloridacfo.gov/)). The insurer must answer in writing within 10 business days (§627.70152). Your attorney handles this.
 
 If you're past about nine months, list every part of the damage you haven't reported yet and send it to the insurer in writing now.
 

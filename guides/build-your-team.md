@@ -62,7 +62,7 @@ The architect, general contractor, permit expediter and the rest of the building
     - Your state bar, for attorneys and referral services
     - The certified industrial hygienist roster at [gobgc.org](https://gobgc.org), and AIHA's consultant listing at [aiha.org](https://www.aiha.org)
     - The National Association of Public Insurance Adjusters, [napia.com](https://www.napia.com)
-    - United Policyholders' help directory, [uphelp.org](https://uphelp.org)
+    - United Policyholders' [help directory](https://uphelp.org/recovery/professional-help-directory/)
 
 A listing in a directory isn't an endorsement. Always check the license yourself.
 

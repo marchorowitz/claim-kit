@@ -19,8 +19,12 @@
     clear.hidden = !n;
   }
   boxes.forEach(function (b) {
-    b.addEventListener('change', function () { if (b.checked) done[b.dataset.key] = 1; else delete done[b.dataset.key]; kept = save(done); paint(); });
+    /* Read what is saved right now before changing one line, so a list open in another tab keeps its ticks. */
+    b.addEventListener('change', function () { var on = b.checked; done = load(); if (on) done[b.dataset.key] = 1; else delete done[b.dataset.key]; kept = save(done); paint(); });
   });
-  clear.addEventListener('click', function () { boxes.forEach(function (b) { delete done[b.dataset.key]; }); kept = save(done); paint(); });
+  clear.addEventListener('click', function () { done = load(); boxes.forEach(function (b) { delete done[b.dataset.key]; }); kept = save(done); paint(); });
+  /* Another tab changed the saved ticks, or this page came back from the browser's Back: show what is saved now. */
+  window.addEventListener('storage', function (e) { if (!e.key || e.key === KEY) { done = load(); paint(); } });
+  window.addEventListener('pageshow', function () { done = load(); paint(); });
   paint();
 })();

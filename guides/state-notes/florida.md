@@ -9,7 +9,7 @@ Florida's deadlines to **report** a claim are some of the shortest in the countr
 - **New or reopened claim: 1 year** from the date of loss, for losses under policies issued or renewed since December 16, 2022. Older policies and losses had longer windows (2 or 3 years). If yours might be one, ask an attorney which applies.
 - **Supplemental claim: 18 months** from the date of loss. A supplemental claim is more damage from the same event, or costs that came up during repairs. If repairs turn up hidden damage, report it in writing right away, not when the job is done.
 - **Deadline to sue: 5 years** from the date of loss for breach of the insurance contract (§95.11). The short reporting deadlines above don't change this, but missing them can bar the claim itself.
-- **Notice before suing:** at least 10 business days before a lawsuit, a notice of intent has to be filed through the Department of Financial Services ([online](https://piitil.myfloridacfo.gov/ViewNotice)). The insurer must answer in writing within 10 business days (§627.70152). Your attorney handles this.
+- **Notice before suing:** at least 10 business days before a lawsuit, a notice of intent has to be filed through the Department of Financial Services ([online](https://piitil.myfloridacfo.gov/)). The insurer must answer in writing within 10 business days (§627.70152). Your attorney handles this.
 
 If you're past about nine months, list every part of the damage you haven't reported yet and send it to the insurer in writing now.
 

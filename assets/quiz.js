@@ -30,7 +30,7 @@
   form.addEventListener('change',function(){
     save();
     if(shown){clearResults();msg.hidden=false;msg.textContent='You changed an answer, so the old list is gone. Press "Show my team" for the new one.';}
-    else if(!msg.hidden&&msg.textContent.indexOf('Please answer')===0){msg.hidden=true;}
+    else if(!msg.hidden){msg.hidden=true;msg.textContent='';} /* any earlier notice (unanswered questions, answers cleared) no longer describes the form */
   });
   reset.addEventListener('click',function(){
     form.reset();clearResults();try{sessionStorage.removeItem(KEY);}catch(e){}
@@ -71,7 +71,7 @@
     if(rent){
       var urgent=a.wet==='y'||a.home!=='fine';
       add(urgent,urgent?'Today':'This week','Your landlord or property manager, in writing',"Tell them what's damaged"+(a.wet==='y'?" and that it's wet":"")+". Repairs to the building, including drying it out, are the landlord's to arrange and pay for. Ask who is authorizing the work, and don't sign for building work yourself. Ask about rent, your lease and your deposit too.",'guides/if-you-rent.html','If you rent',
-        {ready:'Photos of the damage and your lease.',say:"Our unit at [address] was damaged by [what happened] on [date]. [It's wet now.] Please tell me in writing what you're doing about the building, who is doing the work and when, and what happens with rent while we can't live there.",time:'10 minutes to write.'});
+        {ready:'Photos of the damage and your lease.',say:"Our unit at [address] was damaged by [what happened] on [date]. "+(a.wet==='y'?"[It's wet now.] ":"")+"Please tell me in writing what you're doing about the building, who is doing the work and when, and what happens with rent while we can't live there.",time:'10 minutes to write.'});
       if(a.wet==='y'&&standing) add(true,'Today','Your own belongings',"If it's safe, photograph your things where they are, then move what you can out of the water. Keep damaged items until an insurer tells you in writing that you can throw them out.",'guides/08-contents-inventory.html','The contents inventory',
         {ready:'Your phone.',time:'An hour or two.'});
     }
@@ -91,7 +91,7 @@
     if(standing&&(smoke||water||old)&&!rent) add(false,'After testing','A remediation or cleaning company','Hire once there is a written cleanup plan. The company that cleans never does its own clearance test.',G+'#remediation','What to ask');
     if(!rent&&a.home!=='fine') add(a.stage==='low',a.stage==='low'?'Now':"When the insurer's estimate arrives",'A contractor, for your own estimate',"A line-by-line estimate from someone who would do the job, with code upgrades listed separately.",G+'#contractor','What to ask a contractor');
     if((a.me==='over'&&!rent)||a.stage==='low'||a.home==='gone') add(false,a.me==='over'?'This month':'Worth a conversation','A public adjuster','A licensed adjuster who works for you, for a share of the payout. Interview three, check the license and the fee cap in your state, and never sign on the spot.',G+'#public-adjuster','What to ask a public adjuster');
-    if(a.stage==='stall') add(true,'This week','A policyholder attorney','A denial or a long silence is worth one conversation. Start a warning-signs log first so you can show the pattern.','guides/warning-signs.html','Warning signs');
+    if(a.stage==='stall') add(false,'This week','A policyholder attorney','A denial or a long silence is worth one conversation. Start a warning-signs log first so you can show the pattern.','guides/warning-signs.html','Warning signs');
     add(false,'In the first few months','A tax professional','Disaster losses, relief deadlines and what counts as income. One hour can save real money.','guides/money-help-and-relief.html#income-taxes','Tax relief');
     out.sort(function(x,y){return (y.now?1:0)-(x.now?1:0);});
     var notes=[];

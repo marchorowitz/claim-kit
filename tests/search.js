@@ -39,6 +39,12 @@ const CASES=[ // [query, expected first result, optional: must also appear in th
  ["mi casa se quem\u00f3","read-in-your-language.html"],["\u6211\u7684\u623f\u5b50\u70e7\u4e86","read-in-your-language.html"],["do you have this in spanish","read-in-your-language.html"],
  // and these must not be hijacked by the new phrases
  ["what do i do if my claim is denied",D],["what should i do about smoke damage","standing-home.html"],["my rent money runs out tomorrow","guides/06-ale.html#if-your-living-costs-are-about-to-run-out"],
+ // happening right now goes to the safety step; the past, named fires and policy questions do not
+ ["my kitchen is on fire right now","today.html#1-are-you-somewhere-safe"],["there is a gas leak","today.html#1-are-you-somewhere-safe"],["I smell gas","today.html#1-are-you-somewhere-safe"],
+ ["the Eaton fire","eaton.html"],["my house was on fire in January","eaton.html"],["my kitchen caught fire last year","eaton.html"],["there was a gas leak last year","two-year-checkup.html"],
+ ["does my policy cover a gas leak","guides/04-understand-your-policy.html#flood"],
+ ["first week","first-week.html"],["what should I do in the first week","first-week.html"],["I can't go home","today.html","guides/06-ale.html"],["we can't live there","today.html","guides/06-ale.html"],
+ ["my bank has my check","guides/money-help-and-relief.html#when-the-bank-holds-your-insurance-money"],["I need a hotel tonight","today.html"],["I am renting","guides/if-you-rent.html"],
 ];
 const STOPPED=new Set((src.match(/var STOP=\{\};'([^']+)'/)||['',''])[1].split(' '));
 const NOT=[["they have not denied anything yet",D]]; // a negated phrase must not trigger the urgent answer
