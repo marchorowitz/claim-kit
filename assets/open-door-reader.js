@@ -53,13 +53,27 @@
     setReading(false);
     setMenu(false);
   }
+  /* Search in the top bar: one button on every page that opens a search field under the bar. */
+  const searchToggle = byId('search-toggle'), searchPanel = byId('top-search');
+  function setSearch(open, focus) {
+    if (!searchToggle || !searchPanel) return;
+    searchPanel.hidden = !open; mast.dataset.search = open ? 'open' : 'closed';
+    searchToggle.setAttribute('aria-expanded', String(open));
+    searchToggle.setAttribute('aria-label', open ? 'Close search' : 'Search Claim Kit');
+    if (open) { closeDrawers(); const field = searchPanel.querySelector('input'); if (field && focus !== false) field.focus(); }
+  }
+  if (searchToggle) {
+    searchToggle.addEventListener('click', () => setSearch(searchPanel.hidden));
+    document.addEventListener('click', event => { if (!searchPanel.hidden && !mast.contains(event.target)) setSearch(false); });
+  }
   menuToggle.addEventListener('click', () => {
     if (mast.dataset.menu === 'open') closeDrawers();
-    else setMenu(true);
+    else { setSearch(false); setMenu(true); }
   });
   readingToggle.addEventListener('click', () => setReading(mast.dataset.reading !== 'open'));
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape' || event.defaultPrevented) return;
+    if (searchPanel && !searchPanel.hidden) { setSearch(false); searchToggle.focus(); return; }
     if (mast.dataset.reading === 'open') {
       setReading(false);
       readingToggle.focus();

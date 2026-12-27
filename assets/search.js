@@ -1,6 +1,6 @@
 /* Claim Kit search. Runs in your browser. What you type is never sent anywhere. */
 (function(){
-  var boxes=document.querySelectorAll('.ck-search'); if(!boxes.length) return;
+  var boxes=document.querySelectorAll('.ck-search, .ck-top-search'); if(!boxes.length) return;
   var STOP={};'a an the my our your i we you me is are was were am be been it its this that of to in on at for with and or but if so do does did have has had not no they them their he she his her what how when where why which who can could should would will just get got about from into out up as by than then there here very really too also still more any some all'.split(' ').forEach(function(w){STOP[w]=1;});
   var GROUPS=['bank mortgage lender servicer','check payment paid pay money funds','housing hotel living ale temporary airbnb','smell smoke odor soot ash smoky','hygienist cih testing test tested','euo examination oath','ror reservation rights','exhausted tired worn overwhelmed burnout stressed stress crushing','respond responding quiet silent ghosting ignoring callback answer return','cleaned cleaning clean','afford gap underinsured short','time extension extend longer','denied denial deny refuse refused rejected','estimate scope xactimate','contractor builder','changed change new different switched another','belongings contents stuff things inventory','lawyer attorney legal','sue lawsuit suit deadline','wet water flood leak mold','rebuild rebuilding repair repairs','tenant renter rent renting landlord','anniversary checkup'];
   var SYN={};GROUPS.forEach(function(g){var w=g.split(' ').map(stem);w.forEach(function(x){SYN[x]=(SYN[x]||[]).concat(w);});});
@@ -71,15 +71,15 @@
       status=box.querySelector('[role="status"]');
       list=box.querySelector('ul');
     } else {
-      var id='ck-q'+n;
+      var top=(box.getAttribute('data-top')==='1'); var id=top?'ck-top-q':'ck-q'+n; /* the box in the top bar, on every page */
       var lab=document.createElement('label'); lab.htmlFor=id; lab.textContent=box.getAttribute('data-label')||"What's happening with your claim?";
-      inp=document.createElement('input'); inp.type='search'; inp.id=id; inp.autocomplete='off'; inp.placeholder='For example: my bank has my check'; inp.setAttribute('aria-describedby',id+'-h');
+      inp=document.createElement('input'); inp.type='search'; inp.id=id; inp.autocomplete='off'; inp.placeholder=top?'Search, in your own words':'For example: my bank has my check'; inp.setAttribute('aria-describedby',id+'-h');
       var hint=document.createElement('p'); hint.id=id+'-h'; hint.className='ck-search-hint'; hint.textContent='Type it in your own words. What you type stays on this device.';
       status=document.createElement('p'); status.className='ck-search-status'; status.setAttribute('role','status'); status.setAttribute('aria-live','polite');
       list=document.createElement('ul'); list.className='ck-search-results';
       box.appendChild(lab); box.appendChild(inp); box.appendChild(hint); box.appendChild(status); box.appendChild(list);
     }
-    var t=null, seq=0, KEY='ck-q:'+location.pathname;
+    var t=null, seq=0, KEY=((box.getAttribute('data-top')==='1')?'ck-top-q:':'ck-q:')+location.pathname;
     /* Counting: one event when the person stops typing for 2 seconds or presses Enter, and only if the
        results changed. The words typed are never sent; only "searched" or "found nothing". */
     var st=null, lastSig='', quiet=false;
@@ -107,7 +107,7 @@
     inp.addEventListener('keydown',function(ev){if(ev.key==='Enter'){quiet=false;ev.preventDefault();clearTimeout(t);run(true);}});
     /* Coming back to this page in the same tab: put your search back. Kept in this tab only. */
     function restore(){ try{var q0=sessionStorage.getItem(KEY); if(q0&&!inp.value){quiet=true;inp.value=q0; run(false);} }catch(e){} }
-    restore(); window.addEventListener('pageshow',function(e){ if(e.persisted) restore(); });
+    if(!(box.getAttribute('data-top')==='1')){ restore(); window.addEventListener('pageshow',function(e){ if(e.persisted) restore(); }); }
   });
   window.__ckSearch=function(q){return search(q).map(function(e){return e.u;});};
 })();

@@ -77,6 +77,7 @@ def header(path, original_nav=""):
     chrome = (ROOT / "site/open-door-header.html").read_text()
     if original_nav:
         chrome = re.sub(r'(<nav\b[^>]*>).*?(</nav>)', lambda m: m[1]+original_nav+m[2], chrome, count=1, flags=re.S)
+    chrome = chrome.replace("{{PREFIX}}", "../" * path.count("/") if not path.startswith("404") else "/")
     return local_links(chrome, path)
 
 def week_main(main):
@@ -212,4 +213,4 @@ def style_page(page):
             head += stylesheet(prefix, 'planning.css')
     head+=stylesheet(prefix,'open-door-controls.css')
     page=page.replace('</head>',head+'</head>',1)
-    return page.replace('</body>','<div id="runtime-message" class="sr" role="status" aria-live="polite"></div>'+script(prefix,'open-door-reader.js')+script(prefix,'balance-headings.js')+'</body>',1)
+    return page.replace('</body>','<div id="runtime-message" class="sr" role="status" aria-live="polite"></div>'+script(prefix,'open-door-reader.js')+script(prefix,'balance-headings.js')+('' if 'assets/search.js' in page else script(prefix,'search.js'))+'</body>',1)

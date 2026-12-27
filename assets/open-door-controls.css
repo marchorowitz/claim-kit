@@ -342,3 +342,52 @@ main .ck-checks .ck-num {font-weight: 650; color: var(--accent); margin-right: .
 main h1.skip-landed:focus {outline: 2px solid var(--link); outline-offset: .3rem;}
 /* A second-level heading drawn at third-level size, where it comes before any section heading. */
 body .reading-body > h2.as-h3 {font: 400 clamp(1.52rem,2.2vw,2.05rem)/1.15 var(--serif); letter-spacing: max(-.03em, -1px); margin: 1.75rem 0 .75rem; padding-top: 0; border-top: 0; scroll-margin-top: 1.5rem;}
+
+/* Search in the top bar, on every page. */
+.ck-mast .brand-row {grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "brand find menu" "drawer drawer drawer" "found found found";}
+.ck-mast .search-toggle {grid-area: find; justify-self: end; display: inline-flex; align-items: center; justify-content: center; width: var(--tap); height: var(--tap); padding: 0; color: var(--ink); background: none; border: 0; border-radius: .3rem; cursor: pointer;}
+.ck-mast .search-toggle:is(:hover, [aria-expanded=true]) {background: color-mix(in srgb, var(--ink) 14%, transparent);}
+html:not(.js) .ck-mast .search-toggle {display: none;}
+.ck-mast .top-search {grid-area: found; padding: .2rem 0 1.1rem;}
+.ck-mast .top-search[hidden] {display: none;}
+.ck-top-search {max-width: 44rem;}
+.ck-top-search > label {display: block; margin: 0 0 .4rem; font: 600 1rem/1.3 var(--sans); color: var(--ink);}
+.ck-top-search > input[type=search] {width: 100%; min-height: 3rem; padding: .55rem .8rem; font: 400 1.05rem/1.3 var(--sans); color: #17233F; background: #FBF7EC; border: 1px solid #FBF7EC; border-radius: .3rem;}
+.ck-top-search > input[type=search]::placeholder {color: #4C5648;}
+.ck-top-search > input[type=search]:focus-visible {outline: 3px solid var(--ink); outline-offset: 2px;}
+.ck-top-search .ck-search-hint {margin: .4rem 0 0; font: 400 .9rem/1.4 var(--sans); color: var(--ink); opacity: .85;}
+.ck-top-search .ck-search-status {margin: .7rem 0 0; font: 600 .95rem/1.4 var(--sans); color: var(--ink);}
+.ck-top-search .ck-search-status:empty {display: none;}
+.ck-top-search .ck-search-results {list-style: none; margin: .4rem 0 0; padding: 0;}
+.ck-top-search .ck-search-results li {margin: 0; padding: .55rem 0; border-top: 1px solid color-mix(in srgb, var(--ink) 30%, transparent);}
+.ck-top-search .ck-search-results a {color: var(--ink); font: 600 1.05rem/1.35 var(--sans); text-underline-offset: .2em;}
+.ck-top-search .ck-search-results li span {display: block; margin-top: .15rem; font: 400 .92rem/1.4 var(--sans); color: var(--ink); opacity: .85;}
+.ck-top-search .ck-search-results li.none, .ck-top-search .ck-search-results li.none a {color: var(--ink); font-weight: 400;}
+@media (min-width: 72rem) {
+  .ck-mast .brand-row {grid-template-columns: auto minmax(0, 1fr) auto auto; grid-template-areas: "brand navigation options find" "panel panel panel panel" "found found found found";}
+  .ck-mast .search-toggle {width: 2.5rem; margin-left: calc(.2rem - max(.5rem, 1vw));}
+}
+/* Phones: the name keeps its size, so the two buttons sit closer and the Menu arrow goes. */
+@media (max-width: 27rem) {
+  .ck-mast .brand-row {column-gap: .3rem;}
+  .ck-mast .search-toggle {width: 42px;}
+  .ck-mast #nav-toggle {padding-inline: .3rem; min-width: 0;}
+  .ck-mast #nav-toggle::after {display: none;}
+}
+/* Where the bar is tightest (the smallest phones, or larger text on a phone) the folder mark gives way; the name keeps its size. */
+@media (max-width: 21rem) { .ck-mast .brand .home-file {display: none;} }
+@media (max-width: 27rem) { :root:is([data-text=large], [data-text=largest]) .ck-mast .brand .home-file {display: none;} }
+/* Just past the point where the full menu shows, the links sit a touch closer so the bar stays one line. */
+@media (min-width: 72rem) and (max-width: 77rem) {
+  .ck-mast #site-nav a:any-link, .ck-mast #reading-toggle {padding-inline: .22rem;}
+  .ck-mast .brand-row {column-gap: .4rem;}
+}
+@media (min-width: 72rem) and (max-width: 77rem) {
+  :root[data-text=large] .ck-mast #site-nav a:any-link, :root[data-text=large] .ck-mast #reading-toggle {padding-inline: .1rem;}
+  :root[data-text=large] .ck-mast .search-toggle {width: 2.1rem;}
+}
+@media (min-width: 77.01rem) and (max-width: 86rem) {
+  :root[data-text=largest] .ck-mast #site-nav a:any-link, :root[data-text=largest] .ck-mast #reading-toggle {padding-inline: .08rem;}
+  :root[data-text=largest] .ck-mast .brand-row {column-gap: .35rem;}
+  :root[data-text=largest] .ck-mast .search-toggle {width: 2.1rem;}
+}
