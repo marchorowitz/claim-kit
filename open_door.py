@@ -73,6 +73,24 @@ def local_links(markup, path):
         return attr + '="' + target + '"'
     return re.sub(r'\b(href|src)="(https://theclaimkit\.com/[^"]*)"', replace, markup)
 
+# Drawings: which page gets which. The files are white-on-clear masks in assets/art; the page inks them in its own colour,
+# so they follow light, dark and high-contrast themes without a second set.
+ART_SIZE={"house":[380,340],"camera":[380,288],"folder":[380,343],"clipboard":[310,380],"hardhat":[380,204],"keys":[340,380],"phone":[240,380],"calendar":[371,380],"suitcase":[380,342],"magnifier":[337,380],"envelope":[380,278],"coins":[380,258],"hammer":[380,369],"drop":[303,380],"scales":[380,344],"flag":[278,380],"document":[303,380],"umbrella":[320,380],"lifebuoy":[322,380]}
+ART={
+    "guides/01-shopping-for-insurance.html":"umbrella","guides/02-insurance-checkup.html":"clipboard","guides/03-first-72-hours.html":"calendar",
+    "guides/04-understand-your-policy.html":"document","guides/05-organize-your-claim-file.html":"folder","guides/06-ale.html":"suitcase",
+    "guides/07-money-and-budget.html":"coins","guides/08-contents-inventory.html":"camera","guides/09-working-with-your-adjuster.html":"phone",
+    "guides/10-smoke-water-and-mold.html":"drop","guides/11-when-to-get-help.html":"scales","guides/build-your-team.html":"hardhat",
+    "guides/check-the-estimate.html":"magnifier","guides/empty-house.html":"house","guides/if-you-rent.html":"keys",
+    "guides/money-help-and-relief.html":"lifebuoy","guides/rebuild.html":"hammer","guides/warning-signs.html":"flag",
+    "before.html":"umbrella","mid-claim.html":"folder","standing-home.html":"house","two-year-checkup.html":"calendar",
+    "templates/letters/index.html":"envelope","checklists/index.html":"clipboard",
+}
+def art_span(name, prefix="", cls=""):
+    w,h=ART_SIZE[name]
+    u=prefix+versioned("assets/art/"+name+".png")   # set here, not through a CSS variable, so the address is read from the page
+    return f'<span class="ck-art {cls}" aria-hidden="true" style="-webkit-mask-image:url({u});mask-image:url({u});--ar:{w}/{h}"></span>'
+
 def header(path, original_nav=""):
     chrome = (ROOT / "site/open-door-header.html").read_text()
     if original_nav:
@@ -153,6 +171,7 @@ def write_home(phases):
     icons = icon_links()
     page = (s.replace('{{ROADMAP}}', home_roadmap(phases)).replace('{{SEARCH_INDEX}}', index)
              .replace('{{HEADER}}', header('index.html')).replace('{{ICON_LINKS}}', icons))
+    page=re.sub(r'\{\{ART:([a-z]+)\}\}', lambda m: art_span(m[1],'','ck-art-path'), page)
     return page
 
 def style_page(page):
@@ -193,6 +212,10 @@ def style_page(page):
         if path == 'mid-claim.html':
             transformed = transformed.replace('<div class="table">', '<div class="table situation-list">')
     page=page[:main.start()]+transformed+page[main.end():]
+    # One small engraved drawing in the title box of the main pages. Decoration only: hidden from screen readers.
+    if path in ART:
+        name=ART[path]; w,h=ART_SIZE[name]
+        page=re.sub(r'(<div class="sample-hero [a-z-]+hero">)', lambda m: m[1]+art_span(name,'../'*path.count('/'),'ck-art-hero'), page, count=1)
     old_chrome=re.search(r'<div class="a11y"\b.*?</header>',page,re.S) or re.search(r'<div class="a11y".*?</header>',page,re.S)
     if old_chrome:
         nav=re.search(r'<nav\b[^>]*>(.*?)</nav>',old_chrome[0],re.S)

@@ -421,3 +421,22 @@ html:not(.js) .ck-mast .search-toggle {display: none;}
 }
 /* First week: a little air between a step's first line and its "How, and why it matters". */
 li > details.more {margin-top: .45rem;}
+
+/* Engraved drawings. Each file is a clear image with the drawing as its opaque part; the page fills it with its own ink colour,
+   so one file serves light, dark and high-contrast. Decoration only. */
+.ck-art {display: block; aspect-ratio: var(--ar, 1); background-color: var(--ink); -webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; pointer-events: none; opacity: .92;}
+.sample-page .sample-hero {position: relative;}
+.ck-art-hero {float: right; height: 3.9rem; margin: .1rem 0 .4rem .9rem;}
+.sample-page .sample-hero::after {content: ""; display: block; clear: both;}
+@media (min-width: 44rem) { .ck-art-hero {height: clamp(5rem, 8.5vw, 7.4rem); margin: 0 0 .5rem 1.6rem;} }
+/* Home: beside each starting point on a phone, above it once the three sit side by side. */
+.ck-intro .ck-path {position: relative;}
+.ck-art-path {position: absolute; top: 1.05rem; right: calc(var(--inset) * .55); height: 3.5rem;}
+.ck-intro .ck-path:has(.ck-art-path) :is(.stage-k, h3) {padding-right: 5.4rem;}
+@media (min-width: 48rem) {
+  .ck-art-path {top: 1rem; right: auto; left: calc(var(--inset) * .55); height: clamp(5rem, 8vw, 6.4rem);}
+  .ck-intro .ck-path:has(.ck-art-path) {padding-top: calc(clamp(5rem, 8vw, 6.4rem) + 2rem);}
+  .ck-intro .ck-path:has(.ck-art-path) :is(.stage-k, h3) {padding-right: 0;}
+}
+@media print { .ck-art {display: none !important;} }
+@media (forced-colors: active) { .ck-art {display: none;} }
