@@ -86,6 +86,8 @@ ART={
     "guides/money-help-and-relief.html":"lifebuoy","guides/rebuild.html":"hammer","guides/warning-signs.html":"flag",
     "before.html":"umbrella","mid-claim.html":"folder","standing-home.html":"house","denied.html":"document","two-year-checkup.html":"calendar",
     "templates/letters/index.html":"envelope","checklists/index.html":"clipboard",
+    "checklists/photo-shot-list.html":"camera","checklists/documents-to-collect.html":"folder","eaton.html":"house","palisades.html":"house","who-do-i-need.html":"hardhat",
+    "templates/letters/01-request-certified-policy.html":"envelope","templates/letters/02-request-written-explanation.html":"envelope","templates/letters/03-contents-inventory-extension.html":"envelope","templates/letters/04-ale-submission-cover.html":"envelope","templates/letters/05-scope-reinspection.html":"envelope","templates/letters/06-call-recap.html":"envelope","templates/letters/07-code-upgrade-request.html":"envelope","templates/letters/08-testing-and-clearance-request.html":"envelope","templates/letters/09-mortgage-release-plan.html":"envelope","templates/letters/10-mortgage-let-me-handle-claim.html":"envelope","templates/letters/11-ale-extension-request.html":"envelope",
 }
 def art_span(name, prefix="", cls=""):
     w,h=ART_SIZE[name]
