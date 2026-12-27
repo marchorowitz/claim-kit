@@ -2,7 +2,7 @@
 // Usage: node tests/search.js   (from the repo root, after python3 build.py)
 const fs=require('fs'); const src=fs.readFileSync('assets/search.js','utf8');
 const idx=JSON.parse(fs.readFileSync('assets/search-index.json','utf8'));
-const fakeBox={getAttribute:()=>"",appendChild(){}};
+const fakeBox={getAttribute:()=>"",appendChild(){},addEventListener(){}};
 global.document={querySelectorAll:()=>[fakeBox],createElement:()=>({setAttribute(){},appendChild(){},addEventListener(){},style:{},classList:{add(){},remove(){}}}),getElementById:()=>null};
 global.fetch=()=>Promise.resolve({json:()=>Promise.resolve(idx)});
 global.sessionStorage={getItem:()=>null,setItem(){},removeItem(){}}; global.location={pathname:'/'}; global.window=global; global.addEventListener=()=>{};
@@ -49,9 +49,11 @@ const CASES=[ // [query, expected first result, optional: must also appear in th
  ["do i need separate insurance for my art","guides/02-insurance-checkup.html#the-checkup"],["insurance for my watch collection","guides/02-insurance-checkup.html#the-checkup"],["baseball cards insurance","guides/02-insurance-checkup.html#the-checkup"],["do i need a rider for my guitars","guides/02-insurance-checkup.html#the-checkup"],
  ["is my art covered","guides/08-contents-inventory.html#things-that-survived-art-rare-books-instruments-heirlooms"],["my paintings have smoke damage","guides/08-contents-inventory.html#things-that-survived-art-rare-books-instruments-heirlooms"],
  ["credit card statements","guides/07-money-and-budget.html#go-digital-in-the-first-week"],["documents to collect","checklists/documents-to-collect.html"],["shopping for insurance","guides/01-shopping-for-insurance.html"],["collect the depreciation","guides/04-understand-your-policy.html#depreciation"],
+ // Added after the December 27 review: present danger beside a claim, no insurance, page names, short searches.
+ ["I have a claim and I smell gas", "today.html#1-are-you-somewhere-safe"],["We had a fire and now I smell gas", "today.html#1-are-you-somewhere-safe"],["My house is on fire right now how do I start a claim", "today.html#1-are-you-somewhere-safe"],["there's a fire in my kitchen", "today.html#1-are-you-somewhere-safe"],["We cannot go home", "today.html", "guides/06-ale.html"],["I don't have insurance", "guides/money-help-and-relief.html", "guides/02-insurance-checkup.html"],["uninsured", "guides/money-help-and-relief.html"],["I don't have insurance yet, how do I get it", "guides/02-insurance-checkup.html", "guides/01-shopping-for-insurance.html"],["I need to get insurance before fire season", "guides/01-shopping-for-insurance.html", "guides/02-insurance-checkup.html"],["About", "about.html"],["Tools", "tools.html"],["Guides", "guides/index.html"],["letters", "templates/letters/index.html"],["checklists", "checklists/index.html"],["Who do I need", "who-do-i-need.html"],["AI", "set-up-your-ai.html"],["IH", "guides/build-your-team.html#cih"],["火灾", "read-in-your-language.html"],
 ];
 const STOPPED=new Set((src.match(/var STOP=\{\};'([^']+)'/)||['',''])[1].split(' '));
-const NOT=[["they have not denied anything yet",D]]; // a negated phrase must not trigger the urgent answer
+const NOT=[["they have not denied anything yet",D],["My house was on fire last year","today.html#1-are-you-somewhere-safe"],["Does my policy cover fire?","today.html#1-are-you-somewhere-safe"],["does my policy cover a gas leak","today.html#1-are-you-somewhere-safe"],["we had a gas leak last year","today.html#1-are-you-somewhere-safe"],["I have a claim for a fire in my kitchen","today.html#1-are-you-somewhere-safe"],["my claim was denied after my kitchen caught on fire","today.html#1-are-you-somewhere-safe"]]; // a negated phrase must not trigger the urgent answer
 global.__load('').then(()=>{ let bad=0;
   for(const [q,first,also] of CASES){ const r=global.__search(q).map(e=>e.u); const ok=r[0]===first&&(!also||r.slice(0,3).includes(also)); if(!ok){bad++;console.log('FAIL',q,'->',r.slice(0,3).join(' | '));} }
   for(const [q,u] of NOT){ const r=global.__search(q).map(e=>e.u); if(r[0]===u){bad++;console.log('FAIL (negation)',q);} }

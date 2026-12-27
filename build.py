@@ -967,8 +967,9 @@ SEARCH_EXTRA = {
 # Urgent phrases. When what someone types matches one of these, the listed pages come first, in order.
 SEARCH_INTENTS = [
     (r"anyone.{0,20}(hurt|danger)|not safe|unsafe", ["today.html#1-are-you-somewhere-safe"], True),
-    # Happening right now. Past events, named fires and policy questions are left to the ordinary search.
-    (r"^(?!.*\\b(was|were|had|last (year|month|week|night)|years? ago|months? ago|weeks? ago|exclu\\w*|cover\\w*|polic\\w*|claim\\w*|deni\\w*)\\b).*\\b(on fire|is burning|are burning|fire in (my|the|our)|gas leak|leaking gas|smell(s|ing)? (of |like )?gas|carbon monoxide|co alarm|downed (power )?lines?|live wires?|sparking|smoke (is )?(filling|coming)|call(ing)? 911)", ["today.html#1-are-you-somewhere-safe"], True),
+    # Happening right now. A clause about a past event or a policy question is left to the ordinary search,
+    # but a present danger wins even when the same sentence also mentions a claim or an earlier fire.
+    (r"(?:^|[,.;!?]|\\b(?:and|but|now|so|then|also|plus)\\b)(?:(?!\\b(?:was|were|had|caught|went|exclu\\w*|cover\\w*|polic\\w*|deni\\w*)\\b)[^,.;!?])*?\\b(?:on fire|is burning|are burning|there(?:'s| is) (?:a )?fire|gas leak|leaking gas|smell(?:s|ing)? (?:of |like )?gas|carbon monoxide|co alarm|downed (?:power )?lines?|live wires?|sparking|smoke (?:is )?(?:filling|coming)|call(?:ing)? 911)\\b(?!(?:\\s+\\w+){0,4}?\\s+(?:last (?:year|month|week|night)|(?:years?|months?|weeks?|days?) ago|yesterday|cover\\w*|exclu\\w*|polic\\w*)\\b)", ["today.html#1-are-you-somewhere-safe"], True),
     (r"evacuat", ["today.html", "first-week.html"]),
     (r"(house|home|place).{0,25}(survived|still standing|didn't burn|did not burn|made it)|survived the fire|standing home", ["standing-home.html"], True),
     (r"nowhere to (sleep|stay|go|live)|(place|somewhere|where).{0,14}(sleep|stay)|\\bshelter\\b|\\btonight\\b|homeless", ["today.html", "guides/06-ale.html"]),
@@ -994,6 +995,20 @@ SEARCH_INTENTS = [
     (r"(pet|dog|cat|animal) (boarding|sitting|hotel|fees?|deposit)|\\bkennel", ["guides/06-ale.html"]),
     (r"\\b(dog|dogs|cat|cats|pet|pets|puppy|kitten|animal|animals|horse|horses)\\b", ["today.html#1-are-you-somewhere-safe", "guides/06-ale.html"]),
     (r"non-?renew|(policy|insurance|coverage|insurer|they).{0,25}(cancel|dropp)|(cancel|dropp)\\w*.{0,25}(policy|insurance|coverage)|can'?t (find|get) (insurance|coverage)", ["guides/01-shopping-for-insurance.html#if-you-cant-find-coverage", "guides/01-shopping-for-insurance.html"], True),
+    # No insurance. Before a disaster: the checkup and how to shop. After one: the other places help comes from.
+    (r"^(?=.*(?:\\buninsured\\b|\\bno (?:home(?:owners?'?s?)? |renters?'? |fire |flood )?insurance\\b|\\b(?:don'?t|do not|didn'?t|did not|never) (?:have|had|carry|carried|get|got|buy|bought) (?:any |home(?:owners?'?s?)? |renters?'? |fire |flood )?(?:insurance|coverage|a policy)\\b|\\bnot insured\\b|without insurance|(?:wasn'?t|weren'?t|isn'?t|aren'?t) insured))(?=.*(?:\\bbefore\\b|\\byet\\b|nothing(?:'s| has) happened|prepar\\w*|get ready|just in case|(?:should|need to|want to|have to|how (?:do|can|should)) (?:i |we )?(?:get|buy|find)|\\b(?:get|buy|find|shop\\w*|looking for) (?:some |a |the right |good |better )?(?:insurance|coverage|policy)))", ["guides/02-insurance-checkup.html", "guides/01-shopping-for-insurance.html"], True),
+    (r"\\buninsured\\b|\\bno (?:home(?:owners?'?s?)? |renters?'? |fire |flood )?insurance\\b|\\b(?:don'?t|do not|didn'?t|did not|never) (?:have|had|carry|carried|get|got|buy|bought) (?:any |home(?:owners?'?s?)? |renters?'? |fire |flood )?(?:insurance|coverage|a policy)\\b|\\bnot insured\\b|without insurance|(?:wasn'?t|weren'?t|isn'?t|aren'?t) insured", ["guides/money-help-and-relief.html", "guides/02-insurance-checkup.html"], True),
+    (r"\\b(?:get|getting|buy|buying|find|finding|shop(?:ping)? for|looking for|need) (?:some |a |the right |good |better |new |home(?:owners?'?s?)? |fire |renters?'? )*insurance\\b", ["guides/01-shopping-for-insurance.html", "guides/02-insurance-checkup.html"]),
+    # A page asked for by its own name.
+    (r"who do (?:i|we) need|which (?:pros?|professionals?|experts?|people) do (?:i|we) need|\\bquestionnaire\\b|\\bquiz\\b", ["who-do-i-need.html"]),
+    (r"^\\W*(?:the )?about(?: (?:the )?(?:site|claim kit|this|you|marc|us))?\\W*$|who (?:made|built|runs|is behind) (?:this|claim kit|it)", ["about.html"]),
+    (r"^\\W*(?:the )?tools?\\W*$", ["tools.html"]),
+    (r"^\\W*(?:all )?(?:the )?guides?(?: list)?\\W*$", ["guides/index.html"]),
+    (r"^\\W*(?:all )?(?:the )?(?:sample )?(?:letters?|templates?|letter templates?)\\W*$", ["templates/letters/index.html"]),
+    (r"^\\W*(?:all )?(?:the )?check ?lists?\\W*$", ["checklists/index.html"]),
+    (r"^\\W*(?:the )?road ?map\\W*$", ["roadmap.html"]),
+    (r"^\\W*(?:the )?(?:press|media|news)\\W*$", ["press.html"]),
+    (r"^\\W*(?:ai|a\\.i\\.|chatgpt|claude|gemini|copilot)\\W*$|set(?:ting)? ?up (?:my |your |the |an? )?(?:ai|a\\.i\\.|chatgpt|claude|gemini)", ["set-up-your-ai.html"]),
     (r"[\\u00f1\\u00e1\\u00e9\\u00ed\\u00f3\\u00fa\\u00fc\\u00bf\\u00a1]|\\b(casa|seguro|incendio|ayuda|quem\\w*|inundaci\\w*|espa.ol|bahay|sunog|tulong|spanish|chinese|mandarin|cantonese|korean|armenian|tagalog|filipino|vietnamese|translat\\w*|language|languages)\\b|[\\u0530-\\u058f\\u1100-\\u11ff\\u1ea0-\\u1ef9\\u3040-\\u30ff\\u3400-\\u9fff\\uac00-\\ud7af]", ["read-in-your-language.html"], True),
 ]
 
@@ -1070,6 +1085,10 @@ def build_search_index(built):
             meaning = strip(meaning)
             first = re.match(r".{20,170}?[.?!](?= |$)", meaning)
             idx.append({"t": strip(term).rstrip("."), "u": "words.html#" + tid, "p": first.group(0) if first else meaning[:150], "g": 1})
+    # The three listing pages, so a search for "guides", "letters" or "checklists" has somewhere to land.
+    for u, t, sub in (("guides/index.html", "All the guides", "Every guide, in order"), ("templates/letters/index.html", "All the letters", "Letters you can copy and send"), ("checklists/index.html", "All the checklists", "Lists to tick off")):
+        if os.path.exists(os.path.join(ROOT, u)):
+            idx.append({"t": t, "u": u, "p": sub})
     by_u = {e["u"]: e for e in idx}
     for rank, it in enumerate(SEARCH_INTENTS):
         rx, urls, keep = it[0], it[1], (len(it) > 2 and it[2])

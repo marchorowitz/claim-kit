@@ -1,3 +1,27 @@
+/* Copy buttons: where the browser has no clipboard access, or refuses it, fall back to the older copy command,
+   and if that fails too, put the text in a box, already selected, so it can be copied by hand. Success is only reported after a real copy. */
+(() => {
+  function oldCopy(text) {
+    const t = document.createElement('textarea'); t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;opacity:0';
+    document.body.appendChild(t); t.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  function byHand(text) {
+    if (document.getElementById('letter')) return; /* letter pages select the letter itself */
+    let box = document.getElementById('ck-manual-copy'); if (box) box.remove();
+    box = document.createElement('div'); box.id = 'ck-manual-copy'; box.className = 'ck-manual-copy'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Copy this text');
+    const p = document.createElement('p'); p.textContent = "Your browser wouldn't copy this for you. It's selected below: press Ctrl+C (or Cmd+C on a Mac), or press and hold it on a phone and choose Copy.";
+    const t = document.createElement('textarea'); t.value = text; t.setAttribute('readonly', ''); t.rows = 8; t.setAttribute('aria-label', 'Text to copy');
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = 'Close'; c.addEventListener('click', () => box.remove());
+    box.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); box.remove(); } });
+    box.append(p, t, c); document.body.appendChild(box); t.focus(); t.select();
+  }
+  const native = navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText.bind(navigator.clipboard) : null;
+  const writeText = text => (native ? native(text) : Promise.reject()).catch(() => { if (oldCopy(text)) return; byHand(text); throw new Error('copy failed'); });
+  try {
+    if (native) navigator.clipboard.writeText = writeText;
+    else Object.defineProperty(navigator, 'clipboard', { value: { writeText }, configurable: true });
+  } catch (e) {}
+})();
 (() => {
   'use strict';
   const root=document.documentElement;
@@ -60,17 +84,24 @@
     searchPanel.hidden = !open; mast.dataset.search = open ? 'open' : 'closed';
     searchToggle.setAttribute('aria-expanded', String(open));
     searchToggle.setAttribute('aria-label', open ? 'Close search' : 'Search Claim Kit');
-    if (open) { closeDrawers(); const field = searchPanel.querySelector('input'); if (field && focus !== false) field.focus(); }
+    const field = searchPanel.querySelector('input'), box = searchPanel.querySelector('.ck-top-search');
+    if (!open && field) field.value = '';
+    if (box) box.dispatchEvent(new Event('ck-sync'));
+    if (open) { closeDrawers(); if (field && focus !== false) field.focus(); }
   }
   if (searchToggle) {
+    /* Keyboard order follows what you see: after the menu links on a wide screen, before Menu on a narrow one. */
+    const placeSearch = () => { const drawer = byId('menu-drawer'); if (wideMenu.matches) drawer.after(searchToggle); else menuToggle.before(searchToggle); };
+    placeSearch(); wideMenu.addEventListener('change', placeSearch);
     searchToggle.addEventListener('click', () => setSearch(searchPanel.hidden));
-    document.addEventListener('click', event => { if (!searchPanel.hidden && !mast.contains(event.target)) setSearch(false); });
+    /* composedPath, not contains: a button that removes itself when clicked (Try again) is still a click inside the bar */
+    document.addEventListener('click', event => { if (!searchPanel.hidden && !event.composedPath().includes(mast)) setSearch(false); });
   }
   menuToggle.addEventListener('click', () => {
     if (mast.dataset.menu === 'open') closeDrawers();
     else { setSearch(false); setMenu(true); }
   });
-  readingToggle.addEventListener('click', () => setReading(mast.dataset.reading !== 'open'));
+  readingToggle.addEventListener('click', () => { const open = mast.dataset.reading !== 'open'; if (open) setSearch(false); setReading(open); });
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape' || event.defaultPrevented) return;
     if (searchPanel && !searchPanel.hidden) { setSearch(false); searchToggle.focus(); return; }

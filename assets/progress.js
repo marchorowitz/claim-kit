@@ -1,8 +1,10 @@
 // Claim Kit — remembers which roadmap steps you've ticked. Saved in this browser only; nothing is sent anywhere.
 (function () {
   var KEY = 'ck-done';
-  function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
-  function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
+  /* If the browser won't save (private mode, storage blocked or full), the ticks are kept in this page for as long as it's open. */
+  var mem = null;
+  function load() { if (mem) return JSON.parse(JSON.stringify(mem)); try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+  function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); mem = null; } catch (e) { mem = JSON.parse(JSON.stringify(d)); } }
   var done = load();
   var ticks = Array.from(document.querySelectorAll('.tick,.road-check'));
   function paint() {

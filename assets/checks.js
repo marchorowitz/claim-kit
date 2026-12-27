@@ -3,8 +3,10 @@
   var boxes = Array.prototype.slice.call(document.querySelectorAll('input.list-check'));
   if (!boxes.length) return;
   var KEY = 'ck-checks';
-  function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
-  function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); return true; } catch (e) { return false; } }
+  /* If the browser won't save (private mode, storage blocked or full), the ticks are kept in this page for as long as it's open. */
+  var mem = null;
+  function load() { if (mem) return JSON.parse(JSON.stringify(mem)); try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+  function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); mem = null; return true; } catch (e) { mem = JSON.parse(JSON.stringify(d)); return false; } }
   var done = load(), kept = save(done);
   var first = boxes[0].closest('ul,ol');
   var bar = document.createElement('p'); bar.className = 'ck-checks-bar';

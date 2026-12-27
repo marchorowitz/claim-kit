@@ -15,6 +15,7 @@
       fetch(prefix+'assets/search-index.json').then(function(r){return r.json();})).then(function(d){
       d.forEach(function(e){var m={};toks(e.t).forEach(function(w){m[w]=Math.max(m[w]||0,4);});toks(e.k).forEach(function(w){m[w]=Math.max(m[w]||0,3);});if(!e.g)toks(e.p).forEach(function(w){m[w]=Math.max(m[w]||0,1);});toks(e.h).forEach(function(w){m[w]=Math.max(m[w]||0,3);});e.m=m;});
       IDX=d;return d;});
+    loading.catch(function(){loading=null;}); /* a failed load is forgotten, so the next search tries again */
     return loading;
   }
   /* The words on the page itself. Used only for words that no title, heading or keyword has, so it fills gaps without reshuffling good answers. */
@@ -51,7 +52,7 @@
     /* a disaster's own page always comes first when the search names it */
     IDX.forEach(function(e){if(e.n&&qfull.some(function(w){return e.n.indexOf(w)>=0;})){out=out.filter(function(o){return o.u!==e.u;});out.unshift(e);out=out.slice(0,6);}});
     /* urgent phrases: what the whole sentence means outranks word matches and a named fire */
-    var raw=(q||'').toLowerCase().replace(/[\u2019']/g,"'"), pins=[];
+    var raw=(q||'').toLowerCase().replace(/[\u2019']/g,"'").replace(/\bcan ?not\b/g,"can't"), pins=[];
     /* "they have not denied it" is not a denial: drop the few words after a "not" before matching, except for safety phrases */
     var soft=raw.replace(/\b(not|never|hasn't|haven't|didn't|isn't|wasn't|aren't)\b(\s+\w+){1,3}/g,' ');
     IDX.forEach(function(e){ if(e.x) e.x.forEach(function(x){ try{ if(new RegExp(x.r).test(x.k?raw:soft)) pins.push([x.p,e]); }catch(err){} }); });
@@ -73,12 +74,13 @@
     } else {
       var top=(box.getAttribute('data-top')==='1'); var id=top?'ck-top-q':'ck-q'+n; /* the box in the top bar, on every page */
       var lab=document.createElement('label'); lab.htmlFor=id; lab.textContent=box.getAttribute('data-label')||"What's happening with your claim?";
-      inp=document.createElement('input'); inp.type='search'; inp.id=id; inp.autocomplete='off'; inp.placeholder=top?'Search, in your own words':'For example: my bank has my check'; inp.setAttribute('aria-describedby',id+'-h');
+      inp=document.createElement('input'); inp.type='search'; inp.id=id; inp.autocomplete='off'; inp.placeholder=top?'Search':'For example: my bank has my check'; inp.setAttribute('aria-describedby',id+'-h');
       var hint=document.createElement('p'); hint.id=id+'-h'; hint.className='ck-search-hint'; hint.textContent='Type it in your own words. What you type stays on this device.';
       status=document.createElement('p'); status.className='ck-search-status'; status.setAttribute('role','status'); status.setAttribute('aria-live','polite');
       list=document.createElement('ul'); list.className='ck-search-results';
       box.appendChild(lab); box.appendChild(inp); box.appendChild(hint); box.appendChild(status); box.appendChild(list);
     }
+    var isTop=box.getAttribute('data-top')==='1';
     var t=null, seq=0, KEY=((box.getAttribute('data-top')==='1')?'ck-top-q:':'ck-q:')+location.pathname;
     /* Counting: one event when the person stops typing for 2 seconds or presses Enter, and only if the
        results changed. The words typed are never sent; only "searched" or "found nothing". */
@@ -91,18 +93,29 @@
     }
     function run(focusFirst){
       var q=inp.value.trim(), my=++seq; list.textContent='';
-      try{ if(q) sessionStorage.setItem(KEY,q); else sessionStorage.removeItem(KEY); }catch(e){}
-      if(q.length<3){status.textContent='';return;}
+      try{ if(q&&!isTop) sessionStorage.setItem(KEY,q); else sessionStorage.removeItem(KEY); }catch(e){}
+      if(!q){status.textContent='';return;}
+      /* one plain letter is too little to go on; two letters (AI, IH) or any character from another alphabet is a search */
+      if(q.length<2&&!/[^\x00-\x7f]/.test(q)){status.textContent='Keep typing.';return;}
       load(prefix).then(function(){
         if(my!==seq) return; /* a newer search has started */
         var r=search(q); list.textContent=''; settle(r.length, focusFirst);
-        if(!r.length){status.textContent='';var li=document.createElement('li');li.className='none';li.appendChild(document.createTextNode('Nothing matched that. Try fewer words, look through '));var a=document.createElement('a');a.href=prefix+'mid-claim.html#urgent-deal-with-these-today';a.textContent='the full list of situations';a.addEventListener('click',function(){inp.value='';list.textContent='';status.textContent='';});li.appendChild(a);li.appendChild(document.createTextNode(', or email hello@theclaimkit.com and tell me what you\'re facing.'));list.appendChild(li);status.textContent='No matches.';return;}
+        if(!r.length&&q.length<3&&!focusFirst){status.textContent='Keep typing.';return;}
+        if(!r.length){status.textContent='';var li=document.createElement('li');li.className='none';li.appendChild(document.createTextNode('Nothing matched that. Try fewer words, look through '));var a=document.createElement('a');a.href=prefix+'mid-claim.html#urgent-deal-with-these-today';a.textContent='the full list of situations';a.addEventListener('click',function(){inp.value='';list.textContent='';status.textContent='';try{sessionStorage.removeItem(KEY);}catch(e){}});li.appendChild(a);li.appendChild(document.createTextNode(', or email hello@theclaimkit.com and tell me what you\'re facing.'));list.appendChild(li);status.textContent='No matches.';return;}
         status.textContent=r.length+(r.length>1?' places to look:':' place to look:');
         r.forEach(function(e){var li=document.createElement('li');var a=document.createElement('a');a.href=prefix+e.u;a.textContent=e.t;li.appendChild(a);if(e.p){var s=document.createElement('span');s.textContent=e.p;li.appendChild(s);}list.appendChild(li);});
         if(focusFirst){var a=list.querySelector('a');if(a)a.focus();}
-      },function(){status.textContent='Search could not load. Use the list below.';});
+      },function(){
+        if(my!==seq) return; list.textContent=''; status.textContent='Search could not load.';
+        var li=document.createElement('li'); li.className='none';
+        var b=document.createElement('button'); b.type='button'; b.className='ck-search-retry'; b.textContent='Try again'; b.addEventListener('click',function(){status.textContent='Trying again\u2026';run(false);});
+        var a=document.createElement('a'); a.href=prefix+'mid-claim.html#urgent-deal-with-these-today'; a.textContent='the full list of situations';
+        li.appendChild(b); li.appendChild(document.createTextNode(' or look through ')); li.appendChild(a); li.appendChild(document.createTextNode('.')); list.appendChild(li);
+      });
     }
     inp.addEventListener('input',function(){quiet=false;clearTimeout(t);t=setTimeout(function(){run(false);},160);});
+    inp.addEventListener('search',function(){clearTimeout(t);run(false);});
+    box.addEventListener('ck-sync',function(){clearTimeout(t);run(false);});
     inp.addEventListener('focus',function(){load(prefix).catch(function(){});});
     inp.addEventListener('keydown',function(ev){if(ev.key==='Enter'){quiet=false;ev.preventDefault();clearTimeout(t);run(true);}});
     /* Coming back to this page in the same tab: put your search back. Kept in this tab only. */

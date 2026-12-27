@@ -93,7 +93,9 @@
     if((a.me==='over'&&!rent)||a.stage==='low'||a.home==='gone') add(false,a.me==='over'?'This month':'Worth a conversation','A public adjuster','A licensed adjuster who works for you, for a share of the payout. Interview three, check the license and the fee cap in your state, and never sign on the spot.',G+'#public-adjuster','What to ask a public adjuster');
     if(a.stage==='stall') add(false,'This week','A policyholder attorney','A denial or a long silence is worth one conversation. Start a warning-signs log first so you can show the pattern.','guides/warning-signs.html','Warning signs');
     add(false,'In the first few months','A tax professional','Disaster losses, relief deadlines and what counts as income. One hour can save real money.','guides/money-help-and-relief.html#income-taxes','Tax relief');
-    out.sort(function(x,y){return (y.now?1:0)-(x.now?1:0);});
+    /* Order: what to do now, then anything due this week, then the rest in the order above. A later task never sits in front of an earlier one. */
+    var rank=function(o){return o.now?0:(o.when==='This week'?1:2);};
+    out.forEach(function(o,i){o.i=i;}); out.sort(function(x,y){return rank(x)-rank(y)||x.i-y.i;});
     var notes=[];
     if(flood&&rent) notes.push("Renting, with flood from outside: most renters policies don't cover it. A separate flood policy can cover your belongings, but standard flood insurance (NFIP) doesn't pay for a hotel or other living costs. Check whether your area qualifies for FEMA help at disasterassistance.gov. Don't count on being paid back for a hotel until someone confirms it in writing.");
     else if(rent) notes.push("Renting: a renters policy usually covers your belongings and your extra living costs, up to its limits and only for the causes it covers. Check yours before you spend. The building is the landlord's claim.");

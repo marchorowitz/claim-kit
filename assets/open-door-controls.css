@@ -368,7 +368,7 @@ html:not(.js) .ck-mast .search-toggle {display: none;}
 .ck-top-search .ck-search-results li.none, .ck-top-search .ck-search-results li.none a {color: var(--ink); font-weight: 400;}
 @media (min-width: 72rem) {
   .ck-mast .brand-row {grid-template-columns: auto minmax(0, 1fr) auto auto; grid-template-areas: "brand navigation options find" "panel panel panel panel" "found found found found";}
-  .ck-mast .search-toggle {width: 2.5rem; margin-left: calc(.2rem - max(.5rem, 1vw));}
+  .ck-mast .search-toggle {width: 2.5rem; margin-left: calc(.2rem - max(.5rem, 1vw)); position: relative; z-index: 1;}
 }
 /* Phones: the name keeps its size, so the two buttons sit closer and the Menu arrow goes. */
 @media (max-width: 27rem) {
@@ -393,4 +393,29 @@ html:not(.js) .ck-mast .search-toggle {display: none;}
   :root[data-text=largest] .ck-mast #site-nav a:any-link, :root[data-text=largest] .ck-mast #reading-toggle {padding-inline: .08rem;}
   :root[data-text=largest] .ck-mast .brand-row {column-gap: .35rem;}
   :root[data-text=largest] .ck-mast .search-toggle {width: 2.1rem;}
+}
+
+/* Search results: the whole row is the link, with one keyboard stop and a ring round the row. */
+.ck-search-results li:not(.none) {position: relative;}
+.ck-search-results li:not(.none) > a::after {content: ""; position: absolute; inset: 0; z-index: 1;}
+.ck-search-results li:not(.none) > a:focus-visible {outline: none;}
+.ck-search-results li:not(.none):has(> a:focus-visible) {outline: 3px solid currentColor; outline-offset: 2px; border-radius: .2rem;}
+.ck-search-retry {font: inherit; font-weight: 600; color: inherit; background: none; border: 1px solid currentColor; border-radius: .3rem; padding: .45rem .8rem; min-height: var(--tap); cursor: pointer;}
+@media (max-width: 22rem) { .ck-top-search > input[type=search] {padding-inline: .5rem;} }
+
+/* Touch tablets get the same finger-sized email Copy button as phones. */
+@media (pointer: coarse) {
+  :root body :is(.copy-email, #copy-email, .page-end .copy-email, .week-end .copy-email, .feedback .copy-email, .foot-row .copy-email) {min-height: 44px; padding: .2rem .7rem; font-size: .9rem;}
+}
+/* The box that appears when the browser won't copy for you. */
+.ck-manual-copy {position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 60; width: min(40rem, calc(100vw - 2rem)); padding: 1rem; background: var(--surface, #fff); color: var(--ink, #111); border: 2px solid var(--ink, #111); border-radius: .4rem; box-shadow: 0 .4rem 1.5rem rgba(0,0,0,.3);}
+.ck-manual-copy p {margin: 0 0 .6rem; font: 400 1rem/1.45 var(--sans);}
+.ck-manual-copy textarea {display: block; width: 100%; font: 400 .95rem/1.4 var(--sans); padding: .5rem; color: inherit; background: var(--bg, #fff); border: 1px solid var(--line, #999); border-radius: .25rem;}
+.ck-manual-copy button {margin-top: .6rem; min-height: var(--tap); padding: .4rem 1rem; font: 600 1rem/1 var(--sans); color: inherit; background: none; border: 1px solid currentColor; border-radius: .3rem; cursor: pointer;}
+@media print {
+  .ck-manual-copy {display: none !important;}
+  /* A letter's closing, signature and attachment line stay together, and take the last paragraph with them rather than sit alone on a new page. */
+  #letter > p:nth-last-child(-n+3) {break-before: avoid; break-inside: avoid;}
+  #letter > p:nth-last-child(4) {break-after: avoid; break-inside: avoid;}
+  #letter p, #letter li {orphans: 3; widows: 3;}
 }
