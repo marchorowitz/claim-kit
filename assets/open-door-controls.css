@@ -346,7 +346,10 @@ body .reading-body > h2.as-h3 {font: 400 clamp(1.52rem,2.2vw,2.05rem)/1.15 var(-
 /* Search in the top bar, on every page. */
 .ck-mast .brand-row {grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "brand find menu" "drawer drawer drawer" "found found found";}
 .ck-mast .search-toggle {grid-area: find; justify-self: end; display: inline-flex; align-items: center; justify-content: center; width: var(--tap); height: var(--tap); padding: 0; color: var(--ink); background: none; border: 0; border-radius: .3rem; cursor: pointer;}
-.ck-mast .search-toggle:is(:hover, [aria-expanded=true]) {background: color-mix(in srgb, var(--ink) 14%, transparent);}
+/* Lit only while search is open. Hover is for a mouse: on a touch screen it sticks after a tap. */
+.ck-mast .search-toggle[aria-expanded=true] {background: color-mix(in srgb, var(--ink) 14%, transparent);}
+@media (hover: hover) and (pointer: fine) { .ck-mast .search-toggle:hover {background: color-mix(in srgb, var(--ink) 14%, transparent);} }
+.ck-mast .search-toggle {-webkit-tap-highlight-color: transparent;}
 html:not(.js) .ck-mast .search-toggle {display: none;}
 .ck-mast .top-search {grid-area: found; padding: .2rem 0 1.1rem;}
 .ck-mast .top-search[hidden] {display: none;}
