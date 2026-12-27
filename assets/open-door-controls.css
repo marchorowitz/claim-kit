@@ -450,6 +450,8 @@ li > details.more {margin-top: .45rem;}
 .sample-page .letter-hero > * {grid-column: 1 / -1;}
 .sample-page .letter-hero > .article-title {grid-column: 1; grid-row: 1; align-self: center;}
 .sample-page .letter-hero > .ck-art-hero {grid-column: 2; grid-row: 1; float: none; margin: 0; align-self: center;}
+/* Letter titles are long. On a phone the title gets the full width and the drawing steps aside. */
+@media (max-width: 43.99rem) { .sample-page .letter-hero > .ck-art-hero {display: none;} .sample-page .letter-hero {grid-template-columns: minmax(0, 1fr);} }
 /* The three home drawings share one box, so a wide one (the camera) is no bigger on the page than a tall one (the house). */
 /* Kept out of the column's grid, so it is placed from the column's own box in every browser and lines up with the words. */
 .ck-intro .ck-path > .ck-art-path {grid-column: auto; grid-row: auto;}
