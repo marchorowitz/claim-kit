@@ -423,8 +423,17 @@ html:not(.js) .ck-mast .search-toggle {display: none;}
 li > details.more {margin-top: .45rem;}
 
 /* Engraved drawings. Each file is a clear image with the drawing as its opaque part; the page fills it with its own ink colour,
-   so one file serves light, dark and high-contrast. Decoration only. */
-.ck-art {display: block; aspect-ratio: var(--ar, 1); background-color: var(--ink); -webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; pointer-events: none; opacity: .92;}
+   so the same pair of files serves every theme and contrast setting. Decoration only. */
+.ck-art {display: block; position: relative; aspect-ratio: var(--ar, 1); pointer-events: none; opacity: .92;}
+.ck-art i {position: absolute; inset: 0; background-color: var(--ink); -webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;}
+/* Pale ink on a dark page would turn every shadow into a highlight, so dark pages get the cut where the object itself is the pale part. */
+.ck-art .ck-art-d {display: none;}
+:root[data-theme=dark] .ck-art .ck-art-l {display: none;}
+:root[data-theme=dark] .ck-art .ck-art-d {display: block;}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .ck-art .ck-art-l {display: none;}
+  :root:not([data-theme]) .ck-art .ck-art-d {display: block;}
+}
 .sample-page .sample-hero {position: relative;}
 .ck-art-hero {float: right; height: 3.9rem; margin: .1rem 0 .4rem .9rem;}
 .sample-page .sample-hero::after {content: ""; display: block; clear: both;}
