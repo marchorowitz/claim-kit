@@ -71,7 +71,7 @@
     if(rent){
       var urgent=a.wet==='y'||a.home!=='fine';
       add(urgent,urgent?'Today':'This week','Your landlord or property manager, in writing',"Tell them what's damaged"+(a.wet==='y'?" and that it's wet":"")+". Repairs to the building, including drying it out, are the landlord's to arrange and pay for. Ask who is authorizing the work, and don't sign for building work yourself. Ask about rent, your lease and your deposit too.",'guides/if-you-rent.html','If you rent',
-        {ready:'Photos of the damage and your lease.',say:"Our unit at [address] was damaged by [what happened] on [date]. "+(a.wet==='y'?"[It's wet now.] ":"")+"Please tell me in writing what you're doing about the building, who is doing the work and when, and what happens with rent while we can't live there.",time:'10 minutes to write.'});
+        {ready:'Photos of the damage and your lease.',say:"Our unit at [address] was damaged by [what happened] on [date]. "+(a.wet==='y'?"[If it's still wet, say so.] ":"")+"Please tell me in writing what you're doing about the building, who is doing the work and when, and what happens with rent while we can't live there.",time:'10 minutes to write.'});
       if(a.wet==='y'&&standing) add(true,'Today','Your own belongings',"If it's safe, photograph your things where they are, then move what you can out of the water. Keep damaged items until an insurer tells you in writing that you can throw them out.",'guides/08-contents-inventory.html','The contents inventory',
         {ready:'Your phone.',time:'An hour or two.'});
     }
