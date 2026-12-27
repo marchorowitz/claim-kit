@@ -50,11 +50,11 @@
       {
         "guid": "keep-it-free",
         "status": "active",
-        "name": "Keep Claim Kit free and current",
-        "description": "Pays for the time to keep the guides accurate as laws and deadlines change, review by people who do this work for a living, translation, accessibility, and hosting. Any amount.",
-        "amount": 0,
+        "name": "Keep Claim Kit free and current for a year",
+        "description": "One year of keeping Claim Kit free, accurate and usable. $27,000 for the maintainer's time: keeping every guide current as laws and deadlines change, answering readers, fixing what they report. $10,000 for outside review of the guides by people who do this work for a living, such as a policyholder attorney and an industrial hygienist. $6,000 for translation by human translators, Spanish first, and accessibility testing with people who use screen readers. $4,000 for testing with disaster survivors, who are paid for their time. $2,000 for hosting, the domain and tools. $1,000 for bookkeeping and fees.",
+        "amount": 50000,
         "currency": "USD",
-        "frequency": "one-time",
+        "frequency": "yearly",
         "channels": [
           "email"
         ]
