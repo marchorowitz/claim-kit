@@ -45,6 +45,10 @@ const CASES=[ // [query, expected first result, optional: must also appear in th
  ["does my policy cover a gas leak","guides/04-understand-your-policy.html#flood"],
  ["first week","first-week.html"],["what should I do in the first week","first-week.html"],["I can't go home","today.html","guides/06-ale.html"],["we can't live there","today.html","guides/06-ale.html"],
  ["my bank has my check","guides/money-help-and-relief.html#when-the-bank-holds-your-insurance-money"],["I need a hotel tonight","today.html"],["I am renting","guides/if-you-rent.html"],
+ // insuring or claiming for art and collections; look-alike searches are left alone
+ ["do i need separate insurance for my art","guides/02-insurance-checkup.html#the-checkup"],["insurance for my watch collection","guides/02-insurance-checkup.html#the-checkup"],["baseball cards insurance","guides/02-insurance-checkup.html#the-checkup"],["do i need a rider for my guitars","guides/02-insurance-checkup.html#the-checkup"],
+ ["is my art covered","guides/08-contents-inventory.html#things-that-survived-art-rare-books-instruments-heirlooms"],["my paintings have smoke damage","guides/08-contents-inventory.html#things-that-survived-art-rare-books-instruments-heirlooms"],
+ ["credit card statements","guides/07-money-and-budget.html#go-digital-in-the-first-week"],["documents to collect","checklists/documents-to-collect.html"],["shopping for insurance","guides/01-shopping-for-insurance.html"],["collect the depreciation","guides/04-understand-your-policy.html#depreciation"],
 ];
 const STOPPED=new Set((src.match(/var STOP=\{\};'([^']+)'/)||['',''])[1].split(' '));
 const NOT=[["they have not denied anything yet",D]]; // a negated phrase must not trigger the urgent answer
