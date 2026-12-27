@@ -27,6 +27,7 @@ Upload your declarations page and full policy, then work through these with your
 4. **Code upgrades (ordinance or law).** Do you have it, and how much? Older homes need more, because more of the house won't meet current code.
 5. **Other structures (B).** Enough for your garage, studio, ADU, walls and fences?
 6. **Contents (C).** Enough? Any sublimits that matter to you: art, jewelry, collectibles, instruments, business equipment?
+    - **If you own a lot of art, or prized pieces, watches, jewelry, trading cards, instruments or another collection,** find out what your policy would really pay. Many policies cap what they'll pay to replace art or collectibles at a low sublimit unless the pieces were scheduled separately, while the cost to clean and restore those same pieces may come out of your general contents coverage. Ask your agent about scheduling the important pieces or a separate policy for them, and what appraisal or photos they would need.
 7. **ALE (D).** How many months and how many dollars? Rebuilds after big disasters often take two to three years. Would that cover rent where you live?
 8. **Deductibles.** A flat amount, or a percentage for wildfire, wind or hurricane?
 9. **What's excluded that matters where you live?** Flood and earthquake are almost always separate policies.
