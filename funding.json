@@ -1,0 +1,64 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Marc Horowitz",
+    "email": "hello@theclaimkit.com",
+    "description": "Marc Horowitz is an artist in Los Angeles. His family has been displaced since the 2025 Eaton Fire in Altadena, California. He built Claim Kit from what he learned running his own family's home insurance claim, and he maintains it.",
+    "webpageUrl": {
+      "url": "https://theclaimkit.com/about.html"
+    }
+  },
+  "projects": [
+    {
+      "guid": "claim-kit",
+      "name": "Claim Kit",
+      "description": "Claim Kit is a free, open-source toolkit that helps people run their own home insurance claim after a disaster, using the AI they already have. It is plain-language guides, checklists, letters to copy and instructions that any AI assistant can follow. There is no sign-up, nothing to buy, no ads, and it collects no personal information. It is self-help and education, not legal advice.",
+      "webpageUrl": {
+        "url": "https://theclaimkit.com/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/marchorowitz/claim-kit",
+        "wellKnown": "https://github.com/marchorowitz/claim-kit/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:CC-BY-SA-4.0"
+      ],
+      "tags": [
+        "education",
+        "documentation",
+        "ai",
+        "legal",
+        "insurance",
+        "disaster-recovery",
+        "consumer-rights"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "email",
+        "type": "other",
+        "address": "hello@theclaimkit.com",
+        "description": "Email to arrange a grant or a gift. Claim Kit has no company behind it, so each one is set up directly."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "keep-it-free",
+        "status": "active",
+        "name": "Keep Claim Kit free and current",
+        "description": "Pays for the time to keep the guides accurate as laws and deadlines change, review by people who do this work for a living, translation, accessibility, and hosting. Any amount.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "email"
+        ]
+      }
+    ]
+  }
+}
