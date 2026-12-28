@@ -208,8 +208,8 @@ def style_page(page):
         kind = 'reading'
     page = re.sub(r'<link [^>]*(?:fonts\.googleapis\.com|assets/(?:site|a11y)\.css)[^>]*>\s*', '', page)
     if kind=="first-week":
-        page=page.replace('property="og:image" content="https://theclaimkit.com/assets/home-sky-wide-dark.png"',
-                          'property="og:image" content="https://theclaimkit.com/assets/first-week-sky-wide-dark.png"')
+        page=page.replace('property="og:image" content="https://theclaimkit.com/assets/home-sky-wide-dark.png?v=2"',
+                          'property="og:image" content="https://theclaimkit.com/assets/first-week-sky-wide-dark.png?v=2"')
     page=page.replace('<html lang="en">',f'<html lang="en" data-page="{kind}" data-edition="open-door" data-text="normal" data-contrast="no">',1)
     page=re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>\s*','',page)
     page=page.replace('"logo": "https://theclaimkit.com/assets/og-3.png"', '"logo": "https://theclaimkit.com/assets/press/claim-kit-logo.png"')

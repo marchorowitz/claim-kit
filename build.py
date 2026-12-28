@@ -449,7 +449,7 @@ def ld_json(rel_md, title, desc, canon):
         "license": "https://creativecommons.org/licenses/by-sa/4.0/",
     }
     if kind == "Article":
-        data["image"] = SITE + "assets/home-sky-wide-dark.png"
+        data["image"] = SITE + "assets/home-sky-wide-dark.png?v=2"
         data["about"] = "Home insurance claims after a disaster"
     return '<script type="application/ld+json">%s</script>' % json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
@@ -467,7 +467,7 @@ PAGE = """<!doctype html>
 <meta property="og:title" content="{stitle}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{site}assets/home-sky-wide-dark.png">
+<meta property="og:image" content="{site}assets/home-sky-wide-dark.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
 {ld}
 <link rel="preconnect" href="https://fonts.googleapis.com">
