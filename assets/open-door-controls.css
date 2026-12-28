@@ -464,10 +464,13 @@ li > details.more {margin-top: .45rem;}
   .ck-intro .ck-paths {column-gap: 0;}
   .ck-intro .ck-path {padding-inline: calc(var(--inset) * .72);}
   .ck-intro .ck-path + .ck-path {border-left: 1px solid var(--line);}
-  .ck-art-path {top: 1rem; right: auto; left: calc(var(--inset) * .72); height: clamp(4.5rem, 6.8vw, 5.5rem);}
-  .ck-art-path i {-webkit-mask-position: left bottom; mask-position: left bottom;}
-  .ck-intro .ck-path:has(.ck-art-path) {padding-top: calc(clamp(4.5rem, 6.8vw, 5.5rem) + 1.9rem);}
+  /* Side by side, each column is centred on its own middle, like the headings above: a small drawing, then the words under it. */
+  .ck-art-path {top: 1rem; right: auto; left: 50%; transform: translateX(-50%); height: 3.3rem;}
+  .ck-art-path i {-webkit-mask-position: center bottom; mask-position: center bottom;}
+  .ck-intro .ck-path:has(.ck-art-path) {padding-top: calc(3.3rem + 1.7rem);}
   .ck-intro .ck-path:has(.ck-art-path) :is(.stage-k, h3) {padding-right: 0;}
+  .ck-intro .ck-path:has(.ck-art-path) > * {justify-self: center; text-align: center;}
+  .ck-intro .ck-path:has(.ck-art-path) .stage-copy {text-wrap: balance;}
 }
 @media print { .ck-art {display: none !important;} }
 @media (forced-colors: active) { .ck-art {display: none;} }
