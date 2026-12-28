@@ -75,7 +75,8 @@ def local_links(markup, path):
 
 # Drawings: which page gets which. The files are white-on-clear masks in assets/art; the page inks them in its own colour.
 # Each has a second cut for dark pages (name-dark.png) where the object is the light part and the engraving is cut into it,
-# so shading still reads as shading when the ink is pale.
+# so shading still reads as shading when the ink is pale. The coloured cuts (name-colour.png, name-dark-colour.png) are what
+# readers normally see: maroon for the part that matters most, gold for paper, wood and brass, sage for glass, steel and water.
 ART_SIZE={"house":[380,341],"camera":[380,286],"folder":[380,343],"clipboard":[306,380],"hardhat":[380,201],"keys":[337,380],"phone":[236,380],"calendar":[369,380],"suitcase":[380,342],"magnifier":[335,380],"envelope":[380,276],"coins":[380,256],"hammer":[335,380],"drop":[300,380],"scales":[380,344],"flag":[274,380],"document":[300,380],"umbrella":[318,380],"lifebuoy":[319,380],"signpost":[267,380],"book":[380,317],"bubble":[380,377],"pin":[380,369],"pen":[314,380]}
 ART={
     "guides/01-shopping-for-insurance.html":"umbrella","guides/02-insurance-checkup.html":"clipboard","guides/03-first-72-hours.html":"calendar",
@@ -93,10 +94,13 @@ ART={
 }
 def art_span(name, prefix="", cls=""):
     w,h=ART_SIZE[name]
-    def layer(file, k):   # the address is set here, not through a CSS variable, so it is read from the page
-        u=prefix+versioned("assets/art/"+file+".png")
-        return f'<i class="{k}" style="-webkit-mask-image:url({u});mask-image:url({u})"></i>'
-    return f'<span class="ck-art {cls}" aria-hidden="true" style="--ar:{w}/{h}">{layer(name,"ck-art-l")}{layer(name+"-dark","ck-art-d")}</span>'
+    def url(file): return prefix+versioned("assets/art/"+file+".png")   # set on the element, not through a CSS variable, so it is read from the page
+    def picture(file, k): return f'<i class="{k}" style="background-image:url({url(file)})"></i>'
+    def mask(file, k):
+        u=url(file); return f'<i class="{k}" style="-webkit-mask-image:url({u});mask-image:url({u})"></i>'
+    # Two coloured cuts (light page, dark page), and the two one-ink cuts that high contrast falls back to.
+    return (f'<span class="ck-art {cls}" aria-hidden="true" style="--ar:{w}/{h}">'
+            +picture(name+"-colour","ck-art-lc")+picture(name+"-dark-colour","ck-art-dc")+mask(name,"ck-art-l")+mask(name+"-dark","ck-art-d")+'</span>')
 
 def header(path, original_nav=""):
     chrome = (ROOT / "site/open-door-header.html").read_text()
