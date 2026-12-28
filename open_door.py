@@ -26,6 +26,17 @@ def versioned(relative):
     data = (ROOT / relative).read_bytes()
     return relative + "?v=" + hashlib.sha256(data).hexdigest()[:8]
 
+def stamp_images(page, path):
+    """Add a fingerprint to every image the page shows or links to, so a changed picture is never served from a browser's old copy."""
+    folder = (ROOT / path).parent
+    def stamp(match):
+        attr, url = match.group(1), match.group(2)
+        target = (folder / url).resolve() if not url.startswith("/") else (ROOT / url.lstrip("/"))
+        if not target.is_file():
+            return match.group(0)
+        return '%s="%s?v=%s"' % (attr, url, hashlib.sha256(target.read_bytes()).hexdigest()[:8])
+    return re.sub(r'\b(src|href)="((?!https?:|//|data:)[^"?#]+\.(?:png|jpe?g|webp|gif))"', stamp, page)
+
 def icon_links(prefix=""):
     def item(rel, name, attributes=""):
         return '<link rel="%s"%s href="%s%s">' % (rel, attributes, prefix, versioned(name))
@@ -183,7 +194,7 @@ def write_home(phases):
     page = (s.replace('{{ROADMAP}}', home_roadmap(phases)).replace('{{SEARCH_INDEX}}', index)
              .replace('{{HEADER}}', header('index.html')).replace('{{ICON_LINKS}}', icons))
     page=re.sub(r'\{\{ART:([a-z]+)\}\}', lambda m: art_span(m[1],'','ck-art-path'), page)
-    return page
+    return stamp_images(page, 'index.html')
 
 def style_page(page):
     if 'name="open-door-build"' in page:
@@ -246,5 +257,5 @@ def style_page(page):
         if path in ("roadmap.html", "who-do-i-need.html"):
             head += stylesheet(prefix, 'planning.css')
     head+=stylesheet(prefix,'open-door-controls.css')
-    page=page.replace('</head>',head+'</head>',1)
+    page=stamp_images(page.replace('</head>',head+'</head>',1), path)
     return page.replace('</body>','<div id="runtime-message" class="sr" role="status" aria-live="polite"></div>'+script(prefix,'open-door-reader.js')+script(prefix,'balance-headings.js')+('' if 'assets/search.js' in page else script(prefix,'search.js'))+'</body>',1)
