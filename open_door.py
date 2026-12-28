@@ -76,7 +76,7 @@ def local_links(markup, path):
 # Drawings: which page gets which. The files are white-on-clear masks in assets/art; the page inks them in its own colour.
 # Each has a second cut for dark pages (name-dark.png) where the object is the light part and the engraving is cut into it,
 # so shading still reads as shading when the ink is pale.
-ART_SIZE={"house":[380,341],"camera":[380,286],"folder":[380,343],"clipboard":[306,380],"hardhat":[380,201],"keys":[337,380],"phone":[236,380],"calendar":[369,380],"suitcase":[380,342],"magnifier":[335,380],"envelope":[380,276],"coins":[380,256],"hammer":[335,380],"drop":[300,380],"scales":[380,344],"flag":[274,380],"document":[300,380],"umbrella":[318,380],"lifebuoy":[319,380],"signpost":[267,380],"book":[380,317],"bubble":[380,377]}
+ART_SIZE={"house":[380,341],"camera":[380,286],"folder":[380,343],"clipboard":[306,380],"hardhat":[380,201],"keys":[337,380],"phone":[236,380],"calendar":[369,380],"suitcase":[380,342],"magnifier":[335,380],"envelope":[380,276],"coins":[380,256],"hammer":[335,380],"drop":[300,380],"scales":[380,344],"flag":[274,380],"document":[300,380],"umbrella":[318,380],"lifebuoy":[319,380],"signpost":[267,380],"book":[380,317],"bubble":[380,377],"pin":[380,369],"pen":[314,380]}
 ART={
     "guides/01-shopping-for-insurance.html":"umbrella","guides/02-insurance-checkup.html":"clipboard","guides/03-first-72-hours.html":"calendar",
     "guides/04-understand-your-policy.html":"document","guides/05-organize-your-claim-file.html":"folder","guides/06-ale.html":"suitcase",
@@ -85,10 +85,11 @@ ART={
     "guides/check-the-estimate.html":"magnifier","guides/empty-house.html":"house","guides/if-you-rent.html":"keys",
     "guides/money-help-and-relief.html":"lifebuoy","guides/rebuild.html":"hammer","guides/warning-signs.html":"flag",
     "before.html":"umbrella","mid-claim.html":"folder","standing-home.html":"house","denied.html":"document","two-year-checkup.html":"calendar",
-    "templates/letters/index.html":"envelope","checklists/index.html":"clipboard",
+    "templates/letters/index.html":"pen","checklists/index.html":"clipboard",
+    "guides/state-notes/index.html":"pin","guides/state-notes/california.html":"pin","guides/state-notes/florida.html":"pin",
     "roadmap.html":"signpost","words.html":"book","set-up-your-ai.html":"bubble","prompts/index.html":"bubble",
     "checklists/photo-shot-list.html":"camera","checklists/documents-to-collect.html":"folder","eaton.html":"house","palisades.html":"house","who-do-i-need.html":"hardhat",
-    "templates/letters/01-request-certified-policy.html":"envelope","templates/letters/02-request-written-explanation.html":"envelope","templates/letters/03-contents-inventory-extension.html":"envelope","templates/letters/04-ale-submission-cover.html":"envelope","templates/letters/05-scope-reinspection.html":"envelope","templates/letters/06-call-recap.html":"envelope","templates/letters/07-code-upgrade-request.html":"envelope","templates/letters/08-testing-and-clearance-request.html":"envelope","templates/letters/09-mortgage-release-plan.html":"envelope","templates/letters/10-mortgage-let-me-handle-claim.html":"envelope","templates/letters/11-ale-extension-request.html":"envelope",
+    "templates/letters/01-request-certified-policy.html":"pen","templates/letters/02-request-written-explanation.html":"pen","templates/letters/03-contents-inventory-extension.html":"pen","templates/letters/04-ale-submission-cover.html":"pen","templates/letters/05-scope-reinspection.html":"pen","templates/letters/06-call-recap.html":"pen","templates/letters/07-code-upgrade-request.html":"pen","templates/letters/08-testing-and-clearance-request.html":"pen","templates/letters/09-mortgage-release-plan.html":"pen","templates/letters/10-mortgage-let-me-handle-claim.html":"pen","templates/letters/11-ale-extension-request.html":"pen",
 }
 def art_span(name, prefix="", cls=""):
     w,h=ART_SIZE[name]
