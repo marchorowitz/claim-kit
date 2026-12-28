@@ -2,7 +2,7 @@
 (() => {
   const selector = 'h1,h2,h3,h4,h5,h6,.fire-row>strong,.fires-bar strong,.branch-name';
   function balance(element) {
-    if (element.matches('.ck-purpose h1,.branch h3') || !element.firstChild) return;
+    if (element.matches('.ck-purpose h1,.branch h3,.guide-hero:has(> .ck-art-hero) > h1') || !element.firstChild) return;
     const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
     const nodes = [];
     let full = '', node;

@@ -450,6 +450,13 @@ li > details.more {margin-top: .45rem;}
 .sample-page .sample-hero:has(> .ck-art-hero + h1:last-child) .ck-art-hero {float: none; flex: none; margin: 0; height: 2.9rem;}
 .sample-page .sample-hero:has(> .ck-art-hero + h1:last-child) h1 {margin-block: 0;}
 @media (min-width: 44rem) { .sample-page .sample-hero:has(> .ck-art-hero + h1:last-child) .ck-art-hero {height: clamp(2.9rem, 4.2vw, 3.4rem);} }
+/* Guides: the drawing gets its own column beside the title, so the title wraps evenly in the space it has
+   (text flowing round a floated drawing broke unevenly on phones). Everything under the title runs full width. */
+.sample-page .guide-hero:has(> .ck-art-hero) {display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem;}
+.sample-page .guide-hero:has(> .ck-art-hero)::after {display: none;}
+.sample-page .guide-hero:has(> .ck-art-hero) > * {grid-column: 1 / -1;}
+.sample-page .guide-hero:has(> .ck-art-hero) > .article-title {grid-column: 1; grid-row: 1;}
+.sample-page .guide-hero:has(> .ck-art-hero) > .ck-art-hero {grid-column: 2; grid-row: 1; float: none; margin: 0; align-self: center;}
 /* Letter pages lay their title box out as a grid: the drawing sits beside the title, the rest runs full width under both. */
 .sample-page .letter-hero {grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem;}
 .sample-page .letter-hero::after {display: none;}
