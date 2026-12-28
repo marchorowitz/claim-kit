@@ -430,7 +430,7 @@ li > details.more {margin-top: .45rem;}
 .ck-art .ck-art-d {display: none;}
 :root[data-theme=dark] .ck-art .ck-art-l {display: none;}
 :root[data-theme=dark] .ck-art .ck-art-d {display: block;}
-@media (prefers-color-scheme: dark) {
+@media screen {
   :root:not([data-theme]) .ck-art .ck-art-l {display: none;}
   :root:not([data-theme]) .ck-art .ck-art-d {display: block;}
 }

@@ -38,7 +38,7 @@ def icon_links(prefix=""):
     lines += [item("apple-touch-icon", "apple-touch-icon.png", ' sizes="180x180"'),
               item("apple-touch-icon", "apple-touch-icon-dark.png", ' sizes="180x180" media="(prefers-color-scheme: dark)"'),
               item("manifest", "site.webmanifest"),
-              '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#1F4A36">',
+              '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#0F1F18">',
               '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1F18">']
     return "\n".join(lines)
 
@@ -231,7 +231,7 @@ def style_page(page):
     page=re.sub(r'<a class="skip" href="[^"]*#main">', '<a class="skip" href="#main">',page,count=1)
     page=page.replace('<body>', '<body class="'+('publication-page' if kind == 'first-week' else 'sample-page')+'">',1)
     page=re.sub(r'</main>\s*<footer><div class="wrap">','</main><footer class="site-foot"><div class="wrap foot-row">',page,count=1)
-    head='<meta name="open-door-build" content="1"><meta name="color-scheme" content="light dark">'+script(prefix,'open-door-boot.js',False)+icon_links(prefix)
+    head='<meta name="open-door-build" content="1"><meta name="color-scheme" content="dark light">'+script(prefix,'open-door-boot.js',False)+icon_links(prefix)
     head+='<link rel="preload" as="font" type="font/woff2" crossorigin href="'+prefix+'assets/fonts/LibreCaslonText-Regular.woff2">'
     head+=stylesheet(prefix,'open-door.css')
     if kind != 'first-week':

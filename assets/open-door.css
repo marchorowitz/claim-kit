@@ -78,7 +78,8 @@
   --mast-ink: #F3ECDA;
   --stamp: #F3ECDA;
 }
-@media (prefers-color-scheme: dark) {
+/* Before the script has set a theme (or with scripts off), the page is dark. Print keeps its own light rules. */
+@media screen {
   :root:not([data-theme]) {
     color-scheme: dark;
     --bg: #0F1F18;

@@ -35,8 +35,8 @@
   const prefs=read(key,{});
   const device=window.matchMedia('(prefers-color-scheme: dark)');
   const colorKey='claim-kit-open-door-color-choice';
-  let colorSetting=read(colorKey,'device');
-  if(!['device','light','dark'].includes(colorSetting))colorSetting='device';
+  let colorSetting=read(colorKey,'dark');
+  if(!['device','light','dark'].includes(colorSetting))colorSetting='dark';
   function applyReading(){
     root.dataset.theme=colorSetting==='device'?(device.matches?'dark':'light'):colorSetting;
     root.dataset.text=['large','largest'].includes(prefs.size)?prefs.size:'normal';
