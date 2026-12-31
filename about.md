@@ -12,7 +12,7 @@ There are five of us. We've moved four times: a friend's place for a few days, a
 
 ## What nobody tells you
 
-A claim is a second job. For almost two years it's taken me about 40 hours a week: photos, receipts, inventories, letters, phone calls, experts, deadlines. Nobody hands you a system. I had to invent one, alone, while also being a dad and trying to make a living.
+A claim is a second job. For about two years it's taken me about 40 hours a week: photos, receipts, inventories, letters, phone calls, experts, deadlines. Nobody hands you a system. I had to invent one, alone, while also being a dad and trying to make a living.
 
 I started using AI to keep up. It sorted thousands of photos, read the policy with me, helped me keep track of money and deadlines, and drafted letters I could send with a clear head. It didn't replace the lawyer or the experts. It made me organized enough to work with them.
 

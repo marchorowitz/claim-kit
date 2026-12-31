@@ -18,7 +18,7 @@ Disaster help tends to focus on homes that burned down or flooded out. **Homes t
 
 **If you live in the wildland-urban interface (WUI) and a fire burned nearby, test your home, even if it looks fine.** After the 2025 Eaton Fire, researchers and residents found lead and other toxic metals in homes miles downwind, including homes that had already been professionally cleaned. See [the research](research/).
 
-Claim Kit was built by an Eaton Fire survivor. Its author has spent nearly two years on his family's recovery after the January 2025 Eaton Fire in Altadena, California, and used AI to stay organized. This kit is that method with the personal details taken out.
+Claim Kit was built by an Eaton Fire survivor. Its author has spent about two years on his family's recovery after the January 2025 Eaton Fire in Altadena, California, and used AI to stay organized. This kit is that method with the personal details taken out.
 
 ---
 

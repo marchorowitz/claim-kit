@@ -1112,7 +1112,7 @@ FIRE_CHECKED = "December 20, 2026"
 FIRES = {
     "eaton": {
         "NAME": "Eaton Fire",
-        "INTRO": "You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. I'm an Eaton Fire survivor. I built Claim Kit to help other families find their next step.",
+        "INTRO": "You may be two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. I'm an Eaton Fire survivor. I built Claim Kit to help other families find their next step.",
         "PERMITS": """- **Altadena and other unincorporated areas: Los Angeles County.** [Altadena One-Stop Permit Center](https://recovery.lacounty.gov/rebuilding/one-stop-permit-centers/), 464 W Woodbury Rd, Suite 210, Altadena. (626) 424-6743. The County's [rebuilding pages](https://recovery.lacounty.gov/rebuilding/) cover fees, pre-approved plans and the permit steps.
 - **Pasadena: the City of Pasadena.** [Pasadena Permit Center](https://www.cityofpasadena.net/planning/permit-center/apply-for-permit/), 175 N Garfield Ave. (626) 744-4200. Check the hours before you go.
 - **Sierra Madre: the City of Sierra Madre.** City Hall, 232 W Sierra Madre Blvd. Start at [sierramadreca.gov](https://www.sierramadreca.gov/).
@@ -1131,7 +1131,7 @@ FIRES = {
     },
     "palisades": {
         "NAME": "Palisades Fire",
-        "INTRO": "You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. Claim Kit was built by an Eaton Fire survivor. Many families face similar questions, though local resources, policies and claim histories vary.",
+        "INTRO": "You may be two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. Claim Kit was built by an Eaton Fire survivor. Many families face similar questions, though local resources, policies and claim histories vary.",
         "PERMITS": """- **Pacific Palisades: the City of Los Angeles.** [One-Stop Rebuilding Center](https://recovery.lacity.gov/rebuilding), 1828 Sawtelle Blvd, West Los Angeles, and the Palisades Inspections and Permitting Support Center, 16925 Marquez Ave. The City's [rebuilding page](https://recovery.lacity.gov/rebuilding) covers expedited review and getting your original plans.
 - **Malibu: the City of Malibu.** [Malibu Rebuild Center](https://maliburebuilds.org/contact-us/), 23805 Stuart Ranch Rd, Suite 240. 310-456-2489, ext. 400.
 - **Unincorporated areas such as Sunset Mesa and Topanga: Los Angeles County.** [Calabasas One-Stop Permit Center](https://recovery.lacounty.gov/rebuilding/one-stop-permit-centers/), 27001 Agoura Rd, Suite 250, Calabasas. (818) 880-4150.

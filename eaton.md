@@ -2,11 +2,11 @@
 
 **Facing a deadline, a release to sign, or water in the house?** [Go straight to what's urgent](#whats-urgent-right-now).
 
-You may be nearly two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. I'm an Eaton Fire survivor. I built Claim Kit to help other families find their next step.
+You may be two years into this, with an open claim, a house you can't go back to, money you can't get at, or an insurer that still hasn't agreed to what needs doing. I'm an Eaton Fire survivor. I built Claim Kit to help other families find their next step.
 
 You don't have to start over. Find the part you're dealing with today.
 
-**Coming up on two years?** [Run the two-year claim checkup](two-year-checkup.md). It takes about 20 minutes and catches what slips through in a long claim.
+**Around the two-year mark?** [Run the two-year claim checkup](two-year-checkup.md). It takes about 20 minutes and catches what slips through in a long claim.
 
 ## What's urgent right now
 
@@ -14,7 +14,7 @@ You don't have to start over. Find the part you're dealing with today.
 
 | If this is you | Go here | To read |
 | --- | --- | --- |
-| I was told January 7, 2027 is my deadline to sue my insurer | [It isn't the same date for everyone](guides/state-notes/california.md#january-7-2027) | 5 min |
+| I was told January 7, 2027 is (or was) my deadline to sue my insurer | [It isn't the same date for everyone](guides/state-notes/california.md#january-7-2027) | 5 min |
 | I've been asked to sign something to keep my claim going | [Before you sign or cash it](guides/11-when-to-get-help.md#release) | 5 min |
 | My living costs are about to end | [If your living costs are about to run out](guides/06-ale.md#if-your-living-costs-are-about-to-run-out) | 10 min |
 | I haven't collected the depreciation they held back | [Getting held-back depreciation back](guides/04-understand-your-policy.md#depreciation) | 10 min |

@@ -452,6 +452,8 @@ li > details.more {margin-top: .45rem;}
 .sample-page .sample-hero:has(> .ck-art-hero + h1:last-child) .ck-art-hero {float: none; flex: none; margin: 0; height: calc(2.9rem * var(--k));}
 .sample-page .sample-hero:has(> .ck-art-hero + h1:last-child) h1 {margin-block: 0;}
 @media (min-width: 44rem) { .sample-page .sample-hero:has(> .ck-art-hero + h1:last-child) .ck-art-hero {height: calc(clamp(2.9rem, 4.2vw, 3.4rem) * var(--k));} }
+/* smallest phones with enlarged text: the title needs the whole row */
+@media (max-width: 22.4rem) { :root:is([data-text="large"], [data-text="largest"]) .sample-page .sample-hero:has(> .ck-art-hero + h1:last-child) .ck-art-hero {display: none;} }
 /* Guides: the drawing gets its own column beside the title, so the title wraps evenly in the space it has
    (text flowing round a floated drawing broke unevenly on phones). Everything under the title runs full width. */
 .sample-page .guide-hero:has(> .ck-art-hero) {display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem;}

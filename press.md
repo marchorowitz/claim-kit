@@ -29,7 +29,7 @@ Running the insurance claim became a second job, about 40 hours a week. He has l
 ## Why now
 
 - **January 7, 2027 is two years since the Eaton and Palisades fires.** Many families are still displaced, including families whose homes are standing but contaminated by smoke, ash and lead.
-- **New California claim laws are coming.** The Smoke Damage Recovery Act (AB 1795) takes effect January 1, 2027, and the Disaster Recovery Reform Act (SB 876) becomes operative January 1, 2028. Both change the rules for future wildfires and policies, and a companion law (AB 1642) has the state set contamination standards by 2028 and 2029. They don't change claims from the 2025 fires. Claim Kit's [California page](guides/state-notes/california.md) explains what changes and what doesn't.
+- **California has new claim laws.** The Smoke Damage Recovery Act (AB 1795) is in effect from January 1, 2027, and the Disaster Recovery Reform Act (SB 876) becomes operative January 1, 2028. Both change the rules for future wildfires and policies, and a companion law (AB 1642) has the state set contamination standards by 2028 and 2029. They don't change claims from the 2025 fires. Claim Kit's [California page](guides/state-notes/california.md) explains what changes and what doesn't.
 - **Disasters are getting more common and insurance is getting harder to keep.** More households will have to run a claim, and most will do it without a lawyer or a public adjuster.
 
 ## The short version
@@ -66,7 +66,7 @@ He gives feedback on the kit. He doesn't represent or advise the people who use 
 
 Marc Horowitz is an artist in Los Angeles. He studied marketing at Indiana University's Kelley School of Business and holds an MFA from USC. For more than 20 years his work has brought ordinary people into big systems: he slipped his phone number into a Crate & Barrel catalog and spent a year having dinner with the strangers who called, and he co-created and starred in a $55 million Nissan campaign.
 
-His work is in the collections of the Getty and Fondation Louis Vuitton. It has been covered by The New York Times, The New Yorker, The Economist, the Los Angeles Times, NPR, Reuters, People, Interview, Vogue Italia, Artforum, The Art Newspaper, Hyperallergic, Fast Company and Adweek. He has been a guest on CBS's The Late Late Show with Craig Ferguson and has been featured on NBC's TODAY, CNN, CNBC, Fox News and BBC World News. [See selected press](https://1833marcive.com/press). He has been in OpenAI's Artist Program since 2024, and in 2026 he lectured on art after AI at the Getty Research Institute. [More about Marc](about.md).
+His work is in the collections of the Getty and Fondation Louis Vuitton. It has been covered by The New York Times, The New Yorker, The Economist, the Los Angeles Times, NPR, Reuters, People, Interview, Vogue Italia, Artforum, The Art Newspaper, Hyperallergic, Fast Company and Adweek. He has been a guest on CBS's The Late Late Show with Craig Ferguson and has been featured on NBC's TODAY, CNN, CNBC, Fox News and BBC World News. [See selected press](https://1833marcive.com/press). He has been in OpenAI's Artist Program since 2024, and in 2025 he lectured on art after AI at the Getty Research Institute. [More about Marc](about.md).
 
 ## Images
 
